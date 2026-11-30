@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![클로드 컴퓨터 유즈 보안 이슈 분석](claude-computer-use-security-enterprise-risks-01.webp)
+
+
 Anthropic has officially upended enterprise automation models by giving Claude 3.5 Sonnet direct programmatic authority over raw operating system displays. This expansion into autonomous desktop navigation allows the foundation model to interpret screen buffers, drive mouse trajectories, and simulate keystrokes inside production desktops, bypassing traditional middleware while triggering immediate defensive countermoves from corporate security directors. Navigating this operational evolution demands parsing the architectural risks of giving probabilistic neural nets unrestricted run-time control over corporate desktops.
 
 ## Mechanics Behind Vision-Driven Desktop Control

@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![트렌드 상품 추천 TOP3](trending-picks-20260926-01.webp)
+
+
 ## 1. 지금 북타워·조절식 독서대가 뜨는 이유
 
 

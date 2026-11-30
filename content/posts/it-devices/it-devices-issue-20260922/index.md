@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![메타 퀘스트 3S 후속 ‘메타 퀘스트 4’ 조기 투](it-devices-issue-20260922-01.webp)
+
+
 메타 퀘스트 4 출시일 소식이 가시화되면서 차세대 VR 기기 교체를 고민하는 이들의 셈법이 복잡해졌다. 보급형 MR 헤드셋 시장을 사실상 독점해 온 메타가 신규 칩```markdown
 ## 1. GEO(Generative Engine Optimization)의 개념과 검색 패러다임의 변화
 

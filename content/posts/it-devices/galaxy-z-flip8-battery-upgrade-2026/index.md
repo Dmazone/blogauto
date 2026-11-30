@@ -14,6 +14,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![진짜 가벼워진 갤럭시 Z 플립8 배터리 4300mAh 체감 성능은?](galaxy-z-flip8-battery-upgrade-2026-01.webp)
+
+
 ## 1. 4300mAh 괴물 배터리 탑재한 갤럭시 Z 플립8의 변화
 
 ### ① 조기 유출된 배터리 스펙과 사용자 기대감

@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![US Election 2026: 5 Key Races to Watch Today](us-election-2026-key-races-to-watch-01.webp)
+
+
 Voters head to polling stations across the United States today as the high-stakes US Election 2026 reaches its climax. Control of both the Senate and the House of Representatives hangs on razor-thin margins, with early voting data and congressional battleground returns pointing to historic midterm turnout. As ballot tabulation begins nationwide, the balance of legislative power will shape domestic regulatory mandates, macroeconomic initiatives, and trade policies heading into 2027.
 
 ## US Election 2026 Battlegrounds: Senate Control Breakdown

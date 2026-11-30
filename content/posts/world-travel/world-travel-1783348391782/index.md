@@ -14,6 +14,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![세계여행지 최신 트렌드](world-travel-1783348391782-01.webp)
+
+
 2026년 7월 현재, 세계 여행지 섹션에서 가장 화제가 되고 있는 최신 트렌드 주제 3가지를 선정했습니다. 이미 발행된 슬러그와 중복되지 않으면서도 글로벌 여행 데이터(Airbnb, Amex, Criteo 등)에서 급부상 중인 실시간 트렌드입니다.
 
 ## 1. 아날로그 캠핑 & RV 로드트립 (Analog Camping & RV Road Trips)

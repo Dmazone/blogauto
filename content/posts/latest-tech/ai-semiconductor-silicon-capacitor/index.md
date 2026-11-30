@@ -14,6 +14,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![AI 반도체 전력 한계 극복, 실리콘 커패시터 왜 뜰까](ai-semiconductor-silicon-capacitor-01.webp)
+
+
 1. 2026년 AI 인프라의 최대 암초 '전력 부족', 그리고 실리콘 커패시터의 등장
 루빈 울트라가 촉발한 고성능 AI 서버의 전력 밀도 극대화 트렌드
 

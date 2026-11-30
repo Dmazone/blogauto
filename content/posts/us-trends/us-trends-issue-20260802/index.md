@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![U.S.–Iran Standoff & The Strait of Hormuz: August 2026 Global Flashpoints](us-trends-issue-20260802-01.webp)
+
+
 Here are 3 trending global topics based on real-time news and search trends as of August 3, 2026.
 
 ## 1. U.S.–Iran Standoff & The Strait of Hormuz Energy Supply Crisis

@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![Nvidia Blackwell Chips in China: 2026 Export Crackdown Guide](nvidia-blackwell-shanghai-data-center-2026-01.webp)
+
+
 Reports that **Nvidia Blackwell chips** turned up inside a Shanghai data center have reignited debate over U.S. export enforcement and **AI hardware** supply chains. As markets steady themselves after late-November swings, fresh scrutiny around rack-scale AI systems tests how tightly Washington can police high-end silicon.
 
 

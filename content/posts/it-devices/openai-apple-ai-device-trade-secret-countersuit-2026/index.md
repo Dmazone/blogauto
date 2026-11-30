@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![오픈AI 애플 AI 기기, 진짜 판도 바꿀까](openai-apple-ai-device-trade-secret-countersuit-2026-01.webp)
+
+
 2026년 11월 27일 오픈AI와 애플의 기밀 맞소송이 불거지면서 **오픈AI 애플 AI 기기** 패권 다툼이 수면 위로 떠올랐다. 스마트폰 화면을 들여다보는 대신 말과 주변 맥락만으로 움직이는 새 개인용 하드웨어가 기존 모바일 질서를 흔들 수 있을지 관심이 쏠린다.
 
 

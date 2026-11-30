@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![트렌드 상품 추천 TOP3](trending-picks-20261110-01.webp)
+
+
 ## 2026년 가성비 게이밍 UMPC 핵심 스펙 분석
 
 휴대용 게이밍 UMPC 시장은 7\~8인치 디스플레이 규격과 15W\~30W TDP 제어 기술을 중심으로 재편되었습니다. 특히 AMD Ryzen AI 9 HX 370 프로세서와 Radeon 890M 내장 그래픽, 32GB LPDDR5X 메모리 조합은 AAA급 타이틀 구동의 표준 기준선입니다. 발열 제어는 듀얼 히트파이프 구조와 50Wh 이상 대용량 배터리 탑재 여부로 성능 유지력이 갈립니다. 

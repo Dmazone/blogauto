@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![KT위즈 1위 탈환! 고영표 20이닝 무실점 대기록](kt-wiz-kbo-rank-1st-go-young-pyo-2026-01.webp)
+
+
 ## 1. 76일 만에 되찾은 KBO 왕좌, KT 위즈의 질주 원동력
 
 ### 후반기 14경기 12승 1무 1패 폭발적 승률

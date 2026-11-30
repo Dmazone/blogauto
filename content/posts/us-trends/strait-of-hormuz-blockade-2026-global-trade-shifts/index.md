@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![Strait of Hormuz Blockade 2026: 4 Global Trade Shifts](strait-of-hormuz-blockade-2026-global-trade-shifts-01.webp)
+
+
 The escalating **Strait of Hormuz blockade 2026** is once again rattling global shipping schedules, maritime insurance markets, and energy supply lines. Following fresh naval enforcement actions in the Gulf of Oman in late November 2026, freight operators and energy importers across Asia and the West are scrambling to recalculate transit risks and fuel costs.
 
 

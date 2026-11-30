@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![주담대 4.66% 돌파, 갈아탈까?](mortgage-rate-surge-4-66-percent-guide-2026-01.webp)
+
+
 은행권 **주택담보대출 금리 갈아타기**를 고민하는 차주들의 셈법이 복잡해졌습니다. 한국```markdown
 ## 검색 광고 효율 극대화를 위한 키워드 세분화 전략
 

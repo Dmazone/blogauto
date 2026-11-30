@@ -14,6 +14,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![한국부동산 최신 트렌드](kr-realestate-1781105123580-01.webp)
+
+
 JSON
 {
   "title": "바뀌는 스트레스 DSR 3단계 대출 한도 완전 정리",

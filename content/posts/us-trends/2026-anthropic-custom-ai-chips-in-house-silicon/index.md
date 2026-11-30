@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![Why Anthropic Is Building Custom AI Chips in 2026](2026-anthropic-custom-ai-chips-in-house-silicon-01.webp)
+
+
 Anthropic Custom AI Chips are reshaping how frontier AI research labs manage their compute architecture in 2026. The creator of Claude has officially launched a dedicated hardware initiative to design in-house silicon, offering salaries reaching $485,000 for top semiconductor engineers to solve severe processing bottlenecks. As specialized AI workloads demand unprecedented infrastructure, this strategic pivot directly impacts cloud infrastructure strategies and hardware supply chains worldwide.
 
 ## The Big Shift: Anthropic Enters the Custom Silicon Arena

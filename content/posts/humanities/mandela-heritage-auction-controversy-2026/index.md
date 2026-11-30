@@ -13,6 +13,9 @@ cover:
   hiddenInSingle: true
 ---
 
+![만델라 유품 경매 진짜 주인은 누구일까](mandela-heritage-auction-controversy-2026-01.webp)
+
+
 남아프리카공화국 민주화의 상징인 넬슨 만델라의 유품 수십 점이 뉴욕 경매 시장에 나오면서 **만델라 유```markdown
 ## 마크다운 문서 구조 설계와 계층적 헤딩 관리
 
