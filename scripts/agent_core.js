@@ -477,13 +477,16 @@ async function claudeFullReviewAndFix(topic, body) {
 // ────────────────────────────────────────────────────────────────────────────
 async function claudeCheckAndRegenImage(imagePath, postTitle, label, prompt, slug, index, bundleDir, sectionName = '', description = '', _retried = false) {
   if (!fs.existsSync(imagePath)) {
-    log('⚠️', `  [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: ${label}`);
+    log('⚠️', `  [이미지 검수] 파일 없음 → Pollinations.ai로 재생성: ${label}`);
+    await generateImage(prompt, slug, index, bundleDir);
     return;
   }
 
   const stat = fs.statSync(imagePath);
   if (stat.size < 15000) {
-    log('⚠️', `  [이미지 검수] 파일 너무 작음 (${stat.size}B) — Gemini 세션 없이는 재생성 불가: ${label}`);
+    log('⚠️', `  [이미지 검수] 파일 너무 작음 (${stat.size}B) → Pollinations.ai로 재생성: ${label}`);
+    fs.unlinkSync(imagePath);
+    await generateImage(prompt, slug, index, bundleDir);
     return;
   }
 
@@ -1644,7 +1647,10 @@ export async function runForSection(section, options = {}) {
       _geminiImpl._session, section, topic, final, bundleDir, [p1, p2, pThumb]
     );
   } else {
-    log('⚠️', '[STEP 8] Gemini 세션 없음 → 이미지 생성 건너뜀 (Pollinations 폴백 금지)');
+    log('⚠️', '[STEP 8] Gemini 세션 없음 → Pollinations.ai 폴백으로 이미지 생성');
+    await generateImage(p1,     topic.slug, 1,       bundleDir);
+    await generateImage(p2,     topic.slug, 2,       bundleDir);
+    await generateImage(pThumb, topic.slug, 'thumb', bundleDir);
   }
 
   // STEP 8c: 이미지 크기 검수 → 15KB 미만이면 재생성
