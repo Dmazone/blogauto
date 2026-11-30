@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>트렌드줌 | 최신 트렌드 모음</title>
+    <link>https://bimil.site/</link>
+    <description>최신기술·경제·사회·인문·연예·건강·IT기기·부동산·여행·스포츠까지. 오늘의 트렌드를 한눈에.</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ko-KR</language>
+    <managingEditor>ekaledma@gmail.com (트렌드줌)</managingEditor>
+    <webMaster>ekaledma@gmail.com (트렌드줌)</webMaster>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0900</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://bimil.site/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Posts</title>
+      <link>https://bimil.site/posts/</link>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
+      <author>ekaledma@gmail.com (트렌드줌)</author>
+      <guid isPermaLink="true">https://bimil.site/posts/</guid>
+      <description>&lt;![CDATA[]]></description>
+    </item>
+    
+    <item>
+      <title>개인정보처리방침</title>
+      <link>https://bimil.site/privacy/</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+      <author>ekaledma@gmail.com (트렌드줌)</author>
+      <guid isPermaLink="true">https://bimil.site/privacy/</guid>
+      <description>&lt;![CDATA[<p>트렌드줌(이하 &ldquo;본 블로그&rdquo;)은 최신 트렌드 정보 제공을 목적으로 운영되는 블로그 서비스입니다. 이용자의 개인정보를 소중히 여기며, 다음과 같이 안내합니다.</p>
+<h2 id="1-수집하는-개인정보">1. 수집하는 개인정보</h2>
+<p>본 블로그는 회원가입, 로그인, 댓글 기능을 운영하지 않으며 이용자의 개인정보를 직접 수집하거나 저장하지 않습니다.</p>
+<h2 id="2-외부-광고분석-서비스">2. 외부 광고·분석 서비스</h2>
+<p>광고 제공 및 서비스 품질 개선을 위해 아래 외부 서비스를 사용합니다. 각 사업자는 자체 방침에 따라 쿠키, 접속 기록, 기기 정보 등을 처리할 수 있습니다.</p>
+<table>
+  <thead>
+      <tr>
+          <th>서비스</th>
+          <th>용도</th>
+          <th>운영사</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>쿠팡 파트너스</td>
+          <td>제휴마케팅 광고</td>
+          <td>쿠팡 주식회사</td>
+      </tr>
+      <tr>
+          <td>Google AdSense</td>
+          <td>맞춤형 광고</td>
+          <td>Google LLC</td>
+      </tr>
+      <tr>
+          <td>Google Analytics</td>
+          <td>방문자 통계 분석</td>
+          <td>Google LLC</td>
+      </tr>
+  </tbody>
+</table>
+<ul>
+<li><strong>쿠팡 파트너스</strong>: <a href="https://partners.coupang.com">https://partners.coupang.com</a></li>
+<li><strong>Google AdSense 개인정보처리방침</strong>: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+<li><strong>Google 개인정보처리방침</strong>: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h2 id="3-쿠키cookie-사용">3. 쿠키(Cookie) 사용</h2>
+<p>위 외부 서비스는 광고 효과 측정 및 분석을 위해 쿠키를 사용할 수 있습니다. 이용자는 브라우저 설정에서 쿠키를 거부할 수 있으나, 일부 서비스 이용이 제한될 수 있습니다.</p>
+<h2 id="4-외부-링크">4. 외부 링크</h2>
+<p>본 블로그의 일부 포스팅에는 외부 사이트 링크가 포함될 수 있습니다. 외부 사이트의 개인정보 처리에 대해서는 해당 사이트의 방침이 적용됩니다.</p>
+<h2 id="5-문의">5. 문의</h2>
+<p>개인정보 관련 문의: <strong><a href="mailto:paydma@gmail.com">paydma@gmail.com</a></strong></p>
+<p>시행일: 2026년 7월 6일</p>
+]]></description>
+    </item>
+    
+    <item>
+      <title>문의하기</title>
+      <link>https://bimil.site/contact/</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+      <author>ekaledma@gmail.com (트렌드줌)</author>
+      <guid isPermaLink="true">https://bimil.site/contact/</guid>
+      <description>&lt;![CDATA[<h2 id="문의-안내">문의 안내</h2>
+<p>트렌드줌 관련 문의는 아래 이메일로 연락해 주세요.</p>
+<p><strong>이메일</strong>: <a href="mailto:paydma@gmail.com">paydma@gmail.com</a></p>
+<h3 id="문의-가능-항목">문의 가능 항목</h3>
+<ul>
+<li>콘텐츠 오류 제보 및 수정 요청</li>
+<li>광고 및 제휴 문의</li>
+<li>사이트 이용 관련 불편 신고</li>
+<li>기타 제안 및 의견</li>
+</ul>
+<h3 id="답변-안내">답변 안내</h3>
+<p>이메일 문의는 <strong>영업일 기준 1~3일 내</strong> 답변드립니다. 스팸 방지를 위해 제목에 **[트렌드줌 문의]**를 포함해 주시면 빠른 처리에 도움이 됩니다.</p>
+]]></description>
+    </item>
+    
+    <item>
+      <title>트렌드줌 소개</title>
+      <link>https://bimil.site/about/</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+      <author>ekaledma@gmail.com (트렌드줌)</author>
+      <guid isPermaLink="true">https://bimil.site/about/</guid>
+      <description>&lt;![CDATA[<h2 id="트렌드줌이란">트렌드줌이란?</h2>
+<p>트렌드줌(TrendZoom)은 기술·경제·사회·건강·IT기기·부동산·세계여행·스포츠·연예 등 다양한 분야의 최신 트렌드를 빠르게 전달하는 미디어 블로그입니다.</p>
+<p>복잡한 세상의 이슈를 쉽고 빠르게 파악할 수 있도록, 국내외 주요 흐름을 한 곳에서 모아 제공합니다.</p>
+<h2 id="운영-방향">운영 방향</h2>
+<ul>
+<li>신뢰할 수 있는 정보를 바탕으로 한 콘텐츠 제공</li>
+<li>최신 트렌드를 빠르게 파악할 수 있는 핵심 정리</li>
+<li>다양한 분야를 아우르는 폭넓은 주제 커버리지</li>
+</ul>
+<h2 id="주요-카테고리">주요 카테고리</h2>
+<table>
+  <thead>
+      <tr>
+          <th>카테고리</th>
+          <th>내용</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>최신기술</td>
+          <td>AI, IT, 테크 최신 소식</td>
+      </tr>
+      <tr>
+          <td>경제</td>
+          <td>금융, 주식, 부동산 경제 동향</td>
+      </tr>
+      <tr>
+          <td>사회</td>
+          <td>사회 이슈, 정책, 생활 정보</td>
+      </tr>
+      <tr>
+          <td>건강</td>
+          <td>건강 정보, 의학 뉴스</td>
+      </tr>
+      <tr>
+          <td>IT기기</td>
+          <td>스마트폰, 노트북, 가전 리뷰</td>
+      </tr>
+      <tr>
+          <td>스포츠</td>
+          <td>국내외 스포츠 최신 소식</td>
+      </tr>
+      <tr>
+          <td>세계여행</td>
+          <td>해외 여행 정보 및 트렌드</td>
+      </tr>
+      <tr>
+          <td>연예이슈</td>
+          <td>K-POP, 드라마, 연예 소식</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="문의">문의</h2>
+<p>콘텐츠 관련 문의나 제안은 <a href="/contact/">문의 페이지</a>를 이용해 주세요.</p>
+]]></description>
+    </item>
+    
+    <item>
+      <title>검색</title>
+      <link>https://bimil.site/search/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>ekaledma@gmail.com (트렌드줌)</author>
+      <guid isPermaLink="true">https://bimil.site/search/</guid>
+      <description>&lt;![CDATA[]]></description>
+    </item>
+    
+  </channel>
+</rss>
