@@ -1,0 +1,35 @@
+[2026-07-22T13:00:09.211Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-22T13:00:09.212Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-07-22T13:00:09.213Z] 📅  예약 발행: 07:00~09:30 KST (다음날, 30분 간격)
+[2026-07-22T13:00:10.167Z] 📰  [1/6] 건강 (질병)
+[2026-07-22T13:00:10.168Z] 📅  발행 예약: 2026-07-23T07:00:00+09:00
+[2026-07-22T13:31:38.846Z] ❌  건강 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1134:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-22T13:31:38.847Z] ⏳  3분 후 재시도...
+[2026-07-22T13:36:43.175Z] ❌  건강 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1134:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-22T13:36:43.178Z] ⏳  3분 후 재시도...
+[2026-07-22T13:46:53.377Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-22T14:06:53.393Z] 📰  [2/6] IT기기
+[2026-07-22T14:06:53.394Z] 📅  발행 예약: 2026-07-23T07:30:00+09:00
+[2026-07-22T14:13:59.561Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-22T14:33:59.576Z] 📰  [3/6] 한국부동산
+[2026-07-22T14:33:59.577Z] 📅  발행 예약: 2026-07-23T08:00:00+09:00
+[2026-07-22T14:42:21.360Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-22T15:02:21.376Z] 📰  [4/6] 세계여행지
+[2026-07-22T15:02:21.377Z] 📅  발행 예약: 2026-07-23T08:30:00+09:00
+[2026-07-22T15:08:42.269Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-22T15:28:42.281Z] 📰  [5/6] 스포츠
+[2026-07-22T15:28:42.282Z] 📅  발행 예약: 2026-07-23T09:00:00+09:00
+[2026-07-22T15:33:57.067Z] ❌  스포츠 실패 (시도 1/3): 분량 부족 (562자): "NC 김휘집 폭발! LG 6연패 빠진 진짜 이유 3가지"
+Error: 분량 부족 (562자): "NC 김휘집 폭발! LG 6연패 빠진 진짜 이유 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1227:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-22T15:33:57.068Z] ⏳  3분 후 재시도...
+[2026-07-22T15:43:07.368Z] ⏸️  다음 섹션까지 20분 대기...

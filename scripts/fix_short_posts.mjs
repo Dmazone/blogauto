@@ -27,7 +27,8 @@ const SECTIONS = [
 const LIMIT     = parseInt(process.argv.find(a => a.startsWith('--limit='))?.split('=')[1] ?? '5');
 const MIN_CHARS = parseInt(process.argv.find(a => a.startsWith('--min-chars='))?.split('=')[1] ?? '2500');
 const ONLY_SEC  = process.argv.find(a => a.startsWith('--section='))?.split('=')[1];
-const CUTOFF    = new Date('2026-08-19'); // 최근 14일 이내만
+const ONLY_SLUG = process.argv.find(a => a.startsWith('--slug='))?.split('=')[1];
+const CUTOFF    = new Date('2026-08-14'); // 최근 약 3주 이내
 
 // 대상 수집
 function scanShortPosts() {
@@ -38,6 +39,7 @@ function scanShortPosts() {
     const dir = path.join(ROOT, 'content', 'posts', sec);
     if (!fs.existsSync(dir)) continue;
     for (const slug of fs.readdirSync(dir)) {
+      if (ONLY_SLUG && slug !== ONLY_SLUG) continue;
       const d = path.join(dir, slug);
       if (!fs.statSync(d).isDirectory()) continue;
       const mdPath = path.join(d, 'index.md');
@@ -72,27 +74,46 @@ function buildExpandPrompt(sec, title, currentBody) {
     'world-travel': '세계여행지', 'sports': '스포츠', 'us-trends': 'Global Trends',
   }[sec] || sec;
 
-  return `[오늘 날짜: ${today}] [섹션: ${secName}] [글 제목: ${title}]
+  return `아래 블로그 글을 지금 바로 2,500자 이상으로 보강해서 \`\`\`markdown 코드블록으로 전체 출력해.
 
-아래는 기존에 작성된 블로그 글입니다. **공백 제외 2,500자 이상**이 되도록 내용을 충실히 보강해줘.
+[날짜: ${today}] [섹션: ${secName}] [제목: ${title}]
 
-## 보강 원칙
-- 기존 사실·논조·제목·이미지 마크다운·내부 링크·해시태그는 유지
-- 각 H2 섹션마다 300자 이상 + 구체적 사례·수치·날짜 1개 이상 추가
-- AI 냄새 완전 제거: "다양한", "중요합니다", "살펴보겠습니다" 금지
-- 볼드 강조, 인용구(>), 불릿(-) 적극 활용
-- H2 4~6개 유지 (없으면 추가), H3 최소 2개 추가
-- 해시태그: 마지막 줄에 #태그 7개 이상 유지
+보강 규칙:
+1. 기존 사실·이미지 마크다운·내부링크·해시태그 모두 유지
+2. 각 H2마다 2~3단락 추가 — 구체 수치·날짜·사례 1개 이상
+3. "다양한" "중요합니다" "살펴보겠습니다" 등 AI 냄새 0%
+4. H2 4~6개, 해시태그 7개 이상 유지
+5. 반드시 \`\`\`markdown 코드블록으로만 출력 — 설명 없이
 
-## 기존 본문
-\`\`\`markdown
+기존 본문:
 ${currentBody.trim()}
-\`\`\`
 
-보강된 완성본을 아래 형식으로 출력:
-\`\`\`markdown
-[보강된 전체 본문]
-\`\`\``;
+지금 바로 \`\`\`markdown 코드블록으로 보강된 전체 본문 출력:`;
+}
+
+function buildFreshWritePrompt(sec, title) {
+  const today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  const secName = {
+    'latest-tech': '최신기술동향', 'economy': '경제', 'society': '사회',
+    'humanities': '인문', 'entertainment': '연예이슈', 'japan-trends': '日本トレンド',
+    'health': '건강', 'it-devices': 'IT기기', 'kr-realestate': '한국부동산',
+    'world-travel': '세계여행지', 'sports': '스포츠', 'us-trends': 'Global Trends',
+  }[sec] || sec;
+
+  return `[날짜: ${today}] [섹션: ${secName}]
+
+제목: **${title}**
+
+위 제목으로 한국어 블로그 글을 2,500자 이상 새로 작성해서 \`\`\`markdown 코드블록으로만 출력해.
+
+작성 규칙:
+1. H2 4~6개, H2마다 H3 2~3개
+2. 각 H2마다 구체 수치·날짜·사례 1개 이상
+3. "다양한" "중요합니다" "살펴보겠습니다" 절대 금지
+4. 해시태그 7개 이상 (본문 마지막 줄)
+5. \`\`\`markdown 코드블록으로만 출력 — 설명 없이
+
+지금 바로 \`\`\`markdown 코드블록으로 출력:`;
 }
 
 function extractMarkdown(text) {
@@ -131,29 +152,49 @@ async function main() {
 
     try {
       await session.newConversation();
-      session._turnCount = 0;
+      // 워밍업: _turnCount=1로 세팅 후 안녕 전송 (=Turn 2로 인식, 재진입 방지)
+      // 리셋하지 않음 → 메인 프롬프트도 같은 대화에서 Turn 3으로 이어짐 (추가 재진입 없음)
+      session._turnCount = 1;
+      try { await session.send('안녕', { timeout: 20000 }); } catch {}
 
       const prompt = buildExpandPrompt(sec, title, body);
-      const response = await session.send(prompt, { timeout: 120000 });
+      const response = await session.send(prompt, { timeout: 180000 });
       const expanded = extractMarkdown(response);
 
       const newLen = expanded.replace(/\s+/g, '').length;
       if (newLen < 2000) {
-        console.warn(`  ⚠️ 확장 후에도 ${newLen}자 — 재시도`);
+        console.warn(`  ⚠️ 확장 후에도 ${newLen}자 — 재시도 (응답: "${expanded.slice(0, 60)}")`);
         const retryResp = await session.send(
-          `글이 아직 부족해. 각 H2 섹션에 최소 2단락 이상 추가해서 2,500자가 되도록 다시 써줘.\n\n\`\`\`markdown 형식으로 출력.`,
-          { timeout: 120000 }
+          `이건 블로그 글쓰기 작업이야. 위 초안을 2,500자 이상의 완성된 블로그 본문으로 확장해서 \`\`\`markdown 코드블록으로만 출력해. H2 4~6개, 해시태그 7개 포함. 지금 바로 코드블록만 출력:`,
+          { timeout: 180000 }
         );
         const retried = extractMarkdown(retryResp);
         const retriedLen = retried.replace(/\s+/g, '').length;
-        if (retriedLen >= 2000) {
+        if (retriedLen >= 2000 && retriedLen > charCount) {
           const newMd = frontmatter + '\n\n' + retried;
           fs.writeFileSync(mdPath, newMd);
           console.log(`  ✅ 재시도 성공: ${charCount}자 → ${retriedLen}자`);
           fixed++;
         } else {
-          console.warn(`  ❌ 재시도도 부족 (${retriedLen}자) — 원본 유지`);
-          failed.push(`[${sec}] ${slug} (${charCount}자, 확장 실패)`);
+          // 3차 폴백: 기존 본문 없이 새로 쓰기
+          console.warn(`  🔄 Fresh-write 시도 중...`);
+          await session.newConversation();
+          session._turnCount = 1;
+          try { await session.send('안녕', { timeout: 20000 }); } catch {}
+          // 리셋 없음 → fresh-write도 같은 대화에서 이어짐
+          const freshResp = await session.send(buildFreshWritePrompt(sec, title), { timeout: 180000 });
+          const freshContent = extractMarkdown(freshResp);
+          const freshLen = freshContent.replace(/\s+/g, '').length;
+          if (freshLen < 2000 || freshLen <= charCount) console.warn(`  ⚠️ Fresh 응답: "${freshContent.slice(0, 80)}"`);
+          if (freshLen >= 2000 && freshLen > charCount) {
+            const newMd = frontmatter + '\n\n' + freshContent;
+            fs.writeFileSync(mdPath, newMd);
+            console.log(`  ✅ Fresh-write 성공: ${charCount}자 → ${freshLen}자`);
+            fixed++;
+          } else {
+            console.warn(`  ❌ Fresh-write도 부족 (${freshLen}자) — 원본 유지`);
+            failed.push(`[${sec}] ${slug} (${charCount}자, 확장 실패)`);
+          }
         }
       } else {
         const newMd = frontmatter + '\n\n' + expanded;

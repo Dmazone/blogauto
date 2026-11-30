@@ -1,0 +1,33 @@
+[2026-06-10T13:00:08.420Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-06-10T13:00:08.421Z] 🚀  daily_runner 시작 — 그룹 2 / 5개 섹션
+[2026-06-10T13:00:08.421Z] 📅  예약 발행: 07:00~09:00 KST (다음날, 30분 간격)
+[2026-06-10T13:00:09.358Z] 📰  [1/5] 건강 (질병)
+[2026-06-10T13:00:09.358Z] 📅  발행 예약: 2026-06-11T07:00:00+09:00
+[2026-06-10T13:28:38.718Z] ❌  건강 실패 (시도 1/2): H2 부족 (0개): "소기름 식단의 진짜 반전? 2026년 숨은 건강 오일 완전 정리"
+Error: H2 부족 (0개): "소기름 식단의 진짜 반전? 2026년 숨은 건강 오일 완전 정리"
+    at runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:982:11)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-10T13:28:38.722Z] ⏳  3분 후 재시도...
+[2026-06-10T13:54:13.968Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-10T14:14:13.976Z] 📰  [2/5] IT기기
+[2026-06-10T14:14:13.978Z] 📅  발행 예약: 2026-06-11T07:30:00+09:00
+[2026-06-10T14:22:53.576Z] ❌  IT기기 실패 (시도 1/2): H2 부족 (0개): "IT기기 최신 트렌드"
+Error: H2 부족 (0개): "IT기기 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:982:11)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-10T14:22:53.578Z] ⏳  3분 후 재시도...
+[2026-06-10T14:46:21.242Z] ❌  IT기기 실패 (시도 2/2): H2 부족 (0개): "IT기기 최신 트렌드"
+Error: H2 부족 (0개): "IT기기 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:982:11)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-10T14:46:21.243Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-10T15:06:21.255Z] 📰  [3/5] 한국부동산
+[2026-06-10T15:06:21.256Z] 📅  발행 예약: 2026-06-11T08:00:00+09:00
+[2026-06-10T15:21:07.781Z] ❌  한국부동산 실패 (시도 1/2): H2 부족 (0개): "바뀌는 2026 부동산 스트레스 DSR 완전 정리"
+Error: H2 부족 (0개): "바뀌는 2026 부동산 스트레스 DSR 완전 정리"
+    at runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:982:11)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-10T15:21:07.782Z] ⏳  3분 후 재시도...
+[2026-06-10T15:32:45.128Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-10T15:52:45.132Z] 📰  [4/5] 세계여행지
+[2026-06-10T15:52:45.133Z] 📅  발행 예약: 2026-06-11T08:30:00+09:00

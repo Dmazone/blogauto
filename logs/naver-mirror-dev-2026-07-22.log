@@ -1,0 +1,101 @@
+================================================================================
+네이버 블로그 미러링 자동화 개발 로그
+작업 날짜: 2026-07-22
+작업자: Claude Sonnet 4.6
+================================================================================
+
+## 목표
+Hugo 블로그(dmazone.github.io/blogauto)의 포스팅을 네이버 블로그(myubel)에
+자동 미러링하는 Playwright 자동화 스크립트 구현
+
+## 최종 결과
+✅ scripts/naver_mirror.mjs 완성 — 클립보드 HTML 붙여넣기로 H2/H3 포맷 유지하며 발행
+✅ 확인 포스팅: galaxy-z-flip8-battery-upgrade-2026 → logNo=224354546127
+
+================================================================================
+## 개발 과정 타임라인
+================================================================================
+
+### Phase 1: 초기 접근 실패
+- 시도: iframe contentDocument 직접 innerHTML 조작
+- 결과: SE3 내부 모델 미반영 → RabbitAutoSaveWrite만 호출 (발행 불가)
+
+### Phase 2: SE3 메커니즘 파악
+- 발견: SE3는 x=-9999에 숨겨진 contenteditable 프록시로 키보드 이벤트 캡처
+- 해결책: page.mouse.click(좌표) + page.keyboard.type() → SE3 내부 모델 업데이트
+- 제목 입력도 좌표 클릭 필수 (se-title-text는 contenteditable=null)
+
+### Phase 3: BOM 버그 발견 및 수정
+- 증상: YAML front matter가 본문에 그대로 출력됨
+- 원인: Windows 저장 index.md에 BOM(﻿, U+FEFF) 포함 → /^---/ 정규식 매칭 실패
+- 수정: .replace(/^﻿/, '') + indexOf('\n---', 3) 방식으로 교체
+
+### Phase 4: 발행 버튼 클릭 흐름
+- 발행 패널: [class*="publish_btn"] 클릭
+- 발행 확인: [class*="confirm_btn"] 클릭
+- 성공 판정: URL이 PostWriteForm → PostView로 변경
+
+### Phase 5: 클립보드 HTML 붙여넣기 구현
+- navigator.clipboard.write([ClipboardItem({text/html, text/plain})]) + Ctrl+V
+- context.grantPermissions(['clipboard-read', 'clipboard-write']) 필수
+- 결과: H2/H3가 굵게 렌더링됨 (debug 스크린샷으로 확인)
+
+### Phase 6: bodyLen 체크 버그
+- 증상: clipOk=true이나 bodyLen=0 반환
+- 원인: SE3 innerText가 클립보드 붙여넣기 직후 즉시 반영되지 않음
+- 잘못된 수정: bodyLen=0이면 텍스트 폴백 실행 → 중복 내용 발생
+- 최종 수정: 폴백 제거, bodyLen=0이어도 SE3 내부 모델에 콘텐츠 있음을 확인
+
+### Phase 7: 포스트 삭제 방법 확인
+- 실패한 방법:
+  - PostDelete.naver API: 200 반환하나 실제 삭제 안됨
+  - page.evaluate의 버튼 클릭
+  - page.frameLocator('#mainFrame').getByRole('button', {name:'삭제'})
+- 성공한 방법:
+  - page.frames().find(f => f.url().includes('PostView.naver?blogId='))
+  - postFrame.locator('a._deletePost') + boundingBox() 체크로 visible 선택
+  - scrollIntoViewIfNeeded() + click({force:true})
+  - page.on('dialog', async d => d.accept()) 으로 confirm 자동 수락
+
+### Phase 8: HTML 포맷 개선 (mdToHtml)
+- H2: 인라인 style (font-weight:bold, border-bottom)
+- H3: 인라인 style (font-weight:bold, color:#333)
+- 이미지: 절대 URL (BASE_URL/posts/{section}/{slug}/{img})
+  → Naver SE3는 외부 img 태그를 클립보드에서 차단하므로 미표시
+- 썸네일(-thumb.webp): 제외
+- 원문 링크: 마지막 1개만 (이전: 중복 발생 문제 수정)
+
+================================================================================
+## 삭제된 포스팅 내역
+================================================================================
+- logNo=224354494129: "디버그 제목 2026" (테스트 글)
+- logNo=224354498440: "갤럭시 Z 플립8" (YAML 깨진 글)
+- logNo=224354512156: 텍스트 폴백 방식 발행 (비포맷)
+- logNo=224354541948: 클립보드 + 폴백 중복 발행
+
+================================================================================
+## 현재 발행 포스팅
+================================================================================
+- galaxy-z-flip8-battery-upgrade-2026 → logNo=224354546127 ✅
+  URL: https://blog.naver.com/myubel/224354546127
+  상태: H2/H3 포맷, 원문 링크 1개, 이미지 없음 (SE3 차단)
+
+- heat-exhaustion-heatstroke-symptoms-prevention-2026
+  URL: PostWriteForm (잘못된 URL 기록) → 실제 발행 여부 미확인
+
+================================================================================
+## 남은 과제
+================================================================================
+1. Naver 이미지 삽입: SE3 CDN 업로드 방식 (복잡, 추후 구현)
+2. heat-exhaustion 포스팅 실제 발행 여부 확인
+3. daily_runner.js 연동 안정화 테스트
+
+================================================================================
+## 핵심 파일
+================================================================================
+- scripts/naver_mirror.mjs   : 메인 미러링 스크립트
+- data/naver-cookies.json    : 세션 쿠키 (gitignore)
+- data/naver-profile/        : Playwright 프로파일 (gitignore)
+- data/naver_mirrored.json   : 발행 로그 (gitignore)
+
+================================================================================

@@ -1,0 +1,208 @@
+🔄 이미지 재생성 v4 — 7개 잔여 실패 포스팅
+💎 Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+🌐  Gemini 브라우저 시작... (저장된 세션 사용)
+✅  제미나이 세션 준비 완료 (Gem 모드)
+
+[1/7] 📁 it-devices/ai-mini-pc-trend-guide-2026
+⚠️  Gem 세션 만료 감지 → 재로그인 시도
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (37자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+  📊 raw 버퍼: 6장, 최대 98KB
+  💾 ai-mini-pc-trend-guide-2026-01.webp (91KB)
+  💾 ai-mini-pc-trend-guide-2026-02.webp (91KB)
+  💾 ai-mini-pc-trend-guide-2026-thumb.webp (91KB)
+[main 640e7d5] feat: ai-mini-pc-trend-guide-2026 이미지 생성 (v4)
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/it-devices/ai-mini-pc-trend-guide-2026/ai-mini-pc-trend-guide-2026-01.webp
+ create mode 100644 content/posts/it-devices/ai-mini-pc-trend-guide-2026/ai-mini-pc-trend-guide-2026-02.webp
+ create mode 100644 content/posts/it-devices/ai-mini-pc-trend-guide-2026/ai-mini-pc-trend-guide-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   514e3c4..640e7d5  main -> main
+  🚀 push 완료 → ai-mini-pc-trend-guide-2026
+
+[2/7] 📁 world-travel/mountain-vibes-alpine-summer-escape-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (53자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 1)
+  🔁 재시도 (attempt 2)...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 2)
+  ⛔ mountain-vibes-alpine-summer-escape-2026 최종 실패
+
+[3/7] 📁 trending-picks/deskterior-setup-top3-20260728
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 1)
+  🔁 재시도 (attempt 2)...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (30자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 4장 (버튼 캐시 0장 제외, 전체 4장)
+✅  인터셉터 캡처 이미지 4장 반환
+  📊 raw 버퍼: 4장, 최대 84KB
+  💾 deskterior-setup-top3-20260728-01.webp (76KB)
+  💾 deskterior-setup-top3-20260728-thumb.webp (76KB)
+[main 8352849] feat: deskterior-setup-top3-20260728 이미지 생성 (v4)
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/trending-picks/deskterior-setup-top3-20260728/deskterior-setup-top3-20260728-01.webp
+ create mode 100644 content/posts/trending-picks/deskterior-setup-top3-20260728/deskterior-setup-top3-20260728-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   640e7d5..8352849  main -> main
+  🚀 push 완료 → deskterior-setup-top3-20260728
+
+[4/7] 📁 trending-picks/smart-inverter-dehumidifier-20260731
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 1)
+  🔁 재시도 (attempt 2)...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 2)
+  ⛔ smart-inverter-dehumidifier-20260731 최종 실패
+
+[5/7] 📁 it-devices/it-devices-issue-20260804
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (52자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 4장 (버튼 캐시 0장 제외, 전체 4장)
+✅  인터셉터 캡처 이미지 4장 반환
+  📊 raw 버퍼: 4장, 최대 85KB
+  💾 it-devices-issue-20260804-01.webp (79KB)
+  💾 it-devices-issue-20260804-02.webp (79KB)
+  💾 it-devices-issue-20260804-thumb.webp (79KB)
+[main df2e7ce] feat: it-devices-issue-20260804 이미지 생성 (v4)
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/it-devices/it-devices-issue-20260804/it-devices-issue-20260804-01.webp
+ create mode 100644 content/posts/it-devices/it-devices-issue-20260804/it-devices-issue-20260804-02.webp
+ create mode 100644 content/posts/it-devices/it-devices-issue-20260804/it-devices-issue-20260804-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   8352849..df2e7ce  main -> main
+  🚀 push 완료 → it-devices-issue-20260804
+
+[6/7] 📁 trending-picks/magsafe-powerbank-top3-20260807
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 1)
+  🔁 재시도 (attempt 2)...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (24자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 2)
+  ⛔ magsafe-powerbank-top3-20260807 최종 실패
+
+[7/7] 📁 it-devices/smart-case-ai-earbuds-trend-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (0자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 (attempt 1)
+  🔁 재시도 (attempt 2)...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (35자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+  📊 raw 버퍼: 6장, 최대 45KB
+  🗑️  smart-case-ai-earbuds-trend-2026-01.webp (39KB) — 별 아이콘 제거
+  🗑️  smart-case-ai-earbuds-trend-2026-02.webp (39KB) — 별 아이콘 제거
+  🗑️  smart-case-ai-earbuds-trend-2026-thumb.webp (39KB) — 별 아이콘 제거
+  ⛔ 전체 별 아이콘 — attempt 2 실패
+  ⛔ smart-case-ai-earbuds-trend-2026 최종 실패
+🔒  Gemini 세션 종료
+
+==================================================
+✅ 성공: 3개 / ❌ 실패: 4개
+
+실패 목록:
+  - mountain-vibes-alpine-summer-escape-2026
+  - smart-inverter-dehumidifier-20260731
+  - magsafe-powerbank-top3-20260807
+  - smart-case-ai-earbuds-trend-2026

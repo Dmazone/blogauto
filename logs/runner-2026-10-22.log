@@ -1,0 +1,90 @@
+[2026-10-22T00:30:10.110Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-22T00:30:10.111Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-10-22T00:30:10.111Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-10-22T00:30:11.072Z] 📰  [1/6] 건강 (식단)
+[2026-10-22T00:30:11.072Z] 📅  발행 예약: 2026-10-22T09:30:00+09:00
+[2026-10-22T01:22:27.998Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T01:42:28.011Z] 📰  [2/6] IT기기
+[2026-10-22T01:42:28.012Z] 📅  발행 예약: 2026-10-22T11:12:00+09:00
+[2026-10-22T01:56:06.097Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T02:16:06.113Z] 📰  [3/6] 한국부동산
+[2026-10-22T02:16:06.114Z] 📅  발행 예약: 2026-10-22T12:16:00+09:00
+[2026-10-22T02:27:46.708Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T02:47:46.724Z] 📰  [4/6] 세계여행지
+[2026-10-22T02:47:46.725Z] 📅  발행 예약: 2026-10-22T13:17:00+09:00
+[2026-10-22T02:58:16.668Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T03:18:16.680Z] 📰  [5/6] 스포츠
+[2026-10-22T03:18:16.682Z] 📅  발행 예약: 2026-10-22T14:18:00+09:00
+[2026-10-22T03:25:48.212Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T13:00:08.599Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-22T13:00:08.600Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-10-22T13:00:08.600Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-10-22T13:00:09.675Z] 📰  [1/7] 건강 (식단)
+[2026-10-22T13:00:09.676Z] 📅  발행 예약: 2026-10-23T05:00:00+09:00
+[2026-10-22T13:40:29.707Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T14:00:29.717Z] 📰  [2/7] IT기기
+[2026-10-22T14:00:29.718Z] 📅  발행 예약: 2026-10-23T05:30:00+09:00
+[2026-10-22T14:19:20.087Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T14:39:20.098Z] 📰  [3/7] 한국부동산
+[2026-10-22T14:39:20.099Z] 📅  발행 예약: 2026-10-23T06:00:00+09:00
+[2026-10-22T14:40:31.139Z] ❌  한국부동산 실패 (시도 1/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:317:7)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:789:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T14:40:31.140Z] ⏳  3분 후 재시도...
+[2026-10-22T15:21:16.557Z] ❌  한국부동산 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T15:21:16.558Z] ⏳  3분 후 재시도...
+[2026-10-22T15:25:21.710Z] ❌  한국부동산 실패 (시도 3/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:317:7)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:789:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T15:25:21.711Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T15:45:21.725Z] 📰  [4/7] 세계여행지
+[2026-10-22T15:45:21.726Z] 📅  발행 예약: 2026-10-23T06:30:00+09:00
+[2026-10-22T15:54:53.939Z] ❌  세계여행지 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "사우디아라비아 담맘 킹 파흐드 국제공항 피격 및 항"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "사우디아라비아 담맘 킹 파흐드 국제공항 피격 및 항"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T15:54:53.940Z] ⏳  3분 후 재시도...
+[2026-10-22T16:20:40.927Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T16:40:40.939Z] 📰  [5/7] 스포츠
+[2026-10-22T16:40:40.939Z] 📅  발행 예약: 2026-10-23T07:00:00+09:00
+[2026-10-22T16:51:25.789Z] ❌  스포츠 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "KBO 한국시리즈 사상 첫 서스펜디드 게임 재개 및"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "KBO 한국시리즈 사상 첫 서스펜디드 게임 재개 및"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T16:51:25.790Z] ⏳  3분 후 재시도...
+[2026-10-22T17:06:22.770Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T17:26:22.784Z] 📰  [6/7] Global Trends
+[2026-10-22T17:26:22.785Z] 📅  발행 예약: 2026-10-23T07:30:00+09:00
+[2026-10-22T17:40:48.638Z] ❌  Global Trends 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "Meta's Historical Free Cash "
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "Meta's Historical Free Cash "
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-22T17:40:48.639Z] ⏳  3분 후 재시도...
+[2026-10-22T18:19:18.511Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-22T18:39:18.522Z] 📰  [7/7] 트렌드상품
+[2026-10-22T18:39:18.522Z] 📅  발행 예약: 2026-10-23T08:00:00+09:00
+[2026-10-22T18:51:26.728Z] 🔒  브라우저 세션 종료
+[2026-10-22T18:51:26.731Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-10-22T18:51:26.733Z] 💾  posts_log.json 저장 완료
+[2026-10-22T18:51:28.102Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-10-22T18:51:31.715Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-10-22T18:51:31.716Z] 🎬  YouTube Shorts 생성 시작: trending-picks-20261023
+[2026-10-22T18:51:44.727Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\trending-picks-20261023.mp4
+[2026-10-22T18:52:57.048Z] ⚠️  YouTube 업로드 실패 (exit 1) — 재업로드 큐 등록
+[2026-10-22T18:52:57.997Z] 📱  텔레그램 완료 알림 전송
+[2026-10-22T18:52:57.998Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-10-22T18:52:57.999Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-10-22T20:07:21.325Z] ✅  이미지 누락 점검 완료
+[2026-10-22T20:07:27.134Z] ✅  누락 이미지 복구 커밋 & 푸시 완료

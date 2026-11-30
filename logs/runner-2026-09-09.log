@@ -1,0 +1,45 @@
+[2026-09-09T13:00:11.722Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-09T13:00:11.723Z] 🚀  daily_runner 시작 — 그룹 1 / 7개 섹션
+[2026-09-09T13:00:11.724Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-09T13:00:32.805Z] 📰  [1/7] 최신기술동향
+[2026-09-09T13:00:32.806Z] 📅  발행 예약: 2026-09-10T05:00:00+09:00
+[2026-09-09T13:25:43.693Z] ❌  최신기술동향 실패 (시도 1/3): H2 부족 (0개): "아이폰18 프로 2nm 진짜 바뀔까?"
+Error: H2 부족 (0개): "아이폰18 프로 2nm 진짜 바뀔까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-09T13:25:43.695Z] ⏳  3분 후 재시도...
+[2026-09-09T13:53:51.598Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-09T14:13:51.612Z] 📰  [2/7] 경제
+[2026-09-09T14:13:51.613Z] 📅  발행 예약: 2026-09-10T05:30:00+09:00
+[2026-09-09T15:00:28.806Z] ❌  경제 실패 (시도 1/3): H2 부족 (0개): "코스피 7000선 돌파, 지금 살까"
+Error: H2 부족 (0개): "코스피 7000선 돌파, 지금 살까"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-09T15:00:28.807Z] ⏳  3분 후 재시도...
+[2026-09-09T15:48:12.687Z] ❌  경제 실패 (시도 2/3): H2 부족 (0개): "아이폰18 출시일 사전예약 핵심만"
+Error: H2 부족 (0개): "아이폰18 출시일 사전예약 핵심만"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-09T15:48:12.688Z] ⏳  3분 후 재시도...
+[2026-09-09T16:26:41.165Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-09T16:46:41.169Z] 📰  [3/7] 사회
+[2026-09-09T16:46:41.170Z] 📅  발행 예약: 2026-09-10T06:00:00+09:00
+[2026-09-09T17:22:20.438Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-09T17:42:20.446Z] 📰  [4/7] 인문
+[2026-09-09T17:42:20.447Z] 📅  발행 예약: 2026-09-10T06:30:00+09:00
+[2026-09-09T18:16:05.415Z] ❌  인문 실패 (시도 1/3): H2 부족 (1개): "애플 AI 시리 개편 숨은 기능 3가지"
+Error: H2 부족 (1개): "애플 AI 시리 개편 숨은 기능 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-09T18:16:05.416Z] ⏳  3분 후 재시도...
+[2026-09-09T18:34:11.543Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-09T18:54:11.555Z] 📰  [5/7] 연예이슈
+[2026-09-09T18:54:11.556Z] 📅  발행 예약: 2026-09-10T07:00:00+09:00
+[2026-09-09T19:00:12.574Z] ❌  연예이슈 실패 (시도 1/3): H2 부족 (0개): "김연아 임신설 진짜일까? 3가지 팩트"
+Error: H2 부족 (0개): "김연아 임신설 진짜일까? 3가지 팩트"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-09T19:00:12.576Z] ⏳  3분 후 재시도...
+[2026-09-09T19:28:14.969Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-09T19:48:14.976Z] 📰  [6/7] 日本トレンド
+[2026-09-09T19:48:14.977Z] 📅  발행 예약: 2026-09-10T07:30:00+09:00

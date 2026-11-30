@@ -1,0 +1,47 @@
+🔄 smart-case 단독 재시도
+💎 Gem: https://gemini.google.com/u/1/gem/cca9fca55f60
+🌐  Gemini 브라우저 시작... (저장된 세션 사용)
+✅  제미나이 세션 준비 완료 (Gem 모드)
+
+--- attempt 1/3 ---
+⚠️  Gem 세션 만료 감지 → 재로그인 시도
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕하세요! 이미지를 만들어 주세요....)
+📥  Turn 2 응답 완료 (119자)
+안녕 응답: 119자
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+0장 캡처 — 재시도
+
+--- attempt 2/3 ---
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕하세요! 이미지를 만들어 주세요....)
+📥  Turn 2 응답 완료 (234자)
+안녕 응답: 234자
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 5장 (버튼 캐시 0장 제외, 전체 5장)
+✅  인터셉터 캡처 이미지 5장 반환
+5장 캡처, 최대 84KB
+저장: smart-case-ai-earbuds-trend-2026-01.webp (74KB)
+저장: smart-case-ai-earbuds-trend-2026-02.webp (74KB)
+저장: smart-case-ai-earbuds-trend-2026-thumb.webp (74KB)
+[main 5c07eb7] feat: smart-case-ai-earbuds-trend-2026 이미지 생성 (final)
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/it-devices/smart-case-ai-earbuds-trend-2026/smart-case-ai-earbuds-trend-2026-01.webp
+ create mode 100644 content/posts/it-devices/smart-case-ai-earbuds-trend-2026/smart-case-ai-earbuds-trend-2026-02.webp
+ create mode 100644 content/posts/it-devices/smart-case-ai-earbuds-trend-2026/smart-case-ai-earbuds-trend-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   f479a50..5c07eb7  main -> main
+🚀 push 완료
+🔒  Gemini 세션 종료
+
+✅ 완료

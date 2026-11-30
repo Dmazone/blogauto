@@ -1,0 +1,66 @@
+[2026-07-02T13:00:09.268Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-02T13:00:09.269Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-07-02T13:00:09.269Z] 📅  예약 발행: 07:00~09:30 KST (다음날, 30분 간격)
+[2026-07-02T13:00:10.248Z] 📰  [1/6] 건강 (운동)
+[2026-07-02T13:00:10.248Z] 📅  발행 예약: 2026-07-03T07:00:00+09:00
+[2026-07-02T13:06:42.427Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-02T13:26:42.430Z] 📰  [2/6] IT기기
+[2026-07-02T13:26:42.431Z] 📅  발행 예약: 2026-07-03T07:30:00+09:00
+[2026-07-02T13:33:15.556Z] ❌  IT기기 실패 (시도 1/2): 분량 부족 (583자): "2026 차세대 UMPC 진짜 살까?"
+Error: 분량 부족 (583자): "2026 차세대 UMPC 진짜 살까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1144:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T13:33:15.559Z] ⏳  3분 후 재시도...
+[2026-07-02T13:41:03.056Z] ❌  IT기기 실패 (시도 2/2): H2 부족 (2개): "갤럭시 Z 폴드8 와이드, 진짜 바뀔까? 핵심만 요약"
+Error: H2 부족 (2개): "갤럭시 Z 폴드8 와이드, 진짜 바뀔까? 핵심만 요약"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T13:41:03.057Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-02T14:01:03.074Z] 📰  [3/6] 한국부동산
+[2026-07-02T14:01:03.075Z] 📅  발행 예약: 2026-07-03T08:00:00+09:00
+[2026-07-02T14:05:54.209Z] ❌  한국부동산 실패 (시도 1/2): H2 부족 (2개): "3040 청약 쏠림, 바뀌는 2026 아파트 당첨 핵심"
+Error: H2 부족 (2개): "3040 청약 쏠림, 바뀌는 2026 아파트 당첨 핵심"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T14:05:54.210Z] ⏳  3분 후 재시도...
+[2026-07-02T14:14:01.865Z] ❌  한국부동산 실패 (시도 2/2): H2 부족 (2개): "한국부동산 최신 트렌드"
+Error: H2 부족 (2개): "한국부동산 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T14:14:01.867Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-02T14:34:01.875Z] 📰  [4/6] 세계여행지
+[2026-07-02T14:34:01.876Z] 📅  발행 예약: 2026-07-03T08:30:00+09:00
+[2026-07-02T14:40:39.107Z] ❌  세계여행지 실패 (시도 1/2): H2 부족 (0개): "세계여행지 최신 트렌드"
+Error: H2 부족 (0개): "세계여행지 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T14:40:39.108Z] ⏳  3분 후 재시도...
+[2026-07-02T14:48:49.914Z] ❌  세계여행지 실패 (시도 2/2): H2 부족 (2개): "세계여행지 최신 트렌드"
+Error: H2 부족 (2개): "세계여행지 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T14:48:49.915Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-02T15:08:49.930Z] 📰  [5/6] 스포츠
+[2026-07-02T15:08:49.931Z] 📅  발행 예약: 2026-07-03T09:00:00+09:00
+[2026-07-02T15:13:31.299Z] ❌  스포츠 실패 (시도 1/2): H2 부족 (1개): "2026 월드컵 득점왕 1위는 누구? 메시 음바페 진짜 전력 비교"
+Error: H2 부족 (1개): "2026 월드컵 득점왕 1위는 누구? 메시 음바페 진짜 전력 비교"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T15:13:31.300Z] ⏳  3분 후 재시도...
+[2026-07-02T15:21:33.830Z] ❌  스포츠 실패 (시도 2/2): H2 부족 (1개): "스포츠 최신 트렌드"
+Error: H2 부족 (1개): "스포츠 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1140:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T15:21:33.831Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-02T15:41:33.836Z] 📰  [6/6] Global Trends
+[2026-07-02T15:41:33.837Z] 📅  발행 예약: 2026-07-03T09:30:00+09:00
+[2026-07-02T15:46:13.497Z] ❌  Global Trends 실패 (시도 1/2): 분량 부족 (1174자): "2026 Hybrid AI Infrastructure: Why Enterprises Are Leaving the Cloud"
+Error: 분량 부족 (1174자): "2026 Hybrid AI Infrastructure: Why Enterprises Are Leaving the Cloud"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1144:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-02T15:46:13.498Z] ⏳  3분 후 재시도...
+[2026-07-02T15:55:33.358Z] 🔒  브라우저 세션 종료
+[2026-07-02T15:55:33.361Z] 🎉  완료 — 성공 2개 / 실패 4개
+[2026-07-02T15:55:33.363Z] 💾  posts_log.json 저장 완료
+[2026-07-02T15:55:34.271Z] 📱  텔레그램 완료 알림 전송
+[2026-07-02T15:55:34.272Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행

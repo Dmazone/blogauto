@@ -1,0 +1,86 @@
+[2026-08-09T13:00:12.271Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-08-09T13:00:12.272Z] 🚀  daily_runner 시작 — 그룹 1 / 7개 섹션
+[2026-08-09T13:00:12.273Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-08-09T13:00:13.348Z] 📰  [1/7] 최신기술동향
+[2026-08-09T13:00:13.349Z] 📅  발행 예약: 2026-08-10T05:00:00+09:00
+[2026-08-09T13:31:43.815Z] ❌  최신기술동향 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T13:31:43.816Z] ⏳  3분 후 재시도...
+[2026-08-09T14:06:08.285Z] ❌  최신기술동향 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T14:06:08.286Z] ⏳  3분 후 재시도...
+[2026-08-09T14:15:07.333Z] ❌  최신기술동향 실패 (시도 3/3): 연구 아웃라인 감지 (본문 집필 미완성): "EU AI법"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "EU AI법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1537:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T14:15:07.335Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T14:35:07.342Z] 📰  [2/7] 경제
+[2026-08-09T14:35:07.343Z] 📅  발행 예약: 2026-08-10T05:30:00+09:00
+[2026-08-09T15:06:17.410Z] ❌  경제 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T15:06:17.412Z] ⏳  3분 후 재시도...
+[2026-08-09T15:40:33.306Z] ❌  경제 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T15:40:33.308Z] ⏳  3분 후 재시도...
+[2026-08-09T16:14:45.083Z] ❌  경제 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T16:14:45.085Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T16:34:45.089Z] 📰  [3/7] 사회
+[2026-08-09T16:34:45.090Z] 📅  발행 예약: 2026-08-10T06:00:00+09:00
+[2026-08-09T16:39:32.748Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T16:59:32.753Z] 📰  [4/7] 인문
+[2026-08-09T16:59:32.754Z] 📅  발행 예약: 2026-08-10T06:30:00+09:00
+[2026-08-09T17:20:53.552Z] ❌  인문 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T17:20:53.554Z] ⏳  3분 후 재시도...
+[2026-08-09T17:55:04.029Z] ❌  인문 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:863:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1443:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T17:55:04.030Z] ⏳  3분 후 재시도...
+[2026-08-09T18:04:21.740Z] ❌  인문 실패 (시도 3/3): 연구 아웃라인 감지 (본문 집필 미완성): "2026년 일본군 '위안부' 피해자 기림의 날 기념"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "2026년 일본군 '위안부' 피해자 기림의 날 기념"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1537:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-09T18:04:21.741Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T18:24:21.745Z] 📰  [5/7] 연예이슈
+[2026-08-09T18:24:21.746Z] 📅  발행 예약: 2026-08-10T07:00:00+09:00
+[2026-08-09T18:29:13.532Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T18:49:13.546Z] 📰  [6/7] 日本トレンド
+[2026-08-09T18:49:13.547Z] 📅  발행 예약: 2026-08-10T07:30:00+09:00
+[2026-08-09T18:53:44.381Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-09T19:13:44.388Z] 📰  [7/7] 트렌드상품
+[2026-08-09T19:13:44.389Z] 📅  발행 예약: 2026-08-10T08:00:00+09:00
+[2026-08-09T19:19:07.865Z] 🔒  브라우저 세션 종료
+[2026-08-09T19:19:07.868Z] 🎉  완료 — 성공 4개 / 실패 3개
+[2026-08-09T19:19:07.870Z] 💾  posts_log.json 저장 완료
+[2026-08-09T19:19:08.685Z] 🔍  IndexNow 제출 완료 (HTTP 200): 4개 URL → Bing/Yahoo/DuckDuckGo
+[2026-08-09T19:19:08.686Z] 🎬  YouTube Shorts 생성 시작: silent-wireless-mechanical-keyboard-top3-2026
+[2026-08-09T19:19:27.149Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\silent-wireless-mechanical-keyboard-top3-2026.mp4
+[2026-08-09T19:20:14.929Z] ✅  YouTube 업로드 완료
+[2026-08-09T19:20:14.930Z] 💬  쿠팡 링크 댓글 달기: E441IGOYI1M
+[2026-08-09T19:20:28.262Z] ✅  댓글 게시 완료
+[2026-08-09T19:20:29.327Z] 📱  텔레그램 완료 알림 전송
+[2026-08-09T19:20:29.327Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-08-09T19:20:29.329Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-08-09T19:20:31.555Z] ✅  이미지 누락 점검 완료
+[2026-08-09T19:20:31.740Z] ✅  누락 이미지 없음 — 모든 이미지 정상

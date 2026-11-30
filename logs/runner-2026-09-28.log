@@ -1,0 +1,66 @@
+[2026-09-28T13:00:11.603Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-28T13:00:11.604Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-09-28T13:00:11.605Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-28T13:00:12.769Z] 📰  [1/7] 건강 (식단)
+[2026-09-28T13:00:12.770Z] 📅  발행 예약: 2026-09-29T05:00:00+09:00
+[2026-09-28T13:24:38.607Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T13:44:38.620Z] 📰  [2/7] IT기기
+[2026-09-28T13:44:38.621Z] 📅  발행 예약: 2026-09-29T05:30:00+09:00
+[2026-09-28T14:03:42.698Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T14:23:42.711Z] 📰  [3/7] 한국부동산
+[2026-09-28T14:23:42.712Z] 📅  발행 예약: 2026-09-29T06:00:00+09:00
+[2026-09-28T15:05:15.787Z] ❌  한국부동산 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-09-28T15:05:15.789Z] ⏳  3분 후 재시도...
+[2026-09-28T15:49:39.998Z] ❌  한국부동산 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-09-28T15:49:40.000Z] ⏳  3분 후 재시도...
+[2026-09-28T16:25:36.205Z] ❌  한국부동산 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "한국부동산" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-09-28T16:25:36.207Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T16:45:36.210Z] 📰  [4/7] 세계여행지
+[2026-09-28T16:45:36.212Z] 📅  발행 예약: 2026-09-29T06:30:00+09:00
+[2026-09-28T16:57:53.817Z] ❌  세계여행지 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "세계여행지" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "세계여행지" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-09-28T16:57:53.819Z] ⏳  3분 후 재시도...
+[2026-09-28T17:55:38.959Z] ❌  세계여행지 실패 (시도 2/3): 분량 부족 (710자): "가을에 떠나는 스위스 여행 명소"
+Error: 분량 부족 (710자): "가을에 떠나는 스위스 여행 명소"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1705:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-09-28T17:55:38.961Z] ⏳  3분 후 재시도...
+[2026-09-28T18:43:20.487Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T19:03:20.495Z] 📰  [5/7] 스포츠
+[2026-09-28T19:03:20.496Z] 📅  발행 예약: 2026-09-29T07:00:00+09:00
+[2026-09-28T19:58:23.456Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T20:18:23.472Z] 📰  [6/7] Global Trends
+[2026-09-28T20:18:23.473Z] 📅  발행 예약: 2026-09-29T07:30:00+09:00
+[2026-09-28T20:32:58.345Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-28T20:52:58.355Z] 📰  [7/7] 트렌드상품
+[2026-09-28T20:52:58.356Z] 📅  발행 예약: 2026-09-29T08:00:00+09:00
+[2026-09-28T21:17:31.340Z] 🔒  브라우저 세션 종료
+[2026-09-28T21:17:31.343Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-09-28T21:17:31.345Z] 💾  posts_log.json 저장 완료
+[2026-09-28T21:17:32.224Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-28T21:17:36.120Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-28T21:17:36.121Z] 🎬  YouTube Shorts 생성 시작: portable-ptc-fan-heater-top3-2026
+[2026-09-28T21:18:32.931Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\portable-ptc-fan-heater-top3-2026.mp4
+[2026-09-28T21:19:19.088Z] ✅  YouTube 업로드 완료
+[2026-09-28T21:19:19.089Z] 💬  쿠팡 링크 댓글 달기: tA5i2rHAkJg
+[2026-09-28T21:19:41.247Z] ✅  댓글 게시 완료
+[2026-09-28T21:19:42.291Z] 📱  텔레그램 완료 알림 전송
+[2026-09-28T21:19:42.292Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-28T21:19:42.295Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-28T21:19:43.159Z] ✅  이미지 누락 점검 완료
+[2026-09-28T21:19:43.347Z] ✅  누락 이미지 없음 — 모든 이미지 정상

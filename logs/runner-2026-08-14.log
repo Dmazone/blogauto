@@ -1,0 +1,850 @@
+﻿⚠️  고아 락 파일 제거 (PID 1868 종료됨)
+🌐  Gemini 브라우저 시작... (저장된 세션 사용)
+✅  제미나이 세션 준비 완료 (Gem 모드)
+🌐  브라우저 모드 활성화 (제미나이 웹 Gem)
+[2026-08-13T13:41:58.051Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-08-13T13:41:58.051Z] 🚀  daily_runner 시작 — 그룹 1 / 7개 섹션
+[2026-08-13T13:41:58.051Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+
+[2026-08-13T13:41:59.110Z] 📰  [1/7] 최신기술동향
+[2026-08-13T13:41:59.111Z] 📅  발행 예약: 2026-08-14T05:00:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [최신기술동향]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 최신기술동향] [작성 언어: 한국어] [오늘 날짜: 2026-08-13] ← 이 날짜를 반드시 인식...)
+📥  Turn 1 응답 완료 (2224자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-13) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (885자)
+✅  확정 주제: "AI데이터센터 전력 600배 폭증? 바뀌는 3가지" / slug: ai-datacenter-power-surge-2026
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [Technical SEO ...)
+📥  Turn 3 응답 완료 (3384자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (2077자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (3640자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (707자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "챗봇에서 에이전트로: 전력 소비가 600배나 폭증한 이유" / 섹션2: "블룸버그NEF 상향 조정: 194GW 전력 수요가 의미하는 산업적 파급력"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (35자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 (재시도 후) → 이미지 없이 진행
+🔍  [STEP 8c] 이미지 크기 검수...
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 1
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 2
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 썸네일
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2851자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\latest-tech\ai-datacenter-power-surge-2026\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main 15ae13d] post: AI데이터센터 전력 600배 폭증? 바뀌는 3가지
+ 12 files changed, 67 insertions(+)
+ create mode 100644 content/posts/health/intermittent-fasting-diet-2026/intermittent-fasting-diet-2026-01.webp
+ create mode 100644 content/posts/health/recovery-focused-fitness-trend-2026/recovery-focused-fitness-trend-2026-02.webp
+ create mode 100644 content/posts/it-devices/copilot-plus-pc-laptop-guide-2026/copilot-plus-pc-laptop-guide-2026-01.webp
+ create mode 100644 content/posts/it-devices/copilot-plus-pc-laptop-guide-2026/copilot-plus-pc-laptop-guide-2026-thumb.webp
+ create mode 100644 content/posts/it-devices/fcc-chinese-robot-vacuum-ban-impact-2026/fcc-chinese-robot-vacuum-ban-impact-2026-01.webp
+ create mode 100644 content/posts/it-devices/fcc-chinese-robot-vacuum-ban-impact-2026/fcc-chinese-robot-vacuum-ban-impact-2026-thumb.webp
+ create mode 100644 content/posts/it-devices/galaxy-glass-unpacked-specs-release-date-2026/galaxy-glass-unpacked-specs-release-date-2026-thumb.webp
+ create mode 100644 content/posts/kr-realestate/apartment-subscription-guide-2026/apartment-subscription-guide-2026-thumb.webp
+ create mode 100644 content/posts/latest-tech/ai-datacenter-power-surge-2026/index.md
+ create mode 100644 content/posts/trending-picks/smart-food-waste-disposer-top3-2026/smart-food-waste-disposer-top3-2026-01.webp
+ create mode 100644 content/posts/trending-picks/smart-food-waste-disposer-top3-2026/smart-food-waste-disposer-top3-2026-02.webp
+ create mode 100644 content/posts/trending-picks/smart-food-waste-disposer-top3-2026/smart-food-waste-disposer-top3-2026-thumb.webp
+node : To https://github.com/Dmazone/blogauto.git
+At line:1 char:47
++ ... a\00_Claude_CODE\BlogAuto"; node scripts/daily_runner.js 2>&1 | 
+Out-F ...
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...ne/blo 
+   gauto.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   ee1fd73..15ae13d  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "AI데이터센터 전력 600배 폭증? 바뀌는 3가지" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T13:51:01.451Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T14:11:01.466Z] 📰  [2/7] 경제
+[2026-08-13T14:11:01.467Z] 📅  발행 예약: 2026-08-14T05:30:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [경제]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 경제] [작성 언어: 한국어] [오늘 날짜: 2026-08-13] ← 이 날짜를 반드시 인식하고 아...)
+📥  Turn 1 응답 완료 (1872자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-13) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (1628자)
+✅  확정 주제: "정부 '8·13 주택공급대책' 및 1주택자 갭투자 " / slug: economy-issue-20260813
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [Technical SEO ...)
+📥  Turn 3 응답 완료 (1628자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (1628자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (3357자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (599자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "8·13 부동산 대책 핵심과 전세대출 규제 배경" / 섹션2: "실거주 조건 미충족 시 발생하는 실질적 변화"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (30자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 12장 (버튼 캐시 0장 제외, 전체 12장)
+✅  인터셉터 캡처 이미지 12장 반환
+✅    Gemini 이미지 저장: economy-issue-20260813-thumb.webp (93KB)
+✅    Gemini 이미지 저장: economy-issue-20260813-01.webp (93KB)
+✅    Gemini 이미지 저장: economy-issue-20260813-02.webp (93KB)
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (93KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (93KB)
+✅    [이미지 검수] 썸네일 — OK (93KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+❌  품질 게이트 실패: 연구 아웃라인이 본문으로 감지됨 → 저장 취소
+❌    본문 앞 200자: JSON{"title":"8·13 대책 전세대출 제한, 실거주 조건 바뀌는 점은?","slug":"2026-0813-real-estate-jeonse-loan-restriction","keyword":"8·13 부동산 대책 전세대출","description":"2026년 8월 13일 발표된 8·13 부동산 대책! 실거주 이력 없는 1주택자 전세대출 제한 및
+[2026-08-13T14:19:09.137Z] ❌  경제 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "정부 '8·13 주택공급대책' 및 1주택자 갭투자 "
+[2026-08-13T14:19:09.138Z] ⏳  3분 후 재시도...
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [경제]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 경제] [작성 언어: 한국어] [오늘 날짜: 2026-08-13] ← 이 날짜를 반드시 인식하고 아...)
+📥  Turn 1 응답 완료 (1634자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-13) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (1634자)
+✅  확정 주제: "한국은행 13년 만의 금Gold 매수 추진 및 금 " / slug: economy-issue-20260813
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [Technical SEO ...)
+📥  Turn 3 응답 완료 (3070자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (3338자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (3101자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (3101자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "중앙은행 금 보유 확대 배경과 시장 충격" / 섹션2: "개인 투자자가 당장 주목할 금 ETF 유형 3가지"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (36자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 (재시도 후) → 이미지 없이 진행
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (93KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (93KB)
+✅    [이미지 검수] 썸네일 — OK (93KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2377자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\economy\economy-issue-20260813\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main ff5258b] post: 한국은행 13년 만의 금Gold 매수 추진 및 금
+ 4 files changed, 72 insertions(+)
+ create mode 100644 content/posts/economy/economy-issue-20260813/economy-issue-20260813-01.webp
+ create mode 100644 content/posts/economy/economy-issue-20260813/economy-issue-20260813-02.webp
+ create mode 100644 content/posts/economy/economy-issue-20260813/economy-issue-20260813-thumb.webp
+ create mode 100644 content/posts/economy/economy-issue-20260813/index.md
+To https://github.com/Dmazone/blogauto.git
+   15ae13d..ff5258b  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "한국은행 13년 만의 금Gold 매수 추진 및 금 " 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T14:31:18.430Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T14:51:18.442Z] 📰  [3/7] 사회
+[2026-08-13T14:51:18.442Z] 📅  발행 예약: 2026-08-14T06:00:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [사회]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 사회] [작성 언어: 한국어] [오늘 날짜: 2026-08-13] ← 이 날짜를 반드시 인식하고 아...)
+📥  Turn 1 응답 완료 (1869자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-13) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (1869자)
+✅  확정 주제: "국가교육위원회 ‘학교시민교육 기본원칙안’ 교사 정치" / slug: society-issue-20260813
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [톤 — 내부 지침 전용, ...)
+📥  Turn 3 응답 완료 (1869자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (6732자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (6732자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (3167자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "교실을 입막음하는 학교시민교육 기본원칙의 실체" / 섹션2: "정치적 중립성이라는 명분이 가져올 진짜 비극"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (37자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 (재시도 후) → 이미지 없이 진행
+🔍  [STEP 8c] 이미지 크기 검수...
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 1
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 2
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 썸네일
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+❌  품질 게이트 실패: 연구 아웃라인이 본문으로 감지됨 → 저장 취소
+❌    본문 앞 200자: JSON{"title":"학교시민교육 정치적 중립 논란, 교사 입 막는 독소조항일까?","slug":"school-civic-education-political-neutrality-issue-2026","keyword":"학교시민교육 정치적 중립","description":"2026년 8월 13일 국가교육위원회가 의결한 학교시민교육 기본원칙안의 정치적 중립
+[2026-08-13T15:01:05.925Z] ❌  사회 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "국가교육위원회 ‘학교시민교육 기본원칙안’ 교사 정치"
+[2026-08-13T15:01:05.925Z] ⏳  3분 후 재시도...
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [사회]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 사회] [작성 언어: 한국어] [오늘 날짜: 2026-08-14] ← 이 날짜를 반드시 인식하고 아...)
+📥  Turn 1 응답 완료 (2035자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-14) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (880자)
+✅  확정 주제: "813대책 결혼페널티 폐지 조건 진짜 바뀔까?" / slug: 813-real-estate-marriage-penalty-2026
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [톤 — 내부 지침 전용, ...)
+📥  Turn 3 응답 완료 (3406자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (3615자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (3740자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (800자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "8·13 부동산 대책 핵심: '결혼 페널티' 완화 배경과 정책 취지" / 섹션2: "변경된 정책대출 소득 요건 및 신설 상품 비교"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 397장 (버튼 캐시 0장 제외, 전체 397장)
+✅  인터셉터 캡처 이미지 397장 반환
+✅    Gemini 이미지 저장: 813-real-estate-marriage-penalty-2026-thumb.webp (120KB)
+✅    Gemini 이미지 저장: 813-real-estate-marriage-penalty-2026-01.webp (120KB)
+✅    Gemini 이미지 저장: 813-real-estate-marriage-penalty-2026-02.webp (120KB)
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (120KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (120KB)
+✅    [이미지 검수] 썸네일 — OK (120KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2866자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\society\813-real-estate-marriage-penalty-2026\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main 3da18c2] post: 813대책 결혼페널티 폐지 조건 진짜 바뀔까?
+ 4 files changed, 82 insertions(+)
+ create mode 100644 content/posts/society/813-real-estate-marriage-penalty-2026/813-real-estate-marriage-penalty-2026-01.webp
+ create mode 100644 content/posts/society/813-real-estate-marriage-penalty-2026/813-real-estate-marriage-penalty-2026-02.webp
+ create mode 100644 content/posts/society/813-real-estate-marriage-penalty-2026/813-real-estate-marriage-penalty-2026-thumb.webp
+ create mode 100644 content/posts/society/813-real-estate-marriage-penalty-2026/index.md
+To https://github.com/Dmazone/blogauto.git
+   ff5258b..3da18c2  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "813대책 결혼페널티 폐지 조건 진짜 바뀔까?" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T15:09:30.300Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T15:29:30.310Z] 📰  [4/7] 인문
+[2026-08-13T15:29:30.310Z] 📅  발행 예약: 2026-08-14T06:30:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [인문]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 인문] [작성 언어: 한국어] [오늘 날짜: 2026-08-14] ← 이 날짜를 반드시 인식하고 아...)
+📥  Turn 1 응답 완료 (1813자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-14) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (838자)
+✅  확정 주제: "8월 14일 위안부 기림의 날, 꼭 알아야 할 핵심 3가지" / slug: august-14th-comfort-women-memorial-day-2026
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [Technical SEO ...)
+📥  Turn 3 응답 완료 (3290자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (3261자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (3285자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (656자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "8월 14일 '일본군 위안부 피해자 기림의 날'의 인문학적 시작과 의미" / 섹션2: "생존자 5명 시대, 직접 증언을 넘어선 '기억의 승계' 과제"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 4장 (버튼 캐시 0장 제외, 전체 4장)
+✅  인터셉터 캡처 이미지 4장 반환
+✅    Gemini 이미지 저장: august-14th-comfort-women-memorial-day-2026-thumb.webp (146KB)
+✅    Gemini 이미지 저장: august-14th-comfort-women-memorial-day-2026-01.webp (146KB)
+✅    Gemini 이미지 저장: august-14th-comfort-women-memorial-day-2026-02.webp (146KB)
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (146KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (146KB)
+✅    [이미지 검수] 썸네일 — OK (146KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2528자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\humanities\august-14th-comfort-women-memorial-day-2026\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main ee460bc] post: 8월 14일 위안부 기림의 날, 꼭 알아야 할 핵심 3가지
+ 4 files changed, 98 insertions(+)
+ create mode 100644 content/posts/humanities/august-14th-comfort-women-memorial-day-2026/august-14th-comfort-women-memorial-day-2026-01.webp
+ create mode 100644 content/posts/humanities/august-14th-comfort-women-memorial-day-2026/august-14th-comfort-women-memorial-day-2026-02.webp
+ create mode 100644 content/posts/humanities/august-14th-comfort-women-memorial-day-2026/august-14th-comfort-women-memorial-day-2026-thumb.webp
+ create mode 100644 content/posts/humanities/august-14th-comfort-women-memorial-day-2026/index.md
+To https://github.com/Dmazone/blogauto.git
+   3da18c2..ee460bc  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "8월 14일 위안부 기림의 날, 꼭 알아야 할 핵심 3가지" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T15:33:25.230Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T15:53:25.236Z] 📰  [5/7] 연예이슈
+[2026-08-13T15:53:25.237Z] 📅  발행 예약: 2026-08-14T07:00:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [연예이슈]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 연예이슈] [작성 언어: 한국어] [오늘 날짜: 2026-08-14] ← 이 날짜를 반드시 인식하고...)
+📥  Turn 1 응답 완료 (2011자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-14) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (756자)
+✅  확정 주제: "빅뱅 20주년 신곡 BiiiG 컴백 3가지 포인트" / slug: bigbang-20th-anniversary-biiig-comeback-2026
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (아웃라인대로 Hugo 마크다운 본문을 작성해줘. front matter 없이.  [톤 — 내부 지침 전용, ...)
+📥  Turn 3 응답 완료 (2747자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — "다양한" "중...)
+📥  Turn 4 응답 완료 (2977자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (2956자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (896자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "4년 4개월 만의 기습 컴백, 신곡 'BiiiG' 주요 정보" / 섹션2: "20주년 기념 월드투어 'XX : COSMOS' 일정 및 티켓팅"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (81자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 (재시도 후) → 이미지 없이 진행
+🔍  [STEP 8c] 이미지 크기 검수...
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 1
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 본문 이미지 2
+⚠️    [이미지 검수] 파일 없음 — Gemini 세션 없이는 재생성 불가: 썸네일
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2282자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\entertainment\bigbang-20th-anniversary-biiig-comeback-2026\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main 112aa27] post: 빅뱅 20주년 신곡 BiiiG 컴백 3가지 포인트
+ 1 file changed, 78 insertions(+)
+ create mode 100644 content/posts/entertainment/bigbang-20th-anniversary-biiig-comeback-2026/index.md
+To https://github.com/Dmazone/blogauto.git
+   ee460bc..112aa27  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "빅뱅 20주년 신곡 BiiiG 컴백 3가지 포인트" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T16:00:28.140Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T16:20:28.151Z] 📰  [6/7] 日本トレンド
+[2026-08-13T16:20:28.151Z] 📅  발행 예약: 2026-08-14T07:30:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [日本トレンド]
+📂  ──────────────────────────────────────────────────
+🔍  [Turn 1] 실시간 트렌드 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 日本トレンド] [작성 언어: 日本語] [오늘 날짜: 2026-08-14] ← 이 날짜를 반드시 인식...)
+📥  Turn 1 응답 완료 (1912자)
+📐  [Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (오늘(2026-08-14) 기준 가장 신선하고 검색 잠재력 높은 주제 1개를 선택해줘. 선택 기준: ① 이슈...)
+📥  Turn 2 응답 완료 (777자)
+✅  확정 주제: "8月13日施行『国旗損壊罪』の真実！韓国の法律との違い3選" / slug: 2026-japan-flag-damage-act-enforcement-korea-comparison
+✍️  [Turn 3] 본문 집필 중...
+📤  Turn 3 전송 중... (⚠️ この記事は全文日本語で執筆すること。韓国語・英語は一切使用禁止。  아웃라인대로 Hugo 마크다운 본문을 작성...)
+📥  Turn 3 응답 완료 (2969자)
+🔍  [Turn 4] 애드센스 품질 자체검토 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고, 아래 항목을 모두 점검해서 수정해줘:  1. **AI 냄새** — 「さまざまな」「...)
+📥  Turn 4 응답 완료 (3118자)
+📝  [Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (最終的な完成本文を、必ず以下のコードブロック形式で出力してください：  ```markdown [完成したマークダウン本...)
+📥  Turn 5 응답 완료 (3147자)
+🎨  [Turn 6] 이미지 프롬프트 생성 중 (본문 2장 + 썸네일)...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (673자)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "2026年8月13日施行！「国旗損壊罪」の概要と新設の背景" / 섹션2: "誤解しがちな「国旗損壊罪」の真実と注意点"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 5장 (버튼 캐시 0장 제외, 전체 5장)
+✅  인터셉터 캡처 이미지 5장 반환
+✅    Gemini 이미지 저장: 2026-japan-flag-damage-act-enforcement-korea-comparison-thumb.webp (76KB)
+✅    Gemini 이미지 저장: 2026-japan-flag-damage-act-enforcement-korea-comparison-01.webp (76KB)
+✅    Gemini 이미지 저장: 2026-japan-flag-damage-act-enforcement-korea-comparison-02.webp (76KB)
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (76KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (76KB)
+✅    [이미지 검수] 썸네일 — OK (76KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 2998자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\japan-trends\2026-japan-flag-damage-act-enforcement-korea-comparison\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main 2a9367d] post: 8月13日施行『国旗損壊罪』の真実！韓国の法律との違い3選
+ 4 files changed, 110 insertions(+)
+ create mode 100644 content/posts/japan-trends/2026-japan-flag-damage-act-enforcement-korea-comparison/2026-japan-flag-damage-act-enforcement-korea-comparison-01.webp
+ create mode 100644 content/posts/japan-trends/2026-japan-flag-damage-act-enforcement-korea-comparison/2026-japan-flag-damage-act-enforcement-korea-comparison-02.webp
+ create mode 100644 content/posts/japan-trends/2026-japan-flag-damage-act-enforcement-korea-comparison/2026-japan-flag-damage-act-enforcement-korea-comparison-thumb.webp
+ create mode 100644 content/posts/japan-trends/2026-japan-flag-damage-act-enforcement-korea-comparison/index.md
+To https://github.com/Dmazone/blogauto.git
+   112aa27..2a9367d  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "8月13日施行『国旗損壊罪』の真実！韓国の法律との違い3選" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+[2026-08-13T16:26:00.854Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-13T16:46:00.866Z] 📰  [7/7] 트렌드상품
+[2026-08-13T16:46:00.867Z] 📅  발행 예약: 2026-08-14T08:00:00+09:00
+📂  
+──────────────────────────────────────────────────
+📂  섹션: [트렌드상품]
+📂  ──────────────────────────────────────────────────
+🔍  [Product Turn 1] 트렌딩 상품 카테고리 조사 중...
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 1 전송 중... ([섹션: 트렌드상품 비교·추천] [오늘 날짜: 2026-08-14]  지금(2026-08-14) 한국에서 쿠...)
+📥  Turn 1 응답 완료 (2571자)
+📐  [Product Turn 2] 주제 확정 + 아웃라인...
+📤  Turn 2 전송 중... (위 3개 카테고리 중 지금 가장 검색 수요가 높을 주제 1개를 선택해줘.  ⚠️ 첫 번째 출력은 반드시 JS...)
+📥  Turn 2 응답 완료 (2477자)
+✅  상품 토픽 확정: "2026 가성비 미니 빔프로젝터 TOP3 추천" (slug: smart-mini-projector-top3-2026)
+✍️  [Product Turn 3] 비교·추천 본문 집필 중...
+📤  Turn 3 전송 중... (위 아웃라인으로 트렌드 상품 비교·추천 글을 2,500자 이상 작성해줘.  📌 글쓰기 핵심 원칙: 1. 각...)
+📥  Turn 3 응답 완료 (4169자)
+🔍  [Product Turn 4] 품질 자체검수 중...
+📤  Turn 4 전송 중... (방금 쓴 글을 다시 읽고 아래 항목 모두 점검 후 수정해줘:  1. **쿠팡 링크** — 추천 상품마다 ht...)
+📥  Turn 4 응답 완료 (4512자)
+📝  [Product Turn 5] 최종 마크다운 추출 중...
+📤  Turn 5 전송 중... (최종 완성된 본문을 반드시 아래 형식의 코드블록으로 출력해줘:  ```markdown [완성된 마크다운 본문...)
+📥  Turn 5 응답 완료 (4941자)
+🎨  [Product Turn 6] 이미지 프롬프트 생성 중...
+📤  Turn 6 전송 중... (위 글의 이미지 2개와 썸네일 1개를 위한 AI 이미지 생성 프롬프트 3개를 영어로 만들어줘.  [섹션 시각...)
+📥  Turn 6 응답 완료 (1066자)
+🖼️  [STEP 8] 이미지 생성 중 (본문 2장 + 썸네일 1장) — Gemini Pro 전용...
+🎨  [STEP 8 / Gemini] "이미지 만들기" 버튼으로 이미지 생성 중...
+🎨    섹션1: "1. 지금 미니 빔프로젝터가 뜨는 이유" / 섹션2: "2. TOP3 대표 모델 스펙 비교"
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 7)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+⚠️    Gemini 이미지 0장 → 15초 후 재시도
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (30자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+✅    Gemini 이미지 저장: smart-mini-projector-top3-2026-thumb.webp (115KB)
+✅    Gemini 이미지 저장: smart-mini-projector-top3-2026-01.webp (115KB)
+✅    Gemini 이미지 저장: smart-mini-projector-top3-2026-02.webp (115KB)
+🔍  [STEP 8c] 이미지 크기 검수...
+✅    [이미지 검수] 본문 이미지 1 — OK (115KB)
+✅    [이미지 검수] 본문 이미지 2 — OK (115KB)
+✅    [이미지 검수] 썸네일 — OK (115KB)
+✅  [STEP 7] 검수 스킵 (Gemini Turn 4 자체검수 완료)
+✅  품질 게이트 통과: H2 4개, 3878자
+✅  포스팅 저장: C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\trending-picks\smart-mini-projector-top3-2026\index.md
+🚀  [STEP 8] GitHub 자동 커밋 & 푸시 중...
+[main a1ec1b9] post: 2026 가성비 미니 빔프로젝터 TOP3 추천
+ 4 files changed, 113 insertions(+)
+ create mode 100644 content/posts/trending-picks/smart-mini-projector-top3-2026/index.md
+ create mode 100644 content/posts/trending-picks/smart-mini-projector-top3-2026/smart-mini-projector-top3-2026-01.webp
+ create mode 100644 content/posts/trending-picks/smart-mini-projector-top3-2026/smart-mini-projector-top3-2026-02.webp
+ create mode 100644 content/posts/trending-picks/smart-mini-projector-top3-2026/smart-mini-projector-top3-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   2a9367d..a1ec1b9  main -> main
+✅  푸시 완료
+
+==================================================
+🎉  "2026 가성비 미니 빔프로젝터 TOP3 추천" 배포 성공!
+==================================================
+
+📣  [STEP 9] SNS 자동 홍보 시작...
+🔒  Gemini 세션 종료
+[2026-08-13T16:54:29.186Z] 🔒  브라우저 세션 종료
+
+============================================================
+[2026-08-13T16:54:29.186Z] 🎉  완료 — 성공 7개 / 실패 0개
+============================================================
+[2026-08-13T16:54:29.187Z] 💾  posts_log.json 저장 완료
+[2026-08-13T16:54:29.779Z] 🔍  IndexNow 제출 완료 (HTTP 200): 7개 URL → Bing/Yahoo/DuckDuckGo
+[2026-08-13T16:54:29.780Z] 🎬  YouTube Shorts 생성 시작: smart-mini-projector-top3-2026
+📹 smart-mini-projector-top3-2026
+제목: 2026 가성비 미니 빔프로젝터 TOP3 추천
+상품: HY320 / HY300 Ultra / 완보(Wanbo) T2 Max HR / 삼성전자 더 프리스타일 2세대
+
+🎨 슬라이드 배경 이미지 준비 (Gemini Pro 전용)...
+  ✅ bg_intro ← smart-mini-projector-top3-2026-thumb.webp
+  ✅ bg_s1 ← smart-mini-projector-top3-2026-01.webp
+  ✅ bg_s2 ← smart-mini-projector-top3-2026-02.webp
+
+📋 텍스트/음성 싱크 매핑:
+
+▶ [s1] bg: smart-mini-projector-top3-2026-01.webp
+  📸 렌더링 OK
+  🔊 Voice: Microsoft Heami Desktop
+  ⏱ 0.0s - 16.5s (16.5s)
+  📺 화면: 🔥 지금 가장 핫한 TOP3! | ───────────────── | 🥇 1위 | HY320 / HY300 Ultra | 3만~7만 원대 |
+  🗣 음성: 잠깐! 이거 모르면 손해야. 1위는 HY320 / HY300 Ultra. 2위는 완보(Wanbo) T2 Max HR. 3위는 삼성전자 더 프리스
+  [aac] ..........
+  [seg] .........................
+
+▶ [s2] bg: smart-mini-projector-top3-2026-thumb.webp
+  📸 렌더링 OK
+  🔊 Voice: Microsoft Heami Desktop
+  ⏱ 16.5s - 23.0s (6.5s)
+  📺 화면: 👆 설명란 링크 = 쿠팡 최저가! | 👍 좋아요 & 🔔 구독
+  🗣 음성: 설명란에 쿠팡 최저가 링크 있어. 좋아요 구독 눌러줘!
+  [aac] ..........
+  [seg] .....................
+
+📊 총 영상 길이: 23.0s
+
+🔗 합치기...
+  [concat] ............................
+
+✅ smart-mini-projector-top3-2026.mp4 (1.0MB)
+📽 미리보기 열기...
+
+업로드:
+node scripts/yt_upload.mjs "C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\smart-mini-projector-top3-2026.mp4"
+[2026-08-13T16:54:41.579Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\smart-mini-projector-top3-2026.mp4
+📤 업로드: smart-mini-projector-top3-2026.mp4
+제목: 2026 가성비 미니 빔프로젝터 TOP3 추천
+1️⃣ YouTube Studio 접속 (@dmalog)...
+📸 upload_01_studio.png
+2️⃣ 업로드 버튼 클릭...
+📸 upload_02_create_menu.png
+3️⃣ 동영상 업로드 선택...
+📸 upload_03_upload_dialog.png
+4️⃣ 파일 선택...
+  파일 전송됨 (filechooser)
+  업로드 대기...
+📸 upload_04_uploading.png
+5️⃣ 제목 입력...
+6️⃣ 설명 입력...
+📸 upload_05_details.png
+7️⃣ 어린이 아님 선택...
+  다음 1/3
+  다음 2/3
+  다음 3/3
+📸 upload_06_review.png
+8️⃣ 공개 설정...
+  ✅ 공개 radio 클릭
+📸 upload_07_public.png
+9️⃣ 게시...
+  ✅ done-button
+📸 upload_08_published.png
+
+✅ 업로드 + 게시 완료!
+VIDEO_ID:g5ldM9B7-IU
+[2026-08-13T16:55:27.463Z] ✅  YouTube 업로드 완료
+[2026-08-13T16:55:27.463Z] 💬  쿠팡 링크 댓글 달기: g5ldM9B7-IU
+📹 Video: g5ldM9B7-IU  |  📄 Post: smart-mini-projector-top3-2026
+📝 댓글 내용:
+🛒 쿠팡 구매 링크 👇
+
+🥇 HY320 미니 빔프로젝터
+https://www.coupang.com/np/search?q=HY320+%EB%AF%B8%EB%8B%88+%EB%B9%94%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0&sourceType=affiliate&trackingCode=AF8691300
+
+🥈 완보 T2 Max HR
+https://www.coupang.com/np/search?q=%EC%99%84%EB%B3%B4+T2+Max+HR&sourceType=affiliate&trackingCode=AF8691300
+
+🥉 삼성 더 프리스타일 2세대
+https://www.coupang.com/np/search?q=%EC%82%BC%EC%84%B1+%EB%8D%94+%ED%94%84%EB%A6%AC%EC%8A%A4%ED%83%80%EC%9D%BC+2%EC%84%B8%EB%8C%80&sourceType=affiliate&trackingCode=AF8691300
+
+📌 상세 비교·리뷰 전체 보기
+https://dmazone.github.io/blogauto/posts/trending-picks/smart-mini-projector-top3-2026/
+
+※ 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+💬 댓글 달기 접속: https://www.youtube.com/watch?v=g5ldM9B7-IU
+✅ 댓글 게시 완료
+[2026-08-13T16:55:40.763Z] ✅  댓글 게시 완료
+[2026-08-13T16:55:41.831Z] 📱  텔레그램 완료 알림 전송
+[2026-08-13T16:55:41.832Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-08-13T16:55:41.832Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+🔍 오늘 발행 이미지 누락/불량: 2개 포스팅
+
+💎 Gem: https://gemini.google.com/u/1/gem/cca9fca55f60
+
+🌐  Gemini 브라우저 시작... (저장된 세션 사용)
+✅  제미나이 세션 준비 완료 (Gem 모드)
+
+[1/2] [latest-tech] AI데이터센터 전력 600배 폭증? 바뀌는 3가지
+⚠️  Gem 세션 만료 감지 → 재로그인 시도
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (37자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+  💾 ai-datacenter-power-surge-2026-01.webp (168KB)
+  💾 ai-datacenter-power-surge-2026-02.webp (168KB)
+  💾 ai-datacenter-power-surge-2026-thumb.webp (168KB)
+
+[2/2] [entertainment] 빅뱅 20주년 신곡 BiiiG 컴백 3가지 포인트
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (38자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 5장 (버튼 캐시 0장 제외, 전체 5장)
+✅  인터셉터 캡처 이미지 5장 반환
+  💾 bigbang-20th-anniversary-biiig-comeback-2026-01.webp (160KB)
+  💾 bigbang-20th-anniversary-biiig-comeback-2026-02.webp (160KB)
+  💾 bigbang-20th-anniversary-biiig-comeback-2026-thumb.webp (160KB)
+🔒  Gemini 세션 종료
+
+==================================================
+✅ 복구 성공: 2 / ❌ 실패: 0
+[2026-08-13T17:02:08.373Z] ✅  이미지 누락 점검 완료
+[main e794deb] fix: 누락 이미지 자동 복구
+ 6 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/entertainment/bigbang-20th-anniversary-biiig-comeback-2026/bigbang-20th-anniversary-biiig-comeback-2026-01.webp
+ create mode 100644 content/posts/entertainment/bigbang-20th-anniversary-biiig-comeback-2026/bigbang-20th-anniversary-biiig-comeback-2026-02.webp
+ create mode 100644 content/posts/entertainment/bigbang-20th-anniversary-biiig-comeback-2026/bigbang-20th-anniversary-biiig-comeback-2026-thumb.webp
+ create mode 100644 content/posts/latest-tech/ai-datacenter-power-surge-2026/ai-datacenter-power-surge-2026-01.webp
+ create mode 100644 content/posts/latest-tech/ai-datacenter-power-surge-2026/ai-datacenter-power-surge-2026-02.webp
+ create mode 100644 content/posts/latest-tech/ai-datacenter-power-surge-2026/ai-datacenter-power-surge-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   a1ec1b9..e794deb  main -> main
+[2026-08-13T17:02:11.445Z] ✅  누락 이미지 복구 커밋 & 푸시 완료
+[2026-08-14T05:49:01.786Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-08-14T05:49:01.786Z] 🚀  daily_runner 시작 — 그룹 2 / 2개 섹션
+[2026-08-14T05:49:01.787Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-08-14T05:49:02.810Z] 📰  [1/2] IT기기
+[2026-08-14T05:49:02.811Z] 📅  발행 예약: 2026-08-14T14:49:00+09:00
+[2026-08-14T06:00:11.838Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-08-14T06:00:11.839Z] 🚀  daily_runner 시작 — 그룹 2 / 2개 섹션
+[2026-08-14T06:00:11.839Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-08-14T06:00:12.910Z] 📰  [1/2] IT기기
+[2026-08-14T06:00:12.910Z] 📅  발행 예약: 2026-08-14T15:00:00+09:00
+[2026-08-14T06:06:58.596Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T06:26:58.596Z] 📰  [2/2] 한국부동산
+[2026-08-14T06:26:58.597Z] 📅  발행 예약: 2026-08-14T15:56:00+09:00
+[2026-08-14T06:37:57.016Z] 🔒  브라우저 세션 종료
+[2026-08-14T06:37:57.016Z] 🎉  완료 — 성공 2개 / 실패 0개
+[2026-08-14T06:37:57.017Z] 💾  posts_log.json 저장 완료
+[2026-08-14T06:37:57.486Z] 🔍  IndexNow 제출 완료 (HTTP 200): 2개 URL → Bing/Yahoo/DuckDuckGo
+[2026-08-14T06:37:58.527Z] 📱  텔레그램 완료 알림 전송
+[2026-08-14T06:37:58.527Z] ⏸️  스레드 보류 중 (connect_chrome.js 없음) — 스킵
+[2026-08-14T06:37:58.528Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-08-14T06:49:40.195Z] ✅  이미지 누락 점검 완료
+[2026-08-14T06:49:40.318Z] ✅  누락 이미지 없음 — 모든 이미지 정상
+[2026-08-14T13:00:13.028Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-08-14T13:00:13.029Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-08-14T13:00:13.029Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-08-14T13:00:14.099Z] 📰  [1/7] 건강 (식단)
+[2026-08-14T13:00:14.100Z] 📅  발행 예약: 2026-08-15T05:00:00+09:00
+[2026-08-14T13:25:49.533Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T13:45:49.537Z] 📰  [2/7] IT기기
+[2026-08-14T13:45:49.538Z] 📅  발행 예약: 2026-08-15T05:30:00+09:00
+[2026-08-14T14:01:53.110Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T14:21:53.123Z] 📰  [3/7] 한국부동산
+[2026-08-14T14:21:53.124Z] 📅  발행 예약: 2026-08-15T06:00:00+09:00
+[2026-08-14T14:30:20.422Z] ❌  한국부동산 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "수도권 규제지역 '로또 줍줍' 공공 매입·임대 전환"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "수도권 규제지역 '로또 줍줍' 공공 매입·임대 전환"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1656:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-14T14:30:20.423Z] ⏳  3분 후 재시도...
+[2026-08-14T15:01:43.670Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T15:21:43.676Z] 📰  [4/7] 세계여행지
+[2026-08-14T15:21:43.677Z] 📅  발행 예약: 2026-08-15T06:30:00+09:00
+[2026-08-14T15:28:51.658Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T15:48:51.667Z] 📰  [5/7] 스포츠
+[2026-08-14T15:48:51.668Z] 📅  발행 예약: 2026-08-15T07:00:00+09:00
+[2026-08-14T16:23:33.029Z] ❌  스포츠 실패 (시도 1/3): H2 부족 (0개): "EPL 개막! 토트넘 손흥민 관전포인트 3가지"
+Error: H2 부족 (0개): "EPL 개막! 토트넘 손흥민 관전포인트 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1662:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-08-14T16:23:33.030Z] ⏳  3분 후 재시도...
+[2026-08-14T16:44:51.553Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T17:04:51.562Z] 📰  [6/7] Global Trends
+[2026-08-14T17:04:51.564Z] 📅  발행 예약: 2026-08-15T07:30:00+09:00
+[2026-08-14T17:19:17.236Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-08-14T17:39:17.241Z] 📰  [7/7] 트렌드상품
+[2026-08-14T17:39:17.242Z] 📅  발행 예약: 2026-08-15T08:00:00+09:00
+[2026-08-14T17:58:20.643Z] 🔒  브라우저 세션 종료
+[2026-08-14T17:58:20.646Z] 🎉  완료 — 성공 7개 / 실패 0개
+[2026-08-14T17:58:20.648Z] 💾  posts_log.json 저장 완료
+[2026-08-14T17:58:21.154Z] 🔍  IndexNow 제출 완료 (HTTP 200): 7개 URL → Bing/Yahoo/DuckDuckGo
+[2026-08-14T17:58:21.154Z] 🎬  YouTube Shorts 생성 시작: peltier-neck-cooler-top3-2026
+[2026-08-14T17:58:51.776Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\peltier-neck-cooler-top3-2026.mp4
+[2026-08-14T17:59:37.946Z] ✅  YouTube 업로드 완료
+[2026-08-14T17:59:37.947Z] 💬  쿠팡 링크 댓글 달기: ELksHnZa1aA
+[2026-08-14T17:59:51.365Z] ✅  댓글 게시 완료
+[2026-08-14T17:59:52.449Z] 📱  텔레그램 완료 알림 전송
+[2026-08-14T17:59:52.450Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-08-14T17:59:52.452Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-08-14T18:09:22.413Z] ✅  이미지 누락 점검 완료
+[2026-08-14T18:09:25.100Z] ✅  누락 이미지 복구 커밋 & 푸시 완료

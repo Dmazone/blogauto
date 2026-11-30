@@ -1,0 +1,166 @@
+================================================================
+BlogAuto 폴더 정리 내역
+정리 일자: 2026-07-28
+================================================================
+
+----------------------------------------------------------------
+1. scripts/ 정리 (80개 → 20개 핵심 파일)
+----------------------------------------------------------------
+
+[루트 유지 — 20개]
+
+  블로그 발행 (7개)
+    agent_core.js
+    daily_runner.js
+    gemini_browser.js
+    sections.js
+    telegram.js
+    verify_posts.js
+    fix_missing_images.mjs
+    fix_tilde_escape.mjs
+
+  YouTube Shorts (5개)
+    yt_login.mjs
+    yt_make_shorts.mjs
+    yt_upload.mjs
+    yt_publish_video.mjs
+    yt_delete_final.mjs
+
+  SEO / 색인 (2개)
+    submit_all_indexnow.mjs
+    gsc_submit.mjs
+
+  Threads SNS — 보류 중 (5개)
+    threads_api.js
+    threads_check.mjs
+    threads_engagement.js
+    threads_poster.js
+    threads_setup.js
+
+[scripts/_archive/ 이동 — 약 60개]
+
+  _archive/gcp/ (13개) — YouTube API OAuth 시도, 실패로 전략 폐기
+    gcp_add_secret.mjs, gcp_add_secret2.mjs, gcp_add_test_user.mjs
+    gcp_copy_secret.mjs, gcp_create_and_download.mjs
+    gcp_create_credential_final.mjs, gcp_create_oauth.mjs
+    gcp_download_blogauto_json.mjs, gcp_get_credentials.mjs
+    gcp_inspect_form.mjs, gcp_intercept_secret.mjs
+    gcp_new_oauth_keyboard.mjs, gcp_setup.mjs
+    gcp_setup_gws.mjs
+
+  _archive/naver/ (5개) — 네이버 미러링 작업 중단
+    naver_login.js, naver_mirror.mjs, naver_post.js
+    naver_runner.js, debug_naver.mjs
+
+  _archive/yt-old/ (12개) — YouTube 구버전 실패 스크립트
+    yt_auth.mjs, yt_check_and_publish.mjs, yt_check_channel.mjs
+    yt_delete_video.mjs, yt_delete_video2.mjs, yt_delete_video3.mjs
+    yt_publish_draft.mjs, yt_publish_short.mjs
+    yt_tts.ps1, yt_text_overlay.ps1
+    yt_uploader.mjs, yt_video_maker.mjs
+
+  _archive/adfit/ (12개) — AdFit 설정 완료 후 보관
+    adfit_api.mjs, adfit_check.mjs, adfit_dan.mjs
+    adfit_reapply.mjs ~ adfit_reapply7.mjs
+    adfit_screenshot.mjs, adfit_unit.mjs
+
+  _archive/regen-misc/ (나머지) — 일회성 작업 스크립트
+    regen_*.mjs, gen_*.mjs, migrate_*.mjs, flow_*.mjs
+    firebase_setup.mjs, sns_promoter.js, claude_telegram_bot.js
+    setup_gem.js, generate-post.js, save_post.js
+    check_sticky.mjs, site_inspect.mjs, inject_ads_legacy_html.mjs
+    chrome_debug.bat, connect_chrome.js, local_bot.js
+    _run_claude_bot.ps1, setup_claude_bot.ps1, setup_scheduler.ps1
+    get_flow_cookie.mjs, setup_flow_session.mjs
+    _tmp_post_input.mjs
+
+----------------------------------------------------------------
+2. data/ 정리
+----------------------------------------------------------------
+
+[이전 구조]
+  data/
+    bgm/                  → 1_youtube-shorts/bgm/ 로 이동
+    shorts/               → 1_youtube-shorts/ 로 병합
+    yt-work/              → 1_youtube-shorts/ 로 병합
+    yt-output/            → 1_youtube-shorts/ 로 병합
+    adfit-session/        → 2_sessions/ 로 이동
+    chrome-profile/       → 2_sessions/ 로 이동
+    naver-profile/        → 2_sessions/ 로 이동
+    naver-cookies.json    → 2_sessions/ 로 이동
+    *.png (150개+)        → 3_screenshots/ 로 이동
+    *.json (shari_log 등) → 3_screenshots/ 로 이동
+
+[정리 후 구조]
+  data/
+    1_youtube-shorts/     영상 output + BGM
+    2_sessions/           브라우저 세션 데이터
+    3_screenshots/        디버그 스크린샷 전체 보관
+
+----------------------------------------------------------------
+3. 루트 디렉토리 정리
+----------------------------------------------------------------
+
+[docs/ 폴더 신설 → 이동]
+  CONTENTS_PLAN.md
+  md_blogauto.md
+  md_threads.md
+  AGENTS.md
+  n8n_workflow.json
+  .flow-session
+
+[루트 PNG 9개 → data/3_screenshots/ 이동]
+  0624_수정.png, 0625_수정.png, 0625_수정2.png
+  0627_스레드.png, 0725_이미지생성루틴.png
+  0728_AI오류.png, 0728_dmazon dmalog.png
+  20260710_사이트맵.png, 2604썸네일깨짐.png
+
+----------------------------------------------------------------
+4. CLAUDE.md 재편
+----------------------------------------------------------------
+
+변경 전: 여러 실험 업무(네이버, GCP, Firebase, Flow 등) 혼재
+변경 후: 3가지 핵심 업무 중심으로 재작성
+
+  업무 1. 블로그 7개 매일 예약발행
+  업무 2. trending-picks → 영상제작 → @dmalog 채널 업로드
+  업무 3. 사이트 고도화 / 트래픽 방향성 실행
+
+  제거된 항목:
+    - 네이버 미러링 관련 내용 일체
+    - GCP OAuth / YouTube API 관련 내용
+    - Firebase 관련 내용
+    - Flow 세션 관련 내용
+    - AdFit 상세 설정 내용 (완료 처리)
+
+  추가된 항목:
+    - 업무 2 YouTube Shorts 파이프라인 상세 절차
+    - @dmalog vs @DmALOQ 채널 혼동 주의 명시 (절대 금지 항목 추가)
+    - 새 파일 구조 반영
+
+================================================================
+현재 scripts/ 핵심 파일 실행 경로
+================================================================
+
+  블로그 발행:
+    node scripts/daily_runner.js
+    node scripts/daily_runner.js --from N
+    node scripts/daily_runner.js --only economy,health --now
+
+  이미지 복구:
+    node scripts/fix_missing_images.mjs
+
+  YouTube Shorts:
+    node scripts/yt_make_shorts.mjs
+    node scripts/yt_upload.mjs
+    node scripts/yt_publish_video.mjs <videoId>
+    node scripts/yt_delete_final.mjs
+
+  색인 제출:
+    node scripts/submit_all_indexnow.mjs
+    node scripts/gsc_submit.mjs
+
+  Threads 재개 (보류):
+    schtasks /change /tn "\BlogAuto-Threads" /enable
+
+================================================================

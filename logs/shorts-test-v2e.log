@@ -1,0 +1,38 @@
+﻿📹 smart-mini-projector-top3-2026
+제목: 2026 가성비 미니 빔프로젝터 TOP3 추천
+상품: HY320 / HY300 Ultra / 완보(Wanbo) T2 Max HR / 삼성전자 더 프리스타일 2세대
+
+🔊 Edge Neural TTS 생성 중...
+  hook: "지금 TOP3 바로 알려드릴게요!..."
+  p0: "1위 HY320! 3~7만원, 가성비 최고!..."
+  p1: "2위 완보 T2! 12~17만원, 인기 폭발!..."
+  p2: "3위 삼성전자 더! 60~70만원, 강력 추천!..."
+  cta: "설명란 링크로 최저가 바로 확인! 좋아요 구독 부탁드려요!..."
+
+🎨 배경 이미지:
+  thumb: ✅
+  01: ✅
+  02: ✅
+
+🎬 슬라이드 녹화 중 (Playwright + CSS 애니메이션)...
+  ▶ [hook]   [hook:enc] .....................
+2.0s
+  ▶ [p0]   [p0:enc] ......................
+2.8s
+  ▶ [p1]   [p1:enc] ....................
+2.8s
+  ▶ [p2]   [p2:enc] .........................
+2.8s
+  ▶ [cta]   [cta:enc] .........................
+2.0s
+
+📊 총 영상 길이: 12.4s
+
+🔗 합치기...
+  [concat] .............................
+  [faststart] ...................
+
+✅ smart-mini-projector-top3-2026.mp4 (2.6MB)
+
+업로드:
+node scripts/yt_upload.mjs "C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\smart-mini-projector-top3-2026.mp4"

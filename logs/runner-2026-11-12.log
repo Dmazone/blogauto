@@ -1,0 +1,80 @@
+[2026-11-12T00:30:10.588Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-11-12T00:30:10.588Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-11-12T00:30:10.589Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-11-12T00:30:11.563Z] 📰  [1/7] 건강 (식단)
+[2026-11-12T00:30:11.564Z] 📅  발행 예약: 2026-11-12T09:30:00+09:00
+[2026-11-12T01:00:37.733Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T01:20:37.742Z] 📰  [2/7] IT기기
+[2026-11-12T01:20:37.743Z] 📅  발행 예약: 2026-11-12T10:50:00+09:00
+[2026-11-12T01:38:29.036Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T01:58:29.053Z] 📰  [3/7] 한국부동산
+[2026-11-12T01:58:29.054Z] 📅  발행 예약: 2026-11-12T11:58:00+09:00
+[2026-11-12T02:28:14.765Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T02:48:14.773Z] 📰  [4/7] 세계여행지
+[2026-11-12T02:48:14.774Z] 📅  발행 예약: 2026-11-12T13:18:00+09:00
+[2026-11-12T03:10:51.577Z] ❌  세계여행지 실패 (시도 1/3): 분량 부족 (400자): "2026 유럽 EES 지문등록, 입국 대란 피하는 3가지 팁"
+Error: 분량 부족 (400자): "2026 유럽 EES 지문등록, 입국 대란 피하는 3가지 팁"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1706:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-11-12T03:10:51.578Z] ⏳  3분 후 재시도...
+[2026-11-12T03:23:17.029Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T13:00:10.820Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-11-12T13:00:10.832Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-11-12T13:00:10.833Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-11-12T13:00:11.988Z] 📰  [1/7] 건강 (식단)
+[2026-11-12T13:00:11.988Z] 📅  발행 예약: 2026-11-13T05:00:00+09:00
+[2026-11-12T13:02:52.576Z] ❌  건강 실패 (시도 1/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:934:5)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1602:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-11-12T13:02:52.577Z] ⏳  3분 후 재시도...
+[2026-11-12T13:07:03.625Z] ❌  건강 실패 (시도 2/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:317:7)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:790:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1602:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-11-12T13:07:03.626Z] ⏳  3분 후 재시도...
+[2026-11-12T13:11:14.797Z] ❌  건강 실패 (시도 3/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:317:7)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:790:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1602:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-11-12T13:11:14.799Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T13:31:14.805Z] 📰  [2/7] IT기기
+[2026-11-12T13:31:14.807Z] 📅  발행 예약: 2026-11-13T05:30:00+09:00
+[2026-11-12T13:39:38.643Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T13:59:38.656Z] 📰  [3/7] 한국부동산
+[2026-11-12T13:59:38.658Z] 📅  발행 예약: 2026-11-13T06:00:00+09:00
+[2026-11-12T14:09:28.507Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T14:29:28.522Z] 📰  [4/7] 세계여행지
+[2026-11-12T14:29:28.523Z] 📅  발행 예약: 2026-11-13T06:30:00+09:00
+[2026-11-12T14:37:45.728Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T14:57:45.733Z] 📰  [5/7] 스포츠
+[2026-11-12T14:57:45.734Z] 📅  발행 예약: 2026-11-13T07:00:00+09:00
+[2026-11-12T15:06:17.592Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T15:26:17.608Z] 📰  [6/7] Global Trends
+[2026-11-12T15:26:17.609Z] 📅  발행 예약: 2026-11-13T07:30:00+09:00
+[2026-11-12T15:30:47.973Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-11-12T15:50:47.987Z] 📰  [7/7] 트렌드상품
+[2026-11-12T15:50:47.988Z] 📅  발행 예약: 2026-11-13T08:00:00+09:00
+[2026-11-12T15:55:44.139Z] 🔒  브라우저 세션 종료
+[2026-11-12T15:55:44.146Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-11-12T15:55:44.151Z] 💾  posts_log.json 저장 완료
+[2026-11-12T15:55:45.016Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-11-12T15:55:48.123Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-11-12T15:55:48.124Z] 🎬  YouTube Shorts 생성 시작: automatic-heated-foot-spa-bath-top3-2026
+[2026-11-12T15:56:02.906Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\automatic-heated-foot-spa-bath-top3-2026.mp4
+[2026-11-12T15:56:50.353Z] ✅  YouTube 업로드 완료
+[2026-11-12T15:56:50.354Z] 💬  쿠팡 링크 댓글 달기: 4FvQc5jy7wo
+[2026-11-12T15:57:12.335Z] ✅  댓글 게시 완료
+[2026-11-12T15:57:13.284Z] 📱  텔레그램 완료 알림 전송
+[2026-11-12T15:57:13.285Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-11-12T15:57:13.287Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-11-12T16:28:03.882Z] ✅  이미지 누락 점검 완료
+[2026-11-12T16:28:04.092Z] ✅  누락 이미지 없음 — 모든 이미지 정상

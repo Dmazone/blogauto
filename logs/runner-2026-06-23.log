@@ -1,0 +1,48 @@
+[2026-06-23T13:00:09.111Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-06-23T13:00:09.112Z] 🚀  daily_runner 시작 — 그룹 1 / 6개 섹션
+[2026-06-23T13:00:09.113Z] 📅  예약 발행: 07:00~09:30 KST (다음날, 30분 간격)
+[2026-06-23T13:00:10.067Z] 📰  [1/6] 최신기술동향
+[2026-06-23T13:00:10.068Z] 📅  발행 예약: 2026-06-24T07:00:00+09:00
+[2026-06-23T13:14:46.093Z] ❌  최신기술동향 실패 (시도 1/2): H2 부족 (0개): "AI 네이티브 개발 시대, 코딩 진짜 안 해도 될까"
+Error: H2 부족 (0개): "AI 네이티브 개발 시대, 코딩 진짜 안 해도 될까"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1053:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-23T13:14:46.096Z] ⏳  3분 후 재시도...
+[2026-06-23T13:22:25.614Z] ❌  최신기술동향 실패 (시도 2/2): H2 부족 (0개): "바뀌는 AI 트렌드: 소버린 AI 완전 정리"
+Error: H2 부족 (0개): "바뀌는 AI 트렌드: 소버린 AI 완전 정리"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1053:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-23T13:22:25.615Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-23T13:42:25.622Z] 📰  [2/6] 경제
+[2026-06-23T13:42:25.623Z] 📅  발행 예약: 2026-06-24T07:30:00+09:00
+[2026-06-23T13:48:18.986Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-23T14:08:19.003Z] 📰  [3/6] 사회
+[2026-06-23T14:08:19.004Z] 📅  발행 예약: 2026-06-24T08:00:00+09:00
+[2026-06-23T14:14:27.598Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-23T14:34:27.604Z] 📰  [4/6] 인문
+[2026-06-23T14:34:27.605Z] 📅  발행 예약: 2026-06-24T08:30:00+09:00
+[2026-06-23T14:40:33.030Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-23T15:00:33.045Z] 📰  [5/6] 연예이슈
+[2026-06-23T15:00:33.046Z] 📅  발행 예약: 2026-06-24T09:00:00+09:00
+[2026-06-23T15:05:15.346Z] ❌  연예이슈 실패 (시도 1/2): H2 부족 (0개): "박정수 사실혼 진짜 이유 2가지 핵심만"
+Error: H2 부족 (0개): "박정수 사실혼 진짜 이유 2가지 핵심만"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1053:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-23T15:05:15.347Z] ⏳  3분 후 재시도...
+[2026-06-23T15:14:24.498Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-23T15:34:24.505Z] 📰  [6/6] 日本トレンド
+[2026-06-23T15:34:24.506Z] 📅  발행 예약: 2026-06-24T09:30:00+09:00
+[2026-06-23T15:39:08.740Z] ❌  日本トレンド 실패 (시도 1/2): H2 부족 (0개): "2026最新！ユニクロ明洞再出店の衝撃と日韓SPA新時代の真相"
+Error: H2 부족 (0개): "2026最新！ユニクロ明洞再出店の衝撃と日韓SPA新時代の真相"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1053:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-23T15:39:08.741Z] ⏳  3분 후 재시도...
+[2026-06-23T15:46:50.235Z] ❌  日本トレンド 실패 (시도 2/2): H2 부족 (0개): "2026年最新！明洞ユニクロ復活が証明する日韓関係のリアル"
+Error: H2 부족 (0개): "2026年最新！明洞ユニクロ復活が証明する日韓関係のリアル"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1053:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-23T15:46:50.416Z] 🔒  브라우저 세션 종료
+[2026-06-23T15:46:50.418Z] 🎉  완료 — 성공 4개 / 실패 2개
+[2026-06-23T15:46:50.420Z] 💾  posts_log.json 저장 완료
+[2026-06-23T15:46:51.443Z] 📱  텔레그램 완료 알림 전송
+[2026-06-23T15:46:51.449Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행

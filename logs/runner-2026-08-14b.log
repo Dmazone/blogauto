@@ -1,0 +1,10 @@
+﻿node : ❌ daily_runner 치명적 오류: Gemini 브라우저 이미 실행 중 (PID 1868). 완료 후 재시도
+하세요.
+At line:1 char:47
++ ... a\00_Claude_CODE\BlogAuto"; node scripts/daily_runner.js 2>&1 | 
+Out-F ...
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (❌ daily_runner ...). 완료  
+   후 재시도하세요.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

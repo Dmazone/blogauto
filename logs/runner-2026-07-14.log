@@ -1,0 +1,61 @@
+[2026-07-14T13:00:09.958Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-14T13:00:09.959Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-07-14T13:00:09.959Z] 📅  예약 발행: 07:00~09:30 KST (다음날, 30분 간격)
+[2026-07-14T13:00:11.641Z] 📰  [1/6] 건강 (운동)
+[2026-07-14T13:00:11.642Z] 📅  발행 예약: 2026-07-15T07:00:00+09:00
+[2026-07-14T13:31:23.032Z] ❌  건강 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:846:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1131:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T13:31:23.035Z] ⏳  3분 후 재시도...
+[2026-07-14T13:41:45.482Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-14T14:01:45.487Z] 📰  [2/6] IT기기
+[2026-07-14T14:01:45.488Z] 📅  발행 예약: 2026-07-15T07:30:00+09:00
+[2026-07-14T14:03:43.402Z] ❌  IT기기 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:846:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1131:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T14:03:43.405Z] ⏳  3분 후 재시도...
+[2026-07-14T14:08:35.128Z] ❌  IT기기 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:846:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1131:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T14:08:35.131Z] ⏳  3분 후 재시도...
+[2026-07-14T14:18:24.874Z] ❌  IT기기 실패 (시도 3/3): H2 부족 (0개): "갤럭시 Z 폴드8 출시일 정보와 진짜 바뀌는 3가지 특징 완전 정리"
+Error: H2 부족 (0개): "갤럭시 Z 폴드8 출시일 정보와 진짜 바뀌는 3가지 특징 완전 정리"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1220:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T14:18:24.876Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-14T14:38:24.888Z] 📰  [3/6] 한국부동산
+[2026-07-14T14:38:24.889Z] 📅  발행 예약: 2026-07-15T08:00:00+09:00
+[2026-07-14T14:44:30.053Z] ❌  한국부동산 실패 (시도 1/3): 분량 부족 (447자): "2026 하반기 전세대출 규제 진짜 바뀌는 3가지"
+Error: 분량 부족 (447자): "2026 하반기 전세대출 규제 진짜 바뀌는 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1224:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T14:44:30.054Z] ⏳  3분 후 재시도...
+[2026-07-14T14:54:26.716Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-14T15:14:26.723Z] 📰  [4/6] 세계여행지
+[2026-07-14T15:14:26.723Z] 📅  발행 예약: 2026-07-15T08:30:00+09:00
+[2026-07-14T15:21:02.863Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-14T15:41:02.871Z] 📰  [5/6] 스포츠
+[2026-07-14T15:41:02.872Z] 📅  발행 예약: 2026-07-15T09:00:00+09:00
+[2026-07-14T15:47:18.031Z] ❌  스포츠 실패 (시도 1/3): H2 부족 (1개): "프랑스 스페인 월드컵 준결승 분석"
+Error: H2 부족 (1개): "프랑스 스페인 월드컵 준결승 분석"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1220:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T15:47:18.033Z] ⏳  3분 후 재시도...
+[2026-07-14T15:52:36.828Z] ❌  스포츠 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "스포츠" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "스포츠" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:846:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1131:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T15:52:36.830Z] ⏳  3분 후 재시도...
+[2026-07-14T15:57:59.975Z] ❌  스포츠 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "스포츠" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "스포츠" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:846:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1131:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-14T15:57:59.977Z] ⏸️  다음 섹션까지 20분 대기...

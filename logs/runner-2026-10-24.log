@@ -1,0 +1,105 @@
+[2026-10-24T00:30:14.815Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-24T00:30:14.816Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-10-24T00:30:14.816Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-10-24T00:30:15.800Z] 📰  [1/6] 건강 (운동)
+[2026-10-24T00:30:15.801Z] 📅  발행 예약: 2026-10-24T09:30:00+09:00
+[2026-10-24T00:51:33.198Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T01:11:33.214Z] 📰  [2/6] IT기기
+[2026-10-24T01:11:33.215Z] 📅  발행 예약: 2026-10-24T10:41:00+09:00
+[2026-10-24T01:24:11.612Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T01:44:11.620Z] 📰  [3/6] 한국부동산
+[2026-10-24T01:44:11.621Z] 📅  발행 예약: 2026-10-24T11:44:00+09:00
+[2026-10-24T01:57:04.345Z] ❌  한국부동산 실패 (시도 1/3): Command failed: git commit -m "post: 국감서 터진 국토부 장관의 "서울 집값 상승폭 둔화"
+Error: Command failed: git commit -m "post: 국감서 터진 국토부 장관의 "서울 집값 상승폭 둔화"
+    at genericNodeError (node:internal/errors:998:15)
+    at wrappedFn (node:internal/errors:543:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execSync (node:child_process:997:15)
+    at gitPush (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:695:3)
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1716:3)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T01:57:04.347Z] ⏳  3분 후 재시도...
+[2026-10-24T02:30:13.553Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T13:00:12.364Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-24T13:00:12.365Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-10-24T13:00:12.366Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-10-24T13:00:13.388Z] 📰  [1/7] 건강 (운동)
+[2026-10-24T13:00:13.388Z] 📅  발행 예약: 2026-10-25T05:00:00+09:00
+[2026-10-24T13:07:48.502Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T13:27:48.508Z] 📰  [2/7] IT기기
+[2026-10-24T13:27:48.509Z] 📅  발행 예약: 2026-10-25T05:30:00+09:00
+[2026-10-24T13:28:59.425Z] ❌  IT기기 실패 (시도 1/3): 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+Error: 입력창 로드 실패 (Gem + GEMINI_HOME 폴백 모두 실패)
+    at GeminiSession.newConversation (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:304:30)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:317:7)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:789:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T13:28:59.426Z] ⏳  3분 후 재시도...
+[2026-10-24T13:45:30.063Z] ❌  IT기기 실패 (시도 2/3): 연구 아웃라인 감지 (본문 집필 미완성): "퀄컴 스냅드래곤 8 엘리트 2세대Gen 2 벤치마크"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "퀄컴 스냅드래곤 8 엘리트 2세대Gen 2 벤치마크"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T13:45:30.065Z] ⏳  3분 후 재시도...
+[2026-10-24T14:16:14.409Z] ❌  IT기기 실패 (시도 3/3): 연구 아웃라인 감지 (본문 집필 미완성): "M5 맥북프로 텐덤OLED 진짜 바뀔까?"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "M5 맥북프로 텐덤OLED 진짜 바뀔까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T14:16:14.410Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T14:36:14.413Z] 📰  [3/7] 한국부동산
+[2026-10-24T14:36:14.414Z] 📅  발행 예약: 2026-10-25T06:00:00+09:00
+[2026-10-24T14:46:43.670Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T15:06:43.682Z] 📰  [4/7] 세계여행지
+[2026-10-24T15:06:43.683Z] 📅  발행 예약: 2026-10-25T06:30:00+09:00
+[2026-10-24T15:20:02.256Z] ❌  세계여행지 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "필리핀 보라카이·루손 강타한 강력 열대성 폭풍 '트"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "필리핀 보라카이·루손 강타한 강력 열대성 폭풍 '트"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T15:20:02.257Z] ⏳  3분 후 재시도...
+[2026-10-24T15:34:29.889Z] ❌  세계여행지 실패 (시도 2/3): 연구 아웃라인 감지 (본문 집필 미완성): "필리핀 보라카이/세부 태풍 트라미Trami 관통 후"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "필리핀 보라카이/세부 태풍 트라미Trami 관통 후"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T15:34:29.890Z] ⏳  3분 후 재시도...
+[2026-10-24T16:07:25.366Z] ❌  세계여행지 실패 (시도 3/3): 연구 아웃라인 감지 (본문 집필 미완성): "이탈리아 여행 비상 총파업 대응법"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "이탈리아 여행 비상 총파업 대응법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T16:07:25.368Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T16:27:25.375Z] 📰  [5/7] 스포츠
+[2026-10-24T16:27:25.376Z] 📅  발행 예약: 2026-10-25T07:00:00+09:00
+[2026-10-24T16:40:47.735Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T17:00:47.748Z] 📰  [6/7] Global Trends
+[2026-10-24T17:00:47.749Z] 📅  발행 예약: 2026-10-25T07:30:00+09:00
+[2026-10-24T17:23:55.271Z] ❌  Global Trends 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "Quantum AI Encryption Shift: 2026 Security Guide"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "Quantum AI Encryption Shift: 2026 Security Guide"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T17:23:55.273Z] ⏳  3분 후 재시도...
+[2026-10-24T17:43:23.170Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-24T18:03:23.173Z] 📰  [7/7] 트렌드상품
+[2026-10-24T18:03:23.174Z] 📅  발행 예약: 2026-10-25T08:00:00+09:00
+[2026-10-24T18:22:53.661Z] ❌  트렌드상품 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "가정용 비염치료기 추천 TOP3 비교"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "가정용 비염치료기 추천 TOP3 비교"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T18:22:53.662Z] ⏳  3분 후 재시도...
+[2026-10-24T18:40:57.647Z] ❌  트렌드상품 실패 (시도 2/3): H2 부족 (0개): "트렌드 상품 추천 TOP3"
+Error: H2 부족 (0개): "트렌드 상품 추천 TOP3"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T18:40:57.650Z] ⏳  3분 후 재시도...
+[2026-10-24T19:11:06.699Z] ❌  트렌드상품 실패 (시도 3/3): 연구 아웃라인 감지 (본문 집필 미완성): "트렌드 상품 추천 TOP3"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "트렌드 상품 추천 TOP3"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-24T19:11:07.016Z] 🔒  브라우저 세션 종료
+[2026-10-24T19:11:07.018Z] 🎉  완료 — 성공 4개 / 실패 3개
+[2026-10-24T19:11:07.021Z] 💾  posts_log.json 저장 완료
+[2026-10-24T19:11:07.937Z] 🔍  IndexNow 제출 완료 (HTTP 200): 4개 URL → Bing/Yahoo/DuckDuckGo
+[2026-10-24T19:11:11.389Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-10-24T19:11:11.882Z] 📱  텔레그램 완료 알림 전송
+[2026-10-24T19:11:11.883Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-10-24T19:11:11.886Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-10-24T20:46:58.348Z] ✅  이미지 누락 점검 완료
+[2026-10-24T20:47:03.034Z] ✅  누락 이미지 복구 커밋 & 푸시 완료

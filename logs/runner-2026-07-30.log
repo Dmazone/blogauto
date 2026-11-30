@@ -1,0 +1,70 @@
+[2026-07-30T03:18:46.509Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-30T03:18:46.509Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-07-30T03:18:46.510Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-07-30T03:18:47.466Z] 📰  [1/7] 건강 (식단)
+[2026-07-30T03:18:47.467Z] 📅  발행 예약: 2026-07-31T05:00:00+09:00
+[2026-07-30T13:00:08.943Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-30T13:00:08.944Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-07-30T13:00:08.944Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-07-30T13:00:09.961Z] 📰  [1/7] 건강 (식단)
+[2026-07-30T13:00:09.962Z] 📅  발행 예약: 2026-07-31T05:00:00+09:00
+[2026-07-30T13:31:40.160Z] ❌  건강 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1424:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-07-30T13:31:40.161Z] ⏳  3분 후 재시도...
+[2026-07-30T13:38:10.404Z] ❌  건강 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1424:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-07-30T13:38:10.406Z] ⏳  3분 후 재시도...
+[2026-07-30T14:12:34.655Z] ❌  건강 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "건강" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1424:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-07-30T14:12:34.656Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T14:32:34.666Z] 📰  [2/7] IT기기
+[2026-07-30T14:32:34.667Z] 📅  발행 예약: 2026-07-31T05:30:00+09:00
+[2026-07-30T14:51:18.864Z] ❌  IT기기 실패 (시도 1/3): 분량 부족 (541자): "갤럭시Z폴드8 사전예약 혜택3가지 진짜혜택은?"
+Error: 분량 부족 (541자): "갤럭시Z폴드8 사전예약 혜택3가지 진짜혜택은?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1518:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-07-30T14:51:18.865Z] ⏳  3분 후 재시도...
+[2026-07-30T15:25:43.587Z] ❌  IT기기 실패 (시도 2/3): Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:849:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1424:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-07-30T15:25:43.588Z] ⏳  3분 후 재시도...
+[2026-07-30T15:36:33.914Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T15:56:33.916Z] 📰  [3/7] 한국부동산
+[2026-07-30T15:56:33.917Z] 📅  발행 예약: 2026-07-31T06:00:00+09:00
+[2026-07-30T16:13:04.656Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T16:33:04.665Z] 📰  [4/7] 세계여행지
+[2026-07-30T16:33:04.666Z] 📅  발행 예약: 2026-07-31T06:30:00+09:00
+[2026-07-30T16:39:11.845Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T16:59:11.858Z] 📰  [5/7] 스포츠
+[2026-07-30T16:59:11.859Z] 📅  발행 예약: 2026-07-31T07:00:00+09:00
+[2026-07-30T17:05:19.439Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T17:25:19.446Z] 📰  [6/7] Global Trends
+[2026-07-30T17:25:19.447Z] 📅  발행 예약: 2026-07-31T07:30:00+09:00
+[2026-07-30T17:31:46.490Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-30T17:51:46.502Z] 📰  [7/7] 트렌드상품
+[2026-07-30T17:51:46.503Z] 📅  발행 예약: 2026-07-31T08:00:00+09:00
+[2026-07-30T17:58:24.205Z] 🔒  브라우저 세션 종료
+[2026-07-30T17:58:24.207Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-07-30T17:58:24.210Z] 💾  posts_log.json 저장 완료
+[2026-07-30T17:58:25.511Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-07-30T17:58:25.512Z] 🎬  YouTube Shorts 생성 시작: smart-inverter-dehumidifier-20260731
+[2026-07-30T17:59:23.895Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\smart-inverter-dehumidifier-20260731.mp4
+[2026-07-30T18:00:09.844Z] ✅  YouTube 업로드 완료
+[2026-07-30T18:00:09.844Z] 💬  쿠팡 링크 댓글 달기: 77i0n0L7nDY
+[2026-07-30T18:00:23.005Z] ✅  댓글 게시 완료
+[2026-07-30T18:00:23.987Z] 📱  텔레그램 완료 알림 전송
+[2026-07-30T18:00:23.988Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-07-30T18:00:23.990Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-07-30T18:00:24.361Z] ✅  이미지 누락 점검 완료
+[2026-07-30T18:00:24.813Z] ⚠️  이미지 복구 커밋 실패: Command failed: git commit -m fix: 누락 이미지 자동 복구

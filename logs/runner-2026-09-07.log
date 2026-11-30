@@ -1,0 +1,296 @@
+[2026-09-07T00:36:05.341Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T00:36:05.341Z] 🚀  daily_runner 시작 — 그룹 1 / 7개 섹션
+[2026-09-07T00:36:05.342Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T00:36:06.383Z] 📰  [1/7] 최신기술동향
+[2026-09-07T00:36:06.383Z] 📅  발행 예약: 2026-09-08T05:00:00+09:00
+[2026-09-07T00:50:17.164Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T01:10:17.173Z] 📰  [2/7] 경제
+[2026-09-07T01:10:17.174Z] 📅  발행 예약: 2026-09-08T05:30:00+09:00
+[2026-09-07T01:25:28.858Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T01:45:28.859Z] 📰  [3/7] 사회
+[2026-09-07T01:45:28.860Z] 📅  발행 예약: 2026-09-08T06:00:00+09:00
+[2026-09-07T01:50:30.705Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T02:10:30.713Z] 📰  [4/7] 인문
+[2026-09-07T02:10:30.714Z] 📅  발행 예약: 2026-09-08T06:30:00+09:00
+[2026-09-07T02:15:00.564Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T02:35:00.577Z] 📰  [5/7] 연예이슈
+[2026-09-07T02:35:00.578Z] 📅  발행 예약: 2026-09-08T07:00:00+09:00
+[2026-09-07T02:41:33.889Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T03:01:33.894Z] 📰  [6/7] 日本トレンド
+[2026-09-07T03:01:33.895Z] 📅  발행 예약: 2026-09-08T07:30:00+09:00
+[2026-09-07T03:02:24.605Z] ❌  日本トレンド 실패 (시도 1/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:786:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1586:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:02:24.606Z] ⏳  3분 후 재시도...
+[2026-09-07T03:06:15.315Z] ❌  日本トレンド 실패 (시도 2/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:786:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1586:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:06:15.316Z] ⏳  3분 후 재시도...
+[2026-09-07T03:10:06.087Z] ❌  日本トレンド 실패 (시도 3/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:786:14)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1586:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:10:06.088Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T03:30:06.098Z] 📰  [7/7] 트렌드상품
+[2026-09-07T03:30:06.099Z] 📅  발행 예약: 2026-09-08T08:00:00+09:00
+[2026-09-07T03:30:56.811Z] ❌  트렌드상품 실패 (시도 1/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runProductPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1238:3)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1585:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:30:56.812Z] ⏳  3분 후 재시도...
+[2026-09-07T03:34:47.563Z] ❌  트렌드상품 실패 (시도 2/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runProductPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1238:3)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1585:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:34:47.564Z] ⏳  3분 후 재시도...
+[2026-09-07T03:38:38.370Z] ❌  트렌드상품 실패 (시도 3/3): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:559:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/gemini_browser.js:313:21)
+    at async runProductPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1238:3)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1585:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:156:24)
+[2026-09-07T03:38:38.372Z] 🔒  브라우저 세션 종료
+[2026-09-07T03:38:38.372Z] 🎉  완료 — 성공 5개 / 실패 2개
+[2026-09-07T03:38:38.374Z] 💾  posts_log.json 저장 완료
+[2026-09-07T03:38:39.121Z] 🔍  IndexNow 제출 완료 (HTTP 200): 5개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T03:38:42.476Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T03:38:42.951Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T03:38:42.951Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T03:38:42.952Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T03:38:44.972Z] ✅  이미지 누락 점검 완료
+[2026-09-07T03:38:45.106Z] ✅  누락 이미지 없음 — 모든 이미지 정상
+[2026-09-07T03:51:01.106Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T03:51:01.107Z] 🚀  daily_runner 시작 — 그룹 1 / 7개 섹션
+[2026-09-07T03:51:01.107Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T03:51:02.272Z] 📰  [1/7] 최신기술동향
+[2026-09-07T03:51:02.272Z] 📅  발행 예약: 2026-09-05T05:00:00+09:00
+[2026-09-07T03:55:56.076Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T04:15:56.081Z] 📰  [2/7] 경제
+[2026-09-07T04:15:56.082Z] 📅  발행 예약: 2026-09-05T05:30:00+09:00
+[2026-09-07T04:20:30.938Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T04:40:30.942Z] 📰  [3/7] 사회
+[2026-09-07T04:40:30.942Z] 📅  발행 예약: 2026-09-05T06:00:00+09:00
+[2026-09-07T04:45:33.270Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T05:05:33.272Z] 📰  [4/7] 인문
+[2026-09-07T05:05:33.272Z] 📅  발행 예약: 2026-09-05T06:30:00+09:00
+[2026-09-07T05:33:24.418Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T05:53:24.423Z] 📰  [5/7] 연예이슈
+[2026-09-07T05:53:24.424Z] 📅  발행 예약: 2026-09-05T07:00:00+09:00
+[2026-09-07T05:58:34.490Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T06:18:34.492Z] 📰  [6/7] 日本トレンド
+[2026-09-07T06:18:34.492Z] 📅  발행 예약: 2026-09-05T07:30:00+09:00
+[2026-09-07T06:44:45.134Z] ❌  日本トレンド 실패 (시도 1/3): H2 부족 (0개): "IFA2026最新家電の完全まとめ！"
+Error: H2 부족 (0개): "IFA2026最新家電の完全まとめ！"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T06:44:45.135Z] ⏳  3분 후 재시도...
+[2026-09-07T07:13:21.726Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T07:33:21.742Z] 📰  [7/7] 트렌드상품
+[2026-09-07T07:33:21.743Z] 📅  발행 예약: 2026-09-05T08:00:00+09:00
+[2026-09-07T07:51:01.696Z] 🔒  브라우저 세션 종료
+[2026-09-07T07:51:01.696Z] 🎉  완료 — 성공 7개 / 실패 0개
+[2026-09-07T07:51:01.698Z] 💾  posts_log.json 저장 완료
+[2026-09-07T07:51:02.338Z] 🔍  IndexNow 제출 완료 (HTTP 200): 7개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T07:51:06.749Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T07:51:06.750Z] 🎬  YouTube Shorts 생성 시작: ultralight-mini-massage-gun-top3-2026
+[2026-09-07T07:51:47.270Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\ultralight-mini-massage-gun-top3-2026.mp4
+[2026-09-07T07:52:33.200Z] ✅  YouTube 업로드 완료
+[2026-09-07T07:52:33.200Z] 💬  쿠팡 링크 댓글 달기: iMTSXGYwCJ0
+[2026-09-07T07:52:55.371Z] ✅  댓글 게시 완료
+[2026-09-07T07:52:56.413Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T07:52:56.413Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T07:52:56.414Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T07:52:57.126Z] ✅  이미지 누락 점검 완료
+[2026-09-07T07:52:57.272Z] ✅  누락 이미지 없음 — 모든 이미지 정상
+[2026-09-07T07:53:31.873Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T07:53:31.874Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-09-07T07:53:31.874Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T07:53:32.946Z] 📰  [1/7] 건강 (식단)
+[2026-09-07T07:53:32.947Z] 📅  발행 예약: 2026-09-06T05:00:00+09:00
+[2026-09-07T08:09:42.268Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T08:29:42.275Z] 📰  [2/7] IT기기
+[2026-09-07T08:29:42.275Z] 📅  발행 예약: 2026-09-06T05:30:00+09:00
+[2026-09-07T09:03:07.257Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T09:23:07.259Z] 📰  [3/7] 한국부동산
+[2026-09-07T09:23:07.260Z] 📅  발행 예약: 2026-09-06T06:00:00+09:00
+[2026-09-07T09:48:53.235Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T10:08:53.236Z] 📰  [4/7] 세계여행지
+[2026-09-07T10:08:53.237Z] 📅  발행 예약: 2026-09-06T06:30:00+09:00
+[2026-09-07T11:04:28.456Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T11:24:28.463Z] 📰  [5/7] 스포츠
+[2026-09-07T11:24:28.464Z] 📅  발행 예약: 2026-09-06T07:00:00+09:00
+[2026-09-07T11:29:26.361Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T11:49:26.366Z] 📰  [6/7] Global Trends
+[2026-09-07T11:49:26.367Z] 📅  발행 예약: 2026-09-06T07:30:00+09:00
+[2026-09-07T12:28:41.380Z] ❌  Global Trends 실패 (시도 1/3): H2 부족 (0개): "2026 AI 에이전트 자동화 트렌드와 비즈니스 도입 전략"
+Error: H2 부족 (0개): "2026 AI 에이전트 자동화 트렌드와 비즈니스 도입 전략"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T12:28:41.381Z] ⏳  3분 후 재시도...
+[2026-09-07T12:58:55.203Z] ❌  Global Trends 실패 (시도 2/3): H2 부족 (1개): "Agentic Smart Homes: Why IFA 2026 Shift Changes Everything"
+Error: H2 부족 (1개): "Agentic Smart Homes: Why IFA 2026 Shift Changes Everything"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T12:58:55.204Z] ⏳  3분 후 재시도...
+[2026-09-07T13:28:07.273Z] ❌  Global Trends 실패 (시도 3/3): H2 부족 (0개): "IFA 2026: 5 Best Smart Home & AI Tech Innovations"
+Error: H2 부족 (0개): "IFA 2026: 5 Best Smart Home & AI Tech Innovations"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T13:28:07.274Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T13:48:07.288Z] 📰  [7/7] 트렌드상품
+[2026-09-07T13:48:07.289Z] 📅  발행 예약: 2026-09-06T08:00:00+09:00
+[2026-09-07T14:24:13.084Z] ❌  트렌드상품 실패 (시도 1/3): H2 부족 (1개): "트렌드 상품 추천 TOP3"
+Error: H2 부족 (1개): "트렌드 상품 추천 TOP3"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T14:24:13.085Z] ⏳  3분 후 재시도...
+[2026-09-07T15:06:05.392Z] ❌  트렌드상품 실패 (시도 2/3): H2 부족 (0개): "트렌드 상품 추천 TOP3"
+Error: H2 부족 (0개): "트렌드 상품 추천 TOP3"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T15:06:05.393Z] ⏳  3분 후 재시도...
+[2026-09-07T15:38:28.087Z] ❌  트렌드상품 실패 (시도 3/3): H2 부족 (0개): "트렌드 상품 추천 TOP3"
+Error: H2 부족 (0개): "트렌드 상품 추천 TOP3"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T15:38:28.437Z] 🔒  브라우저 세션 종료
+[2026-09-07T15:38:28.438Z] 🎉  완료 — 성공 5개 / 실패 2개
+[2026-09-07T15:38:28.439Z] 💾  posts_log.json 저장 완료
+[2026-09-07T15:38:28.955Z] 🔍  IndexNow 제출 완료 (HTTP 200): 5개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T15:38:32.298Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T15:38:32.786Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T15:38:32.786Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T15:38:32.787Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T15:38:33.522Z] ✅  이미지 누락 점검 완료
+[2026-09-07T15:38:37.343Z] ✅  누락 이미지 복구 커밋 & 푸시 완료
+[2026-09-07T15:41:01.741Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T15:41:01.742Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-09-07T15:41:01.742Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T15:41:02.829Z] 📰  [1/7] 건강 (질병)
+[2026-09-07T15:41:02.829Z] 📅  발행 예약: 2026-09-08T05:00:00+09:00
+[2026-09-07T16:07:33.018Z] ❌  건강 실패 (시도 1/3): H2 부족 (0개): "초가을 러닝 족저근막염 예방 3가지"
+Error: H2 부족 (0개): "초가을 러닝 족저근막염 예방 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T16:07:33.019Z] ⏳  3분 후 재시도...
+[2026-09-07T16:47:43.842Z] ❌  건강 실패 (시도 2/3): H2 부족 (1개): "디지털 디톡스로 뇌 피로 푸는 법"
+Error: H2 부족 (1개): "디지털 디톡스로 뇌 피로 푸는 법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T16:47:43.843Z] ⏳  3분 후 재시도...
+[2026-09-07T17:45:42.493Z] ❌  건강 실패 (시도 3/3): H2 부족 (0개): "러닝 무릎 통증, 3가지만 바꿨을까"
+Error: H2 부족 (0개): "러닝 무릎 통증, 3가지만 바꿨을까"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1686:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:171:24)
+[2026-09-07T17:45:42.493Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T18:05:42.505Z] 📰  [2/7] IT기기
+[2026-09-07T18:05:42.506Z] 📅  발행 예약: 2026-09-08T05:30:00+09:00
+[2026-09-07T18:19:36.656Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T18:39:36.660Z] 📰  [3/7] 한국부동산
+[2026-09-07T18:39:36.661Z] 📅  발행 예약: 2026-09-08T06:00:00+09:00
+[2026-09-07T18:54:56.243Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T19:14:56.246Z] 📰  [4/7] 세계여행지
+[2026-09-07T19:14:56.247Z] 📅  발행 예약: 2026-09-08T06:30:00+09:00
+[2026-09-07T19:29:35.630Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T19:49:35.633Z] 📰  [5/7] 스포츠
+[2026-09-07T19:49:35.634Z] 📅  발행 예약: 2026-09-08T07:00:00+09:00
+[2026-09-07T20:13:27.877Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T20:33:27.887Z] 📰  [6/7] Global Trends
+[2026-09-07T20:33:27.887Z] 📅  발행 예약: 2026-09-08T07:30:00+09:00
+[2026-09-07T20:48:51.679Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T21:08:51.692Z] 📰  [7/7] 트렌드상품
+[2026-09-07T21:08:51.693Z] 📅  발행 예약: 2026-09-08T08:00:00+09:00
+[2026-09-07T21:23:55.491Z] 🔒  브라우저 세션 종료
+[2026-09-07T21:23:55.491Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-09-07T21:23:55.493Z] 💾  posts_log.json 저장 완료
+[2026-09-07T21:23:55.995Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T21:23:59.412Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T21:23:59.413Z] 🎬  YouTube Shorts 생성 시작: ai-voice-recorder-top3-2026
+[2026-09-07T21:24:37.299Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\ai-voice-recorder-top3-2026.mp4
+[2026-09-07T21:25:23.279Z] ✅  YouTube 업로드 완료
+[2026-09-07T21:25:23.280Z] 💬  쿠팡 링크 댓글 달기: 2UTojRqag2Q
+[2026-09-07T21:25:45.429Z] ✅  댓글 게시 완료
+[2026-09-07T21:25:46.491Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T21:25:46.491Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T21:25:46.492Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T21:27:40.224Z] ✅  이미지 누락 점검 완료
+[2026-09-07T21:27:43.176Z] ✅  누락 이미지 복구 커밋 & 푸시 완료
+[2026-09-07T21:28:33.752Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T21:28:33.752Z] 🚀  daily_runner 시작 — 그룹 2 / 1개 섹션
+[2026-09-07T21:28:33.753Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T21:28:34.766Z] 📰  [1/1] 건강 (질병)
+[2026-09-07T21:28:34.767Z] 📅  발행 예약: 2026-09-08T05:00:00+09:00
+[2026-09-07T21:43:33.903Z] 🔒  브라우저 세션 종료
+[2026-09-07T21:43:33.903Z] 🎉  완료 — 성공 1개 / 실패 0개
+[2026-09-07T21:43:33.904Z] 💾  posts_log.json 저장 완료
+[2026-09-07T21:43:34.337Z] 🔍  IndexNow 제출 완료 (HTTP 200): 1개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T21:43:37.520Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T21:43:37.982Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T21:43:37.983Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T21:43:37.983Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T21:43:38.686Z] ✅  이미지 누락 점검 완료
+[2026-09-07T21:43:38.840Z] ✅  누락 이미지 없음 — 모든 이미지 정상
+[2026-09-07T21:44:01.257Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T21:44:01.258Z] 🚀  daily_runner 시작 — 그룹 1 / 2개 섹션
+[2026-09-07T21:44:01.258Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T21:44:02.285Z] 📰  [1/2] 日本トレンド
+[2026-09-07T21:44:02.286Z] 📅  발행 예약: 2026-09-07T05:00:00+09:00
+[2026-09-07T21:59:41.306Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T22:19:41.317Z] 📰  [2/2] 트렌드상품
+[2026-09-07T22:19:41.318Z] 📅  발행 예약: 2026-09-07T05:30:00+09:00
+[2026-09-07T22:34:45.316Z] 🔒  브라우저 세션 종료
+[2026-09-07T22:34:45.316Z] 🎉  완료 — 성공 2개 / 실패 0개
+[2026-09-07T22:34:45.317Z] 💾  posts_log.json 저장 완료
+[2026-09-07T22:34:45.971Z] 🔍  IndexNow 제출 완료 (HTTP 200): 2개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T22:34:49.149Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T22:34:49.149Z] 🎬  YouTube Shorts 생성 시작: electric-book-stand-top3-2026
+[2026-09-07T22:35:27.087Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\electric-book-stand-top3-2026.mp4
+[2026-09-07T22:36:13.040Z] ✅  YouTube 업로드 완료
+[2026-09-07T22:36:13.040Z] 💬  쿠팡 링크 댓글 달기: bl7GUDk1DX0
+[2026-09-07T22:36:35.103Z] ✅  댓글 게시 완료
+[2026-09-07T22:36:36.086Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T22:36:36.086Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T22:36:36.087Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T22:36:36.785Z] ✅  이미지 누락 점검 완료
+[2026-09-07T22:36:36.942Z] ✅  누락 이미지 없음 — 모든 이미지 정상
+[2026-09-07T22:37:01.095Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-09-07T22:37:01.096Z] 🚀  daily_runner 시작 — 그룹 2 / 2개 섹션
+[2026-09-07T22:37:01.096Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-09-07T22:37:02.128Z] 📰  [1/2] Global Trends
+[2026-09-07T22:37:02.129Z] 📅  발행 예약: 2026-09-06T05:00:00+09:00
+[2026-09-07T23:02:24.405Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-09-07T23:22:24.420Z] 📰  [2/2] 트렌드상품
+[2026-09-07T23:22:24.421Z] 📅  발행 예약: 2026-09-06T05:30:00+09:00
+[2026-09-07T23:28:17.931Z] 🔒  브라우저 세션 종료
+[2026-09-07T23:28:17.932Z] 🎉  완료 — 성공 2개 / 실패 0개
+[2026-09-07T23:28:17.933Z] 💾  posts_log.json 저장 완료
+[2026-09-07T23:28:18.545Z] 🔍  IndexNow 제출 완료 (HTTP 200): 2개 URL → Bing/Yahoo/DuckDuckGo
+[2026-09-07T23:28:21.771Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-09-07T23:28:21.771Z] 🎬  YouTube Shorts 생성 시작: hybrid-humidifier-top3-2026
+[2026-09-07T23:28:59.462Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\hybrid-humidifier-top3-2026.mp4
+[2026-09-07T23:29:45.869Z] ✅  YouTube 업로드 완료
+[2026-09-07T23:29:45.869Z] 💬  쿠팡 링크 댓글 달기: n2hpAxDF23M
+[2026-09-07T23:30:07.944Z] ✅  댓글 게시 완료
+[2026-09-07T23:30:08.951Z] 📱  텔레그램 완료 알림 전송
+[2026-09-07T23:30:08.952Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-09-07T23:30:08.952Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-09-07T23:36:40.049Z] ✅  이미지 누락 점검 완료
+[2026-09-07T23:36:40.207Z] ✅  누락 이미지 없음 — 모든 이미지 정상

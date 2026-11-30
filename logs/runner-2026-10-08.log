@@ -1,0 +1,86 @@
+[2026-10-08T00:30:11.390Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-08T00:30:11.391Z] 🚀  daily_runner 시작 — 그룹 2 / 6개 섹션
+[2026-10-08T00:30:11.391Z] 📅  즉시 발행 모드 (30분 간격)
+[2026-10-08T00:30:12.438Z] 📰  [1/6] 건강 (질병)
+[2026-10-08T00:30:12.439Z] 📅  발행 예약: 2026-10-08T09:30:00+09:00
+[2026-10-08T00:39:43.993Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T00:59:44.002Z] 📰  [2/6] IT기기
+[2026-10-08T00:59:44.003Z] 📅  발행 예약: 2026-10-08T10:29:00+09:00
+[2026-10-08T01:10:08.875Z] ❌  IT기기 실패 (시도 1/3): 연구 아웃라인 감지 (본문 집필 미완성): "엔비디아 품은 신형 서피스, 진짜 살만할까?"
+Error: 연구 아웃라인 감지 (본문 집필 미완성): "엔비디아 품은 신형 서피스, 진짜 살만할까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1695:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T01:10:08.877Z] ⏳  3분 후 재시도...
+[2026-10-08T01:53:28.508Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T02:13:28.514Z] 📰  [3/6] 한국부동산
+[2026-10-08T02:13:28.515Z] 📅  발행 예약: 2026-10-08T12:13:00+09:00
+[2026-10-08T02:30:26.731Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T02:50:26.741Z] 📰  [4/6] 세계여행지
+[2026-10-08T02:50:26.743Z] 📅  발행 예약: 2026-10-08T13:20:00+09:00
+[2026-10-08T02:59:30.821Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T13:00:09.040Z] 💎  Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+[2026-10-08T13:00:09.041Z] 🚀  daily_runner 시작 — 그룹 2 / 7개 섹션
+[2026-10-08T13:00:09.041Z] 📅  예약 발행: 05:00~07:30 KST (다음날, 30분 간격)
+[2026-10-08T13:00:10.355Z] 📰  [1/7] 건강 (질병)
+[2026-10-08T13:00:10.356Z] 📅  발행 예약: 2026-10-09T05:00:00+09:00
+[2026-10-08T13:48:19.277Z] ❌  건강 실패 (시도 1/3): H2 부족 (0개): "직관적 식사 대사건강 진짜 좋아질까?"
+Error: H2 부족 (0개): "직관적 식사 대사건강 진짜 좋아질까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T13:48:19.278Z] ⏳  3분 후 재시도...
+[2026-10-08T14:59:43.652Z] ❌  건강 실패 (시도 2/3): H2 부족 (0개): "AI 시대 뇌 피로 회복법"
+Error: H2 부족 (0개): "AI 시대 뇌 피로 회복법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T14:59:43.653Z] ⏳  3분 후 재시도...
+[2026-10-08T15:42:26.699Z] ❌  건강 실패 (시도 3/3): H2 부족 (0개): "혈당스파이크 잡는 3가지 식사순서"
+Error: H2 부족 (0개): "혈당스파이크 잡는 3가지 식사순서"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T15:42:26.700Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T16:02:26.712Z] 📰  [2/7] IT기기
+[2026-10-08T16:02:26.713Z] 📅  발행 예약: 2026-10-09T05:30:00+09:00
+[2026-10-08T16:44:16.895Z] ❌  IT기기 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "IT기기" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:951:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1601:9)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T16:44:16.896Z] ⏳  3분 후 재시도...
+[2026-10-08T17:32:37.168Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T17:52:37.183Z] 📰  [3/7] 한국부동산
+[2026-10-08T17:52:37.184Z] 📅  발행 예약: 2026-10-09T06:00:00+09:00
+[2026-10-08T18:00:44.168Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T18:20:44.175Z] 📰  [4/7] 세계여행지
+[2026-10-08T18:20:44.176Z] 📅  발행 예약: 2026-10-09T06:30:00+09:00
+[2026-10-08T18:57:15.747Z] ❌  세계여행지 실패 (시도 1/3): H2 부족 (0개): "일본 입국 세관 사전신고 필수 변경 3가지"
+Error: H2 부족 (0개): "일본 입국 세관 사전신고 필수 변경 3가지"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T18:57:15.749Z] ⏳  3분 후 재시도...
+[2026-10-08T19:46:58.964Z] ❌  세계여행지 실패 (시도 2/3): H2 부족 (0개): "2026 유럽 EES 등록 지연 피하는 법"
+Error: H2 부족 (0개): "2026 유럽 EES 등록 지연 피하는 법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1701:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:195:24)
+[2026-10-08T19:46:58.965Z] ⏳  3분 후 재시도...
+[2026-10-08T20:09:01.050Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T20:29:01.057Z] 📰  [5/7] 스포츠
+[2026-10-08T20:29:01.058Z] 📅  발행 예약: 2026-10-09T07:00:00+09:00
+[2026-10-08T21:09:14.827Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T21:29:14.829Z] 📰  [6/7] Global Trends
+[2026-10-08T21:29:14.830Z] 📅  발행 예약: 2026-10-09T07:30:00+09:00
+[2026-10-08T21:36:41.331Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-10-08T21:56:41.347Z] 📰  [7/7] 트렌드상품
+[2026-10-08T21:56:41.347Z] 📅  발행 예약: 2026-10-09T08:00:00+09:00
+[2026-10-08T22:14:09.707Z] 🔒  브라우저 세션 종료
+[2026-10-08T22:14:09.710Z] 🎉  완료 — 성공 6개 / 실패 1개
+[2026-10-08T22:14:09.712Z] 💾  posts_log.json 저장 완료
+[2026-10-08T22:14:10.574Z] 🔍  IndexNow 제출 완료 (HTTP 200): 6개 URL → Bing/Yahoo/DuckDuckGo
+[2026-10-08T22:14:14.833Z] 📡  핑 서비스 제출 완료 (WebSub + Ping-O-Matic + Naver)
+[2026-10-08T22:14:14.834Z] 🎬  YouTube Shorts 생성 시작: heated-desk-pad-top3-2026
+[2026-10-08T22:15:09.185Z] ✅  Shorts 영상 생성 완료: C:\Users\Paydma\00_Claude_CODE\BlogAuto\data\1_youtube-shorts\heated-desk-pad-top3-2026.mp4
+[2026-10-08T22:16:21.600Z] ⚠️  YouTube 업로드 실패 (exit 1) — 재업로드 큐 등록
+[2026-10-08T22:16:22.620Z] 📱  텔레그램 완료 알림 전송
+[2026-10-08T22:16:22.621Z] 📌  예약 발행 모드 — threads_poster는 10:00 KST /threads-post 스킬로 별도 실행
+[2026-10-08T22:16:22.623Z] 🖼️  이미지 누락 최종 점검 자동 실행 중...
+[2026-10-08T22:20:56.345Z] ✅  이미지 누락 점검 완료
+[2026-10-08T22:20:56.506Z] ✅  누락 이미지 없음 — 모든 이미지 정상

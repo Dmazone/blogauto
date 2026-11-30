@@ -1,0 +1,48 @@
+[2026-06-16T13:00:08.983Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-06-16T13:00:08.984Z] 🚀  daily_runner 시작 — 그룹 2 / 5개 섹션
+[2026-06-16T13:00:08.984Z] 📅  예약 발행: 07:00~09:00 KST (다음날, 30분 간격)
+[2026-06-16T13:00:10.186Z] 📰  [1/5] 건강 (질병)
+[2026-06-16T13:00:10.186Z] 📅  발행 예약: 2026-06-17T07:00:00+09:00
+[2026-06-16T14:59:42.925Z] ❌  건강 실패 (시도 1/2): H2 부족 (0개): "건강 최신 트렌드"
+Error: H2 부족 (0개): "건강 최신 트렌드"
+    at runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:982:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-16T14:59:42.927Z] ⏳  3분 후 재시도...
+[2026-06-16T15:10:50.079Z] ❌  건강 실패 (시도 2/2): page.evaluate: Target page, context or browser has been closed
+page.evaluate: Target page, context or browser has been closed
+    at GeminiSession._getLatestResponseLength (C:\Users\Paydma\BlogAuto\scripts\gemini_browser.js:365:28)
+    at GeminiSession._waitForCompletion (C:\Users\Paydma\BlogAuto\scripts\gemini_browser.js:355:32)
+    at async GeminiSession.send (C:\Users\Paydma\BlogAuto\scripts\gemini_browser.js:320:5)
+    at async runWebPipeline (C:\Users\Paydma\BlogAuto\scripts\agent_core.js:695:14)
+    at async runForSection (C:\Users\Paydma\BlogAuto\scripts\agent_core.js:901:20)
+    at async main (C:\Users\Paydma\BlogAuto\scripts\daily_runner.js:153:24)
+[2026-06-16T15:10:50.080Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-16T15:30:50.086Z] 📰  [2/5] IT기기
+[2026-06-16T15:30:50.087Z] 📅  발행 예약: 2026-06-17T07:30:00+09:00
+[2026-06-16T15:31:40.791Z] ❌  IT기기 실패 (시도 1/2): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:413:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:251:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:684:3)
+    at async runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:901:20)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-16T15:31:40.792Z] ⏳  3분 후 재시도...
+[2026-06-16T15:35:31.479Z] ❌  IT기기 실패 (시도 2/2): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:413:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:251:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:684:3)
+    at async runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:901:20)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-16T15:35:31.481Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-06-16T15:55:31.483Z] 📰  [3/5] 한국부동산
+[2026-06-16T15:55:31.484Z] 📅  발행 예약: 2026-06-17T08:00:00+09:00
+[2026-06-16T15:56:22.165Z] ❌  한국부동산 실패 (시도 1/2): 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+Error: 입력창 찾기 실패: rich-textarea .ql-editor, div.ql-editor[contenteditable="true"], [contenteditable="true"][aria-multiline="true"], div[role="textbox"][contenteditable="true"], textarea.input-area
+    at GeminiSession._findEl (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:413:11)
+    at async GeminiSession.send (file:///C:/Users/Paydma/BlogAuto/scripts/gemini_browser.js:251:21)
+    at async runWebPipeline (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:684:3)
+    at async runForSection (file:///C:/Users/Paydma/BlogAuto/scripts/agent_core.js:901:20)
+    at async main (file:///C:/Users/Paydma/BlogAuto/scripts/daily_runner.js:153:24)
+[2026-06-16T15:56:22.166Z] ⏳  3분 후 재시도...

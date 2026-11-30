@@ -1,0 +1,143 @@
+================================================================
+BlogAuto 작업 로그
+작성일: 2026-07-28
+================================================================
+
+----------------------------------------------------------------
+현재 프로젝트 상태 (재시작 시 이 파일부터 읽을 것)
+----------------------------------------------------------------
+
+블로그: https://dmazone.github.io/blogauto
+YouTube 채널: @dmalog (DMAZON - Hip Item M...) — ekaledma@gmail.com
+브랜치: main (최신 커밋 반영 완료)
+
+----------------------------------------------------------------
+세션 1 (이전 컨텍스트) — YouTube Shorts 자동화 구축
+----------------------------------------------------------------
+
+[완료]
+1. YouTube 로그인 세션 생성
+   - 계정: ekaledma@gmail.com
+   - 세션 저장: ~/.yt-ekaledma-session
+   - 스크립트: scripts/yt_login.mjs
+
+2. FFmpeg 영상 생성 파이프라인 완성
+   - 스크립트: scripts/yt_make_shorts.mjs
+   - FFmpeg 경로: C:\Users\Paydma\.vscode\extensions\kilocode.kilo-code-7.4.16-win32-x64\bin\ffmpeg.exe
+   - 출력: 1080×1920 MP4, 40초
+   - 출력 경로: data/1_youtube-shorts/
+
+3. YouTube Studio 업로드 스크립트 완성
+   - scripts/yt_upload.mjs — Playwright로 Studio 자동 업로드
+   - scripts/yt_publish_video.mjs — 초안 → 공개 (node yt_publish_video.mjs <videoId>)
+   - scripts/yt_delete_final.mjs — 잘못 올린 영상 삭제
+
+[실패 / 폐기]
+- GCP OAuth 방식 (YouTube Data API): 권한 문제로 전면 포기
+  → gcp_*.mjs 전부 scripts/_archive/gcp/ 로 보관
+
+[사고]
+- 첫 업로드를 @dmalog가 아닌 @DmALOQ(기본 채널)에 올리는 실수 발생
+  → 영상 즉시 삭제 완료 (yt_delete_final.mjs로 처리)
+  → 절대 금지 항목에 명시 완료
+
+[미해결 — 다음 작업 필요]
+- 한국어 텍스트 FFmpeg drawtext 렌더링 버그 (□□□□ 박스)
+  해결 방향: Playwright로 HTML 슬라이드 렌더링 → 스크린샷 → FFmpeg concat
+- @dmalog 채널 ID 미확인 (업로드 전 YouTube Studio에서 채널 전환 필요)
+
+----------------------------------------------------------------
+세션 2 (2026-07-28) — 프로젝트 파일/폴더 정리
+----------------------------------------------------------------
+
+[완료]
+
+1. scripts/ 정리
+   - 80개+ → 핵심 20개만 루트 유지
+   - 실패·임시 스크립트 4개 아카이브 폴더로 분리:
+     scripts/_archive/gcp/       — GCP OAuth 실패 스크립트 13개
+     scripts/_archive/naver/     — 네이버 미러링 중단 스크립트 5개
+     scripts/_archive/yt-old/    — YT 구버전 실패 스크립트 12개
+     scripts/_archive/adfit/     — AdFit 완료 후 보관 12개
+     scripts/_archive/regen-misc/ — 일회성·실험 스크립트 20개+
+
+2. data/ 정리
+   data/1_youtube-shorts/  — 생성된 영상 + BGM
+   data/2_sessions/        — 브라우저 세션 데이터 (adfit, chrome, naver)
+   data/3_screenshots/     — 디버그 스크린샷 전체 (150개+)
+
+3. 루트 정리
+   - docs/ 폴더 신설: CONTENTS_PLAN.md, md_*.md, AGENTS.md, n8n_workflow.json 이동
+   - 루트 PNG 9개 → data/3_screenshots/
+   - folder정리.txt 생성 (상세 이동 내역 기록)
+
+4. CLAUDE.md 재작성
+   - 3가지 핵심 업무 중심으로 재편
+   - 폐기 내용(네이버, GCP, Firebase) 제거
+   - YouTube Shorts 파이프라인 절차 추가
+   - @dmalog vs @DmALOQ 채널 주의사항 명시
+
+5. git commit + push 완료
+   커밋: 55073b1 — refactor: 프로젝트 파일 구조 정리 및 CLAUDE.md 업무 중심 재편
+
+----------------------------------------------------------------
+scripts/ 현재 핵심 파일 20개 (실행 가능 상태)
+----------------------------------------------------------------
+
+  [블로그 발행]
+  daily_runner.js        — 7개 예약발행 메인 (매일 01:00)
+  agent_core.js          — 포스팅 생성 코어
+  sections.js            — 섹션 정의
+  gemini_browser.js      — Gemini 브라우저 자동화
+  telegram.js            — 텔레그램 알림
+  verify_posts.js        — 발행 검증 (/verify-posts)
+  fix_missing_images.mjs — 이미지 누락 복구
+  fix_tilde_escape.mjs   — ~ 렌더링 버그 수정
+
+  [YouTube Shorts]
+  yt_login.mjs           — 최초 로그인 / 세션 갱신
+  yt_make_shorts.mjs     — trending-picks → MP4 (1080×1920, 40초)
+  yt_upload.mjs          — YouTube Studio 자동 업로드
+  yt_publish_video.mjs   — 초안 → 공개 (node ... <videoId>)
+  yt_delete_final.mjs    — 영상 삭제 (복구용)
+
+  [SEO / 색인]
+  submit_all_indexnow.mjs — Bing/Yahoo/DuckDuckGo 즉시 색인
+  gsc_submit.mjs          — GSC 사이트맵 재제출
+
+  [Threads — 보류]
+  threads_poster.js, threads_setup.js, threads_api.js
+  threads_check.mjs, threads_engagement.js
+
+----------------------------------------------------------------
+다음 작업 우선순위
+----------------------------------------------------------------
+
+1. [긴급] YouTube Shorts 한국어 텍스트 버그 수정
+   - 현상: yt_make_shorts.mjs의 FFmpeg drawtext가 한국어를 □□□□로 렌더링
+   - 해결 방향: 슬라이드별 HTML 파일 생성 → Playwright로 스크린샷 → FFmpeg concat
+   - 관련 파일: scripts/yt_make_shorts.mjs
+
+2. [긴급] @dmalog 채널 ID 확인 및 스크립트에 반영
+   - 현재 yt_publish_video.mjs에 @DmALOQ 채널 ID(UCQ07-tWWRq4jcpOZbTQpscA) 하드코딩됨
+   - studio.youtube.com에서 @dmalog 채널로 전환 후 URL에서 채널 ID 확인 필요
+   - yt_upload.mjs, yt_publish_video.mjs 두 파일 모두 업데이트 필요
+
+3. [보통] YouTube Shorts 전체 파이프라인 테스트 (정상 채널로)
+   - 한국어 버그 수정 후 trending-picks 최신 포스트로 영상 생성 → @dmalog 업로드 → 공개
+
+----------------------------------------------------------------
+주요 계정 / 세션 정보
+----------------------------------------------------------------
+
+Gemini  : paydma 계정, https://gemini.google.com/u/2/gem/cca9fca55f60
+          세션: ~/.gemini-blog-session (Playwright persistent context)
+YouTube : ekaledma@gmail.com
+          세션: ~/.yt-ekaledma-session
+          채널: @dmalog (DMAZON) ← 업로드 전 반드시 이 채널로 전환 확인
+          주의: 기본 채널은 @DmALOQ — 절대 이 채널에 올리지 않을 것
+텔레그램: TOKEN=8995151494:AAGUWIxj5PKma_2gr_HoJTHslXSCpNpqkNg
+          CHAT_ID=7724357585
+쿠팡    : trackingCode=AF8691300
+
+================================================================

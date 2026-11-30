@@ -1,0 +1,129 @@
+========================================================
+BlogAuto 세션 작업 로그 — 2026-08-07
+========================================================
+
+## 세션 요약
+이 세션에서는 블로그 포스팅에 잘못 삽입된 "별 아이콘" 폴백 이미지(32KB)를
+Gemini Pro를 통해 재생성·교체하는 작업을 수행했습니다.
+
+---
+
+## 핵심 문제
+
+### 증상
+- 18개 포스팅에 Gemini 폴백 아이콘(별 모양, 약 32KB WebP)이
+  실제 콘텐츠 이미지 대신 삽입되어 배포됨.
+
+### 원인 분석
+1. **입력 버퍼 vs 출력 파일 크기 불일치**
+   - Gemini 별 아이콘 raw 버퍼: ~60KB (기존 30KB 임계값 통과)
+   - sharp().resize(1280,720).webp({quality:90}) 이후 출력: 32KB
+   - 임계값을 입력 버퍼 기준이 아닌 출력 파일 기준으로 설정해야 했음
+   - **수정**: MIN_OUTPUT_KB = 60 (출력 파일 기준)
+
+2. **send() 내부 newConversation() 이중 호출 hang**
+   - session._turnCount === 0 이면 send()가 내부적으로 newConversation() 자동 호출
+   - 외부 newConversation() + 내부 = 3회 페이지 이동 × 20~30초 = 1.5~3분 대기
+   - **수정**: session._turnCount = 1 → warmup send → session._turnCount = 0 (리셋)
+
+3. **Warmup 없이 useImageMaker() 실행 시 0장**
+   - warmup send()를 제거하면 이미지 인터셉터가 0장을 캡처함
+   - warmup이 인터셉터 초기화 역할을 하는 것으로 추정
+
+4. **경제(economy) 포스팅 → Gemini 정책 제한으로 이미지 0장**
+   - ETF, 유가 관련 금융 토픽은 Gemini가 이미지 생성 거부
+   - 해당 포스팅은 이미지 없이 배포 (별 아이콘보다 이미지 없음이 나음)
+
+5. **stale .gemini-browser.lock**
+   - 이전 프로세스 강제 종료 시 락 파일 잔류 → 재실행 불가
+   - .gitignore에 추가, 실행 전 Remove-Item -Force로 제거
+
+---
+
+## 수정된 파일
+
+### scripts/fix_bad_thumbs.mjs
+- MIN_OUTPUT_KB = 60 (출력 파일 크기 기준으로 변경)
+- 워밍업: _turnCount = 1 → send('안녕', {timeout:10000}) → _turnCount = 0
+- 포스팅 1개 성공 시 즉시 git add content/ + commit + push
+- 실패 시 기존 별 아이콘 파일 삭제 (32KB 미만 파일 제거)
+
+### scripts/gemini_browser.js
+- .gemini-browser.lock 파일로 동시 실행 방지 메커니즘 추가
+
+### .gitignore
+- .gemini-browser.lock 추가
+
+---
+
+## 처리 결과 (18개 포스팅)
+
+### ✅ 이미지 재생성 성공 (커밋 완료)
+| 포스팅 | 커밋 |
+|--------|------|
+| humanities/youth-culture-pass-book-expansion-2026 | 659b2b1 |
+| economy/2026-high-oil-price-saving-strategies | 751ca48 |
+| health/nogak-detox-diet-heatwave-bloating-2026 | 0cac353 이전 |
+| it-devices/legion-go-bios-update-brick-issue-2026 | 0cac353 이전 |
+| (f5ea225 커밋에 포함된 6개 포스팅) | f5ea225 |
+
+### ❌ 이미지 생성 불가 (Gemini 정책 제한)
+- economy/2026-high-oil-price-saving-strategies (1차 시도 — 이후 재시도 성공)
+- economy/korea-leverage-etf-limit-regulations-2026
+
+### ⏳ 처리 중 (b5cuajb9l 백그라운드 태스크 실행 중)
+18개 전체 포스팅 재처리 중 (세션 만료 시점에 [4/18] 진행 중)
+
+---
+
+## 추가 완료 업무
+
+### YouTube Shorts — magsafe-powerbank-top3-20260807
+- VIDEO_ID: LRdmqjwmcEU
+- 댓글: 쿠팡파트너스 링크 포함 첫 댓글 자동 게시 완료
+
+---
+
+## 현재 백그라운드 태스크
+
+| ID | 스크립트 | 상태 |
+|----|---------|------|
+| b5cuajb9l | fix_bad_thumbs.mjs | 실행 중 |
+
+---
+
+## 잔여 작업 (재개 시)
+
+1. b5cuajb9l 완료 확인
+2. 아직 처리 안 된 포스팅 이미지 상태 확인:
+   - sports/kbo-heatwave-cancellation-2026-schedule-change
+   - trending-picks/magsafe-powerbank-top3-20260807
+   - us-trends/2026-anthropic-custom-ai-chips-in-house-silicon
+   - world-travel/2026-august-fuel-surcharge-flight-price-guide
+3. 블로그 라이브 이미지 최종 점검
+
+---
+
+## 기술 메모
+
+### _turnCount 핵
+```javascript
+// warmup send() 호출 시 내부 newConversation() 방지
+session._turnCount = 1;
+await session.send('안녕', { timeout: 10000 }).catch(() => {});
+session._turnCount = 0; // useImageMaker를 위해 리셋
+```
+
+### 출력 파일 크기 체크
+```javascript
+const MIN_OUTPUT_KB = 60;
+await sharp(buf).resize(1280, 720, {fit:'cover'}).webp({quality:90}).toFile(dest);
+const outputBytes = fs.statSync(dest).size;
+if (outputBytes < MIN_OUTPUT_KB * 1024) {
+  fs.unlinkSync(dest); // 별 아이콘 제거
+}
+```
+
+---
+로그 생성: 2026-08-07 (Claude Code 세션)
+========================================================

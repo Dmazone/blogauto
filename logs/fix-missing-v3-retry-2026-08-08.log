@@ -1,0 +1,219 @@
+🔄 이미지 재생성 v3 — 16개 실패 포스팅
+💎 Gem 모드: https://gemini.google.com/u/1/gem/cca9fca55f60
+🌐  Gemini 브라우저 시작... (저장된 세션 사용)
+✅  제미나이 세션 준비 완료 (Gem 모드)
+
+[1/16] 📁 it-devices/it-devices-issue-20260804
+⚠️  Gem 세션 만료 감지 → 재로그인 시도
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (30자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 35장 (버튼 캐시 0장 제외, 전체 35장)
+✅  인터셉터 캡처 이미지 35장 반환
+  📊 raw 버퍼: 35장, 최대 57KB
+  🗑️  it-devices-issue-20260804-01.webp (51KB) — 별 아이콘 제거
+  🗑️  it-devices-issue-20260804-02.webp (51KB) — 별 아이콘 제거
+  🗑️  it-devices-issue-20260804-thumb.webp (51KB) — 별 아이콘 제거
+  ⛔ it-devices-issue-20260804 전체 실패 (저품질 이미지)
+
+[2/16] 📁 sports/kim-min-jae-bayern-munich-aston-villa-goal-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (35자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 4장 (버튼 캐시 0장 제외, 전체 4장)
+✅  인터셉터 캡처 이미지 4장 반환
+  📊 raw 버퍼: 4장, 최대 151KB
+  💾 kim-min-jae-bayern-munich-aston-villa-goal-2026-01.webp (163KB)
+  💾 kim-min-jae-bayern-munich-aston-villa-goal-2026-02.webp (163KB)
+  💾 kim-min-jae-bayern-munich-aston-villa-goal-2026-thumb.webp (163KB)
+[main 7f1255f] feat: kim-min-jae-bayern-munich-aston-villa-goal-2026 이미지 생성 (v3)
+ 6 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/sports/kim-min-jae-bayern-munich-aston-villa-goal-2026/kim-min-jae-bayern-munich-aston-villa-goal-2026-01.webp
+ create mode 100644 content/posts/sports/kim-min-jae-bayern-munich-aston-villa-goal-2026/kim-min-jae-bayern-munich-aston-villa-goal-2026-02.webp
+ create mode 100644 content/posts/sports/kim-min-jae-bayern-munich-aston-villa-goal-2026/kim-min-jae-bayern-munich-aston-villa-goal-2026-thumb.webp
+ delete mode 100644 content/posts/trending-picks/deskterior-setup-top3-20260728/deskterior-setup-top3-20260728-01.webp
+ delete mode 100644 content/posts/trending-picks/deskterior-setup-top3-20260728/deskterior-setup-top3-20260728-thumb.webp
+ delete mode 100644 content/posts/world-travel/mountain-vibes-alpine-summer-escape-2026/mountain-vibes-alpine-summer-escape-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   f3c7095..7f1255f  main -> main
+  🚀 push 완료 → kim-min-jae-bayern-munich-aston-villa-goal-2026
+
+[3/16] 📁 us-trends/2026-google-deepmind-restructuring-demis-hassabis-agi
+  ✅ 이미지 정상 존재 — 스킵
+
+[4/16] 📁 health/early-onset-diabetes-sugar-spike-2026
+  ✅ 이미지 정상 존재 — 스킵
+
+[5/16] 📁 trending-picks/magsafe-powerbank-top3-20260807
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (35자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+  📊 raw 버퍼: 6장, 최대 51KB
+  🗑️  magsafe-powerbank-top3-20260807-01.webp (38KB) — 별 아이콘 제거
+  🗑️  magsafe-powerbank-top3-20260807-02.webp (38KB) — 별 아이콘 제거
+  🗑️  magsafe-powerbank-top3-20260807-thumb.webp (38KB) — 별 아이콘 제거
+  ⛔ magsafe-powerbank-top3-20260807 전체 실패 (저품질 이미지)
+
+[6/16] 📁 trending-picks/open-ear-earbuds-top3-20260803
+  ✅ 이미지 정상 존재 — 스킵
+
+[7/16] 📁 humanities/dopamine-detox-humanities-2026
+  ✅ 이미지 정상 존재 — 스킵
+
+[8/16] 📁 humanities/sign-language-hate-speech-philosophy-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (31자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 6장 (버튼 캐시 0장 제외, 전체 6장)
+✅  인터셉터 캡처 이미지 6장 반환
+  📊 raw 버퍼: 6장, 최대 123KB
+  💾 sign-language-hate-speech-philosophy-2026-01.webp (129KB)
+  💾 sign-language-hate-speech-philosophy-2026-02.webp (129KB)
+  💾 sign-language-hate-speech-philosophy-2026-thumb.webp (129KB)
+[main 6a975f0] feat: sign-language-hate-speech-philosophy-2026 이미지 생성 (v3)
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/humanities/sign-language-hate-speech-philosophy-2026/sign-language-hate-speech-philosophy-2026-01.webp
+ create mode 100644 content/posts/humanities/sign-language-hate-speech-philosophy-2026/sign-language-hate-speech-philosophy-2026-02.webp
+ create mode 100644 content/posts/humanities/sign-language-hate-speech-philosophy-2026/sign-language-hate-speech-philosophy-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   7f1255f..6a975f0  main -> main
+  🚀 push 완료 → sign-language-hate-speech-philosophy-2026
+
+[9/16] 📁 it-devices/ai-mini-pc-trend-guide-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (69자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 — 건너뜀
+
+[10/16] 📁 it-devices/compact-premium-mini-tablet-trend-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (24자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 95장 (버튼 캐시 0장 제외, 전체 95장)
+✅  인터셉터 캡처 이미지 95장 반환
+  📊 raw 버퍼: 95장, 최대 127KB
+  💾 compact-premium-mini-tablet-trend-2026-01.webp (126KB)
+  💾 compact-premium-mini-tablet-trend-2026-02.webp (126KB)
+  💾 compact-premium-mini-tablet-trend-2026-thumb.webp (126KB)
+[main 514e3c4] feat: compact-premium-mini-tablet-trend-2026 이미지 생성 (v3)
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 content/posts/it-devices/compact-premium-mini-tablet-trend-2026/compact-premium-mini-tablet-trend-2026-01.webp
+ create mode 100644 content/posts/it-devices/compact-premium-mini-tablet-trend-2026/compact-premium-mini-tablet-trend-2026-02.webp
+ create mode 100644 content/posts/it-devices/compact-premium-mini-tablet-trend-2026/compact-premium-mini-tablet-trend-2026-thumb.webp
+To https://github.com/Dmazone/blogauto.git
+   6a975f0..514e3c4  main -> main
+  🚀 push 완료 → compact-premium-mini-tablet-trend-2026
+
+[11/16] 📁 it-devices/smart-case-ai-earbuds-trend-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (34자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 78장 (버튼 캐시 0장 제외, 전체 78장)
+✅  인터셉터 캡처 이미지 78장 반환
+  📊 raw 버퍼: 78장, 최대 39KB
+  🗑️  smart-case-ai-earbuds-trend-2026-01.webp (29KB) — 별 아이콘 제거
+  🗑️  smart-case-ai-earbuds-trend-2026-02.webp (29KB) — 별 아이콘 제거
+  🗑️  smart-case-ai-earbuds-trend-2026-thumb.webp (29KB) — 별 아이콘 제거
+  ⛔ smart-case-ai-earbuds-trend-2026 전체 실패 (저품질 이미지)
+
+[12/16] 📁 it-devices/smart-ring-comparison-2026
+  ✅ 이미지 정상 존재 — 스킵
+
+[13/16] 📁 it-devices/spatial-3d-display-xr-device-2026
+  ✅ 이미지 정상 존재 — 스킵
+
+[14/16] 📁 world-travel/mountain-vibes-alpine-summer-escape-2026
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (43자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 — 건너뜀
+
+[15/16] 📁 trending-picks/deskterior-setup-top3-20260728
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (51자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 — 건너뜀
+
+[16/16] 📁 trending-picks/smart-inverter-dehumidifier-20260731
+🔄  Gem 새 대화: 홈 → Gem 재진입 (컨텍스트 완전 초기화)
+💬  Gem 새 채팅 버튼 클릭 (기존 대화 재개 방지)
+💬  새 대화 시작
+📤  Turn 2 전송 중... (안녕...)
+📥  Turn 2 응답 완료 (57자)
+🎨  이미지 만들기 버튼 클릭 시도...
+✅  "이미지 만들기" 버튼 클릭 성공
+📸  전송 전 캐시 이미지 0장 (Gemini UI 캐시 — 제외 예정)
+📤  이미지 생성 요청 전송 (Turn 1)
+📸  인터셉터 캡처 이미지: 0장 (버튼 캐시 0장 제외, 전체 0장)
+  ⚠️  캡처된 이미지 없음 — 건너뜀
+🔒  Gemini 세션 종료
+
+==================================================
+✅ 성공: 3개 / ❌ 실패: 7개
+
+실패 목록:
+  - it-devices-issue-20260804
+  - magsafe-powerbank-top3-20260807
+  - ai-mini-pc-trend-guide-2026
+  - smart-case-ai-earbuds-trend-2026
+  - mountain-vibes-alpine-summer-escape-2026
+  - deskterior-setup-top3-20260728
+  - smart-inverter-dehumidifier-20260731

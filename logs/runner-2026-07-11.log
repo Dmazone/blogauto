@@ -1,0 +1,98 @@
+[2026-07-11T13:00:09.987Z] 💎  Gem 모드: https://gemini.google.com/u/2/gem/cca9fca55f60
+[2026-07-11T13:00:09.987Z] 🚀  daily_runner 시작 — 그룹 1 / 6개 섹션
+[2026-07-11T13:00:09.988Z] 📅  예약 발행: 07:00~09:30 KST (다음날, 30분 간격)
+[2026-07-11T13:00:11.473Z] 📰  [1/6] 최신기술동향
+[2026-07-11T13:00:11.474Z] 📅  발행 예약: 2026-07-12T07:00:00+09:00
+[2026-07-11T13:11:56.075Z] ❌  최신기술동향 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T13:11:56.078Z] ⏳  3분 후 재시도...
+[2026-07-11T13:31:17.231Z] ❌  최신기술동향 실패 (시도 2/3): H2 부족 (0개): "니모 가드레일 보안 진짜 완벽할까"
+Error: H2 부족 (0개): "니모 가드레일 보안 진짜 완벽할까"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1208:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T13:31:17.232Z] ⏳  3분 후 재시도...
+[2026-07-11T13:36:27.278Z] ❌  최신기술동향 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "최신기술동향" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T13:36:27.279Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-11T13:56:27.310Z] 📰  [2/6] 경제
+[2026-07-11T13:56:27.310Z] 📅  발행 예약: 2026-07-12T07:30:00+09:00
+[2026-07-11T13:58:30.191Z] ❌  경제 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "경제" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T13:58:30.192Z] ⏳  3분 후 재시도...
+[2026-07-11T14:07:44.143Z] ❌  경제 실패 (시도 2/3): 분량 부족 (952자): "7월말 부동산 세제 개편, 다주택자 규제 풀릴까?"
+Error: 분량 부족 (952자): "7월말 부동산 세제 개편, 다주택자 규제 풀릴까?"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1212:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T14:07:44.144Z] ⏳  3분 후 재시도...
+[2026-07-11T14:16:41.284Z] ❌  경제 실패 (시도 3/3): H2 부족 (0개): "삼성전자 1위 탈환 수혜주 3가지 진짜 핵심만"
+Error: H2 부족 (0개): "삼성전자 1위 탈환 수혜주 3가지 진짜 핵심만"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1208:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T14:16:41.285Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-11T14:36:41.314Z] 📰  [3/6] 사회
+[2026-07-11T14:36:41.315Z] 📅  발행 예약: 2026-07-12T08:00:00+09:00
+[2026-07-11T14:44:08.128Z] ❌  사회 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "사회" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "사회" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T14:44:08.129Z] ⏳  3분 후 재시도...
+[2026-07-11T14:53:18.461Z] ❌  사회 실패 (시도 2/3): H2 부족 (1개): "기초연금 175만명 못받은이유 바뀌는 신청법"
+Error: H2 부족 (1개): "기초연금 175만명 못받은이유 바뀌는 신청법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1208:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T14:53:18.462Z] ⏳  3분 후 재시도...
+[2026-07-11T14:58:32.085Z] ❌  사회 실패 (시도 3/3): Turn 2 JSON 파싱 완전 실패 — "사회" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "사회" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T14:58:32.086Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-11T15:18:32.101Z] 📰  [4/6] 인문
+[2026-07-11T15:18:32.101Z] 📅  발행 예약: 2026-07-12T08:30:00+09:00
+[2026-07-11T15:20:40.862Z] ❌  인문 실패 (시도 1/3): Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+Error: Turn 2 JSON 파싱 완전 실패 — "인문" 주제 확정 불가 (재시도 필요)
+    at runWebPipeline (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:834:11)
+    at async runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1119:20)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T15:20:40.864Z] ⏳  3분 후 재시도...
+[2026-07-11T15:29:15.494Z] ❌  인문 실패 (시도 2/3): 분량 부족 (472자): "HUSS 2단계 변화와 장려금 받는 법"
+Error: 분량 부족 (472자): "HUSS 2단계 변화와 장려금 받는 법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1212:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T15:29:15.495Z] ⏳  3분 후 재시도...
+[2026-07-11T15:39:18.694Z] ❌  인문 실패 (시도 3/3): H2 부족 (1개): "뇌 회복 3가지 느린 독서법"
+Error: H2 부족 (1개): "뇌 회복 3가지 느린 독서법"
+    at runForSection (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/agent_core.js:1208:11)
+    at async main (file:///C:/Users/Paydma/00_Claude_CODE/BlogAuto/scripts/daily_runner.js:154:24)
+[2026-07-11T15:39:18.695Z] ⏸️  다음 섹션까지 20분 대기...
+[2026-07-11T15:59:18.718Z] 📰  [5/6] 연예이슈
+[2026-07-11T15:59:18.719Z] 📅  발행 예약: 2026-07-12T09:00:00+09:00
+[2026-07-11T16:00:01.399Z] ❌  연예이슈 실패 (시도 1/3): locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('button[aria-label="메시지 보내기"]').first()[22m
+[2m    - locator resolved to <button maticonbutton="" aria-label="메시지 보내기" matbadgeposition="after" _ngcontent-ng-c2494058212="" mat-ripple-loader-centered="" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" class="mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-badge mat-unthemed mat-badge-overlap mat-badge-above mat-badge-after mat-badge-small mat-badge-hidden ng-star-inserted" jslog="173899;track:generic_click,impression;BardVeMetadataKey:[null,null,null,null,null,null,null,nu…>…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('button[aria-label="메시지 보내기"]').first()[22m
+[2m    - locator resolved to <button maticonbutton="" aria-label="메시지 보내기" matbadgeposition="after" _ngcontent-ng-c2494058212="" mat-ripple-loader-centered="" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" class="mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-badge mat-unthemed mat-badge-overlap mat-badge-above mat-badge-after mat-badge-small mat-badge-hidden ng-star-inserted" jslog="173899;track:generic_click,impression;BardVeMetadataKey:[null,null,null,null,null,null,null,nu…>…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at GeminiSession.send (C:\Users\Paydma\00_Claude_CODE\BlogAuto\scripts\gemini_browser.js:338:23)
+    at async runWebPipeline (C:\Users\Paydma\00_Claude_CODE\BlogAuto\scripts\agent_core.js:762:14)
+    at async runForSection (C:\Users\Paydma\00_Claude_CODE\BlogAuto\scripts\agent_core.js:1119:20)
+    at async main (C:\Users\Paydma\00_Claude_CODE\BlogAuto\scripts\daily_runner.js:154:24)
+[2026-07-11T16:00:01.401Z] ⏳  3분 후 재시도...

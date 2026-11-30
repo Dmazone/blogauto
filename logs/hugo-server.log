@@ -1,0 +1,324 @@
+Watching for changes in C:/Users/Paydma/00_Claude_CODE/BlogAuto/archetypes, C:/Users/Paydma/00_Claude_CODE/BlogAuto/assets/css, C:/Users/Paydma/00_Claude_CODE/BlogAuto/content/posts, C:/Users/Paydma/00_Claude_CODE/BlogAuto/data, C:/Users/Paydma/00_Claude_CODE/BlogAuto/i18n, C:/Users/Paydma/00_Claude_CODE/BlogAuto/layouts/{_default,partials}, C:/Users/Paydma/00_Claude_CODE/BlogAuto/package.json, C:/Users/Paydma/00_Claude_CODE/BlogAuto/static/images, C:/Users/Paydma/00_Claude_CODE/BlogAuto/themes/PaperMod/assets/{css,js}, C:/Users/Paydma/00_Claude_CODE/BlogAuto/themes/PaperMod/i18n, ... and 1 more
+Watching for config changes in C:\Users\Paydma\00_Claude_CODE\BlogAuto\config.toml
+Start building sites … 
+hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended windows/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio
+
+
+                  │ KO  
+──────────────────┼─────
+ Pages            │ 743 
+ Paginator pages  │  34 
+ Non-page files   │ 387 
+ Static files     │   6 
+ Processed images │   0 
+ Aliases          │ 305 
+ Cleaned          │   0 
+
+Built in 3719 ms
+Environment: "development"
+Serving pages from disk
+Running in Fast Render Mode. For full rebuilds on change: hugo server --disableFastRender
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1) 
+Press Ctrl+C to stop
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\latest-tech\ai-native-development-platform-era
+
+Change detected, rebuilding site (#1).
+2026-06-23 22:13:15.086 +0900
+Source changed /posts/latest-tech/ai-native-development-platform-era
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 350 ms
+
+Change detected, rebuilding site (#2).
+2026-06-23 22:13:16.585 +0900
+Source changed /posts/latest-tech/ai-native-development-platform-era/ai-native-development-platform-era-01.webp
+Source changed /posts/latest-tech
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 589 ms
+
+Change detected, rebuilding site (#3).
+2026-06-23 22:14:01.083 +0900
+Source changed /posts/latest-tech/ai-native-development-platform-era/ai-native-development-platform-era-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 505 ms
+
+Change detected, rebuilding site (#4).
+2026-06-23 22:14:46.585 +0900
+Source changed /posts/latest-tech/ai-native-development-platform-era/ai-native-development-platform-era-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 546 ms
+
+Change detected, rebuilding site (#5).
+2026-06-23 22:14:47.133 +0900
+Source changed /posts/latest-tech/ai-native-development-platform-era
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 454 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\latest-tech\sovereign-ai-domain-specific-models-2026
+
+Change detected, rebuilding site (#6).
+2026-06-23 22:20:54.086 +0900
+Source changed /posts/latest-tech/sovereign-ai-domain-specific-models-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 458 ms
+
+Change detected, rebuilding site (#7).
+2026-06-23 22:20:57.085 +0900
+Source changed /posts/latest-tech/sovereign-ai-domain-specific-models-2026/sovereign-ai-domain-specific-models-2026-01.webp
+Source changed /posts/latest-tech
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 501 ms
+
+Change detected, rebuilding site (#8).
+2026-06-23 22:21:41.086 +0900
+Source changed /posts/latest-tech/sovereign-ai-domain-specific-models-2026/sovereign-ai-domain-specific-models-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 561 ms
+
+Change detected, rebuilding site (#9).
+2026-06-23 22:22:26.083 +0900
+Source changed /posts/latest-tech/sovereign-ai-domain-specific-models-2026/sovereign-ai-domain-specific-models-2026-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 537 ms
+
+Change detected, rebuilding site (#10).
+2026-06-23 22:22:26.621 +0900
+Source changed /posts/latest-tech/sovereign-ai-domain-specific-models-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 436 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\economy\us-ai-regulation-bigtech-stock-impact-2026
+
+Change detected, rebuilding site (#11).
+2026-06-23 22:45:13.586 +0900
+Source changed /posts/economy/us-ai-regulation-bigtech-stock-impact-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 481 ms
+
+Change detected, rebuilding site (#12).
+2026-06-23 22:45:15.084 +0900
+Source changed /posts/economy/us-ai-regulation-bigtech-stock-impact-2026/us-ai-regulation-bigtech-stock-impact-2026-01.webp
+Source changed /posts/economy
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 585 ms
+
+Change detected, rebuilding site (#13).
+2026-06-23 22:45:59.584 +0900
+Source changed /posts/economy/us-ai-regulation-bigtech-stock-impact-2026/us-ai-regulation-bigtech-stock-impact-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 627 ms
+
+Change detected, rebuilding site (#14).
+2026-06-23 22:46:45.084 +0900
+Source changed /posts/economy/us-ai-regulation-bigtech-stock-impact-2026/index.md
+Source changed /posts/economy/us-ai-regulation-bigtech-stock-impact-2026/us-ai-regulation-bigtech-stock-impact-2026-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 580 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\society\no-parlor-funeral-trend
+
+Change detected, rebuilding site (#15).
+2026-06-23 23:11:22.086 +0900
+Source changed /posts/society/no-parlor-funeral-trend
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 540 ms
+
+Change detected, rebuilding site (#16).
+2026-06-23 23:11:34.086 +0900
+Source changed /posts/society/no-parlor-funeral-trend/no-parlor-funeral-trend-01.webp
+Source changed /posts/society
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 572 ms
+
+Change detected, rebuilding site (#17).
+2026-06-23 23:12:13.085 +0900
+Source changed /posts/society/no-parlor-funeral-trend/no-parlor-funeral-trend-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 617 ms
+
+Change detected, rebuilding site (#18).
+2026-06-23 23:12:53.584 +0900
+Source changed /posts/society/no-parlor-funeral-trend/index.md
+Source changed /posts/society/no-parlor-funeral-trend/no-parlor-funeral-trend-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 610 ms
+
+Change detected, rebuilding site (#19).
+2026-06-23 23:12:54.197 +0900
+Source changed /posts/society/no-parlor-funeral-trend
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 538 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\humanities\critical-thinking-questioning-skills-2026
+
+Change detected, rebuilding site (#20).
+2026-06-23 23:37:27.586 +0900
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 512 ms
+
+Change detected, rebuilding site (#21).
+2026-06-23 23:37:29.086 +0900
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026/critical-thinking-questioning-skills-2026-01.webp
+Source changed /posts/humanities
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 652 ms
+
+Change detected, rebuilding site (#22).
+2026-06-23 23:38:14.585 +0900
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026/critical-thinking-questioning-skills-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 615 ms
+
+Change detected, rebuilding site (#23).
+2026-06-23 23:38:59.085 +0900
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026/critical-thinking-questioning-skills-2026-thumb.webp
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026/index.md
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 701 ms
+
+Change detected, rebuilding site (#24).
+2026-06-23 23:38:59.788 +0900
+Source changed /posts/humanities/critical-thinking-questioning-skills-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 550 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\entertainment\park-jung-soo-jeong-eul-young-common-law-2026
+
+Change detected, rebuilding site (#25).
+2026-06-24 00:03:43.087 +0900
+Source changed /posts/entertainment/park-jung-soo-jeong-eul-young-common-law-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 514 ms
+
+Change detected, rebuilding site (#26).
+2026-06-24 00:03:45.086 +0900
+Source changed /posts/entertainment/park-jung-soo-jeong-eul-young-common-law-2026/park-jung-soo-jeong-eul-young-common-law-2026-01.webp
+Source changed /posts/entertainment
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 588 ms
+
+Change detected, rebuilding site (#27).
+2026-06-24 00:04:32.584 +0900
+Source changed /posts/entertainment/park-jung-soo-jeong-eul-young-common-law-2026/park-jung-soo-jeong-eul-young-common-law-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 631 ms
+
+Change detected, rebuilding site (#28).
+2026-06-24 00:05:15.586 +0900
+Source changed /posts/entertainment/park-jung-soo-jeong-eul-young-common-law-2026/park-jung-soo-jeong-eul-young-common-law-2026-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 584 ms
+
+Change detected, rebuilding site (#29).
+2026-06-24 00:05:16.171 +0900
+Source changed /posts/entertainment/park-jung-soo-jeong-eul-young-common-law-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 513 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\entertainment\celebrity-political-color-controversy-2026
+
+Change detected, rebuilding site (#30).
+2026-06-24 00:11:18.586 +0900
+Source changed /posts/entertainment/celebrity-political-color-controversy-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 515 ms
+
+Change detected, rebuilding site (#31).
+2026-06-24 00:11:20.584 +0900
+Source changed /posts/entertainment/celebrity-political-color-controversy-2026/celebrity-political-color-controversy-2026-01.webp
+Source changed /posts/entertainment
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 680 ms
+
+Change detected, rebuilding site (#32).
+2026-06-24 00:12:05.584 +0900
+Source changed /posts/entertainment/celebrity-political-color-controversy-2026/celebrity-political-color-controversy-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 561 ms
+
+Change detected, rebuilding site (#33).
+2026-06-24 00:12:51.084 +0900
+Source changed /posts/entertainment/celebrity-political-color-controversy-2026/celebrity-political-color-controversy-2026-thumb.webp
+Source changed /posts/entertainment/celebrity-political-color-controversy-2026/index.md
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 628 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\japan-trends\uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026
+
+Change detected, rebuilding site (#34).
+2026-06-24 00:37:37.586 +0900
+Source changed /posts/japan-trends/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 514 ms
+
+Change detected, rebuilding site (#35).
+2026-06-24 00:37:40.585 +0900
+Source changed /posts/japan-trends/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026-01.webp
+Source changed /posts/japan-trends
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 481 ms
+
+Change detected, rebuilding site (#36).
+2026-06-24 00:38:24.085 +0900
+Source changed /posts/japan-trends/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 462 ms
+
+Change detected, rebuilding site (#37).
+2026-06-24 00:39:09.085 +0900
+Source changed /posts/japan-trends/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026-thumb.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 490 ms
+
+Change detected, rebuilding site (#38).
+2026-06-24 00:39:09.584 +0900
+Source changed /posts/japan-trends/uniqlo-myeongdong-reopen-japan-korea-spa-trend-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 476 ms
+adding created directory to watchlist C:\Users\Paydma\00_Claude_CODE\BlogAuto\content\posts\japan-trends\myeongdong-uniqlo-reopen-japan-korea-2026
+
+Change detected, rebuilding site (#39).
+2026-06-24 00:45:18.584 +0900
+Source changed /posts/japan-trends/myeongdong-uniqlo-reopen-japan-korea-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 466 ms
+
+Change detected, rebuilding site (#40).
+2026-06-24 00:45:20.585 +0900
+Source changed /posts/japan-trends/myeongdong-uniqlo-reopen-japan-korea-2026/myeongdong-uniqlo-reopen-japan-korea-2026-01.webp
+Source changed /posts/japan-trends
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 472 ms
+
+Change detected, rebuilding site (#41).
+2026-06-24 00:46:06.584 +0900
+Source changed /posts/japan-trends/myeongdong-uniqlo-reopen-japan-korea-2026/myeongdong-uniqlo-reopen-japan-korea-2026-02.webp
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 475 ms
+
+Change detected, rebuilding site (#42).
+2026-06-24 00:46:50.584 +0900
+Source changed /posts/japan-trends/myeongdong-uniqlo-reopen-japan-korea-2026/myeongdong-uniqlo-reopen-japan-korea-2026-thumb.webp
+Data changed /posts_log.json
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 472 ms
+
+Change detected, rebuilding site (#43).
+2026-06-24 00:46:51.083 +0900
+Source changed /posts/japan-trends/myeongdong-uniqlo-reopen-japan-korea-2026
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 521 ms
+
+Change detected, rebuilding site (#44).
+2026-06-24 11:08:28.586 +0900
+Template changed /partials/home-promo-banners.html
+Template added /partials/home-promo-banners.html.tmp.53736.b67c2c15890a
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 443 ms
+
+Change detected, rebuilding site (#45).
+2026-06-24 14:16:29.086 +0900
+Template changed /_default/baseof.html
+Template added /_default/baseof.html.tmp.53736.da5c99d45ac1
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 340 ms
+
+Change detected, rebuilding site (#46).
+2026-06-24 14:16:43.586 +0900
+Template changed /_default/list.html
+Template added /_default/list.html.tmp.53736.195e6c1ca9aa
+Web Server is available at http://localhost:1313/blogauto/ (bind address 127.0.0.1)
+Total in 149 ms
