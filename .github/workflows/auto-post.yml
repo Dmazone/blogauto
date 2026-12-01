@@ -74,6 +74,10 @@ jobs:
       - name: Fill missing images via Pollinations
         run: node scripts/fix_images_pollinations.mjs || true
 
+      # 최종 방어: 이미지 없는 글은 draft:true 강제 처리 → 절대 발행 안 됨
+      - name: Enforce images (draft posts without images)
+        run: node scripts/enforce_images.mjs
+
       # 생성 완료 후 즉시 Pages 첫 배포 (05:00 전 초기 빌드)
       - name: Setup Hugo for initial deploy
         uses: peaceiris/actions-hugo@v3
