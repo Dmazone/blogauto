@@ -6,7 +6,7 @@ tags: ["딜쿠샤 앳 홈", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 12월 1일 개막한 서울역사박물관 딜쿠샤 개관 5주년 기념전 딜쿠샤 앳 홈의 의미와 근대 생활사 인문 포인트를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "dilkusha-at-home-exhibition-2026-thumb.webp"
   alt: "딜쿠샤 앳 홈, 숨은 역사 진짜 볼까? 썸네일"

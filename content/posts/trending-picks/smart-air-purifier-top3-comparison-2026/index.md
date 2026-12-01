@@ -6,7 +6,7 @@ tags: ["스마트 공기청정기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "난방·미세먼지 시즌 실내 공기질 관리를 위한 스마트 공기청정기 추천 TOP3의 청정면적, 소비전력, 가격대와 구매 체크포인트를 한눈에 비교했습니다."
-draft: false
+draft: true
 cover:
   image: "smart-air-purifier-top3-comparison-2026-thumb.webp"
   alt: "스마트 공기청정기 추천 TOP3 평형별 비교 썸네일"
