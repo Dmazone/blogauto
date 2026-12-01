@@ -8,12 +8,12 @@ series: ["건강"]
 description: "2026년 11월 28일 주목받는 AI 사진 열량 분석·CGM·장내 미생물 기반 맞춤 식단의 정확도와 한계, 실전 활용법을 정리합니다."
 draft: false
 cover:
-  image: "ai-precision-diet-cgm-accuracy-2026-thumb.webp"
+  image: "/images/ai-precision-diet-cgm-accuracy-2026-thumb.webp"
   alt: "AI 다이어트 식단, 진짜 맞을까? 썸네일"
   hiddenInSingle: true
 ---
 
-![AI 다이어트 식단, 진짜 맞을까?](ai-precision-diet-cgm-accuracy-2026-01.webp)
+![AI 다이어트 식단, 진짜 맞을까?](/images/ai-precision-diet-cgm-accuracy-2026-01.webp)
 
 
 음식 사진 한 장으로 열량을 계산하고 연속혈당측정기(CGM)와 장내 미생물 데이터를 결합하는 AI 다이어트 식단 서비스가 빠르게 확산하고 있다. 정밀 영양 시대를 맞아 내 몸에 딱 맞는 맞춤 식단을 짤 수 있을지, 아니면 기술적 한계가 여전한지 따져볼 시점이다.

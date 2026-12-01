@@ -8,12 +8,12 @@ series: ["인문"]
 description: "2026년 11월 29일 개막한 김성일 작가 아카이브전 하마드의 의미와 한국 문학·인문 기록의 가치를 짚어봅니다."
 draft: false
 cover:
-  image: "kim-sung-il-archive-exhibition-hamad-2026-thumb.webp"
+  image: "/images/kim-sung-il-archive-exhibition-hamad-2026-thumb.webp"
   alt: "김성일 아카이브전 하마드, 숨은 기록의 의미는? 썸네일"
   hiddenInSingle: true
 ---
 
-![김성일 아카이브전 하마드, 숨은 기록의 의미는?](kim-sung-il-archive-exhibition-hamad-2026-01.webp)
+![김성일 아카이브전 하마드, 숨은 기록의 의미는?](/images/kim-sung-il-archive-exhibition-hamad-2026-01.webp)
 
 
 2026년 11월 29일 막을 올린 **김성일 아카이브전** '하.마.드'가 문학 기록과 인문 사상을 되새기는 독자의 발길을 붙잡고 있다. 한국 문단과 기독교 문학의 접점을 짚어 온 기록물들이 한자리에 놓이면서, 한 작가의 생애와 텍스트가 남기는 무게를 다시 묻게 만든다.

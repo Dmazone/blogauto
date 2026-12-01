@@ -8,7 +8,7 @@ series: ["트렌드상품"]
 description: "12월 한파와 난방으로 건조해진 실내를 위한 가습기 추천 TOP3! 물통 용량, 통세척 편의성, 소음과 가격대별 핵심 구매 포인트를 비교했습니다."
 draft: false
 cover:
-  image: "winter-humidifier-top3-comparison-2026-thumb.webp"
+  image: "/images/winter-humidifier-top3-comparison-2026-thumb.webp"
   alt: "가습기 추천 TOP3 — 겨울 실내 건조 케어 비교 썸네일"
   hiddenInSingle: true
 ---

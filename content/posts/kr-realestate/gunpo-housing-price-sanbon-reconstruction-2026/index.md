@@ -8,12 +8,12 @@ series: ["한국부동산"]
 description: "비규제 이점과 산본 재건축 추진으로 주간 상승률 전국 최고를 기록한 군포 집값 흐름과 실수요자 체크포인트를 정리했습니다."
 draft: false
 cover:
-  image: "gunpo-housing-price-sanbon-reconstruction-2026-thumb.webp"
+  image: "/images/gunpo-housing-price-sanbon-reconstruction-2026-thumb.webp"
   alt: "군포 집값 전국 최고, 산본 재건축 효과 진짜일까? 썸네일"
   hiddenInSingle: true
 ---
 
-![군포 집값 전국 최고, 산본 재건축 효과 진짜일까?](gunpo-housing-price-sanbon-reconstruction-2026-01.webp)
+![군포 집값 전국 최고, 산본 재건축 효과 진짜일까?](/images/gunpo-housing-price-sanbon-reconstruction-2026-01.webp)
 
 
 최근 수도권 부동산 시장에서 **군포 집값**이 주간 상승률 전국 최고치를 기록하며 매수 대기자들의 시선을 단숨에 끌어모았다. 비규제지역이라는 대출·거래 여건과 **산본 재건축** 선도지구 추진 속도가 맞물리면서, 그동안 관망하던 실수요와 갈아타기 수요까지 현장을 다시 들여다보는 분위기다.

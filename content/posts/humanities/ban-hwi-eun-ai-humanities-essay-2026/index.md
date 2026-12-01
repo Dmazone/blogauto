@@ -8,12 +8,12 @@ series: ["인문"]
 description: "2026년 11월 출간된 반휘은 저자의 AI 인문 에세이를 계기로 인공지능 시대의 관계와 사유, 우리가 던져야 할 핵심 질문을 짚어봅니다."
 draft: false
 cover:
-  image: "ban-hwi-eun-ai-humanities-essay-2026-thumb.webp"
+  image: "/images/ban-hwi-eun-ai-humanities-essay-2026-thumb.webp"
   alt: "AI 인문 에세이 신간, 숨은 질문 힘 바뀔까? 썸네일"
   hiddenInSingle: true
 ---
 
-![AI 인문 에세이 신간, 숨은 질문 힘 바뀔까?](ban-hwi-eun-ai-humanities-essay-2026-01.webp)
+![AI 인문 에세이 신간, 숨은 질문 힘 바뀔까?](/images/ban-hwi-eun-ai-humanities-essay-2026-01.webp)
 
 
 2026년 11월 말 출간된 반휘은 저자의 **AI 인문 에세이** 『AI는 여성인 당신을 사랑하지 않아요』가 주요 신문 도서면에 잇따라 오르며 기술 시대의 **인공지능 윤리**와 사유 방식을 둘러싼 대화를 끌어내고 있다. 매끄러운 자동완성 문장이 일상을 채우는 흐름 속에서, 우리가 스스로 질문을 던지는 감각을 어떻게 지켜낼지 짚어본다.

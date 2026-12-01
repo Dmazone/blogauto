@@ -8,12 +8,12 @@ series: ["최신기술동향"]
 description: "2026년 11월 28~29일 보도된 AI 수학 난제 돌파와 암호체계 위협 논란, 2032년 PQC 전환 변수와 기업·개인 대응 포인트를 정리합니다."
 draft: false
 cover:
-  image: "ai-encryption-math-breakthrough-security-2026-11-29-thumb.webp"
+  image: "/images/ai-encryption-math-breakthrough-security-2026-11-29-thumb.webp"
   alt: "AI 암호 해독 돌파, 진짜 보안 위기일까? 썸네일"
   hiddenInSingle: true
 ---
 
-![AI 암호 해독 돌파, 진짜 보안 위기일까?](ai-encryption-math-breakthrough-security-2026-11-29-01.webp)
+![AI 암호 해독 돌파, 진짜 보안 위기일까?](/images/ai-encryption-math-breakthrough-security-2026-11-29-01.webp)
 
 
 주요 AI 연구소가 수십 년 된 암호화·수학 난제를 풀고도 결과를 감춘 채 비공개로 쥐고 있을 수 있다는 보도가 나오면서 **AI 암호 해독** 가능성과 **사이버보안** 위협을 둘러싼 경계심이 치솟고 있다. 은행 결제망과 기밀 통신을 지탱해 온 기존 공개키 암호가 예상보다 일찍 흔들릴 수 있다는 지적이 이어지는 만큼, 막연한 공포 대신 실제 위협과 대비점을 가려내야 할 시점이다.

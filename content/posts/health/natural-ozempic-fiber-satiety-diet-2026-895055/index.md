@@ -8,12 +8,12 @@ series: ["건강"]
 description: "2026년 11월 말 주목받는 천연 오젬픽 식이섬유·통곡물 포만감 식단의 원리와 장단점, 실전 조합법을 정리했습니다."
 draft: false
 cover:
-  image: "natural-ozempic-fiber-satiety-diet-2026-895055-thumb.webp"
+  image: "/images/natural-ozempic-fiber-satiety-diet-2026-895055-thumb.webp"
   alt: "식이섬유 포만감 식단, 진짜 효과 3가지 썸네일"
   hiddenInSingle: true
 ---
 
-![식이섬유 포만감 식단, 진짜 효과 3가지](natural-ozempic-fiber-satiety-diet-2026-895055-01.webp)
+![식이섬유 포만감 식단, 진짜 효과 3가지](/images/natural-ozempic-fiber-satiety-diet-2026-895055-01.webp)
 
 
 GLP-1 계열 체중 감량 주사제의 포만감 효과를 일상 밥상으로 끌어오려는 **식이섬유 포만감 식단**이 2026년 11월 말 식단 트렌드의 한가운데에 섰다. 굶기 대신 귀리와 보리, 채소 같은 **천연 오젬픽** 식재료를 식탁에 올리면 혈당 출렁임을 완만하게 다스리며 배부름을 오래 가져갈 수 있다.

@@ -8,7 +8,7 @@ series: ["건강"]
 description: "만보 대신 7,000~8,000보와 걷기 속도가 왜 주목받는지, 신체나이와 사망 위험 감소 맥락을 짚어봅니다."
 draft: false
 cover:
-  image: "7000-steps-brisk-walking-body-age-2026-thumb.webp"
+  image: "/images/7000-steps-brisk-walking-body-age-2026-thumb.webp"
   alt: "7000보 걷기, 신체나이 되돌리는 진짜 비밀 썸네일"
   hiddenInSingle: true
 ---

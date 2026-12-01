@@ -8,7 +8,7 @@ series: ["IT기기"]
 description: "에이수스 ROG NUC 16 화이트 에디션의 RTX 5080 스펙과 화이트 미니 PC 장단점, 구매 전 확인 포인트를 정리했습니다."
 draft: false
 cover:
-  image: "asus-rog-nuc-16-white-rtx-5080-2026-thumb.webp"
+  image: "/images/asus-rog-nuc-16-white-rtx-5080-2026-thumb.webp"
   alt: "RTX 5080 미니 PC, 진짜 작을까? 3가지 핵심 썸네일"
   hiddenInSingle: true
 ---

@@ -8,7 +8,7 @@ series: ["트렌드상품"]
 description: "12월 한파와 연말 홈케어 수요로 주목받는 공기압 온열 다리 마사지기 추천 TOP3의 가격대, 스펙, 구매 포인트를 비교해 드립니다."
 draft: false
 cover:
-  image: "wireless-air-heat-leg-massager-top3-2026-thumb.webp"
+  image: "/images/wireless-air-heat-leg-massager-top3-2026-thumb.webp"
   alt: "공기압 온열 다리 마사지기 추천 TOP3 비교 썸네일"
   hiddenInSingle: true
 ---

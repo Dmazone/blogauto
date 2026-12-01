@@ -8,7 +8,7 @@ series: ["Global Trends"]
 description: "Anthropic pauses advanced AI model releases to upgrade safety and protect model weights after its November 2026 IPO, shaking up global AI and Korean tech."
 draft: false
 cover:
-  image: "anthropic-pauses-advanced-ai-models-safety-2026-thumb.webp"
+  image: "/images/anthropic-pauses-advanced-ai-models-safety-2026-thumb.webp"
   alt: "Why Anthropic Paused Advanced AI Models in Late 2026 thumbnail"
   hiddenInSingle: true
 ---

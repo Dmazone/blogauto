@@ -8,7 +8,7 @@ series: ["IT기기"]
 description: "2026년 11월 27일 출시된 에이서 AR 글래스 GR100F의 69g 무게, 172인치 가상화면 특징, 장단점과 실사용 체크포인트를 정리합니다."
 draft: false
 cover:
-  image: "acer-gr100f-ar-glasses-launch-2026-thumb.webp"
+  image: "/images/acer-gr100f-ar-glasses-launch-2026-thumb.webp"
   alt: "에이서 AR 글래스 GR100F, 진짜 172인치 될까? 썸네일"
   hiddenInSingle: true
 ---

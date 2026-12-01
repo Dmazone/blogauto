@@ -8,13 +8,13 @@ series: ["최신기술동향"]
 description: "2026년 12월 1일 공개된 삼성SDI 무음극 소듐 메탈 배터리 수명 18배 연장 연구의 의미와 차세대 배터리 시장 변수를 정리합니다."
 draft: false
 cover:
-  image: "samsung-sdi-sodium-metal-battery-18x-lifespan-2026-thumb.webp"
+  image: "/images/samsung-sdi-sodium-metal-battery-18x-lifespan-2026-thumb.webp"
   alt: "소듐 배터리 18배 연장, 진짜 바뀔까? 썸네일"
   hiddenInSingle: true
 ---
 
 삼성SDI가 독자 연구진의 기술만으로 **소듐 배터리**의 수명을 기존 대비 18배 늘린 연구 성과를 공개하면서, 리튬 중심이던 **차세대 배터리** 시장에 균열이 생기고 있다. 2026년 12월 1일 영국왕립화학회(RSC) 발간 학술지 'EES 배터리즈'에 게재된 이번 논문은 무음극 소듐 메탈 배터리의 고질적 한계였던 짧은 수명을 표면 제어 기술로 정면 돌파한 사례다.
-![소듐 배터리 18배 연장, 진짜 바뀔까?](samsung-sdi-sodium-metal-battery-18x-lifespan-2026-01.webp)
+![소듐 배터리 18배 연장, 진짜 바뀔까?](/images/samsung-sdi-sodium-metal-battery-18x-lifespan-2026-01.webp)
 
 ## 삼성SDI 무음극 소듐 메탈 배터리 연구가 주목받는 배경
 
@@ -30,7 +30,7 @@ cover:
 이번 연구가 해외 대학이나 외부 기관 위탁 없이 삼성SDI 내부 연구진의 아이디어 도출부터 실험·분석까지 독자 역량으로 완성됐다는 점도 업계가 주목하는 대목이다. 핵심 원천 기술을 내부에 축적한 만큼 향후 **에너지저장장치(ESS)용 셀**이나 원가 민감도가 높은 소형 모빌리티·백업 전원 영역에서 상용화 검증 속도가 빨라질 여지가 크다.
 
 ## 기존 리튬이온·소듐 배터리와 기술적 차이
-![소듐 배터리 관련 이미지](samsung-sdi-sodium-metal-battery-18x-lifespan-2026-02.webp)
+![소듐 배터리 관련 이미지](/images/samsung-sdi-sodium-metal-battery-18x-lifespan-2026-02.webp)
 
 ### 원재료 수급·원가 구조에서 드러나는 차이점
 리튬이온 배터리는 리튬·니켈·코발트 등 채굴과 정련 비용이 높은 광물 비중이 크지만, 소듐 배터리는 소금의 주성분과 같은 풍부한 소듐 자원을 활용한다. 여기에 흑연 같은 음극 활물질 자체를 아예 덜어내는 **무음극(Anode-free) 설계**를 결합하면 소재 단가와 셀 내부 부피를 동시에 줄일 수 있어 구조적 원가 경쟁력이 한층 선명해진다.
