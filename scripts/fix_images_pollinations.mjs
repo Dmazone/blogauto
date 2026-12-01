@@ -13,6 +13,7 @@ import { execSync } from 'child_process';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const POSTS = path.join(ROOT, 'content', 'posts');
+const STATIC_IMAGES = path.join(ROOT, 'static', 'images');
 const MIN_KB = 60; // 60KB 미만 = PIL 카드 or 불량
 
 const SECTIONS = [
@@ -116,34 +117,67 @@ async function main() {
       const m = md.match(/^title:\s*["']?(.+?)["']?\s*$/m);
       const title = m ? m[1].replace(/["']/g,'').trim() : slug;
 
-      const thumb = path.join(d, `${slug}-thumb.webp`);
-      const img01 = path.join(d, `${slug}-01.webp`);
+      // static/images/ 우선, 없으면 Page Bundle에서도 확인
+      const thumbStatic = path.join(STATIC_IMAGES, `${slug}-thumb.webp`);
+      const img01Static = path.join(STATIC_IMAGES, `${slug}-01.webp`);
+      const thumbBundle = path.join(d, `${slug}-thumb.webp`);
+      const img01Bundle = path.join(d, `${slug}-01.webp`);
 
-      const needThumb = !fs.existsSync(thumb) || fs.statSync(thumb).size < MIN_KB * 1024;
-      const needImg01 = !fs.existsSync(img01) || fs.statSync(img01).size < MIN_KB * 1024;
+      const thumbOk = (fs.existsSync(thumbStatic) && fs.statSync(thumbStatic).size >= MIN_KB * 1024) ||
+                      (fs.existsSync(thumbBundle) && fs.statSync(thumbBundle).size >= MIN_KB * 1024);
+      const img01Ok = (fs.existsSync(img01Static) && fs.statSync(img01Static).size >= MIN_KB * 1024) ||
+                      (fs.existsSync(img01Bundle) && fs.statSync(img01Bundle).size >= MIN_KB * 1024);
+
+      const needThumb = !thumbOk;
+      const needImg01 = !img01Ok;
 
       if (needThumb || needImg01)
-        targets.push({ slug, sec, title, thumb, img01, needThumb, needImg01 });
+        targets.push({ slug, sec, title, d, mdPath, needThumb, needImg01 });
     }
   }
 
   console.log(`🔍 대상: ${targets.length}개 포스트\n`);
   let ok = 0, fail = 0;
 
+  fs.mkdirSync(STATIC_IMAGES, { recursive: true });
+
   for (let i = 0; i < targets.length; i++) {
-    const { slug, sec, title, thumb, img01, needThumb, needImg01 } = targets[i];
+    const { slug, sec, title, d, mdPath, needThumb, needImg01 } = targets[i];
     console.log(`\n[${i+1}/${targets.length}] [${sec}] ${title.slice(0,50)}`);
 
+    const thumbDest = path.join(STATIC_IMAGES, `${slug}-thumb.webp`);
+    const img01Dest = path.join(STATIC_IMAGES, `${slug}-01.webp`);
+
+    let changed = false;
     if (needThumb) {
       const prompt = makePrompt(title, sec, 'thumb');
-      const r = await downloadImage(prompt, thumb);
-      r ? ok++ : fail++;
+      const r = await downloadImage(prompt, thumbDest);
+      if (r) { ok++; changed = true; }
+      else fail++;
     }
     if (needImg01) {
       const prompt = makePrompt(title, sec, 'body');
-      const r = await downloadImage(prompt, img01);
-      r ? ok++ : fail++;
+      const r = await downloadImage(prompt, img01Dest);
+      if (r) { ok++; changed = true; }
+      else fail++;
     }
+
+    // index.md에서 cover.image와 본문 이미지를 /images/ 절대 경로로 업데이트
+    if (changed && fs.existsSync(mdPath)) {
+      let md = fs.readFileSync(mdPath, 'utf8');
+      // cover.image: 상대경로 → /images/ 절대경로
+      md = md.replace(/^(\s*image:\s*)["']?([^/"'\n][^'"\n]*)["']?\s*$/m, (_, pre, val) => {
+        const base = path.basename(val.trim());
+        return `${pre}"/images/${base}"`;
+      });
+      // 본문 ![alt](slug-01.webp) → /images/
+      md = md.replace(/!\[([^\]]*)\]\(([^/)][^)]*\.webp)\)/g, (_, alt, src) => {
+        const base = path.basename(src);
+        return `![${alt}](/images/${base})`;
+      });
+      fs.writeFileSync(mdPath, md);
+    }
+
     // 과부하 방지
     await new Promise(r => setTimeout(r, 2000));
   }
