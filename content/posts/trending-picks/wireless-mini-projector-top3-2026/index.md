@@ -8,12 +8,12 @@ series: ["트렌드상품"]
 description: "추운 겨울 집콕·홈파티 시즌에 주목받는 무선 빔프로젝터 추천 TOP3의 밝기·해상도와 가격대, 구매 체크포인트를 한눈에 비교해 보세요."
 draft: false
 cover:
-  image: "wireless-mini-projector-top3-2026-thumb.webp"
+  image: "/images/wireless-mini-projector-top3-2026-thumb.webp"
   alt: "무선 빔프로젝터 추천 TOP3 비교 썸네일"
   hiddenInSingle: true
 ---
 
-![무선 빔프로젝터 추천 TOP3 비교](wireless-mini-projector-top3-2026-01.webp)
+![무선 빔프로젝터 추천 TOP3 비교](/images/wireless-mini-projector-top3-2026-01.webp)
 
 
 11월 말 사이버 먼데이와 연말 홈파티·실내 여가 시즌이 맞물리면서 **무선 빔프로젝터** 검색량이 빠르게 늘고 있다. 기온이 급격히 떨어져 외출 대신 침실이나 거실에 나만의 미니 시네마를 꾸미려는 소비자가 많아진 덕분이다. TV를 들이기에는 공간과 설치 비용이 부담스럽고, 스마트폰이나 태블릿 작은 화면으로 영화를 보기에는 몰입감이 아쉬울 때 벽면이나 천장에 80\~120인치 대화면을 띄울 수 있는 포터블 프로젝터가 현실적인 대안이 된다. 예산대와 밝기, 자동 보정 편의성을 기준으로 지금 쿠팡에서 바로 비교·구매할 수 있는 대표 모델 3종을 정리했다.
