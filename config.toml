@@ -44,6 +44,13 @@ enableGitInfo = true
   walineServerUrl = ""
   aliexpressAffId = ""
 
+  [params.assets]
+    favicon          = "favicon.ico"
+    favicon16x16     = "favicon-16x16.png"
+    favicon32x32     = "favicon-32x32.png"
+    apple_touch_icon = "apple-touch-icon.png"
+    theme_color      = "#0B0F23"
+
   [params.footer]
     text = "[소개](/about/) · [문의](/contact/) · [개인정보처리방침](/privacy/)"
 
