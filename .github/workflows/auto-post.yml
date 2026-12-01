@@ -70,6 +70,10 @@ jobs:
             node scripts/daily_runner.js
           fi
 
+      # 오늘 생성된 포스트 이미지 누락 자동 보완 (static/images에 없는 것만)
+      - name: Fill missing images via Pollinations
+        run: node scripts/fix_images_pollinations.mjs || true
+
       # 생성 완료 후 즉시 Pages 첫 배포 (05:00 전 초기 빌드)
       - name: Setup Hugo for initial deploy
         uses: peaceiris/actions-hugo@v3
