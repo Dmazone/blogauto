@@ -17,6 +17,10 @@ cover:
 
 ![아이폰 듀오 — iPhone 사상 가장 널찍한 디스플레이](iphone-duo-foldable-launch-specs-2026-01.webp)
 
+[최신 스마트기기 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%EA%B8%B0%EA%B8%B0&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## 펼치면 달라지는 것들: 19.3cm 내부 디스플레이의 실제 체감
 
 ### iPhone 18 Pro Max보다 50% 더 큰 화면이 만드는 차이

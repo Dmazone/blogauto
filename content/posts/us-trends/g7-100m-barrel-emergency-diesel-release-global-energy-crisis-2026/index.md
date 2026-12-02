@@ -16,6 +16,21 @@ cover:
 The emergency G7 diesel release of 100 million barrels finalized on October 2, 2026, marks the most aggressive coordinated intervention in physical energy markets since the 2022 Russian invasion of Ukraine. Facing dangerously depleted distillate inventories across Europe and North America, Group of Seven energy ministers and the International Energy Agency activated this reserve tap to suppress a winter fuel shock. Yet, trading desks and refinery engineers recognize that offloading emergency stockpiles onto physical exchanges treats superficial price spikes while leaving structural shortages across global refining units and maritime shipping lanes completely exposed.
 ![Why the G7 100M Barrel Diesel Release Won't Stop 2026 Crisis](g7-100m-barrel-emergency-diesel-release-global-energy-crisis-2026-01.webp)
 
+## 자주 묻는 질문 (FAQ)
+
+**Q. 글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?**
+A. Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다.
+
+**Q. 미국 경제 지표는 어디서 확인하나요?**
+A. 미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다.
+
+**Q. 글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?**
+A. 경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다.
+
+[트렌드 도서 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%8A%B8%EB%A0%8C%EB%93%9C+%EB%8F%84%EC%84%9C&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## Behind the G7 Decision: Anatomy of the 100M Barrel Strategic Release
 
 ### The Coordinated G7 and IEA Emergency Mechanism

@@ -19,6 +19,21 @@ cover:
 The **G20 Rio Summit 2026** has officially brought the world’s largest economies together in Brazil to rewrite the rules governing artificial intelligence, cross-border digital trade, and semiconductor supply resilience. As global leaders finalize joint declarations on November 17, 2026, technology executives and institutional investors are tracking how these multilateral agreements will reshape manufacturing hubs and regulatory compliance over the next fiscal cycle. Understanding these **global tech and trade shifts** is critical for navigating the geopolitical friction entering 2027.
 
 
+## 자주 묻는 질문 (FAQ)
+
+**Q. 글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?**
+A. Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다.
+
+**Q. 미국 경제 지표는 어디서 확인하나요?**
+A. 미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다.
+
+**Q. 글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?**
+A. 경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다.
+
+[트렌드 도서 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%8A%B8%EB%A0%8C%EB%93%9C+%EB%8F%84%EC%84%9C&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## Key Global Policy Announcements at the 2026 G20 Summit
 
 World leaders convening at the **G20 Rio Summit 2026** have prioritized enforceable standards over non-binding pledges, signaling a structural shift in how international bodies regulate emerging technologies. Rather than treating digital trade and environmental policy as separate tracks, the 2026 summit agenda merges compute infrastructure, power grid capacity, and algorithmic accountability into a unified economic framework.

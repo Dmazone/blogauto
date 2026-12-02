@@ -16,6 +16,21 @@ cover:
 The awarding of the **2026 Nobel Chemistry Prize** represents a decisive milestone for synthetic biology and commercial pharmaceuticals, unraveling the longstanding mystery of biological homochirality and structural asymmetry. By honoring Henri B. Kagan and Kenso Soai, the Nobel Committee focused global attention on how sub-atomic handedness dictates cellular receptor docking, toxicological safety, and large-scale manufacturing throughput.
 ![2026 Nobel Chemistry Prize: Why Chirality Matters](nobel-chemistry-prize-2026-chirality-pharma-impact-01.webp)
 
+## 자주 묻는 질문 (FAQ)
+
+**Q. 글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?**
+A. Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다.
+
+**Q. 미국 경제 지표는 어디서 확인하나요?**
+A. 미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다.
+
+**Q. 글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?**
+A. 경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다.
+
+[트렌드 도서 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%8A%B8%EB%A0%8C%EB%93%9C+%EB%8F%84%EC%84%9C&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## Understanding the 2026 Nobel Chemistry Prize Breakthrough
 
 ### The Mystery of Molecular Handedness in Living Systems

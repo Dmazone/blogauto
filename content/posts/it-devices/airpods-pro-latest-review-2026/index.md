@@ -13,6 +13,21 @@ cover:
   hiddenInSingle: true
 ---
 
+## 자주 묻는 질문 (FAQ)
+
+**Q. IT 기기 구매 전 비교 사이트는 어디가 좋나요?**
+A. 다나와(danawa.com), 에누리(enuri.com)에서 가격 비교를 하고, 유튜브 리뷰와 커뮤니티 사용기를 함께 참고하면 합리적인 선택을 할 수 있습니다.
+
+**Q. 중고 IT 기기는 어디서 거래하면 안전한가요?**
+A. 번개장터, 중고나라에서 직거래 또는 안전결제를 이용하고, 직접 테스트 후 구매하는 것이 좋습니다. AS 여부도 반드시 확인하세요.
+
+**Q. 최신 IT 기기를 가장 빠르게 구매하려면?**
+A. 쿠팡 로켓직구·로켓배송으로 최신 전자기기를 빠르게 받아볼 수 있습니다.
+
+[IT기기·전자제품 쿠팡에서 보기](https://www.coupang.com/np/search?q=IT%EA%B8%B0%EA%B8%B0&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## 1. AirPods Pro 3세대 출시 정보 및 주요 스펙 변화
 
 ![](airpods-pro-latest-review-2026-01.webp)

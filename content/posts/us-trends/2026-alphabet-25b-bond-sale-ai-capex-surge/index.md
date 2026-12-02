@@ -16,6 +16,21 @@ cover:
 Alphabet initiated a massive $25 billion debt offering on August 10, 2026, marking one of the largest corporate bond sales in tech history to fund its accelerating artificial intelligence footprint. This unexpected fundraising maneuver highlights how the **Alphabet bond sale AI capex** strategy is reshaping corporate finance as hyperscalers rush to secure power grids and next-generation silicon. As enterprise compute demands surge worldwide, Google's massive capital injection signals a dramatic shift in how Big Tech balances short-term liquidity against long-term AI market leadership.
 ![Alphabet's $25B Bond Sale: Why AI Capex Is Exploding in 2026](2026-alphabet-25b-bond-sale-ai-capex-surge-01.webp)
 
+## 자주 묻는 질문 (FAQ)
+
+**Q. 글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?**
+A. Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다.
+
+**Q. 미국 경제 지표는 어디서 확인하나요?**
+A. 미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다.
+
+**Q. 글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?**
+A. 경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다.
+
+[트렌드 도서 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%8A%B8%EB%A0%8C%EB%93%9C+%EB%8F%84%EC%84%9C&sourceType=affiliate&trackingCode=AF8691300)
+
+*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+
 ## Google's $25 Billion AI Infrastructure Bet: What Happened?
 
 ### The Record-Breaking Debt Financing Deal
