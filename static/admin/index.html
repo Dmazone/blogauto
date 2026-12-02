@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>트렌드줌 관리자</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f0f0f;color:#e0e0e0;min-height:100vh}
+
+#login-screen{display:flex;align-items:center;justify-content:center;min-height:100vh}
+.login-box{background:#1a1a1a;padding:40px;border-radius:12px;width:360px;border:1px solid #333}
+.login-box h1{text-align:center;margin-bottom:30px;font-size:1.4rem;color:#fff}
+.form-group{margin-bottom:16px}
+label{display:block;margin-bottom:6px;font-size:.85rem;color:#aaa}
+input[type=text],input[type=password]{width:100%;padding:10px 14px;background:#2a2a2a;border:1px solid #444;border-radius:8px;color:#fff;font-size:.95rem;outline:none}
+input[type=text]:focus,input[type=password]:focus{border-color:#4a9eff}
+.error-msg{color:#fc8181;text-align:center;margin-top:12px;font-size:.85rem;min-height:20px}
+
+.btn{padding:9px 18px;border:none;border-radius:8px;font-size:.88rem;cursor:pointer;font-weight:500;transition:.15s}
+.btn-primary{background:#4a9eff;color:#fff}.btn-primary:hover{background:#3a8eef}
+.btn-danger{background:#e53e3e;color:#fff}.btn-danger:hover{background:#c53030}
+.btn-ghost{background:#2a2a2a;color:#ccc;border:1px solid #444}.btn-ghost:hover{background:#333}
+.btn-green{background:#38a169;color:#fff}.btn-green:hover{background:#276749}
+.btn-full{width:100%;margin-top:8px}
+.btn-sm{padding:5px 12px;font-size:.8rem}
+
+#admin-screen{display:none;padding:24px;max-width:1200px;margin:0 auto}
+.admin-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #2a2a2a}
+.admin-header h1{font-size:1.3rem;color:#fff}
+.tabs{display:flex;gap:8px;margin-bottom:20px}
+.tab{padding:9px 20px;border-radius:8px;cursor:pointer;background:#1a1a1a;border:1px solid #333;color:#aaa;font-size:.88rem;transition:.15s}
+.tab.active{background:#4a9eff;border-color:#4a9eff;color:#fff}
+.panel{display:none}.panel.active{display:block}
+
+.toolbar{display:flex;gap:10px;margin-bottom:16px;align-items:center}
+.search-box{flex:1;padding:9px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#fff;font-size:.88rem;outline:none}
+.search-box:focus{border-color:#4a9eff}
+.filter-select{padding:9px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#ccc;font-size:.85rem;outline:none}
+
+.post-table{width:100%;border-collapse:collapse}
+.post-table th{padding:10px 12px;text-align:left;background:#1a1a1a;color:#777;font-size:.82rem;font-weight:600;border-bottom:1px solid #2a2a2a}
+.post-table td{padding:11px 12px;border-bottom:1px solid #1e1e1e;font-size:.85rem;vertical-align:middle}
+.post-table tr:hover td{background:#161616}
+.post-title{font-weight:500;color:#e0e0e0;max-width:380px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post-title a{color:#4a9eff;text-decoration:none}.post-title a:hover{text-decoration:underline}
+.post-date{color:#666;white-space:nowrap;font-size:.82rem}
+.post-cat{color:#888;font-size:.8rem;background:#1e1e1e;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.actions{display:flex;gap:6px;align-items:center;white-space:nowrap}
+
+.status-group{display:flex;gap:4px;align-items:center}
+.status-btn{padding:4px 10px;border:none;border-radius:6px;font-size:.78rem;font-weight:600;cursor:pointer;transition:.15s;opacity:.35}
+.status-btn.active{opacity:1}
+.btn-live{background:#1a3d2b;color:#48bb78}.btn-live.active{box-shadow:0 0 0 1.5px #48bb78}
+.btn-hide{background:#3d1a1a;color:#fc8181}.btn-hide.active{box-shadow:0 0 0 1.5px #fc8181}
+
+.deleted-row td{opacity:.45}
+
+.pagination{display:flex;justify-content:center;gap:6px;margin-top:20px;flex-wrap:wrap}
+.pg-btn{padding:6px 12px;background:#1a1a1a;border:1px solid #333;color:#aaa;border-radius:6px;cursor:pointer;font-size:.82rem}
+.pg-btn:hover{background:#2a2a2a}
+.pg-btn.active{background:#4a9eff;border-color:#4a9eff;color:#fff}
+
+#editor-screen{display:none;padding:24px;max-width:900px;margin:0 auto}
+.editor-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid #2a2a2a}
+.editor-header h2{font-size:1.1rem;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:600px}
+.editor-actions{display:flex;gap:8px;flex-shrink:0}
+.title-input{width:100%;padding:10px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#fff;font-size:1rem;outline:none;margin-bottom:12px}
+.title-input:focus{border-color:#4a9eff}
+
+.wysiwyg-toolbar{display:flex;gap:4px;padding:8px 12px;background:#1a1a1a;border:1px solid #333;border-radius:8px 8px 0 0;flex-wrap:wrap}
+.wysiwyg-toolbar button{padding:5px 10px;background:#2a2a2a;border:1px solid #444;color:#ccc;border-radius:5px;cursor:pointer;font-size:.82rem;transition:.1s}
+.wysiwyg-toolbar button:hover{background:#333;color:#fff}
+.wysiwyg-toolbar .sep{width:1px;background:#444;margin:0 2px;align-self:stretch}
+
+#editor-content{min-height:500px;padding:20px;background:#141414;border:1px solid #333;border-top:none;border-radius:0 0 8px 8px;outline:none;line-height:1.8;color:#e0e0e0;font-size:.95rem}
+#editor-content h1,#editor-content h2,#editor-content h3{color:#fff;margin:1.2em 0 .6em}
+#editor-content p{margin:.6em 0}
+#editor-content img{max-width:100%;border-radius:6px;cursor:pointer}
+#editor-content a{color:#4a9eff}
+#editor-content blockquote{border-left:3px solid #4a9eff;padding-left:14px;color:#aaa;margin:1em 0}
+#editor-content ul,#editor-content ol{padding-left:1.5em;margin:.6em 0}
+#editor-content strong{color:#fff}
+
+.upload-area{border:2px dashed #444;border-radius:12px;padding:40px;text-align:center;cursor:pointer;transition:.2s;margin-bottom:16px}
+.upload-area:hover,.upload-area.drag-over{border-color:#4a9eff;background:#0a1a2a}
+.upload-area p{color:#666;margin-top:8px;font-size:.85rem}
+.slug-label{font-size:.82rem;color:#888;margin-bottom:4px;display:block}
+.slug-field{width:100%;padding:9px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#fff;font-size:.88rem;outline:none;margin-bottom:12px}
+.preview-box{display:none;margin-top:12px}
+.preview-box img{max-width:280px;border-radius:8px;border:1px solid #333}
+.img-table{width:100%;border-collapse:collapse;margin-top:16px}
+.img-table th,.img-table td{padding:9px 12px;border-bottom:1px solid #1e1e1e;font-size:.83rem}
+.img-table th{background:#1a1a1a;color:#777}
+
+#toast{position:fixed;bottom:24px;right:24px;padding:11px 20px;border-radius:8px;font-size:.85rem;opacity:0;transition:opacity .3s;pointer-events:none;z-index:9999}
+#toast.show{opacity:1}
+#toast.success{background:#1a3d2b;color:#48bb78;border:1px solid #276749}
+#toast.error{background:#3d1a1a;color:#fc8181;border:1px solid #c53030}
+
+.loading{text-align:center;padding:40px;color:#555}
+.stat-bar{display:flex;gap:16px;margin-bottom:16px;font-size:.82rem;color:#777}
+.stat-bar span{color:#aaa}
+</style>
+</head>
+<body>
+
+<div id="login-screen">
+  <div class="login-box">
+    <h1>트렌드줌 관리자</h1>
+    <div class="form-group">
+      <label>아이디</label>
+      <input type="text" id="username" autocomplete="username">
+    </div>
+    <div class="form-group">
+      <label>비밀번호</label>
+      <input type="password" id="password" autocomplete="current-password">
+    </div>
+    <button class="btn btn-primary btn-full" id="login-btn">로그인</button>
+    <div class="error-msg" id="login-error"></div>
+  </div>
+</div>
+
+<div id="admin-screen">
+  <div class="admin-header">
+    <h1>트렌드줌 관리자</h1>
+    <div style="display:flex;gap:8px;align-items:center">
+      <a href="https://bimil.site/" target="_blank" class="btn btn-ghost btn-sm">bimil.site 메인 ↗</a>
+      <button class="btn btn-ghost btn-sm" id="logout-btn">로그아웃</button>
+    </div>
+  </div>
+  <div class="tabs">
+    <button class="tab active" data-tab="posts">글 관리</button>
+    <button class="tab" data-tab="cover">커버 썸네일</button>
+    <button class="tab" data-tab="images">이미지 업로드</button>
+    <button class="tab" data-tab="password">비밀번호 변경</button>
+  </div>
+
+  <div class="panel active" id="panel-posts">
+    <div class="toolbar">
+      <input class="search-box" type="text" id="search-input" placeholder="제목 또는 슬러그 검색...">
+      <select class="filter-select" id="cat-filter">
+        <option value="">전체 카테고리</option>
+      </select>
+      <select class="filter-select" id="status-filter">
+        <option value="">전체 상태</option>
+        <option value="live">게시 중</option>
+        <option value="hidden">숨김</option>
+        <option value="deleted">삭제됨</option>
+      </select>
+    </div>
+    <div class="stat-bar" id="stat-bar"></div>
+    <div id="posts-container"><div class="loading">불러오는 중...</div></div>
+    <div class="pagination" id="pagination"></div>
+  </div>
+
+  <!-- 커버 썸네일 패널 -->
+  <div class="panel" id="panel-cover">
+    <div style="margin-bottom:16px;padding:14px 16px;background:#1a1a1a;border:1px solid #333;border-radius:8px;font-size:.84rem;color:#888;line-height:1.6">
+      커버 이미지를 바꾸면 글 상단 썸네일과 og:image 메타태그가 즉시 교체됩니다.<br>
+      이미지는 <b style="color:#ccc">이미지 업로드</b> 탭에서 올린 뒤 URL을 복사해 사용하거나 외부 URL을 직접 입력하세요.
+    </div>
+    <div style="display:flex;gap:10px;margin-bottom:12px">
+      <input class="search-box" type="text" id="cover-search" placeholder="슬러그 또는 제목 검색..." style="flex:1">
+    </div>
+    <div id="cover-list-container"><div class="loading">불러오는 중...</div></div>
+    <div style="margin-top:24px;padding-top:16px;border-top:1px solid #2a2a2a">
+      <h3 style="font-size:.9rem;color:#aaa;margin-bottom:12px">직접 입력으로 커버 교체</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <input type="text" id="cover-slug-input" placeholder="슬러그" style="flex:1;min-width:200px;padding:9px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#fff;font-size:.88rem;outline:none">
+        <input type="text" id="cover-url-input" placeholder="이미지 URL (https://... 또는 /admin/img/...)" style="flex:2;min-width:280px;padding:9px 14px;background:#1a1a1a;border:1px solid #444;border-radius:8px;color:#fff;font-size:.88rem;outline:none">
+        <button class="btn btn-primary btn-sm" id="cover-save-btn" style="padding:9px 18px">저장</button>
+      </div>
+      <div id="cover-preview-wrap" style="margin-top:12px;display:none">
+        <img id="cover-preview" src="" alt="" style="max-width:300px;border-radius:8px;border:1px solid #333;margin-top:4px">
+      </div>
+    </div>
+    <h3 style="margin:20px 0 12px;font-size:.9rem;color:#aaa">현재 커버 override 목록</h3>
+    <div id="cover-overrides-container"><div class="loading">없음</div></div>
+  </div>
+
+  <div class="panel" id="panel-password">
+    <h3 style="font-size:.9rem;color:#aaa;margin-bottom:20px">관리자 비밀번호 변경</h3>
+    <div style="max-width:400px">
+      <div class="form-group">
+        <label>현재 비밀번호</label>
+        <input type="password" id="cur-pwd" class="slug-field" placeholder="현재 비밀번호">
+      </div>
+      <div class="form-group">
+        <label>새 비밀번호</label>
+        <input type="password" id="new-pwd" class="slug-field" placeholder="새 비밀번호 (4자 이상)">
+      </div>
+      <div class="form-group">
+        <label>새 비밀번호 확인</label>
+        <input type="password" id="new-pwd2" class="slug-field" placeholder="새 비밀번호 재입력">
+      </div>
+      <button class="btn btn-primary" id="change-pwd-btn">비밀번호 변경</button>
+      <div id="pwd-msg" style="margin-top:12px;font-size:.85rem"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel-images">
+    <span class="slug-label">대상 글 슬러그</span>
+    <input class="slug-field" type="text" id="target-slug" placeholder="예: winter-humidifier-top3-comparison-2026">
+    <div class="upload-area" id="upload-area">
+      <div style="font-size:2.5rem">📷</div>
+      <p>클릭하거나 이미지를 드래그하세요</p>
+      <p>WebP · JPG · PNG 지원 · 최대 10MB</p>
+      <input type="file" id="file-input" accept="image/*" style="display:none">
+    </div>
+    <div class="preview-box" id="preview-box">
+      <img id="preview-img" src="" alt="">
+      <div style="margin-top:10px"><button class="btn btn-primary btn-sm" id="upload-btn">업로드</button></div>
+    </div>
+    <h3 style="margin:20px 0 12px;font-size:.9rem;color:#aaa">업로드된 이미지</h3>
+    <div id="img-list-container"><div class="loading">불러오는 중...</div></div>
+  </div>
+</div>
+
+<div id="editor-screen">
+  <div class="editor-header">
+    <h2 id="editor-title-label">편집 중</h2>
+    <div class="editor-actions">
+      <button class="btn btn-ghost btn-sm" id="close-editor-btn">← 목록으로</button>
+      <button class="btn btn-ghost btn-sm" id="reset-editor-btn">원본 복구</button>
+      <button class="btn btn-primary btn-sm" id="save-editor-btn">저장</button>
+    </div>
+  </div>
+  <input class="title-input" type="text" id="editor-title-input" placeholder="글 제목">
+  <div class="wysiwyg-toolbar">
+    <button data-cmd="bold"><b>B</b></button>
+    <button data-cmd="italic"><i>I</i></button>
+    <button data-cmd="underline"><u>U</u></button>
+    <div class="sep"></div>
+    <button data-block="h2">H2</button>
+    <button data-block="h3">H3</button>
+    <button data-block="p">P</button>
+    <div class="sep"></div>
+    <button data-cmd="insertUnorderedList">• 목록</button>
+    <button data-cmd="insertOrderedList">1. 번호</button>
+    <div class="sep"></div>
+    <button id="insert-link-btn">링크</button>
+    <button id="insert-img-btn">이미지</button>
+    <div class="sep"></div>
+    <button data-block="blockquote">인용</button>
+    <button data-cmd="removeFormat">서식 제거</button>
+  </div>
+  <div id="editor-content" contenteditable="true" spellcheck="false"></div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+var token = localStorage.getItem('admin_token') || '';
+var allPosts = [];
+var deletedSlugs = new Set();
+var hiddenSlugs = new Set();
+var filteredPosts = [];
+var currentPage = 1;
+var PAGE = 50;
+var editorSlug = '';
+var editorUrl = '';
+var selectedFile = null;
+
+if (token) initAdmin();
+
+document.getElementById('login-btn').addEventListener('click', login);
+document.getElementById('password').addEventListener('keydown', function(e){ if(e.key==='Enter') login(); });
+document.getElementById('logout-btn').addEventListener('click', logout);
+document.getElementById('change-pwd-btn').addEventListener('click', changePassword);
+
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){ x.classList.remove('active'); });
+    document.querySelectorAll('.panel').forEach(function(x){ x.classList.remove('active'); });
+    t.classList.add('active');
+    document.getElementById('panel-'+t.dataset.tab).classList.add('active');
+  });
+});
+
+document.getElementById('search-input').addEventListener('input', filterPosts);
+document.getElementById('cat-filter').addEventListener('change', filterPosts);
+document.getElementById('status-filter').addEventListener('change', filterPosts);
+
+document.getElementById('close-editor-btn').addEventListener('click', closeEditor);
+document.getElementById('save-editor-btn').addEventListener('click', saveEditor);
+document.getElementById('reset-editor-btn').addEventListener('click', resetEditor);
+document.getElementById('insert-link-btn').addEventListener('click', insertLink);
+document.getElementById('insert-img-btn').addEventListener('click', insertImage);
+
+document.querySelectorAll('.wysiwyg-toolbar [data-cmd]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.execCommand(btn.dataset.cmd, false, null);
+    document.getElementById('editor-content').focus();
+  });
+});
+document.querySelectorAll('.wysiwyg-toolbar [data-block]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.execCommand('formatBlock', false, btn.dataset.block);
+    document.getElementById('editor-content').focus();
+  });
+});
+
+document.getElementById('upload-area').addEventListener('click', function(){ document.getElementById('file-input').click(); });
+document.getElementById('file-input').addEventListener('change', previewFile);
+document.getElementById('upload-btn').addEventListener('click', uploadImage);
+var uploadArea = document.getElementById('upload-area');
+uploadArea.addEventListener('dragover', function(e){ e.preventDefault(); uploadArea.classList.add('drag-over'); });
+uploadArea.addEventListener('dragleave', function(){ uploadArea.classList.remove('drag-over'); });
+uploadArea.addEventListener('drop', function(e){
+  e.preventDefault(); uploadArea.classList.remove('drag-over');
+  if(e.dataTransfer.files[0]){ document.getElementById('file-input').files = e.dataTransfer.files; previewFile(); }
+});
+
+// ---- 인증 ----
+async function login() {
+  var u = document.getElementById('username').value.trim();
+  var p = document.getElementById('password').value;
+  document.getElementById('login-error').textContent = '';
+  if(!u||!p){ document.getElementById('login-error').textContent='아이디와 비밀번호를 입력하세요.'; return; }
+  try {
+    var res = await fetch('/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,password:p})});
+    var d = await res.json();
+    if(!res.ok){ document.getElementById('login-error').textContent = d.error||'로그인 실패'; return; }
+    token = d.token;
+    localStorage.setItem('admin_token', token);
+    initAdmin();
+  } catch(e) {
+    document.getElementById('login-error').textContent = '서버 오류: '+e.message;
+  }
+}
+
+function logout(){
+  token=''; localStorage.removeItem('admin_token'); location.reload();
+}
+
+async function changePassword(){
+  var cur = document.getElementById('cur-pwd').value;
+  var nw = document.getElementById('new-pwd').value;
+  var nw2 = document.getElementById('new-pwd2').value;
+  var msg = document.getElementById('pwd-msg');
+  if(!cur||!nw||!nw2){ msg.style.color='#fc8181'; msg.textContent='모든 항목을 입력하세요.'; return; }
+  if(nw!==nw2){ msg.style.color='#fc8181'; msg.textContent='새 비밀번호가 일치하지 않습니다.'; return; }
+  if(nw.length<4){ msg.style.color='#fc8181'; msg.textContent='새 비밀번호는 4자 이상이어야 합니다.'; return; }
+  try {
+    var res = await fetch('/admin/api/change-password',{method:'POST',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({currentPassword:cur,newPassword:nw})});
+    var d = await res.json();
+    if(!res.ok){ msg.style.color='#fc8181'; msg.textContent=d.error||'변경 실패'; return; }
+    msg.style.color='#48bb78'; msg.textContent='비밀번호가 변경됐습니다. 다음 로그인부터 적용됩니다.';
+    document.getElementById('cur-pwd').value='';
+    document.getElementById('new-pwd').value='';
+    document.getElementById('new-pwd2').value='';
+  } catch(e) {
+    msg.style.color='#fc8181'; msg.textContent='서버 오류: '+e.message;
+  }
+}
+
+function initAdmin(){
+  document.getElementById('login-screen').style.display='none';
+  document.getElementById('admin-screen').style.display='block';
+  loadAll();
+  loadImages();
+  loadCoverOverrides();
+}
+
+// permalink → slug/cat/url
+function parsePermalink(permalink){
+  try {
+    var url = new URL(permalink);
+    var parts = url.pathname.replace(/\/$/,'').split('/').filter(Boolean);
+    return { slug: parts[parts.length-1]||'', cat: parts[parts.length-2]||'', url: url.pathname };
+  } catch(e) {
+    return { slug:'', cat:'', url:'/' };
+  }
+}
+
+// ---- 글 관리 ----
+async function loadAll(){
+  document.getElementById('posts-container').innerHTML='<div class="loading">불러오는 중...</div>';
+  try {
+    var results = await Promise.all([
+      fetch('/admin/api/posts',{headers:{'x-auth-token':token}}),
+      fetch('/index.json')
+    ]);
+    var statusRes = results[0], indexRes = results[1];
+    if(statusRes.status===401){ logout(); return; }
+    var status = await statusRes.json();
+    deletedSlugs = new Set(status.deleted||[]);
+    hiddenSlugs = new Set(status.hidden||[]);
+    var idx = await indexRes.json();
+    allPosts = idx.map(function(p){
+      var parsed = parsePermalink(p.permalink);
+      return { title: p.title||'(제목 없음)', date: p.date||'', slug: parsed.slug, cat: parsed.cat, url: parsed.url, permalink: p.permalink };
+    }).filter(function(p){ return p.slug; }).sort(function(a,b){ return b.date.localeCompare(a.date); });
+
+    var cats = [...new Set(allPosts.map(function(p){ return p.cat; }))].sort();
+    var sel = document.getElementById('cat-filter');
+    while(sel.options.length>1) sel.remove(1);
+    cats.forEach(function(c){ var o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
+    filterPosts();
+  } catch(e) {
+    document.getElementById('posts-container').innerHTML='<div class="loading" style="color:#fc8181">로드 오류: '+e.message+'</div>';
+  }
+}
+
+function getStatus(slug){
+  if(deletedSlugs.has(slug)) return 'deleted';
+  if(hiddenSlugs.has(slug)) return 'hidden';
+  return 'live';
+}
+
+function filterPosts(){
+  var q = document.getElementById('search-input').value.toLowerCase();
+  var cat = document.getElementById('cat-filter').value;
+  var st = document.getElementById('status-filter').value;
+  filteredPosts = allPosts.filter(function(p){
+    if(q && !p.title.toLowerCase().includes(q) && !p.slug.toLowerCase().includes(q)) return false;
+    if(cat && p.cat!==cat) return false;
+    if(st && getStatus(p.slug)!==st) return false;
+    return true;
+  });
+  currentPage=1;
+  renderPosts();
+}
+
+function renderPosts(){
+  var total = filteredPosts.length;
+  var start = (currentPage-1)*PAGE;
+  var pageItems = filteredPosts.slice(start, start+PAGE);
+  var totalPages = Math.ceil(total/PAGE);
+
+  var liveCount = allPosts.filter(function(p){ return getStatus(p.slug)==='live'; }).length;
+  var hiddenCount = allPosts.filter(function(p){ return getStatus(p.slug)==='hidden'; }).length;
+  document.getElementById('stat-bar').innerHTML = '전체 <span>'+allPosts.length+'</span>개 · 게시 중 <span>'+liveCount+'</span> · 숨김 <span>'+hiddenCount+'</span> · 표시 <span>'+total+'</span>개';
+
+  var tbody = document.createElement('tbody');
+  pageItems.forEach(function(p, i){
+    var globalIdx = start+i;
+    var st = getStatus(p.slug);
+    var isLive = st==='live', isHidden = st==='hidden', isDel = st==='deleted';
+    var tr = document.createElement('tr');
+    if(isDel) tr.className='deleted-row';
+
+    var tdTitle = document.createElement('td'); tdTitle.className='post-title';
+    var a = document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.textContent=p.title;
+    tdTitle.appendChild(a);
+
+    var tdCat = document.createElement('td');
+    var catSpan = document.createElement('span'); catSpan.className='post-cat'; catSpan.textContent=p.cat;
+    tdCat.appendChild(catSpan);
+
+    var tdDate = document.createElement('td'); tdDate.className='post-date'; tdDate.textContent=p.date;
+
+    var tdStatus = document.createElement('td');
+    var sg = document.createElement('div'); sg.className='status-group';
+    var btnLive = document.createElement('button');
+    btnLive.className='status-btn btn-live'+(isLive?' active':'');
+    btnLive.textContent='게시 중';
+    (function(idx){ btnLive.addEventListener('click', function(){ setStatus(idx,'show'); }); })(globalIdx);
+    var btnHide = document.createElement('button');
+    btnHide.className='status-btn btn-hide'+(isHidden?' active':'');
+    btnHide.textContent='숨기기';
+    (function(idx){ btnHide.addEventListener('click', function(){ setStatus(idx,'hide'); }); })(globalIdx);
+    sg.appendChild(btnLive); sg.appendChild(btnHide); tdStatus.appendChild(sg);
+
+    var tdActions = document.createElement('td');
+    var actDiv = document.createElement('div'); actDiv.className='actions';
+    if(isDel){
+      var restoreBtn = document.createElement('button'); restoreBtn.className='btn btn-green btn-sm'; restoreBtn.textContent='복구';
+      (function(idx){ restoreBtn.addEventListener('click', function(){ restorePost(idx); }); })(globalIdx);
+      actDiv.appendChild(restoreBtn);
+    } else {
+      var editBtn = document.createElement('button'); editBtn.className='btn btn-ghost btn-sm'; editBtn.textContent='수정';
+      (function(idx){ editBtn.addEventListener('click', function(){ openEditor(idx); }); })(globalIdx);
+      var delBtn = document.createElement('button'); delBtn.className='btn btn-danger btn-sm'; delBtn.textContent='삭제';
+      (function(idx){ delBtn.addEventListener('click', function(){ deletePost(idx); }); })(globalIdx);
+      actDiv.appendChild(editBtn); actDiv.appendChild(delBtn);
+    }
+    tdActions.appendChild(actDiv);
+
+    tr.appendChild(tdTitle); tr.appendChild(tdCat); tr.appendChild(tdDate); tr.appendChild(tdStatus); tr.appendChild(tdActions);
+    tbody.appendChild(tr);
+  });
+
+  var table = document.createElement('table'); table.className='post-table';
+  var thead = document.createElement('thead');
+  thead.innerHTML='<tr><th>제목</th><th>카테고리</th><th>작성일</th><th>상태</th><th>작업</th></tr>';
+  table.appendChild(thead); table.appendChild(tbody);
+  var container = document.getElementById('posts-container');
+  container.innerHTML=''; container.appendChild(table);
+
+  var pgHtml='';
+  if(totalPages>1){
+    for(var i=1;i<=Math.min(totalPages,20);i++)
+      pgHtml+='<button class="pg-btn'+(i===currentPage?' active':'')+'" data-page="'+i+'">'+i+'</button>';
+  }
+  document.getElementById('pagination').innerHTML=pgHtml;
+  document.querySelectorAll('.pg-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentPage=parseInt(btn.dataset.page); renderPosts(); window.scrollTo(0,160);
+    });
+  });
+}
+
+// ---- 상태 변경 ----
+async function setStatus(idx, action){
+  var p = filteredPosts[idx]; if(!p) return;
+  try {
+    var res = await fetch('/admin/api/posts',{method:'PATCH',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:p.slug,action:action})});
+    if(res.ok){
+      if(action==='hide'){ hiddenSlugs.add(p.slug); deletedSlugs.delete(p.slug); }
+      else if(action==='show'){ hiddenSlugs.delete(p.slug); }
+      renderPosts();
+      showToast(action==='hide'?'숨김 처리됨':'게시 중으로 변경됨','success');
+    } else {
+      var d=await res.json(); showToast('오류: '+(d.error||res.status),'error');
+    }
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+async function deletePost(idx){
+  var p = filteredPosts[idx]; if(!p) return;
+  if(!confirm('"'+p.title+'"\n\n이 글을 삭제하겠습니까? (삭제 후 복구 가능)')) return;
+  try {
+    var res = await fetch('/admin/api/posts',{method:'DELETE',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:p.slug,full_path:p.url})});
+    if(res.ok){ deletedSlugs.add(p.slug); hiddenSlugs.delete(p.slug); renderPosts(); showToast('삭제됨','success'); }
+    else showToast('삭제 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+async function restorePost(idx){
+  var p = filteredPosts[idx]; if(!p) return;
+  try {
+    var res = await fetch('/admin/api/posts',{method:'PATCH',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:p.slug,action:'restore'})});
+    if(res.ok){ deletedSlugs.delete(p.slug); renderPosts(); showToast('복구됨','success'); }
+    else showToast('복구 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+// ---- 편집창 ----
+async function openEditor(idx){
+  var p = filteredPosts[idx]; if(!p) return;
+  editorSlug = p.slug; editorUrl = p.url;
+  document.getElementById('editor-title-label').textContent = p.title;
+  document.getElementById('editor-title-input').value = p.title;
+  document.getElementById('editor-content').innerHTML = '<p style="color:#555">불러오는 중...</p>';
+  document.getElementById('admin-screen').style.display='none';
+  document.getElementById('editor-screen').style.display='block';
+  try {
+    var res = await fetch('/admin/api/editor?slug='+encodeURIComponent(p.slug)+'&url='+encodeURIComponent(p.url),{headers:{'x-auth-token':token}});
+    var d = await res.json();
+    document.getElementById('editor-content').innerHTML = d.html||'<p>내용을 불러올 수 없습니다.</p>';
+    if(d.title) document.getElementById('editor-title-input').value = d.title;
+  } catch(e){
+    document.getElementById('editor-content').innerHTML='<p style="color:#fc8181">로드 오류: '+e.message+'</p>';
+  }
+}
+
+function closeEditor(){
+  document.getElementById('editor-screen').style.display='none';
+  document.getElementById('admin-screen').style.display='block';
+}
+
+async function saveEditor(){
+  var html = document.getElementById('editor-content').innerHTML;
+  var title = document.getElementById('editor-title-input').value;
+  if(!html.trim()){ showToast('내용이 비어 있습니다','error'); return; }
+  try {
+    var res = await fetch('/admin/api/editor',{method:'POST',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:editorSlug,html:html,title:title})});
+    if(res.ok) showToast('저장됨','success');
+    else showToast('저장 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+async function resetEditor(){
+  if(!confirm('편집 내용을 삭제하고 원본으로 복구하겠습니까?')) return;
+  try {
+    var res = await fetch('/admin/api/editor',{method:'DELETE',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:editorSlug})});
+    if(res.ok){
+      showToast('원본으로 복구됨','success');
+      var r2 = await fetch('/admin/api/editor?slug='+encodeURIComponent(editorSlug)+'&url='+encodeURIComponent(editorUrl),{headers:{'x-auth-token':token}});
+      var d = await r2.json();
+      document.getElementById('editor-content').innerHTML = d.html||'<p></p>';
+    } else showToast('복구 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+function insertLink(){
+  var url = prompt('링크 URL:'); if(!url) return;
+  document.execCommand('createLink',false,url);
+}
+function insertImage(){
+  var url = prompt('이미지 URL:'); if(!url) return;
+  document.execCommand('insertImage',false,url);
+}
+
+// ---- 이미지 업로드 ----
+function previewFile(){
+  var f = document.getElementById('file-input').files[0]; if(!f) return;
+  selectedFile = f;
+  var r = new FileReader();
+  r.onload = function(e){ document.getElementById('preview-img').src=e.target.result; document.getElementById('preview-box').style.display='block'; };
+  r.readAsDataURL(f);
+}
+
+async function uploadImage(){
+  var slug = document.getElementById('target-slug').value.trim();
+  if(!slug){ showToast('슬러그를 입력하세요','error'); return; }
+  if(!selectedFile){ showToast('파일을 선택하세요','error'); return; }
+  if(selectedFile.size>10*1024*1024){ showToast('10MB 이하만 가능합니다','error'); return; }
+  var fd = new FormData(); fd.append('file',selectedFile); fd.append('slug',slug);
+  showToast('업로드 중...','success');
+  try {
+    var res = await fetch('/admin/api/images',{method:'POST',headers:{'x-auth-token':token},body:fd});
+    if(res.ok){ showToast('업로드 완료','success'); document.getElementById('target-slug').value=''; document.getElementById('preview-box').style.display='none'; selectedFile=null; loadImages(); }
+    else showToast('업로드 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+async function loadImages(){
+  try {
+    var res = await fetch('/admin/api/images',{headers:{'x-auth-token':token}});
+    if(!res.ok) return;
+    var list = await res.json();
+    if(!list.length){ document.getElementById('img-list-container').innerHTML='<div class="loading">없음</div>'; return; }
+    var table = document.createElement('table'); table.className='img-table';
+    table.innerHTML='<thead><tr><th>슬러그</th><th>업로드 시각</th><th>미리보기</th></tr></thead>';
+    var tb = document.createElement('tbody');
+    list.forEach(function(item){
+      var tr = document.createElement('tr');
+      var td1=document.createElement('td'); td1.textContent=item.slug;
+      var td2=document.createElement('td'); td2.textContent=new Date(item.uploaded_at).toLocaleString('ko-KR');
+      var td3=document.createElement('td'); var lnk=document.createElement('a'); lnk.href='/admin/img/'+item.kv_key; lnk.target='_blank'; lnk.textContent='보기'; td3.appendChild(lnk);
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tb.appendChild(tr);
+    });
+    table.appendChild(tb);
+    var c=document.getElementById('img-list-container'); c.innerHTML=''; c.appendChild(table);
+  } catch(e){}
+}
+
+function showToast(msg,type){
+  var t=document.getElementById('toast'); t.textContent=msg; t.className='show '+type;
+  setTimeout(function(){ t.className=''; },2500);
+}
+
+// ---- 커버 썸네일 ----
+var coverSearchTimer = null;
+document.getElementById('cover-search').addEventListener('input', function(){
+  clearTimeout(coverSearchTimer);
+  coverSearchTimer = setTimeout(renderCoverList, 300);
+});
+document.getElementById('cover-url-input').addEventListener('input', function(){
+  var url = this.value.trim();
+  var wrap = document.getElementById('cover-preview-wrap');
+  if(url){ document.getElementById('cover-preview').src=url; wrap.style.display='block'; }
+  else wrap.style.display='none';
+});
+document.getElementById('cover-save-btn').addEventListener('click', saveCoverOverride);
+
+function renderCoverList(){
+  var q = document.getElementById('cover-search').value.toLowerCase();
+  var items = q ? allPosts.filter(function(p){ return p.slug.includes(q)||p.title.toLowerCase().includes(q); }) : allPosts.slice(0,30);
+  if(!items.length){ document.getElementById('cover-list-container').innerHTML='<div class="loading">검색 결과 없음</div>'; return; }
+  var table = document.createElement('table'); table.className='post-table';
+  var thead = document.createElement('thead');
+  thead.innerHTML='<tr><th>제목</th><th>카테고리</th><th>현재 커버</th><th>작업</th></tr>';
+  table.appendChild(thead);
+  var tbody = document.createElement('tbody');
+  items.forEach(function(p){
+    var tr = document.createElement('tr');
+    var tdTitle = document.createElement('td'); tdTitle.className='post-title';
+    var a = document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.textContent=p.title;
+    tdTitle.appendChild(a);
+    var tdCat = document.createElement('td');
+    var cs = document.createElement('span'); cs.className='post-cat'; cs.textContent=p.cat; tdCat.appendChild(cs);
+    var tdCover = document.createElement('td');
+    // 커버 URL: permalink + slug-thumb.webp (Hugo Page Bundle 기본)
+    var defaultCover = p.permalink + p.slug + '-thumb.webp';
+    var imgWrap = document.createElement('div'); imgWrap.style.cssText='display:flex;align-items:center;gap:8px';
+    var img = document.createElement('img'); img.src=defaultCover; img.style.cssText='width:60px;height:40px;object-fit:cover;border-radius:4px;border:1px solid #333';
+    img.onerror=function(){ this.style.display='none'; };
+    imgWrap.appendChild(img);
+    tdCover.appendChild(imgWrap);
+    var tdAct = document.createElement('td');
+    var editBtn = document.createElement('button'); editBtn.className='btn btn-ghost btn-sm'; editBtn.textContent='커버 교체';
+    (function(post){ editBtn.addEventListener('click', function(){
+      document.getElementById('cover-slug-input').value = post.slug;
+      document.getElementById('cover-url-input').value = '';
+      document.getElementById('cover-preview-wrap').style.display='none';
+      document.getElementById('cover-url-input').focus();
+      document.querySelector('.tab[data-tab="cover"]').scrollIntoView({behavior:'smooth',block:'nearest'});
+    }); })(p);
+    tdAct.appendChild(editBtn);
+    tr.appendChild(tdTitle); tr.appendChild(tdCat); tr.appendChild(tdCover); tr.appendChild(tdAct);
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  var c=document.getElementById('cover-list-container'); c.innerHTML=''; c.appendChild(table);
+}
+
+async function saveCoverOverride(){
+  var slug = document.getElementById('cover-slug-input').value.trim();
+  var url = document.getElementById('cover-url-input').value.trim();
+  if(!slug||!url){ showToast('슬러그와 이미지 URL을 입력하세요','error'); return; }
+  try {
+    var res = await fetch('/admin/api/cover',{method:'POST',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:slug,image_url:url})});
+    if(res.ok){ showToast('커버 이미지 저장됨','success'); loadCoverOverrides(); document.getElementById('cover-slug-input').value=''; document.getElementById('cover-url-input').value=''; document.getElementById('cover-preview-wrap').style.display='none'; }
+    else showToast('저장 실패','error');
+  } catch(e){ showToast('네트워크 오류','error'); }
+}
+
+async function loadCoverOverrides(){
+  try {
+    var res = await fetch('/admin/api/cover',{headers:{'x-auth-token':token}});
+    if(!res.ok) return;
+    var list = await res.json();
+    if(!list.length){ document.getElementById('cover-overrides-container').innerHTML='<div class="loading">없음</div>'; return; }
+    var table = document.createElement('table'); table.className='img-table';
+    table.innerHTML='<thead><tr><th>슬러그</th><th>이미지 URL</th><th>미리보기</th><th>삭제</th></tr></thead>';
+    var tb = document.createElement('tbody');
+    list.forEach(function(item){
+      var tr = document.createElement('tr');
+      var td1=document.createElement('td'); td1.textContent=item.slug; td1.style.maxWidth='180px';
+      var td2=document.createElement('td'); var lnk=document.createElement('a'); lnk.href=item.image_url; lnk.target='_blank'; lnk.textContent=item.image_url.slice(0,40)+(item.image_url.length>40?'…':''); lnk.style.color='#4a9eff'; td2.appendChild(lnk);
+      var td3=document.createElement('td'); var img=document.createElement('img'); img.src=item.image_url; img.style.cssText='width:70px;height:46px;object-fit:cover;border-radius:4px;border:1px solid #333'; img.onerror=function(){this.style.display='none';}; td3.appendChild(img);
+      var td4=document.createElement('td'); var delBtn=document.createElement('button'); delBtn.className='btn btn-danger btn-sm'; delBtn.textContent='삭제';
+      (function(slug){ delBtn.addEventListener('click', async function(){
+        if(!confirm(slug+' 커버 override를 삭제하겠습니까?')) return;
+        var r=await fetch('/admin/api/cover',{method:'DELETE',headers:{'Content-Type':'application/json','x-auth-token':token},body:JSON.stringify({slug:slug})});
+        if(r.ok){ showToast('삭제됨','success'); loadCoverOverrides(); }
+      }); })(item.slug);
+      td4.appendChild(delBtn);
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4); tb.appendChild(tr);
+    });
+    table.appendChild(tb);
+    var c=document.getElementById('cover-overrides-container'); c.innerHTML=''; c.appendChild(table);
+  } catch(e){}
+}
+
+// 커버 탭 열릴 때 목록 로드
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click', function(){
+    if(t.dataset.tab==='cover'){ renderCoverList(); loadCoverOverrides(); }
+  });
+});
+</script>
+</body>
+</html>

@@ -21,8 +21,6 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: write
-      pages: write
-      id-token: write
 
     steps:
       - name: Checkout
@@ -90,13 +88,12 @@ jobs:
           HUGO_ENVIRONMENT: production
         run: hugo --minify
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
         with:
-          path: ./public
-
-      - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=bimil-gohaesungsa
 
       # 텔레그램 완료 알림 (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID 시크릿 설정 시 활성화)
       - name: Notify Telegram
