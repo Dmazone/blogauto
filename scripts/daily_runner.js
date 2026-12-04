@@ -146,16 +146,16 @@ async function main() {
       : [...SECTIONS.filter(s => s.group === todayGroup), ...dailySections];
 
   // ── 브라우저 모드 초기화 ────────────────────────────────────────────────
-  const { GeminiSession } = await import('./gemini_browser.js');
   const gemUrl = process.env.GEMINI_GEM_URL || null;
-  const geminiSession = new GeminiSession({ headless: false, gemUrl });
-  await geminiSession.init();
-  setGeminiBrowserSession(geminiSession);
   if (gemUrl) {
+    const { GeminiSession } = await import('./gemini_browser.js');
+    const geminiSession = new GeminiSession({ headless: !!process.env.CI, gemUrl });
+    await geminiSession.init();
+    setGeminiBrowserSession(geminiSession);
     const modeLabel = gemUrl.includes('/notebook/') ? 'Notebook 모드' : 'Gem 모드';
     log('💎', `${modeLabel}: ${gemUrl}`);
   } else {
-    log('⚠️', 'GEMINI_GEM_URL 미설정 → 일반 채팅 사용');
+    log('⚠️', 'GEMINI_GEM_URL 미설정 → Claude API 전용 모드');
   }
 
   log('🚀', `daily_runner 시작 — 그룹 ${todayGroup} / ${targetSections.length}개 섹션`);

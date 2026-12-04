@@ -5,6 +5,24 @@ export async function onRequest(context) {
 
   if (path.startsWith('/admin')) return next();
 
+  // 목록 페이지: hidden_posts 슬러그를 JS로 클라이언트에서 제거
+  const isListPage = path === '/' || /^\/page\/\d+\/?$/.test(path) || /^\/categories/.test(path);
+  if (isListPage) {
+    try {
+      const hiddenResult = await env.bimil_cms.prepare('SELECT slug FROM hidden_posts').all();
+      const hiddenSlugs = hiddenResult.results.map(r => r.slug);
+      if (hiddenSlugs.length > 0) {
+        const original = await next();
+        let html = await original.text();
+        const hiddenJson = JSON.stringify(hiddenSlugs);
+        const script = `<script>(function(){var h=${hiddenJson};document.querySelectorAll('a[href]').forEach(function(a){if(h.some(function(s){return a.href.indexOf(s)>-1})){var p=a.closest('article.post-entry')||a.closest('li');if(p)p.style.display='none';}});})();</script>`;
+        html = html.replace('</body>', script + '</body>');
+        return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+      }
+    } catch {}
+    return next();
+  }
+
   try {
     const slug = path.replace(/\/$/, '').split('/').pop();
     if (slug && slug.length > 3) {
