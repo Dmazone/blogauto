@@ -9,8 +9,6 @@
     {{- $res := $pg.Resources.GetMatch (printf "*%s*" .) }}
     {{- if $res }}
       {{- $imgSrc = $res.Permalink }}
-    {{- else }}
-      {{- $imgSrc = . }}
     {{- end }}
   {{- end }}
   <a class="prev" href="{{ $pg.Permalink }}">
@@ -32,8 +30,6 @@
     {{- $res := $pg.Resources.GetMatch (printf "*%s*" .) }}
     {{- if $res }}
       {{- $imgSrc = $res.Permalink }}
-    {{- else }}
-      {{- $imgSrc = . }}
     {{- end }}
   {{- end }}
   <a class="next" href="{{ $pg.Permalink }}">

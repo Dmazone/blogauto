@@ -27,8 +27,6 @@
         {{- $imgSrc = $res.Permalink }}
       {{- else if $pg.Params.cover.relative }}
         {{- $imgSrc = (path.Join $pg.RelPermalink .) | absURL }}
-      {{- else }}
-        {{- $imgSrc = . | absURL }}
       {{- end }}
     {{- end }}
     <a href="{{ $pg.Permalink }}" class="related-post-card">
