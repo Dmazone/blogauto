@@ -11,6 +11,13 @@ cover:
   image: "2026-apple-iphone-duo-october-foldable-shift-thumb.webp"
   alt: "iPhone Duo: Why October Launch Shakes Foldables thumbnail"
   hiddenInSingle: true
+faq:
+  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
+    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
+  - q: "미국 경제 지표는 어디서 확인하나요?"
+    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
+  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
+    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
 ---
 
 The smartphone landscape faces a critical inflection point as the **iPhone Duo** heads toward an October release, challenging the flexible display market that Android flagships have spent years standardizing. Apple’s entry forces a massive reassessment of hardware durability, software workflows, and component supply dynamics across the globe. For mobile enthusiasts and enterprise users tracking the shift toward flexible computing, this launch signals the end of the experimental era for dual-screen devices.

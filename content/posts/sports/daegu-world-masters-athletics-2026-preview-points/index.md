@@ -11,6 +11,13 @@ cover:
   image: "daegu-world-masters-athletics-2026-preview-points-thumb.webp"
   alt: "대구세계마스터즈육상 개막 핵심 5가지 썸네일"
   hiddenInSingle: true
+faq:
+  - q: "스포츠 경기 일정과 중계는 어디서 확인하나요?"
+    a: "네이버 스포츠, 스포티비나우, 각 연맹 공식 홈페이지에서 경기 일정과 중계 채널을 확인할 수 있습니다. OTT 플랫폼별 스포츠 중계 현황도 미리 확인하세요."
+  - q: "선수 성적·순위·이적 정보는 어디서 보나요?"
+    a: "Transfermarkt, 각 리그 공식 홈페이지, Sofascore 등에서 실시간 성적과 선수 데이터를 확인할 수 있습니다."
+  - q: "스포츠 관람·운동에 필요한 용품은 어디서 구매하나요?"
+    a: "스포츠 용품, 직관 굿즈, 운동기구를 쿠팡에서 비교하고 구매할 수 있습니다."
 ---
 
 ![대구세계마스터즈육상 개막 핵심 5가지](daegu-world-masters-athletics-2026-preview-points-01.webp)

@@ -11,6 +11,13 @@ cover:
   image: "2026-coreweave-cds-default-risk-ai-debt-bubble-thumb.webp"
   alt: "CoreWeave CDS Default Risk: Is AI Debt Unraveling? thumbnail"
   hiddenInSingle: true
+faq:
+  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
+    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
+  - q: "미국 경제 지표는 어디서 확인하나요?"
+    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
+  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
+    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
 ---
 
 Financial markets are confronting an unprecedented stress test as surging **CoreWeave CDS default risk** sends shockwaves through artificial intelligence infrastructure financing. Credit default swap spreads on the specialized GPU cloud provider broke past 1,140 basis points, forcing fixed-income desks to reprice high-yield obligations across the entire neocloud ecosystem. The dramatic spike exposes how aggressive, debt-financed cluster expansions are colliding head-on with near-term cash flow constraints.
@@ -99,3 +106,7 @@ Private credit lenders who aggressively backed shell facilities, liquid-cooling 
 ### The Enterprise Threat: Oracle's Rising Credit Spreads and Downgrade Risks
 
 Widening risk premiums have begun reaching legacy tech giants. The five-year CDS spread on **Oracle** jumped to **282 basis points**, climbing 10% to 12% over a single week.
+
+**함께 읽으면 좋은 글**
+- [iPhone Duo: Why October Launch Shakes Foldables](/posts/us-trends/2026-apple-iphone-duo-october-foldable-shift/)
+- [2026 Nobel Chemistry Prize: Why Chirality Matters](/posts/us-trends/nobel-chemistry-prize-2026-chirality-pharma-impact/)

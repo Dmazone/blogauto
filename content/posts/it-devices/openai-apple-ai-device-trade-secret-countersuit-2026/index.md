@@ -11,6 +11,13 @@ cover:
   image: "openai-apple-ai-device-trade-secret-countersuit-2026-thumb.webp"
   alt: "오픈AI 애플 AI 기기, 진짜 판도 바꿀까 썸네일"
   hiddenInSingle: true
+faq:
+  - q: "IT 기기 구매 전 비교 사이트는 어디가 좋나요?"
+    a: "다나와(danawa.com), 에누리(enuri.com)에서 가격 비교를 하고, 유튜브 리뷰와 커뮤니티 사용기를 함께 참고하면 합리적인 선택을 할 수 있습니다."
+  - q: "중고 IT 기기는 어디서 거래하면 안전한가요?"
+    a: "번개장터, 중고나라에서 직거래 또는 안전결제를 이용하고, 직접 테스트 후 구매하는 것이 좋습니다. AS 여부도 반드시 확인하세요."
+  - q: "최신 IT 기기를 가장 빠르게 구매하려면?"
+    a: "쿠팡 로켓직구·로켓배송으로 최신 전자기기를 빠르게 받아볼 수 있습니다."
 ---
 
 ![오픈AI 애플 AI 기기, 진짜 판도 바꿀까](openai-apple-ai-device-trade-secret-countersuit-2026-01.webp)

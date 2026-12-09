@@ -11,6 +11,13 @@ cover:
   image: "europe-football-transfer-deadline-2026-last-deals-thumb.webp"
   alt: "해외축구 이적시장 마감 진짜 놓치면 안 될 3가지 썸네일"
   hiddenInSingle: true
+faq:
+  - q: "스포츠 경기 일정과 중계는 어디서 확인하나요?"
+    a: "네이버 스포츠, 스포티비나우, 각 연맹 공식 홈페이지에서 경기 일정과 중계 채널을 확인할 수 있습니다. OTT 플랫폼별 스포츠 중계 현황도 미리 확인하세요."
+  - q: "선수 성적·순위·이적 정보는 어디서 보나요?"
+    a: "Transfermarkt, 각 리그 공식 홈페이지, Sofascore 등에서 실시간 성적과 선수 데이터를 확인할 수 있습니다."
+  - q: "스포츠 관람·운동에 필요한 용품은 어디서 구매하나요?"
+    a: "스포츠 용품, 직관 굿즈, 운동기구를 쿠팡에서 비교하고 구매할 수 있습니다."
 ---
 
 [날짜: 2026-09-03] [섹션: 스포츠] [제목: 해외축구 이적시장 마감 진짜 놓치면 안 될 3가지```markdown
@@ -126,5 +133,9 @@ FC 바르셀로나는 최근 매 시즌 라리가 재정적 페어플레이(FFP)
 
 * [관련 글: 2026-27 시즌 프리미어리그 개막전 전술 분석 및 순위 예측](https://example.com/epl-2026-tactics)
 * [관련 글: UEFA 챔피언스리그 개편안 세부 규정과 구단별 수익 변화](https://example.com/ucl-2026-financial-rules)
+
+**함께 읽으면 좋은 글**
+- [2026 연말정산 달라지는 점 핵심만 총정리](/posts/sports/2026-year-end-tax-settlement-changes/)
+- [신지아 NHK 트로피 우승, 진짜 대박일까?](/posts/sports/shin-jia-nhk-trophy-gold-2026-849594/)
 
 #해외축구 #이적시장 #데드라인데이 #프리미어리그 #라리가 #분데스리가 #세리에A #오피셜 #FFP #사우디프로리그

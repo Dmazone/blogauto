@@ -11,6 +11,13 @@ cover:
   image: "openai-dots-agent-gpt-6-1-sol-analysis-2026-thumb.webp"
   alt: "OpenAI Dots 발표, 진짜 바뀔까? 썸네일"
   hiddenInSingle: true
+faq:
+  - q: "최신 기술 트렌드를 가장 빠르게 파악하는 방법은?"
+    a: "MIT Technology Review, TechCrunch, 국내는 테크크런치 한국, IT조선 등을 구독하면 최신 기술 소식을 빠르게 접할 수 있습니다. 각 기업 공식 블로그와 프레스룸도 참고하세요."
+  - q: "AI·반도체 등 첨단기술 관련 주식 정보는 어디서 보나요?"
+    a: "네이버 금융, 한국거래소, Yahoo Finance에서 개별 종목 정보를 확인할 수 있습니다. 투자는 반드시 본인 판단과 책임 하에 결정하세요."
+  - q: "최신 스마트기기와 AI 관련 제품은 어디서 구매하나요?"
+    a: "최신 스마트기기, AI 기기, 첨단 가전을 쿠팡에서 비교 구매할 수 있습니다."
 ---
 
 OpenAI가 2026년 10월 1일 개발자 행사에서 차세대 상시형 자율 에이전트 서비스 **OpenAI Dots**와 초저지연 추론 모델 **GPT-6.1 Sol**을 공개했습니다. 사용자가 질문을 던지고 답변을 기다리던 수동형 챗봇 방식에서 벗어나, PC를 끈 상태에서도 클라우드 가상 머신에서 작업을 끝까지 밀어붙이는 상시 구동 인프라로 방향을 틀었습니다.
@@ -97,5 +104,9 @@ GPT-6.1 Sol은 기본 100만 토큰 컨텍스트 윈도우를 지원합니다. �
 
 상시 동작하는 AI 에이전트 파이프라인을 온전하게 관리하려면 모니터링 전용 멀티 디스플레이와 안정적인 입력 환경을 갖춘 하드웨어 구성이 뒷받침되어야 합니다.
 [AI 에이전트 워크플로 구축용 고성능 스마트 IT 기기 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%EA%B8%B0%EA%B8%B0%20AI%EA%B8%B0%EA%B8%B0&sourceType=affiliate&trackingCode=AF8691300)
+
+**함께 읽으면 좋은 글**
+- [MS 8월 긴급 패치 핵심 3가지](/posts/latest-tech/ms-patch-tuesday-august-2026-cve-68820/)
+- [2026 연말정산 미리보기 3가지 꿀팁](/posts/latest-tech/2026-year-end-tax-settlement-preview-tips/)
 
 #OpenAI #OpenAIDots #GPT61Sol #AIAgent #자율에이전트 #업무자동화 #ChatGPTSpace #AI트렌드

@@ -11,6 +11,13 @@ cover:
   image: "2026-copper-deficit-ai-data-centers-infrastructure-crisis-thumb.webp"
   alt: "Copper Deficit 2026: Why AI Data Centers Face a Crisis thumbnail"
   hiddenInSingle: true
+faq:
+  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
+    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
+  - q: "미국 경제 지표는 어디서 확인하나요?"
+    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
+  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
+    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
 ---
 
 The accelerated buildout of hyperscale compute campuses has run headfirst into a hard physical constraint: the **Copper Deficit 2026**. While billions flowed into next-gen silicon accelerators and multi-megawatt training clusters, the upstream metals supply chain stalled. Surging demand for refined red metal is colliding with structural mine exhaustion, forcing cloud operators and utility planners into a fierce procurement bottleneck for the conductive backbone of modern electrification.
@@ -95,5 +102,9 @@ Tracking the severity of this constraint requires watching upstream smelter term
 Securing clean power distribution and surge protection remains essential across both industrial campuses and personal high-performance setups.
 
 [고성능 멀티탭 및 서지보호기 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B3%A0%EC%84%B1%EB%8A%A5%20%EC%84%9C%EC%A7%80%EB%B3%B4%ED%98%B8%EA%B8%B0%20%EB%A9%80%ED%8B%B0%ED%83%AD&sourceType=affiliate&trackingCode=AF8691300)
+
+**함께 읽으면 좋은 글**
+- [글로벌 트렌드 키워드 지정 안내](/posts/us-trends/global-trends-keyword-guide-2026/)
+- [Nobel Prize 2026: Top 5 Medicine Discoveries](/posts/us-trends/nobel-prize-2026-medicine-discoveries/)
 
 #GlobalTrends #CopperDeficit #DataCenters #ArtificialIntelligence #Semiconductors #EnergyGrid #Infrastructure #2026Trends

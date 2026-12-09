@@ -11,6 +11,13 @@ cover:
   image: "jensen-huang-resignation-nvidia-korea-ai-alliance-2026-thumb.webp"
   alt: "젠슨 황 사임 후 엔비디아, 한국 AI 동맹 바뀔까 썸네일"
   hiddenInSingle: true
+faq:
+  - q: "최신 기술 트렌드를 가장 빠르게 파악하는 방법은?"
+    a: "MIT Technology Review, TechCrunch, 국내는 테크크런치 한국, IT조선 등을 구독하면 최신 기술 소식을 빠르게 접할 수 있습니다. 각 기업 공식 블로그와 프레스룸도 참고하세요."
+  - q: "AI·반도체 등 첨단기술 관련 주식 정보는 어디서 보나요?"
+    a: "네이버 금융, 한국거래소, Yahoo Finance에서 개별 종목 정보를 확인할 수 있습니다. 투자는 반드시 본인 판단과 책임 하에 결정하세요."
+  - q: "최신 스마트기기와 AI 관련 제품은 어디서 구매하나요?"
+    a: "최신 스마트기기, AI 기기, 첨단 가전을 쿠팡에서 비교 구매할 수 있습니다."
 ---
 
 **젠슨 황 사임 엔비디아** 체제 전환이 전 세계 인공지능(AI) 반도체 시장에 거대한 충격을 안겼다. 2026년 11월 12일 젠슨 황 엔비디아 최고경영자(CEO)의 전격 사임 발표 이후, 국내 주요 대기업들이 맺어온 **GPU 공급 계약**과 피지컬 AI 협력 로드맵에도 불확실성이 커지고 있다. 임시 CEO로 선임된 콜레트 크레스 최고재무책임자(CFO)의 경영 기조 아래 한국 AI 동맹이 맞이할 실질적인 변화를 짚어본다.
@@ -98,5 +105,9 @@ A. 최신 스마트기기, AI 기기, 첨단 가전을 쿠팡에서 비교 구�
 - 온프레미스 서버와 클라우드 자원을 혼합한 하이브리드 AI 아키텍처 구축
 
 [AI 서버 및 워크스테이션 부품 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%9B%8C%ED%81%AC%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C&sourceType=affiliate&trackingCode=AF8691300)
+
+**함께 읽으면 좋은 글**
+- [HBM4 16단 적층의 숨은 진실 3가지](/posts/latest-tech/hbm4-16-layer-base-die-packaging-2026/)
+- [7월 반도체 193% 폭증, AI 거품론 진짜 끝일까?](/posts/latest-tech/korea-semiconductor-export-surge-2026/)
 
 #젠슨황사임 #엔비디아 #한국AI동맹 #GPU공급망 #피지컬AI #콜레트크레스 #AI반도체 #에이전틱AI

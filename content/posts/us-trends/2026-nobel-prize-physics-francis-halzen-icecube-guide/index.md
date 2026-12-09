@@ -11,6 +11,13 @@ cover:
   image: "2026-nobel-prize-physics-francis-halzen-icecube-guide-thumb.webp"
   alt: "2026 Nobel Prize in Physics: Why IceCube Matters thumbnail"
   hiddenInSingle: true
+faq:
+  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
+    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
+  - q: "미국 경제 지표는 어디서 확인하나요?"
+    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
+  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
+    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
 ---
 
 The Royal Swedish Academy of Sciences officially awarded the **2026 Nobel Prize in Physics** to Belgian-American theoretical physicist Francis Halzen for his pioneering leadership of the IceCube Neutrino Observatory. By turning an entire cubic kilometer of pristine Antarctic ice into a cosmic sensor array, Halzen cracked open an entirely new window into the universe, capturing elusive "ghost particles" from the violent edges of deep space. His recognition cements high-energy neutrino astronomy as an indispensable leg of multi-messenger astrophysics alongside traditional optical, radio, and gravitational wave observatories.
@@ -62,3 +69,7 @@ As these daughter particles streak through the ice, their velocity exceeds the l
 > **Cherenkov Radiation:** A coherent, cone-shaped shockwave of blue and ultraviolet light emitted when a charged relativistic particle travels faster than the speed of light in that specific medium—the electromagnetic twin of a supersonic boom.
 
 The submerged optical modules record the arrival timestamps down to single nanoseconds. By mapping the geometric profile of the light cone—whether a straight line track from a muon or an expanding spherical shower from an electron—on-site computing systems calculate the parent neutrino's energy and point of origin with sharp sub-degree precision.
+
+**함께 읽으면 좋은 글**
+- [Jensen Huang Resigns: 5 Facts on Nvidia Megaspeed Scandal](/posts/us-trends/2026-jensen-huang-resigns-nvidia-megaspeed-scandal/)
+- [Nobel Prize 2026: Top 5 Medicine Discoveries](/posts/us-trends/nobel-prize-2026-medicine-discoveries/)

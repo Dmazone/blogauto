@@ -11,6 +11,13 @@ cover:
   image: "2026-microsoft-ai-capex-azure-100b-milestone-thumb.webp"
   alt: "Microsoft 2026 AI CapEx: Why Azure Hit $100B Milestone thumbnail"
   hiddenInSingle: true
+faq:
+  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
+    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
+  - q: "미국 경제 지표는 어디서 확인하나요?"
+    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
+  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
+    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
 ---
 
 Microsoft 2026 AI CapEx strategy has officially silenced skeptics after the tech giant posted stunning fourth-quarter fiscal results on July 29, 2026, driven by record enterprise cloud consumption. By combining high-density GPU cluster deployment with enterprise software integration, Microsoft demonstrated how massive infrastructure outlays convert directly into sustainable revenue growth. As hyperscale cloud infrastructure scales past historic spending records, global enterprise adopters and technology supply chains face a completely transformed operating environment.
