@@ -6,7 +6,7 @@ tags: ["로컬 AI", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "알리바바 Qwen4-35B-A3B의 100만 토큰 로컬 멀티모달 구동 화제와 PC·GPU 사양 요구사항, 실사용 장단점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "local-ai-qwen4-35b-a3b-1m-context-2026-thumb.webp"
   alt: "로컬 AI 진짜 충분할까? Qwen4 핵심 썸네일"

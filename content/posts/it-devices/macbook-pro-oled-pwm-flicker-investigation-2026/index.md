@@ -6,7 +6,7 @@ tags: ["맥북 프로 OLED", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "탠덤 OLED 탑재 신형 맥북 프로의 240Hz PWM 깜빡임과 눈 피로 호소에 애플이 조사에 나선 배경과 구매 전 확인 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "macbook-pro-oled-pwm-flicker-investigation-2026-thumb.webp"
   alt: "맥북 프로 OLED 깜빡임, 진짜 사도 될까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "어제(12월 8일) 오후 서울 롯데호텔 월드에서 열린 '2026 신한 SOL KBO 골든글러브 시상식'에서 KIA 김도영이 97.0%의 압도적 최고 득표율로 3루수 부문과 함께 야수 최초 'MVP·수비상·골든글러브'"
-draft: false
+draft: true
 cover:
   image: "sports-issue-20261208-thumb.webp"
   alt: "'2026 KBO 골든글러브' 시상식 결과 확정 — 썸네일"

@@ -6,7 +6,7 @@ tags: ["5대 은행 대출", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 12월 6일 기준 5대 은행 중 2곳 가계대출 연간 목표 초과 배경과 연말 잔금·입주 자금 한도 점검 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "five-banks-household-loan-limit-dec-2026-thumb.webp"
   alt: "5대 은행 대출 한도, 진짜 줄어들까? 썸네일"

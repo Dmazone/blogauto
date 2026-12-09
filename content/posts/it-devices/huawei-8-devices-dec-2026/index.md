@@ -6,7 +6,7 @@ tags: ["화웨이 신제품", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "12월 10일 공개되는 화웨이 신제품 8종 중 주목할 핵심 기기와 스펙, 구매 전 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   hidden: true
 ---
