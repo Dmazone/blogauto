@@ -671,6 +671,13 @@ function buildFrontMatter(section, topic, outline, dateOverride) {
   const thumbUrl = `${topic.slug}-thumb.webp`;
   const coverAlt = lc.coverAlt(topic.title);
 
+  // FAQ front matter YAML
+  const faqYaml = topic.faq?.length
+    ? `faq:\n${topic.faq.map(f =>
+        `  - q: "${f.q.replace(/"/g, '\\"')}"\n    a: "${f.a.replace(/"/g, '\\"')}"`
+      ).join('\n')}\n`
+    : '';
+
   return (
     `---\n` +
     `title: "${topic.title.replace(/"/g, '\\"')}"\n` +
@@ -685,6 +692,7 @@ function buildFrontMatter(section, topic, outline, dateOverride) {
     `  image: "${thumbUrl}"\n` +
     `  alt: "${coverAlt}"\n` +
     `  hiddenInSingle: true\n` +
+    faqYaml +
     `---\n\n`
   );
 }
@@ -1015,7 +1023,8 @@ ${internalLinksHint}
 ⑥ 분량: ${lc.lengthGuide}
 ⑦ **볼드**, > 인용구, - 불릿 적극 활용 (가독성·체류시간 향상)
 ⑧ 출처 없는 수치·통계 금지, 구체적 사례 반드시 포함
-⑨ 맨 마지막 줄: ${lc.hashtagNote}
+⑨ 해시태그 바로 위에 반드시: ## 자주 묻는 질문 섹션 — ### Q: 질문 내용\nA: 답변 내용 형식으로 3개 (없으면 저장 불가)
+⑩ 맨 마지막 줄: ${lc.hashtagNote}
 ${coupangHint}
 
 [금지 표현]
@@ -1035,6 +1044,7 @@ ${lc.qualityCheck5}
 6. **헤딩 구조** — ## H2 4개와 ### H3가 올바른 마크다운 문법으로 사용됐는지 확인 (숫자 번호 방식이면 ## 문법으로 교체)
 7. **해시태그** — 글 맨 마지막 줄에 ${lc.hashtagNote} 확인, 없으면 반드시 추가
 8. **쿠팡 링크** — 본문에 trackingCode=AF8691300 포함된 쿠팡 링크가 1개 이상 있는지 확인, 없으면 마지막 H2 섹션 끝에 추가
+9. **FAQ 섹션** — 해시태그 바로 위에 `## 자주 묻는 질문` 섹션(### Q: 질문\nA: 답변 형식 3개)이 있는지 확인, 없으면 주제와 관련된 Q/A 3개를 직접 작성해서 추가
 
 수정 후 어떤 부분을 바꿨는지 2~3줄로 요약해줘.`
   );
@@ -1214,6 +1224,13 @@ JSON만 출력 (keys: prompts, 배열 3개):
 
   // Claude 완전 검수 & 직접 수정
   const finalValidated = await claudeFullReviewAndFix(topic, finalBody).catch(() => finalBody);
+
+  // FAQ 파싱 — ## 자주 묻는 질문 섹션에서 Q/A 추출 → front matter faq[] 저장
+  const faqMatches = [...finalValidated.matchAll(/###\s+Q[:：]?\s*([^\n]+)\n+A[:：]?\s*([^\n]+)/g)];
+  if (faqMatches.length > 0) {
+    topic.faq = faqMatches.slice(0, 5).map(m => ({ q: m[1].trim(), a: m[2].trim() }));
+    log('✅', `FAQ 파싱 완료 (${topic.faq.length}개)`);
+  }
 
   // Front matter에 필요한 outline 형태 조립
   const outline = { meta_description: topic.description, sections: [], internal_link: { anchor: '관련 글', path: `/posts/${section.dir}/` } };

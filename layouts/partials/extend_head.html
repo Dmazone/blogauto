@@ -132,6 +132,24 @@
 <link rel="alternate" hreflang="en" href="{{ .Permalink }}" />
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
 {{- end }}
+{{- with .Params.faq -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{{ range $i, $f := . }}{{ if $i }},{{ end }}
+    {
+      "@type": "Question",
+      "name": {{ $f.q | jsonify }},
+      "acceptedAnswer": {"@type": "Answer", "text": {{ $f.a | jsonify }}}
+    }{{ end }}
+  ]
+}
+</script>
+{{- end -}}
+{{- end -}}
+{{- if or (eq .Kind "section") (eq .Kind "term") (eq .Kind "taxonomy") -}}
+<meta name="robots" content="noindex, follow" />
 {{- end -}}
 
 <style>
@@ -1278,6 +1296,16 @@ var _tzApplyHeaderOffset;
   window.addEventListener('resize', _tzApplyHeaderOffset);
 })();
 
+/* 썸네일 로드 실패 시 entry-cover 제거 (엑박 방지) */
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.entry-cover img, .related-post-cover img, .paginav-thumb img').forEach(function(img) {
+    img.addEventListener('error', function() {
+      var cover = this.closest('.entry-cover, .related-post-cover, .paginav-thumb');
+      if (cover) cover.remove();
+    });
+  });
+});
+
 /* 15건 기본값 + 모바일 스크롤 메뉴 숨김 */
 document.addEventListener('DOMContentLoaded', function() {
   var isMobile = window.matchMedia('(max-width: 768px)').matches;
@@ -1349,7 +1377,7 @@ function _tzRenderPosts() {
     var article = document.createElement('article');
     article.className = (i === 0 && _tzCurrentPage === 1) ? 'first-entry' : 'post-entry';
     var coverHtml = p.cover
-      ? '<div class="entry-cover"><img src="' + p.cover + '" alt="' + _tzEsc(p.title) + '" loading="lazy"></div>'
+      ? '<div class="entry-cover"><img src="' + p.cover + '" alt="' + _tzEsc(p.title) + '" loading="lazy" onerror="var c=this.closest(\'.entry-cover\');if(c)c.remove()"></div>'
       : '';
     article.innerHTML =
       coverHtml +
