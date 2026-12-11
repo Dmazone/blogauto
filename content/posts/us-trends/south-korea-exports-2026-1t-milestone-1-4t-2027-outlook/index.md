@@ -9,35 +9,18 @@ description: "Explore how AI chips and ships push South Korea exports past $1T i
 draft: false
 cover:
   image: "south-korea-exports-2026-1t-milestone-1-4t-2027-outlook-thumb.webp"
-  alt: "South Korea Exports 2026: $1T Milestone & $1.4T 2027 Outlook thumbnail"
+  alt: "AI memory chips and container ships symbolizing South Korea reaching $1 trillion in annual exports"
   hiddenInSingle: true
 faq:
-  - q: "글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?"
-    a: "Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다."
-  - q: "미국 경제 지표는 어디서 확인하나요?"
-    a: "미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다."
-  - q: "글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?"
-    a: "경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다."
+  - q: "What drove South Korea exports past $1 trillion in 2026?"
+    a: "AI memory chips led the surge, with monthly chip exports of $63 billion in November 2026 and total November shipments of $121.6 billion, alongside ships and gains across 4,723 export items."
+  - q: "How firm is the $1.4 trillion forecast for 2027?"
+    a: "It is a projection assuming sustained AI data center demand; a separate KIET estimate put 2027 exports near $1.32 trillion, so the gap shows model uncertainty."
 ---
 
 **South Korea exports** broke past the historic $1 trillion annual mark for the first time in 2026 as **AI memory chips** and global trade demand propelled shipments higher. With trade forecasts pointing toward $1.4 trillion in 2027, companies and investors are tracking how this surge reshapes supply chains across Asia and beyond.
 
-![South Korea Exports 2026: $1T Milestone & $1.4T 2027 Outlook](south-korea-exports-2026-1t-milestone-1-4t-2027-outlook-01.webp)
-
-## 자주 묻는 질문 (FAQ)
-
-**Q. 글로벌 트렌드와 미국 소식을 빠르게 파악하는 방법은?**
-A. Bloomberg, Reuters, BBC News 등 글로벌 미디어와 함께 구글 트렌드(trends.google.com)를 활용하면 세계적인 관심 트렌드를 실시간으로 파악할 수 있습니다.
-
-**Q. 미국 경제 지표는 어디서 확인하나요?**
-A. 미국 연방준비제도(federalreserve.gov), 미국 노동통계국(bls.gov), Yahoo Finance에서 주요 경제 지표를 확인할 수 있습니다.
-
-**Q. 글로벌 트렌드 관련 도서와 정보는 어디서 구매하나요?**
-A. 경제·트렌드 분석 도서를 쿠팡에서 로켓배송으로 받아볼 수 있습니다.
-
-[트렌드 도서 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%8A%B8%EB%A0%8C%EB%93%9C+%EB%8F%84%EC%84%9C&sourceType=affiliate&trackingCode=AF8691300)
-
-*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
+![Container port and semiconductor shipments driving South Korea exports past $1 trillion](south-korea-exports-2026-1t-milestone-1-4t-2027-outlook-01.webp)
 
 ## South Korea Exports: Crossing $1 Trillion Amid the AI Boom
 
@@ -67,7 +50,7 @@ Tariff shifts, trade friction, and cost competition in commodity segments—such
 
 ## Can Exports Really Reach $1.4 Trillion in 2027?
 
-![South Korea exports 관련 이미지](south-korea-exports-2026-1t-milestone-1-4t-2027-outlook-02.webp)
+![AI data center memory demand behind the $1.4 trillion 2027 export forecast](south-korea-exports-2026-1t-milestone-1-4t-2027-outlook-02.webp)
 
 ### Key Assumptions Behind the 2027 Forecast
 
@@ -122,6 +105,18 @@ Run budget scenarios around exchange rate swings, tariff revisions, and shipping
 
 Watch where capital and commercial partnerships are building across **robotics, biotech, aerospace, K-consumer goods, and Global South markets**. Balancing near-term semiconductor awareness with long-term tracking of emerging export sectors gives a clearer view of 2027 trade dynamics.
 
-[관련상품 쿠팡에서 보기](https://www.coupang.com/np/search?q=%ED%95%B4%EC%99%B8%EC%9D%B8%EA%B8%B0%EC%83%81%ED%92%88&sourceType=affiliate&trackingCode=AF8691300)
+## 편집자 체크포인트
+
+- 2026년 11월 반도체 수출 630억 달러와 전체 수출 1,216억 달러라는 수치는 AI 메모리 집중도를 보여주므로, 기록 경신과 사이클 변동성 노출을 함께 봐야 합니다.
+- 수출 증가 품목이 4,723개로 2023년 이후 가장 넓고 비수도권 수출이 47.7% 늘었다는 점은, 이번 급증이 단일 품목·단일 지역에 그치지 않았다는 근거입니다.
+- 2027년 1.4조 달러 전망(18.6% 증가)과 KIET의 약 1.32조 달러 전망 사이 간격이 보여주듯, 전망치는 AI 데이터센터 투자 지속을 전제로 한 추정치로 읽어야 합니다.
+
+## 출처와 확인 방법
+
+- [한국무역협회(KITA)](https://www.kita.net) — 월별 수출입 통계와 품목별 동향 확인
+- [산업통상자원부](https://www.motie.go.kr) — 수출입 동향 공식 발표 확인
+- [관세청](https://www.customs.go.kr) — 수출입 무역통계 확인
+
+월별 무역통계에서 반도체와 비반도체 수출을 나눠 비교하면 증가가 넓어지는지 집중되는지 직접 확인할 수 있습니다.
 
 #GlobalTrends #SouthKoreaExports #AIChips #Semiconductors #GlobalTrade #2027Forecast #SupplyChain #Korea #2026
