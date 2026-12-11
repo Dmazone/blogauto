@@ -1,11 +1,11 @@
 ---
-title: "12월 FOMC 금리 인상, 진짜 환율 1350원 갈까?"
+title: "FOMC 결정 당일 체크포인트: 성명서·점도표·파월 발언 읽는 순서"
 date: 2026-12-08T05:30:00+09:00
 slug: dec-2026-fomc-rate-hike-won-dollar-1350
 tags: ["12월 FOMC", "경제"]
 categories: ["경제"]
 series: ["경제"]
-description: "2026년 12월 8~9일 연준 FOMC 금리 결정과 원·달러 환율 1,350원 변수, 연말 시장 체크포인트를 정리합니다."
+description: "2026년 12월 FOMC 결정 당일, 금리 결정문과 점도표, 기자회견 발언을 어떤 순서로 확인해야 환율 방향을 가늠할 수 있는지 정리했습니다."
 draft: false
 cover:
   image: "dec-2026-fomc-rate-hike-won-dollar-1350-thumb.webp"
@@ -108,3 +108,12 @@ A. 쿠팡에서 로켓배송으로 빠르게 받아볼 수 있습니다.
 [달러 ETF 상품 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EB%8B%AC%EB%9F%AC%20ETF&sourceType=affiliate&trackingCode=AF8691300)
 
 #12월FOMC #원달러환율 #환율1350원 #미국금리 #연준 #외환시장 #달러투자 #연말재테크
+
+## 결정 당일 확인 순서
+
+1. **금리 결정 자체** — 인상·동결 여부보다 시장 예상과의 차이가 중요합니다.
+2. **점도표** — 내년 금리 경로 전망이 위로 이동했는지 확인하세요.
+3. **성명서 문구 변화** — 인플레이션 평가 표현이 강해졌는지, 약해졌는지 비교하세요.
+4. **기자회견 발언** — 추가 인상 가능성을 열어뒀는지가 환율의 단기 방향을 정합니다.
+
+결정 전 시나리오별 환율 전망은 [12월 FOMC 시나리오 분석](/posts/economy/dec-2026-fomc-rate-hike-won-dollar-1350-outlook/)에서 다뤘습니다.

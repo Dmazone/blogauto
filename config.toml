@@ -52,7 +52,7 @@ enableGitInfo = true
     theme_color      = "#0B0F23"
 
   [params.footer]
-    text = "[소개](/about/) · [문의](/contact/) · [개인정보처리방침](/privacy/)"
+    text = "[소개](/about/) · [문의](/contact/) · [개인정보처리방침](/privacy/) · [이용약관](/terms/)"
 
   # homeInfoParams 비활성화 (메인 배너 텍스트 제거)
 

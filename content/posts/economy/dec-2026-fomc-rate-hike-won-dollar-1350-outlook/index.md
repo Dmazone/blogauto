@@ -1,11 +1,11 @@
 ---
-title: "12월 FOMC 금리 인상 유력, 진짜 환율 1350원 갈까"
+title: "12월 FOMC 시나리오 분석: 인상·동결·매파 발언별 환율 1300~1350원 전망"
 date: 2026-12-07T10:31:00+09:00
 slug: dec-2026-fomc-rate-hike-won-dollar-1350-outlook
 tags: ["12월 FOMC", "경제"]
 categories: ["경제"]
 series: ["경제"]
-description: "2026년 12월 8~9일 연준 FOMC 25bp 인상 전망과 점도표, 11월 CPI, 원·달러 환율 1,300~1,350원 변수와 시장 대응 포인트를 정리합니다."
+description: "2026년 12월 FOMC를 앞두고 25bp 인상, 동결, 매파적 발언 등 시나리오별로 원·달러 환율이 1,300~1,350원 구간에서 어떻게 움직일지 전망합니다."
 draft: false
 cover:
   image: "dec-2026-fomc-rate-hike-won-dollar-1350-outlook-thumb.webp"
@@ -111,3 +111,14 @@ FOMC와 CPI 발표 직후 첫 몇 시간 동안 나타나는 장중 급등락에
 [달러 투자 환율 가계부 노트 쿠팡에서 보기](https://www.coupang.com/np/search?q=%ED%99%98%EC%9C%A8%20%EA%B0%80%EA%B3%84%EB%B6%80%20%EB%85%B8%ED%8A%B8&sourceType=affiliate&trackingCode=AF8691300)
 
 #12월FOMC #원달러환율 #미국11월CPI #연준금리인상 #점도표전망 #환율1350원 #연말증시 #외환시장 #자산배분전략
+
+## 시나리오별 환율 반응 전망
+
+| 시나리오 | 시장 해석 | 환율 방향 |
+|---|---|---|
+| 예상대로 25bp 인상 | 재료 소진, 차익 실현 가능 | 단기 하락 압력 |
+| 동결 + 매파 발언 | 내년 인상 경로 재평가 | 상승 압력 |
+| 동결 + 비둘기 발언 | 긴축 종료 기대 확산 | 하락 압력 |
+| 예상 밖 큰 폭 인상 | 위험자산 회피 심화 | 급등 가능 |
+
+위 전망은 결정 전 분석이며, 실제 결정 이후 확인할 항목은 [FOMC 결정 당일 체크포인트](/posts/economy/dec-2026-fomc-rate-hike-won-dollar-1350/)에 정리했습니다.

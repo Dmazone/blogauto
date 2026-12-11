@@ -136,9 +136,3 @@ For readers tracking global tech markets and workstation upgrades, browse AI har
 - [Thanksgiving 2026 Travel Disruptions: 5 Essential Tips](/posts/us-trends/thanksgiving-2026-travel-disruptions-essential-tips/)
 
 #GlobalTrends #Nvidia #JensenHuang #AIChips #Semiconductors #ExportControls #TechNews #KoreaTech
-
-수정 요약:
-
-- 문장 다듬기 및 AI 냄새 제거: "one of the most", "at the same time", "various" 등 상투적이거나 반복되는 AI식 연결구를 없애고, 33년 재임 기간과 PC 그래픽카드에서 AI 컴퓨팅 핵심 기업으로 성장한 서사 등 구체적이고 생생한 영어 표현으로 다듬었습니다.
-- 애드센스 정책 및 표현 순화: 마지막 쿠팡 링크 유도 문구에서 과장된 홍보성 뉘앙스("curated")를 제거해 담백한 정보성 문장으로 수정했으며, 근거 없는 단정적 수치를 배제하고 보도·조사 출처를 명확히 유지했습니다.
-- 필수 SEO 요소 최종 검증: 지정된 2개의 .webp 이미지 마크다운, ## 4개 + ### 11개 마크다운 헤딩 구조, 내부 링크 2개, trackingCode=AF8691300 쿠팡 링크, 그리고 영문 해시태그 8개가 모두 누락 없이 정상 배치되었음을 확인했습니다.
