@@ -124,11 +124,11 @@
   ]
 }
 </script>
-{{- if strings.Contains .RelPermalink "japan-trends" }}
+{{- if and (not .Params.robotsNoIndex) (strings.Contains .RelPermalink "japan-trends") }}
 <link rel="alternate" hreflang="ja" href="{{ .Permalink }}" />
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
 {{- end }}
-{{- if strings.Contains .RelPermalink "us-trends" }}
+{{- if and (not .Params.robotsNoIndex) (strings.Contains .RelPermalink "us-trends") }}
 <link rel="alternate" hreflang="en" href="{{ .Permalink }}" />
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
 {{- end }}
@@ -148,7 +148,8 @@
 </script>
 {{- end -}}
 {{- end -}}
-{{- if or (eq .Kind "section") (eq .Kind "term") (eq .Kind "taxonomy") -}}
+{{- /* robotsNoIndex(cascade 포함)는 사이트맵 제외만으로는 색인이 막히지 않으므로 meta로도 출력 */ -}}
+{{- if or .Params.robotsNoIndex (eq .Kind "section") (eq .Kind "term") (eq .Kind "taxonomy") -}}
 <meta name="robots" content="noindex, follow" />
 {{- end -}}
 
