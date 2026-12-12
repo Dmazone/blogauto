@@ -1,5 +1,6 @@
+{{- /* 섹션/카테고리 목록 JSON: hiddenInHomeList는 홈 전용이므로 여기서 제외하지 않음
+       (제외하면 japan-trends/us-trends 카테고리 목록이 빈 배열이 됨) */ -}}
 {{- $pages := .RegularPages -}}
-{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" -}}
 {{- $result := slice -}}
 {{- range $pages -}}
   {{- $pg := . -}}

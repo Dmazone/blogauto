@@ -7,6 +7,7 @@ categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "11월 하순 시작되는 일본 연말연시 신칸센 및 항공편 지정석 예약 방법과 연말 일본 여행 이동 시 주의해야 할 귀성 러시 기간을 정리했습니다."
 draft: false
+robotsNoIndex: false # 한국어 글이라 japan-trends cascade noindex 예외
 cover:
   image: "japan-year-end-shinkansen-booking-tips-thumb.webp"
   alt: "일본 연말연시 신칸센 예약 꿀팁 및 귀성 러시 총정리 サムネイル"

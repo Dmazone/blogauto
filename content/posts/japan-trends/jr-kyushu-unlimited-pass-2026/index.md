@@ -7,6 +7,7 @@ categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "JR규슈 신칸센 무제한 승차권과 숙박 할인 혜택을 결합해 규슈 전역을 저렴하게 여행하는 꿀팁과 실전 추천 경로를 정리했습니다."
 draft: false
+robotsNoIndex: false # 한국어 글이라 japan-trends cascade noindex 예외
 cover:
   image: "jr-kyushu-unlimited-pass-2026-thumb.webp"
   alt: "JR규슈 무제한 패스 총정리 サムネイル"

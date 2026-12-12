@@ -1,6 +1,6 @@
 {{- $index := slice -}}
 {{- range site.RegularPages -}}
-    {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) (ne .Layout `page`) }}
+    {{- if and (not .Params.searchHidden) (not .Params.hiddenInHomeList) (ne .Layout `archives`) (ne .Layout `search`) (ne .Layout `page`) }}
     {{- $pg := . -}}
     {{- $cover := "" -}}
     {{- with .Params.cover -}}{{- with .image -}}{{- $cover = printf "%s%s" $pg.Permalink . -}}{{- end -}}{{- end -}}

@@ -7,6 +7,7 @@ categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "최신 일본 사회 동향과 소비 패턴 변화를 분석하여 핵심 트렌드와 시사점을 정리합니다."
 draft: false
+robotsNoIndex: false # 한국어 글이라 japan-trends cascade noindex 예외
 cover:
   image: "japan-consumer-trends-2026-thumb.webp"
   alt: "2026 일본 소비 트렌드 핵심 サムネイル"
