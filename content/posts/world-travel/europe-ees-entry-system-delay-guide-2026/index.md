@@ -6,7 +6,7 @@ tags: ["유럽 EES 입국", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 성수기 유럽 주요 공항을 강타한 EES 생체인식 입출국 시스템 도입 대혼란! 공항 대기시간을 절반으로 줄이는 실전 대응 꿀팁과 필수 체크리스트를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "europe-ees-entry-system-delay-guide-2026-thumb.webp"
   alt: "유럽 EES 입국 대란, 5시간 대기 안 하려면? 썸네일"

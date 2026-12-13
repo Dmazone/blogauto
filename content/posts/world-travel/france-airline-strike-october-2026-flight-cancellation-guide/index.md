@@ -6,7 +6,7 @@ tags: ["프랑스 항공 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 17일부터 21일까지 예고된 프랑스 항공 조종사·승무원 5일 총파업에 대비한 비행기 결항 조회, 무료 환불 및 유로스타 대체 교통편 대응 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "france-airline-strike-october-2026-flight-cancellation-guide-thumb.webp"
   alt: "프랑스 항공 파업! 결항 대처법 3가지 썸네일"

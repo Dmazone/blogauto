@@ -6,7 +6,7 @@ tags: ["사우디 항공 운항 중단", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "에티하드·에어인디아 등 사우디 주요 노선 운항 중단 연장에 따른 연말 중동·유럽 경유 변수와 항공권 변경·환불 핵심 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "saudi-flight-suspension-extension-year-end-2026-thumb.webp"
   alt: "사우디 항공 운항 중단 연장, 바뀌는 연말 노선 핵심만 썸네일"

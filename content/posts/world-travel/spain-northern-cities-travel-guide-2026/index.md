@@ -6,7 +6,7 @@ tags: ["스페인 북부 여행지", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "8월 유럽 일식 열풍으로 급부상한 스페인 북부 숨은 여행지 Best 5를 완벽 정리했습니다. 빌바오부터 아스투리아스까지 핵심 일정과 미식, 교통 꿀팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "spain-northern-cities-travel-guide-2026-thumb.webp"
   alt: "스페인 북부 여행지 Best 5 썸네일"

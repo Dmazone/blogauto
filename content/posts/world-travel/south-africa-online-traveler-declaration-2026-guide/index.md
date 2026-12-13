@@ -6,7 +6,7 @@ tags: ["남아공 온라인 여행자 신고서", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 7월부터 의무화된 남아프리카공화국 온라인 여행자 신고서(SATMS)의 실시간 작성법과 주의사항을 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "south-africa-online-traveler-declaration-2026-guide-thumb.webp"
   alt: "2026 남아공 필수 신고서 작성법 썸네일"

@@ -6,7 +6,7 @@ tags: ["리야드 공항 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 14일 사우디 리야드 킹칼리드 국제공항 대규모 결항 및 영공 불안 사태에 따른 유럽·중동 경유편 변경, 무료 환불, 긴급 대처 가이드."
-draft: false
+draft: true
 cover:
   image: "riyadh-airport-flight-cancellation-travel-guide-2026-thumb.webp"
   alt: "리야드 공항 결항 대란 대처법 썸네일"

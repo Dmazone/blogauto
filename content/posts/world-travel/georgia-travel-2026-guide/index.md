@@ -6,7 +6,7 @@ tags: ["2026 조지아 여행, 조지아 항공권, 조지아 비자, 조지아 
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026 조지아 여행, 왜 지금 뜰까? 항공권, 비자, 물가, 추천 코스까지 완벽 정리! 유럽과 아시아의 매력이 교차하는 조지아의 장단점과 꿀팁을 경험담처럼 풀어냅니다."
-draft: false
+draft: true
 cover:
   image: "georgia-travel-2026-guide-thumb.webp"
   alt: "2026 조지아 여행: 왜 뜰까? 항공/비자 완전 정리 썸네일"

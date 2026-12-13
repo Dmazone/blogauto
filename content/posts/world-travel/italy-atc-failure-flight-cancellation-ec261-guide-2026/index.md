@@ -6,7 +6,7 @@ tags: ["이탈리아 항공 결항 보상", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 발생한 이탈리아 항공 관제(ENAV) 네트워크 장애로 인한 대규모 결항 및 지연 사태에서 EC261 보상 대상 여부와 실전 환불 신청 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "italy-atc-failure-flight-cancellation-ec261-guide-2026-thumb.webp"
   alt: "이탈리아 항공 결항 보상 진짜 받나? 썸네일"

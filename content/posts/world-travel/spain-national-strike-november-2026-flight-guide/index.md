@@ -6,7 +6,7 @@ tags: ["스페인 총파업 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 11일 발생한 스페인 전국 총파업으로 인한 항공기 결항·지연 현황과 대체 교통편, 항공권 보상 및 환불 대처 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "spain-national-strike-november-2026-flight-guide-thumb.webp"
   alt: "스페인 총파업 결항 피하는 법 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["반려동물 비행기 탑승", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 7월 15일 발표된 IATA의 새로운 반려동물 기내 탑승 표준 지침과 항공사별 변경 사항 및 준비 필수품을 완벽하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iata-in-cabin-pet-travel-guidelines-2026-thumb.webp"
   alt: "2026 IATA 반려동물 비행기 탑승 바뀐 기준 완전정리 썸네일"

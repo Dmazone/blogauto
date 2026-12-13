@@ -6,7 +6,7 @@ tags: ["일본 택스프리 개편", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 개편을 앞두고 10월부터 공항 환급 방식으로 전환되는 일본 면세 쇼핑의 주요 변경 사항과 현장 대비 팁 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "japan-tax-free-shopping-refund-rule-change-guide-2026-thumb.webp"
   alt: "일본 택스프리 폐지 바뀌는 면세 3가지 썸네일"

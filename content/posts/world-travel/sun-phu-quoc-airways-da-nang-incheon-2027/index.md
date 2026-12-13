@@ -6,7 +6,7 @@ tags: ["썬푸꾸옥항공 다낭", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "썬푸꾸옥항공의 다낭발 인천·방콕 첫 국제선 취항과 2027년 1월 운항 개시 소식을 바탕으로 겨울·연초 동남아 여행 일정과 노선 활용법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "sun-phu-quoc-airways-da-nang-incheon-2027-thumb.webp"
   alt: "썬푸꾸옥항공 다낭 직항, 바뀔 진짜 여행법? 썸네일"

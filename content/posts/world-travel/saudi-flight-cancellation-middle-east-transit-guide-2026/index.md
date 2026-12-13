@@ -6,7 +6,7 @@ tags: ["사우디 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 사우디아라비아 공항 무더기 결항 사태 발생! 에티하드, 에미레이트 등 중동 경유 항공편 운항 현황과 무료 취소·환불 및 긴급 대처법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "saudi-flight-cancellation-middle-east-transit-guide-2026-thumb.webp"
   alt: "사우디 결항 대란 속 비행기 진짜 뜰까? 썸네일"

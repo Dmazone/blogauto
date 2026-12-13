@@ -6,7 +6,7 @@ tags: ["스카이티켓 정보유출", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 발생한 일본 스카이티켓·HIS 대규모 개인정보 유출 사태! 내 예약 정보 유출 여부 확인 방법과 카드 부정결제 방지 대처법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "skyticket-his-data-breach-safety-guide-2026-thumb.webp"
   alt: "스카이티켓 정보유출 확인 핵심 3가지 썸네일"

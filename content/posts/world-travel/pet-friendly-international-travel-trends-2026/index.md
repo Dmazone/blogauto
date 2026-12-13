@@ -6,7 +6,7 @@ tags: ["반려견 해외여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 급변하는 반려견 해외여행 국가별 검역 규정과 항공사 동반 탑승 팁, 추천 친화적 목적지까지 핵심만 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "pet-friendly-international-travel-trends-2026-thumb.webp"
   alt: "2026 반려견 해외여행 진짜 바뀌는 규정과 필수 준비물 완전 정리 썸네일"

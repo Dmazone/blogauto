@@ -6,7 +6,7 @@ tags: ["파나마 지진 항공권", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 9일 발생한 파나마 7.7 강진으로 토쿠멘 공항 연결편에 차질이 생겼습니다. 코파항공 및 중남미 경유 항공권 전액 환불 규정과 변경 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "panama-earthquake-flight-refund-tocumen-guide-2026-thumb.webp"
   alt: "파나마 지진 항공권 취소 진짜 전액 환불될까? 썸네일"

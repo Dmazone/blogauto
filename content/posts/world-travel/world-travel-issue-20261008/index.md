@@ -6,7 +6,7 @@ tags: ["일본", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "10월 1일부로 해외 지정 여행사를 통해 구매하는 '일본 JR패스(7일권)' 가격이 5만 엔에서 5만 3,000엔으로 인상되었습니다. 단, JR 공식 온라인 사이트 구매 시에는 당분간 종전 가격인 5만 엔을 유지하고"
-draft: false
+draft: true
 cover:
   image: "world-travel-issue-20261008-thumb.webp"
   alt: "일본 JR패스 기습 인상 및 소도시 숙박세 연쇄 도 썸네일"

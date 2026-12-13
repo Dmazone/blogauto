@@ -6,7 +6,7 @@ tags: ["해외여행 입국 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 기준 연말 해외여행 전 확인해야 할 입국 서류, 항공·이동 변수, 현지 체류 점검 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "year-end-international-travel-entry-rules-2026-thumb.webp"
   alt: "연말 해외여행 입국 규정, 바뀌는 핵심 체크포인트 썸네일"

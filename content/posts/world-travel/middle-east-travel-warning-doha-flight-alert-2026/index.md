@@ -6,7 +6,7 @@ tags: ["중동 여행 경보", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 7일 미 대사관 보안 경보 및 중동 영공 긴장 고조에 따른 항공편 결항 대응법과 여행 안전 수칙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "middle-east-travel-warning-doha-flight-alert-2026-thumb.webp"
   alt: "중동 여행 경보 바뀐 3가지 썸네일"

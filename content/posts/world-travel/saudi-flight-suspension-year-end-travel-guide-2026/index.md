@@ -6,7 +6,7 @@ tags: ["사우디 항공", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 에티하드·에어인디아 등 사우디아라비아 주요 노선 운항 중단 연장에 따른 연말 항공권 변수와 대체 경로·환불 대처법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "saudi-flight-suspension-year-end-travel-guide-2026-thumb.webp"
   alt: "사우디 항공 중단, 연말 여행 괜찮을까? 썸네일"

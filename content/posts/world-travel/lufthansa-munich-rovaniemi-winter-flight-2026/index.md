@@ -6,7 +6,7 @@ tags: ["로바니에미 직항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 12월 4일 루프트한자 뮌헨~로바니에미 직항 취항으로 달라지는 겨울 북유럽 오로라·산타마을 여행 동선과 준비 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "lufthansa-munich-rovaniemi-winter-flight-2026-thumb.webp"
   alt: "로바니에미 직항, 진짜 바뀔까? 썸네일"

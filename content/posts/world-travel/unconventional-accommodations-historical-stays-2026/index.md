@@ -6,7 +6,7 @@ tags: ["이색 숙소 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 대세로 떠오른 이색 숙소 여행 트렌드를 완벽 정리합니다. 역사적 고성과 폐고택을 개조한 숨은 명소 5곳의 정보와 예약 팁을 확인하고 나만의 특별한 인생 인생 사진과 잊지 못할 추억을 남겨보세요."
-draft: false
+draft: true
 cover:
   image: "unconventional-accommodations-historical-stays-2026-thumb.webp"
   alt: "2026 이색 숙소 여행, 숨은 인생 역대급 호텔 5곳 썸네일"

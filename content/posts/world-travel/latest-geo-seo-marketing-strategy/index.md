@@ -6,7 +6,7 @@ tags: ["GEO 마케팅", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "생성형 AI 검색 도입에 맞춘 최신 GEO 최적화 기법과 실전 SEO 검색 전략을 핵심 키워드 중심으로 알기 쉽게 정리해 전달합니다."
-draft: false
+draft: true
 cover:
   image: "latest-geo-seo-marketing-strategy-thumb.webp"
   alt: "GEO 시대 최신 마케팅 SEO 전략 썸네일"

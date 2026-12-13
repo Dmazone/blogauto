@@ -6,7 +6,7 @@ tags: ["유럽 ETIAS", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 하반기 유럽 30개국 입국 시 의무화되는 ETIAS 여행 허가제와 신청 비용, 준비 사항 핵심 가이드를 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "europe-etias-travel-authorization-fee-guide-2026-thumb.webp"
   alt: "유럽 ETIAS 승인제 2026 필수 정리 썸네일"

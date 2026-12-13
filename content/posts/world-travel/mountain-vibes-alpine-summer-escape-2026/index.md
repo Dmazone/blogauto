@@ -6,7 +6,7 @@ tags: ["산악 바이브 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "올여름 폭염을 피해 떠나는 산악 바이브 여행 핵심 가이드! 알프스부터 로키까지 가장 시원하고 평화로운 고지대 명소 정보와 경비 절약 꿀팁을 지금 바로 확인하세요."
-draft: false
+draft: true
 cover:
   image: "mountain-vibes-alpine-summer-escape-2026-thumb.webp"
   alt: "산악 바이브 여행, 2026 진짜 시원한 해외 명소 썸네일"

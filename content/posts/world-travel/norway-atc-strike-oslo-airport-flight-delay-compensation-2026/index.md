@@ -6,7 +6,7 @@ tags: ["노르웨이 공항 마비", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "노르웨이 항공관제사 파업으로 오슬로 공항 결항 및 지연 사태 발생! EC 261 항공권 보상 청구 기준과 실시간 대체 항공편 예약 대처 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "norway-atc-strike-oslo-airport-flight-delay-compensation-2026-thumb.webp"
   alt: "노르웨이 공항 마비 결항 대처 3가지 썸네일"

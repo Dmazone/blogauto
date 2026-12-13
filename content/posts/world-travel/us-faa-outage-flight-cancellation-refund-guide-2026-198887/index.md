@@ -6,7 +6,7 @@ tags: ["미국 항공 대란", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 발생한 미국 연방항공청(FAA) 관제통신 마비 사태와 전 세계 항공편 영향, 환불·보상 대처법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "us-faa-outage-flight-cancellation-refund-guide-2026-198887-thumb.webp"
   alt: "미국 항공 대란, 내 여행엔 괜찮을까? 핵심 총정리 썸네일"

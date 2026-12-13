@@ -6,7 +6,7 @@ tags: ["괌 태풍 결항 환불", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 18일 발생한 슈퍼 태풍 참피로 인한 괌 공항 전면 마비 및 항공편 결항 사태! 항공권 수수료 면제 웨이버, 호텔 취소 위약금 면제 팁, 여행자 보험 보상 청구법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "guam-typhoon-champi-flight-cancellation-refund-guide-2026-thumb.webp"
   alt: "괌 태풍 참피 결항 환불 진짜 받을까? 썸네일"

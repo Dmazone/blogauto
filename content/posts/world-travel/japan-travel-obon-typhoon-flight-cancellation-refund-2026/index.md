@@ -6,7 +6,7 @@ tags: ["일본 여행 태풍 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 오봉 연휴 기간 발생한 15호 태풍 여파! 일본 여행 중 항공편 결항 및 지연 시 실시간 환불 규정과 신칸센 대체 수단 3가지 대응법을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "japan-travel-obon-typhoon-flight-cancellation-refund-2026-thumb.webp"
   alt: "8월 일본 여행 태풍 결항 환불 3가지 대응법 썸네일"

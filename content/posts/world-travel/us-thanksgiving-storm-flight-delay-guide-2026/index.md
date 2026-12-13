@@ -6,7 +6,7 @@ tags: ["미국 추수감사절 항공 지연", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 22일 시작된 미국 양안 폭풍우로 추수감사절 주간 대규모 항공 지연이 예고되었습니다. 공항별 결항 확인과 무료 일정 변경 대처법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "us-thanksgiving-storm-flight-delay-guide-2026-thumb.webp"
   alt: "미국 추수감사절 폭풍 항공 지연 대처법 4가지 썸네일"

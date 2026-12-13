@@ -6,7 +6,7 @@ tags: ["아이폰 Duo 해외여행 eSIM", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "물리 유심이 제거된 아이폰 Duo 출시 후 가을 해외여행 필수 코스가 된 국가별 듀얼 eSIM 등록 및 데이터 로밍 세팅 가이드."
-draft: false
+draft: true
 cover:
   image: "iphone-duo-esim-travel-setup-thumb.webp"
   alt: "아이폰 Duo eSIM 해외여행 세팅법 썸네일"

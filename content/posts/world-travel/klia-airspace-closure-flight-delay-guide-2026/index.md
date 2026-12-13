@@ -6,7 +6,7 @@ tags: ["쿠알라룸푸르 공항 지연", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 말레이시아 국경일 에어쇼로 인한 쿠알라룸푸르 국제공항(KLIA) 영공 폐쇄 및 항공편 지연·결항 실시간 대처법과 환승 꿀팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "klia-airspace-closure-flight-delay-guide-2026-thumb.webp"
   alt: "쿠알라룸푸르 공항 지연 대처 4가지 썸네일"

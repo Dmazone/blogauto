@@ -1,7 +1,7 @@
 ---
 title: "2026년 동남아·일본 여행 트렌드, 한국인이 가장 많이 찾는 목적지 완전 분석"
 date: 2026-05-21T09:00:00+09:00
-draft: false
+draft: true
 slug: "southeast-asia-japan-travel-2026"
 description: "엔저 효과가 지속되는 일본, 비용 대비 최고인 동남아 — 2026년 한국인 해외여행 패턴이 크게 바뀌고 있다. 목적지별 최신 트렌드와 예산 전략을 정리했다."
 categories: ["세계여행지"]

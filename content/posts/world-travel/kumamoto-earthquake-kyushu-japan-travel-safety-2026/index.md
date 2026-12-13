@@ -6,7 +6,7 @@ tags: ["구마모토 지진", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 7월 28일 발생한 일본 구마모토 M6.8 강진 여파! 규슈 신칸센 운행 중단 및 항공 결항 현황과 일본 여행 취소·환불 규정을 긴급 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kumamoto-earthquake-kyushu-japan-travel-safety-2026-thumb.webp"
   alt: "구마모토 지진 발생! 규슈 여행 취소 환불 기준 완전 정리 썸네일"

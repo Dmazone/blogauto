@@ -6,7 +6,7 @@ tags: ["2026 월드컵 도시 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026 월드컵 도시 여행의 실시간 예약 현황과 인파를 피하는 진짜 꿀팁을 핵심만 정리했습니다. 폭등하는 숙소 비용을 아끼고 개최 도시별 숨은 명소까지 한눈에 비교 분석하여 완벽한 북미 여행을 계획해 보세요."
-draft: false
+draft: true
 cover:
   image: "fifa-world-cup-2026-host-cities-travel-guide-thumb.webp"
   alt: "2026 월드컵 도시 여행 핵심만 썸네일"

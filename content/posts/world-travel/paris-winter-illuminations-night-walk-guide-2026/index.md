@@ -6,7 +6,7 @@ tags: ["파리 겨울 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 개막한 파리 겨울 야간 조명 산책 코스와 크리스마스 시즌 동선을 정리한 SEO 아웃라인입니다."
-draft: false
+draft: true
 cover:
   image: "paris-winter-illuminations-night-walk-guide-2026-thumb.webp"
   alt: "파리 겨울 조명 개막, 놓치면 아쉬운 진짜 명소는? 썸네일"

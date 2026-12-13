@@ -6,7 +6,7 @@ tags: ["포르투갈 항공 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 2일부터 시작된 이지젯 포르투갈 승무원 총파업으로 인한 항공편 결항·지연 상황과 필수 대체 노선, 보상 청구법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "portugal-easyjet-strike-flight-cancellation-guide-2026-thumb.webp"
   alt: "포르투갈 항공 파업, 결항 대처 3가지 썸네일"

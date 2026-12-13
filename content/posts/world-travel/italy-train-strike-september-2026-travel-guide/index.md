@@ -6,7 +6,7 @@ tags: ["이탈리아 기차 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 9월 25일부터 시작된 이탈리아 대중교통 및 철도 총파업 핵심 대응법. 트랜이탈리아 필수 보장 시간대, 대체 이동 수단, 티켓 무료 환불 규정을 신속하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "italy-train-strike-september-2026-travel-guide-thumb.webp"
   alt: "이탈리아 기차 파업 핵심 정리 3가지 썸네일"

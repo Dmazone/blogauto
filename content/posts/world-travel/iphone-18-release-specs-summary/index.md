@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 9월 공개 직후 화제가 된 아이폰18의 출시일 일정과 가변 조리개, 2나노 칩셋 등 전작 대비 진짜 바뀐 핵심 스펙 및 가격 차이를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-release-specs-summary-thumb.webp"
   alt: "아이폰18 출시일 스펙 바뀐 핵심 정리 썸네일"

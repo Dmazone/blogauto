@@ -6,7 +6,7 @@ tags: ["2026 일본 단풍 시기", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 일본기상협회 공식 1차 단풍 예측 지도 발표! 늦더위로 지연된 홋카이도 및 도쿄·교토 주요 명소별 단풍 절정 시기와 여행 일정 변경 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "japan-autumn-foliage-forecast-schedule-guide-2026-thumb.webp"
   alt: "2026 일본 단풍 절정기 지도 공개 늦어지는 명소 3곳 썸네일"

@@ -6,7 +6,7 @@ tags: ["태국 관광세 300바트", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 최신 발표된 태국 300바트 관광세 징수 세부안 완전 정리. 기존 항공권 예매자의 추가 결제 여부와 사전 온라인 납부 포털 이용법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "thailand-entry-tourism-fee-300-baht-guide-2026-thumb.webp"
   alt: "태국 관광세 300바트 내야 할까? 썸네일"

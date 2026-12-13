@@ -6,7 +6,7 @@ tags: ["세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "세계여행지에 대한 2026년 최신 정보와 트렌드를 알아보세요."
-draft: false
+draft: true
 cover:
   image: "world-travel-1783348391782-thumb.webp"
   alt: "세계여행지 최신 트렌드 썸네일"

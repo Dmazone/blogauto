@@ -6,7 +6,7 @@ tags: ["유럽 비행기 지연 보상", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 유럽 공항 파업 및 비행기 지연·결항 발생 시 승객이 최대 600유로(약 90만 원) 보상금과 환불을 받을 수 있는 EC 261 규정 및 핵심 신청 수칙을 안내합니다."
-draft: false
+draft: true
 cover:
   image: "europe-flight-delay-cancellation-ec261-compensation-guide-2026-thumb.webp"
   alt: "유럽 비행기 지연 결항 600유로 보상 기준 완전 정리 썸네일"

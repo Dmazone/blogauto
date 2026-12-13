@@ -6,7 +6,7 @@ tags: ["미국 여행 입국 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 미국 이민항소위원회(BIA)의 최신 판결로 변경된 출입국 규정과 해외여행 시 최대 10년 입국 금지 위험을 피하는 체크리스트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "us-travel-reentry-advance-parole-rule-change-2026-thumb.webp"
   alt: "미국 여행 입국 바뀐 규정 진짜 3가지 썸네일"

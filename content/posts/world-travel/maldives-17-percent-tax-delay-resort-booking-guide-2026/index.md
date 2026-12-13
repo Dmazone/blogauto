@@ -6,7 +6,7 @@ tags: ["몰디브 세금 인상 유예", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "몰디브 정부의 해외 플랫폼 대상 17% 세금 부과 전격 유예 발표! 올겨울 리조트 예약 추가 비용 여부, 기존 예약자 환급 팁, 최적의 예약 시점까지 완벽하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "maldives-17-percent-tax-delay-resort-booking-guide-2026-thumb.webp"
   alt: "몰디브 세금 인상 유예 진짜일까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["로마 공항 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "9월 로마 피우미치노 공항 파업 예고에 따른 결항·지연 피해를 막는 현실적인 3가지 대처법과 항공권 환불 및 EU261 보상 팁을 안내합니다."
-draft: false
+draft: true
 cover:
   image: "rome-fiumicino-airport-strike-flight-guide-2026-thumb.webp"
   alt: "로마 공항 파업 진짜 대처법 3가지 썸네일"

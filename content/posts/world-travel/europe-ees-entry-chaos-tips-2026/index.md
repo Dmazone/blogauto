@@ -6,7 +6,7 @@ tags: ["유럽 EES", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 본격 시행되는 유럽 출입국 EES 시스템과 주요 공항 입국 심사 지연에 대비하는 필수 팁을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "europe-ees-entry-chaos-tips-2026-thumb.webp"
   alt: "유럽 EES 도입 혼란 대비 3가지 썸네일"

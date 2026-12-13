@@ -6,7 +6,7 @@ tags: ["기념일 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 가장 주목받는 '마일즈 온 마일스톤' 트렌드를 반영한 숨은 기념일 해외여행지 추천과 버퍼 데이를 활용한 스마트한 일정 설계 팁을 소개합니다."
-draft: false
+draft: true
 cover:
   image: "miles-on-milestones-celebration-travel-trends-2026-thumb.webp"
   alt: "2026 숨은 기념일 여행 완전 정리 썸네일"

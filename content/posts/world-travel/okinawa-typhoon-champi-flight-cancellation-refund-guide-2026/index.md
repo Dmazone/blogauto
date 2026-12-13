@@ -6,7 +6,7 @@ tags: ["오키나와 태풍 결항 환불", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 슈퍼태풍 참피 북상에 따른 오키나와 항공편 결항 시 수수료 없이 전액 환불받는 3가지 방법과 숙소 면책 취소 꿀팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "okinawa-typhoon-champi-flight-cancellation-refund-guide-2026-thumb.webp"
   alt: "오키나와 태풍 결항 환불 3가지 썸네일"

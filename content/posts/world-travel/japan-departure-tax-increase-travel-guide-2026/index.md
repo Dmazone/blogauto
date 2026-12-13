@@ -6,7 +6,7 @@ tags: ["일본 출국세 인상", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 확정된 일본 출국세(국제관광여객세) 인상 시기와 면제 조건, 항공권 발권 전 꼭 확인해야 할 세금 절약 및 환불 핵심 기준을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "japan-departure-tax-increase-travel-guide-2026-thumb.webp"
   alt: "2026 일본 출국세 인상 확정, 진짜 달라지는 3가지 썸네일"

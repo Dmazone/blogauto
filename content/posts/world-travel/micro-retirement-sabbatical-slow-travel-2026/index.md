@@ -6,7 +6,7 @@ tags: ["한달살기 추천", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 대세인 미드 커리어족을 위한 해외 한달살기 추천 명소와 비용 아끼는 꿀팁을 대방출합니다. 지친 일상에서 벗어나 진정한 리프레시와 커리어 점프를 위한 실질적인 가이드를 만나보세요."
-draft: false
+draft: true
 cover:
   image: "micro-retirement-sabbatical-slow-travel-2026-thumb.webp"
   alt: "2026 숨은 한달살기 추천 완전정리 썸네일"

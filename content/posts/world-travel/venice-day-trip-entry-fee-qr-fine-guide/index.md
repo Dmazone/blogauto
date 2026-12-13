@@ -6,7 +6,7 @@ tags: ["베네치아 당일치기", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "베네치아 당일치기 입장료 5유로 부과 확대 및 현장 단속 규정 안내. 미등록 진입 시 최대 300유로 벌금을 피하기 위한 QR코드 발급과 면제 대상 총정리."
-draft: false
+draft: true
 cover:
   image: "venice-day-trip-entry-fee-qr-fine-guide-thumb.webp"
   alt: "베네치아 당일치기 300유로 벌금 피하는 법 썸네일"

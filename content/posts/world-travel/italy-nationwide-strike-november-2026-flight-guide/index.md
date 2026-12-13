@@ -6,7 +6,7 @@ tags: ["2026년 11월 이탈리아 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 20일부터 22일까지 이어지는 이탈리아 전국 총파업과 나폴리 공항 폐쇄 일정을 정리하고 항공권 결항 및 환불 대처법을 안내합니다."
-draft: false
+draft: true
 cover:
   image: "italy-nationwide-strike-november-2026-flight-guide-thumb.webp"
   alt: "2026년 11월 이탈리아 총파업, 항공권 대처법 핵심만 썸네일"

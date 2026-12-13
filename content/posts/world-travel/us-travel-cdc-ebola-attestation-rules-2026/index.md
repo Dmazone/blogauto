@@ -6,7 +6,7 @@ tags: ["미국 입국 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 3일부터 미국행 항공편 탑승객 전원을 대상으로 CDC 건강 확약서 작성이 의무화됩니다. 미제출 시 탑승이 거부될 수 있는 필수 확인 절차와 주의사항을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "us-travel-cdc-ebola-attestation-rules-2026-thumb.webp"
   alt: "미국 입국 CDC 건강확약서 의무화 썸네일"

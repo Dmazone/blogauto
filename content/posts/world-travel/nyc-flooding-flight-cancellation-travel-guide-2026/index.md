@@ -6,7 +6,7 @@ tags: ["뉴욕 폭우 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 뉴욕 기습 폭우로 JFK와 라과디아 공항 결항이 급증했습니다. 항공사 면제 웨이버 확인법, 무료 변경 및 환불 권리, 도심 침수 시 공항 이동 팁 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nyc-flooding-flight-cancellation-travel-guide-2026-thumb.webp"
   alt: "뉴욕 폭우 결항 진짜 대처법 3가지 썸네일"

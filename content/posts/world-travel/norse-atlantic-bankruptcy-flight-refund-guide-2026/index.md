@@ -6,7 +6,7 @@ tags: ["노르스 아틀랜틱", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 노르스 아틀랜틱 전편 운항 중단과 파산 신청에 따른 항공권 환불, 대체편 마련, 여행자보험 청구 핵심을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "norse-atlantic-bankruptcy-flight-refund-guide-2026-thumb.webp"
   alt: "노르스 아틀랜틱 파산, 환불 될까? 썸네일"

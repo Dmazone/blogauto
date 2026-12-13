@@ -6,7 +6,7 @@ tags: ["미국 항공편 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 미국 연방항공청(FAA) 관제 통신장애로 인한 미국 노선 결항·지연 사태의 대한항공·아시아나 무료 변경, 환불 및 미국 교통부(DOT) 보상 기준을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "us-faa-outage-flight-cancellation-refund-guide-2026-thumb.webp"
   alt: "미국 항공편 결항 대란, 2026 FAA 통신장애 보상·대처법 썸네일"

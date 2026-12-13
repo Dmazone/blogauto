@@ -6,7 +6,7 @@ tags: ["중동 항공편 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 7월 24일 기준 중동 영공 우회 및 글로벌 여행 경보 재발령에 따른 유럽 노선 항공편 결항, 지연 우회 현황과 수수료 없는 환불·보상 실시간 대응 가이드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "middle-east-airspace-disruption-europe-flights-2026-thumb.webp"
   alt: "2026 중동 비상! 바뀌는 유럽 항공편 결항 환불 썸네일"

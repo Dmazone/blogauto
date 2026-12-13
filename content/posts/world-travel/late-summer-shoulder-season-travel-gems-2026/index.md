@@ -6,7 +6,7 @@ tags: ["늦여름 해외여행지", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "8월 말부터 9월까지 성수기 인파를 피해 합리적인 경비로 떠나기 좋은 늦여름 해외여행지 3곳과 항공권 및 숙소 예약 전략을 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "late-summer-shoulder-season-travel-gems-2026-thumb.webp"
   alt: "늦여름 해외여행지 Best 3 진짜 꿀팁 썸네일"

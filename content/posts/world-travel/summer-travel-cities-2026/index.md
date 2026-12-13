@@ -6,7 +6,7 @@ tags: ["2026 여름 해외여행 추천", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 해외여행을 계획 중이라면? 한국인 여행자들에게 환율·물가·날씨가 유리한 도시 5곳을 엄선해 소개합니다. 각 도시별 핵심 여행 포인트도 함께 담았습니다."
-draft: false
+draft: true
 cover:
   image: "summer-travel-cities-2026-thumb.webp"
   alt: "2026년 여름 해외여행 추천 도시 5곳 썸네일"

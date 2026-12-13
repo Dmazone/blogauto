@@ -6,7 +6,7 @@ tags: ["신칸센 수하물 예약", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 단풍철을 맞아 일본 신칸센 특대 수하물 현장 단속이 대폭 강화되었습니다. 좌석만 예매했다가 짐 반입을 거부당하거나 수수료를 물지 않도록 규격 기준과 무료 예약 팁을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "shinkansen-oversized-baggage-reservation-guide-2026-thumb.webp"
   alt: "신칸센 수하물 예약 진짜 필수일까? 썸네일"
