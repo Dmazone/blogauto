@@ -6,7 +6,7 @@ tags: ["GaN 충전기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최신 GaN 충전기 트렌드와 용량별 베스트 제품을 완전 정리했습니다. 가방을 가볍게 만들고 여행과 출장 시 충전 스트레스를 단번에 해결할 수 있는 꿀팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "supertiny-gan-charger-travel-tech-2026-thumb.webp"
   alt: "초소형 GaN 충전기 여행 필수템 썸네일"

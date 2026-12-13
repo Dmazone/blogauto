@@ -6,7 +6,7 @@ tags: ["전세사기 보증금 보장", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 국무회의를 통과한 전세사기특별법 시행령 개정안 핵심 정리. 최소 3분의 1 보증금 보장 기준, LH 신청 자격과 실질 지급액 계산법까지 알기 쉽게 전달합니다."
-draft: false
+draft: true
 cover:
   image: "jeonse-fraud-guarantee-third-reimbursement-2026-thumb.webp"
   alt: "전세사기 3분의1 보장 3가지 핵심 썸네일"

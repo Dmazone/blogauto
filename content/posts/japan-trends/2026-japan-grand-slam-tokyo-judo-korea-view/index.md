@@ -6,7 +6,7 @@ tags: ["グランドスラム東京 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年12月5〜6日開催のグランドスラム東京の見どころや試合注目点、日韓柔道交流の視点まで2026年最新情報としてわかりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-grand-slam-tokyo-judo-korea-view-thumb.webp"
   alt: "2026年最新のグランドスラム東京！柔道注目点と日韓視点 サムネイル"

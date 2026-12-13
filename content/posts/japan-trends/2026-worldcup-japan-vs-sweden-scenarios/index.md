@@ -6,7 +6,7 @@ tags: ["2026年W杯 日本代表", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年W杯の日本代表グループステージ第3戦（スウェーデン戦）の突破条件を徹底解説！勝敗シナリオや、韓国代表の進退を交えた現地の最新の反応まで網羅。"
-draft: false
+draft: true
 cover:
   image: "2026-worldcup-japan-vs-sweden-scenarios-thumb.webp"
   alt: "2026年W杯日本代表の突破条件は？韓国の反応と最新勝敗まとめ サムネイル"

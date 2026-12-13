@@ -6,7 +6,7 @@ tags: ["メガバンク ステーブルコイン", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月、日本の3大メガバンクが共同で円建てステーブルコインによる国際決済実証を完了。従来のSWIFT送金と何が違うのか、日韓送金の手数料激変や韓国のウォン構想との違いまで徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-megabanks-yen-stablecoin-cross-border-settlement-thumb.webp"
   alt: "円ステーブルコイン始動！3メガ銀行の海外送金はどう変わるか？ サムネイル"

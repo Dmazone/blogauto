@@ -6,7 +6,7 @@ tags: ["IT기기 트렌드", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최신 기술 동향과 연구를 바탕으로 살펴본 차세대 IT 기기의 주요 혁신 포인트 및 실생활 변화 전망"
-draft: false
+draft: true
 cover:
   image: "next-gen-it-devices-trends-2026-thumb.webp"
   alt: "2026 차세대 IT 기기 혁신 동향 썸네일"

@@ -6,7 +6,7 @@ tags: ["生活道路 30km/h 引き下げ", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月1日施行の生活道路（ゾーン30等）法定速度30km/h引き下げを徹底解説。対象道路の見分け方や罰則規定、先行する韓国「安全速度5030」政策との比較まで網羅。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-living-road-speed-limit-30km-korea-comparison-thumb.webp"
   alt: "生活道路30km/h引き下げ完全解説 サムネイル"

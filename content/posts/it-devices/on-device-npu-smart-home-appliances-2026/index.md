@@ -6,7 +6,7 @@ tags: ["AI 가전 NPU", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 가전 트렌드의 핵심인 온디바이스 AI용 NPU 탑재 스마트 가전의 진짜 장점과 구형 가전과의 차이점을 핵심만 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "on-device-npu-smart-home-appliances-2026-thumb.webp"
   alt: "2026 필수 AI 가전 NPU 진짜 장점 썸네일"

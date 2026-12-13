@@ -6,7 +6,7 @@ tags: ["カスハラ防止条例", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月1日施行の東京都カスハラ防止条例で接客現場はどう変わったのか？名札の表記変更や録音義務化の実態、先行する韓国の「感情労働者保護法」との比較から見えてくるメリットと課題を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-tokyo-customer-harassment-ordinance-korea-comparison-thumb.webp"
   alt: "カスハラ防止条例で変わる接客現場3選 サムネイル"

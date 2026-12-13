@@ -6,7 +6,7 @@ tags: ["106万円の壁 撤廃 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月に動き出した厚生年金の「106万円の壁」撤廃。パート・短時間労働者の手取りへの影響や今後の社会保険適用拡大、韓国の国民年金制度との違いまで分かりやすく徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-1060000-yen-wall-abolition-pension-take-home-pay-thumb.webp"
   alt: "106万円の壁撤廃で手取り激変？2026年10月改正の全貌 サムネイル"

@@ -6,7 +6,7 @@ tags: ["1주택자 전세대출 예외", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "5대 시중은행 1주택자 전세자금대출 예외 승인 기준과 직장 이전 및 자녀 교육 목적 필수 증빙 서류 정리"
-draft: false
+draft: true
 cover:
   image: "homeowner-jeonse-loan-exception-guide-thumb.webp"
   alt: "1주택자 전세대출 예외 서류 3가지 썸네일"

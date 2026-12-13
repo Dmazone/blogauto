@@ -6,7 +6,7 @@ tags: ["シルバーウィーク 2026 韓国旅行", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年シルバーウィーク直前！秋夕（チュソク）と重なる韓国旅行で絶対に注意すべき休業情報、交通麻痺対策、弾丸滞在を快適にする最新攻略法を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-silver-week-korea-travel-chuseok-tips-thumb.webp"
   alt: "2026シルバーウィーク韓国旅3つの罠 サムネイル"

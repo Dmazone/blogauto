@@ -6,7 +6,7 @@ tags: ["롤러블폰", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "폴더블폰을 넘어설 차세대 롤러블폰 출시 임박! 2026년 하드웨어 시장의 흐름을 바꿀 핵심 신기술과 출시 예정 기기를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "rollable-smartphone-next-form-factor-2026-thumb.webp"
   alt: "롤러블폰 출시 임박, 2026년 진짜 바뀔까? 썸네일"

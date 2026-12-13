@@ -6,7 +6,7 @@ tags: ["가계부채 2000조", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "가계부채 2000조 돌파 속 폭등하는 주담대 금리! 고정과 변동금리 중 내 조건에 맞는 진짜 이득이 무엇인지 핵심만 비교 분석하여 이자 폭탄을 피하는 숨은 대출 전략을 공개합니다."
-draft: false
+draft: true
 cover:
   image: "household-debt-2000trillion-variable-rate-mortgage-2026-thumb.webp"
   alt: "가계부채 2000조 돌파, 주담대 고정 vs 변동 진짜 이득은? 썸네일"

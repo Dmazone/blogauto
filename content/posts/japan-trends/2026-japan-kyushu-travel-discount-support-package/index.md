@@ -7,7 +7,7 @@ tags: ["九州旅行割 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月27日に政府が発表した九州観光復興支援パッケージを徹底解説。最大60％補助の旅行割引の適用条件や開始時期、韓国などインバウンド観光への影響を分かりやすくまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-kyushu-travel-discount-support-package-thumb.webp"
   alt: "九州旅行割は最大60%？2026年最新の観光復興策まとめ サムネイル"

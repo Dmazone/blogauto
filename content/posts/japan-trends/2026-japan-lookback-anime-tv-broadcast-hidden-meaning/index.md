@@ -6,7 +6,7 @@ tags: ["ルックバック 伏線 考察", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年7月25日に地上波初放送されたアニメ『ルックバック』の隠された伏線や作中オマージュ、ラストシーンの意味を徹底考察。日韓で大きな話題を呼ぶ本作の感動ポイントを分かりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-lookback-anime-tv-broadcast-hidden-meaning-thumb.webp"
   alt: "ルックバック地上波初放送！知ると100倍泣ける伏線考察3選 サムネイル"

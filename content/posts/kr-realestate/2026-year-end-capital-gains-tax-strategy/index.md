@@ -6,7 +6,7 @@ tags: ["2026년 연말 양도세 절세 전략", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 연말 부동산 매도를 앞둔 다주택자와 1주택자를 위한 양도소득세 중과 배제 요건 및 잔금일 기준 절세 체크리스트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-capital-gains-tax-strategy-thumb.webp"
   alt: "2026년 연말 양도세 중과 배제와 절세 매도 전략 썸네일"

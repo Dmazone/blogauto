@@ -6,7 +6,7 @@ tags: ["8月 食品値上げ 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月1日からスタートした大手食品メーカー2,300品目超の大幅値上げラッシュ！シャウエッセンなど定番商品の影響や節約術、さらに韓国の物価事情との比較まで徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-august-food-price-hike-korea-comparison-thumb.webp"
   alt: "8月1日食品値上げ一覧！2300品目超の対策と日韓物価比較 サムネイル"

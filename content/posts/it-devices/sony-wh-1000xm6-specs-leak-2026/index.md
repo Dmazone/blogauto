@@ -6,7 +6,7 @@ tags: ["소니 WH-1000XM6", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 유출된 소니 WH-1000XM6 헤드폰의 AI 노이즈 캔슬링 프로세서 성능과 출시일 전용 스펙 정보를 완벽하게 정리해드립니다."
-draft: false
+draft: true
 cover:
   image: "sony-wh-1000xm6-specs-leak-2026-thumb.webp"
   alt: "소니 WH-1000XM6 유출된 핵심 스펙 3가지 썸네일"

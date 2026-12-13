@@ -6,7 +6,7 @@ tags: ["리전고 BIOS", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "레노버 리전고 최신 BIOS N3CN42WW 업데이트 후 발생한 검은 화면 및 먹통 현상의 발생 원인과 서비스센터 방문 전 실행할 수 있는 3가지 긴급 복구 조치법을 안내합니다."
-draft: false
+draft: true
 cover:
   image: "legion-go-bios-update-brick-issue-2026-thumb.webp"
   alt: "리전고 BIOS 먹통 긴급 복구 3가지 진짜 방법 썸네일"

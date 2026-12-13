@@ -6,7 +6,7 @@ tags: ["보유세", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 세법개정안 발표 직전! 종부세 및 보유세 개편 방향과 다주택자·1주택자별 핵심 절세 전략을 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "july-tax-code-revision-jongbuse-2026-thumb.webp"
   alt: "보유세 바뀌는 2026 세법개정안 완전정리 썸네일"

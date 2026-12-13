@@ -6,7 +6,7 @@ tags: ["台風25号 2026 関東 飛行機 欠航", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月20日現在、大型台風25号が関東に接近中。シルバーウィーク直撃による羽田・成田空港の欠航リスクや新幹線計画運休、日韓往復便の最新影響とチケット無料払い戻し・振替手続きの手順を分かりやすく徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-typhoon-25-silver-week-flight-cancel-guide-thumb.webp"
   alt: "台風25号で飛行機は欠航か？関東直撃と連休の払い戻し徹底解説 サムネイル"

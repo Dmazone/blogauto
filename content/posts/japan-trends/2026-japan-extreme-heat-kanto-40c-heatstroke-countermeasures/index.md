@@ -6,7 +6,7 @@ tags: ["関東 猛暑 40度", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年7月21〜22日、関東地方で最高気温40℃予測！猛烈な酷暑日を安全に乗り切るための最新熱中症対策と、日韓の夏の暑さ比較を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-extreme-heat-kanto-40c-heatstroke-countermeasures-thumb.webp"
   alt: "関東40度超え猛暑！酷暑日を乗り切る最新熱中症対策5選 サムネイル"

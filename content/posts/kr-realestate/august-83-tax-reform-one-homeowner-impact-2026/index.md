@@ -6,7 +6,7 @@ tags: ["2026 세제개편안 1주택자", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 3일 발표된 8·3 세제개편안 핵심 분석! 실거주 여부에 따른 종부세·양도세 차등 적용과 비거주 1주택자 세부담 변화, 시장 파장을 쉽고 명확하게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "august-83-tax-reform-one-homeowner-impact-2026-thumb.webp"
   alt: "2026 세제개편안 1주택자 세금 폭탄 진짜일까? 썸네일"

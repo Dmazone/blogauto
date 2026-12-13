@@ -6,7 +6,7 @@ tags: ["韓国スイーツ トレンド 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月現在、韓国のSNSやコンビニで話題沸騰中の最新トレンドスイーツ3選を徹底解説。日本上陸の予測や韓国現地のリアルな反応まで詳しく紹介します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-korean-dubai-chocolate-next-trend-guide-thumb.webp"
   alt: "【2026年最新】韓国発ドバイチョコ進化系スイーツ3選 サムネイル"

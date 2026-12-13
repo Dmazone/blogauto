@@ -6,7 +6,7 @@ tags: ["피지컬 AI 가전", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 대세로 떠오른 피지컬 AI 가전의 숨겨진 기술 혁신과 우리 삶을 바꾸는 스마트홈 로봇 활용법 및 추천 제품을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "physical-ai-home-robot-trend-2026-thumb.webp"
   alt: "피지컬 AI 가전 2026 진짜 바뀌는 가전 트렌드 썸네일"

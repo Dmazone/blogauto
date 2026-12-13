@@ -6,7 +6,7 @@ tags: ["年末調整 電子化 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月下旬に本格化する日本の年末調整手続きの変更点とマイナポータル連携のメリットを解説。韓国の年末精算システムとの違いも比較します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-year-end-tax-adjustment-digitalization-korea-comparison-thumb.webp"
   alt: "【2026年最新】日本の年末調整電子化で何が変わる？徹底解説 サムネイル"

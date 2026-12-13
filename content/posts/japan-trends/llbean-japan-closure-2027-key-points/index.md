@@ -6,7 +6,7 @@ tags: ["L.L.Bean 日本支社 閉鎖", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2027年2月にL.L.Bean日本支社が事業終了・閉鎖へ。店舗やオンラインの動向と日韓のアメカジ・旅行消費への影響をわかりやすく整理します。"
-draft: false
+draft: true
 cover:
   image: "llbean-japan-closure-2027-key-points-thumb.webp"
   alt: "L.L.Bean日本支社閉鎖はなぜ？2027年2月の要点 サムネイル"

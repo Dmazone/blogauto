@@ -6,7 +6,7 @@ tags: ["顔認証 出国 成田 羽田", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月開始の成田・羽田空港「顔認証ウォークスルー」を徹底解説。従来の保安検査から激変したポイント、登録エラーを防ぐ3つの注意点、韓国仁川空港スマートパスとの仕組みの違いまで分かりやすくまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-airport-face-express-smartpass-guide-thumb.webp"
   alt: "成田・羽田の顔認証出国！最速通過の3大ポイント サムネイル"

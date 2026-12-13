@@ -6,7 +6,7 @@ tags: ["東京湾大華火祭 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月24日に約11年ぶりの大復活を果たす「東京湾大華火祭2026」。気になる当日の雨天対策や傘使用禁止ルール、チケット制の注意点、韓国の花火大会との文化比較まで徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "tokyo-bay-fireworks-2026-revival-rain-guide-thumb.webp"
   alt: "東京湾大華火祭2026復活は雨？11年ぶり開催の注意点3選 サムネイル"

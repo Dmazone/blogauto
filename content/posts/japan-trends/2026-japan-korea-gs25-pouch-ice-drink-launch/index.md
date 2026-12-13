@@ -6,7 +6,7 @@ tags: ["GS25 氷パウチ 日本", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "韓国コンビニGS25の定番「パウチ飲料×氷カップ」が2026年8月日本に本格上陸！販売店舗、韓国現地の最新トレンド、おすすめの飲み方まで徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-korea-gs25-pouch-ice-drink-launch-thumb.webp"
   alt: "GS25氷パウチ日本上陸！販売店と韓国式3つの楽しみ方 サムネイル"

@@ -6,7 +6,7 @@ tags: ["청년도약계좌", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 말 발표된 청년도약계좌 최신 개편안과 혜택 비교, 정부기여금 매칭률 변경 사항 및 만기 연계 상품 신청 방법을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-youth-leap-account-changes-thumb.webp"
   alt: "2026 청년도약계좌 만기 연장 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["iPhone18 徹底解説", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月発売のiPhone 18シリーズを徹底解説！注目の新機能、進化したカメラ性能、価格比較から「今買い替えるべきか？」の判断基準まで網羅してわかりやすくお届けします。"
-draft: false
+draft: true
 cover:
   image: "iphone-18-release-review-2026-thumb.webp"
   alt: "2026年最新iPhone18徹底解説！進化点と買い替え判断 サムネイル"

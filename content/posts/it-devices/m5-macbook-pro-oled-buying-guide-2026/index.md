@@ -6,7 +6,7 @@ tags: ["M5 맥북 프로 OLED", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 공개된 M5 칩 탑재 맥북 프로 OLED 라인업의 디스플레이 성능, 실체감 발열 및 배터리 수명 비교와 구매 가이드를 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "m5-macbook-pro-oled-buying-guide-2026-thumb.webp"
   alt: "M5 맥북 프로 OLED 진짜 살까? 썸네일"

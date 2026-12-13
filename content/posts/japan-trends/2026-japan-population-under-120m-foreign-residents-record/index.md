@@ -6,7 +6,7 @@ tags: ["日本人口 1億2000万人割れ", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "総務省の最新人口動態調査により、日本の日本人人口が1億2000万人を割り込みました。一方で過去最多を更新した外国人住民の現状と、同様の少子高齢化に直面する韓国の最新視点から見えてくる課題を徹底分析します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-population-under-120m-foreign-residents-record-thumb.webp"
   alt: "日本人口1.2億人割れは本当か？外国人最多と韓国の深刻比較 サムネイル"

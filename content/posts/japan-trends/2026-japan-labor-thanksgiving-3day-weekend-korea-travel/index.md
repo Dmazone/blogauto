@@ -6,7 +6,7 @@ tags: ["勤労感謝の日 2026 3連休", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月21日〜23日の勤労感謝の日3連休の国内混雑予測と、円相場を背景にした韓国旅行・インバウンド最新動向を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-labor-thanksgiving-3day-weekend-korea-travel-thumb.webp"
   alt: "【2026年最新】勤労感謝の日3連休の混雑と韓国旅行動向 サムネイル"

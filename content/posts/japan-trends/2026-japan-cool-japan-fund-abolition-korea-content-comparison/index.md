@@ -6,7 +6,7 @@ tags: ["クールジャパン 廃止", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月に報じられたクールジャパン機構の廃止方針。巨額赤字を招いた理由と、世界展開に成功した韓国コンテンツ政策（KOCCA）との決定的な違いを3つの視点から徹底比較・解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-cool-japan-fund-abolition-korea-content-comparison-thumb.webp"
   alt: "クールジャパン廃止方針？日韓比較で見る3つの失敗原因 サムネイル"

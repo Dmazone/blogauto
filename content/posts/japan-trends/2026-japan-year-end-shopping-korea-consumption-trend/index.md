@@ -6,7 +6,7 @@ tags: ["2026年 年末商戦 韓国 トレンド", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月末から本格化する日本の年末商戦と韓国の最新消費トレンドを徹底比較。円安・ウォン相場の影響や日韓で人気の冬ギフト、インバウンド需要の変化まで詳しく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-year-end-shopping-korea-consumption-trend-thumb.webp"
   alt: "【2026年最新】日本の年末商戦と韓国の消費トレンド徹底比較 サムネイル"

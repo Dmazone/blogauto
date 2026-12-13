@@ -6,7 +6,7 @@ tags: ["텍스트 AI 한계", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "텍스트 기반 AI의 기능적 제약과 차세대 멀티모달 AI 기기로의 확장 흐름을 살펴봅니다."
-draft: false
+draft: true
 cover:
   image: "text-based-ai-limits-and-evolution-thumb.webp"
   alt: "텍스트 AI의 한계와 진화 썸네일"

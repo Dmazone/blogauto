@@ -6,7 +6,7 @@ tags: ["오픈AI 애플 AI 기기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 27일 오픈AI와 애플의 영업비밀 맞소송이 격화되며 차세대 AI 기기 경쟁과 하드웨어 생태계 변화가 주목받고 있습니다."
-draft: false
+draft: true
 cover:
   image: "openai-apple-ai-device-trade-secret-countersuit-2026-thumb.webp"
   alt: "오픈AI 애플 AI 기기, 진짜 판도 바꿀까 썸네일"

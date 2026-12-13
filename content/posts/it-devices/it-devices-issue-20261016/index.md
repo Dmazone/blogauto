@@ -6,7 +6,7 @@ tags: ["마이크로소프트", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "마이크로소프트 차세대 AI 칩 '마이아 300Mai"
-draft: false
+draft: true
 cover:
   image: "it-devices-issue-20261016-thumb.webp"
   alt: "마이크로소프트 차세대 AI 칩 '마이아 300Mai 썸네일"

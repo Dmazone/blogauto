@@ -6,7 +6,7 @@ tags: ["国旗損壊罪 施行 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月13日に正式施行された『国旗損壊罪』のポイントを徹底解説！表現の自由を巡る議論や、先行する韓国の外国国旗損壊罪との違いなど、今知っておくべき3つの視点をわかりやすくまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-flag-damage-act-enforcement-korea-comparison-thumb.webp"
   alt: "8月13日施行『国旗損壊罪』の真実！韓国の法律との違い3選 サムネイル"

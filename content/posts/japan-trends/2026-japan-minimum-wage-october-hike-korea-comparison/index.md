@@ -6,7 +6,7 @@ tags: ["最低賃金 2026 10月", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月1日からの最低賃金改定を直前に控え、全国加重平均1,177円・東京1,280円への引き上げ影響を徹底解説。韓国の最低賃金との格差や生活・雇用への影響を比較分析します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-minimum-wage-october-hike-korea-comparison-thumb.webp"
   alt: "最低賃金10月改定！日韓逆転か？ サムネイル"

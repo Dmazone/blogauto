@@ -24,7 +24,6 @@ featured: true
 2026년 11월 27일 오포(OPPO)의 차세대 운영체제 ColorOS 17에 도입될 **스마트폰 AI 구독** 요금제와 크레딧 정책이 알려지면서 모바일 AI 기능의 유료화 전환이 본격적인 쟁점으로 떠올랐다. 기기 구매 시 기본으로 따라오던 사진 보정·문서 요약·번역 같은 AI 기능이 별도 과금 모델로 재편될지 소비자들의 눈길이 쏠린다.
 ![스마트폰 AI 구독, 진짜 유료화될까?](smartphone-ai-subscription-coloros-17-2026-01.webp)
 
-
 ## 오포 ColorOS 17 유료 AI 구독 유출과 유료화 흐름
 
 ### 무료 기본 제공에서 크레딧·구독제 전환 배경
@@ -93,16 +92,11 @@ featured: true
 
 단말기 구매 비용과 통신 요금, 여기에 각종 소프트웨어 구독료까지 더해지면 매달 고정 지출이 빠르게 불어난다. 자신의 실제 작업량에 맞춘 합리적인 스마트폰·노트북·주변기기 구성을 찾고 있다면 아래 링크에서 관련 기기 사양과 가격대를 비교해 보자.
 
-
 **함께 읽으면 좋은 글**
 - [아이폰 18 기본형 120Hz 탑재 진짜일까?](/posts/it-devices/iphone-18-base-model-120hz-promotion-display-2026/)
 - [갤럭시 A18 5G 인증 통과, 진짜 살 만할까?](/posts/it-devices/galaxy-a18-5g-tuv-certification-specs-2026/)
 
 ## 구매 링크
-
-- [스마트폰 노트북 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%EA%B8%B0%EA%B8%B0%20%EB%85%B8%ED%8A%B8%EB%B6%81&sourceType=affiliate&trackingCode=AF8691300)
-
-*이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 받을 수 있습니다.*
 
 ## 편집자 체크포인트
 

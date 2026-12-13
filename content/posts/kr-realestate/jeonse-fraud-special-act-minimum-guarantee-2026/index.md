@@ -6,7 +6,7 @@ tags: ["전세사기특별법", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 시행을 앞둔 전세사기특별법 시행령 확정안 총정리. 보증금 3분의 1 최소보장제 자격 요건과 선지급 신청 절차, 주의점을 알기 쉽게 전달합니다."
-draft: false
+draft: true
 cover:
   image: "jeonse-fraud-special-act-minimum-guarantee-2026-thumb.webp"
   alt: "전세사기특별법 최소보장 3대 핵심 썸네일"

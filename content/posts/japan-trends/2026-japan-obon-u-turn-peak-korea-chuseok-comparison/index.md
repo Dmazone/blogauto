@@ -7,7 +7,7 @@ tags: ["お盆 Uターンラッシュ 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月16日にピークを迎えたお盆のUターンラッシュの最新混雑状況と新幹線の全席指定化を解説。韓国の秋夕（チュソク）の帰省文化との違いも徹底比較します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-obon-u-turn-peak-korea-chuseok-comparison-thumb.webp"
   alt: "2026お盆Uターン混雑ピーク！日韓の帰省ラッシュ3つの違い サムネイル"

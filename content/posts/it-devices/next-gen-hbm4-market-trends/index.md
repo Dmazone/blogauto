@@ -6,7 +6,7 @@ tags: ["HBM4", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 인공지능 시장의 핵심 부품인 HBM4 양산 경쟁과 기술 변화를 분석하고 글로벌 반도체 시장에 미치는 영향을 살펴봅니다."
-draft: false
+draft: true
 cover:
   image: "next-gen-hbm4-market-trends-thumb.webp"
   alt: "차세대 고대역폭 메모리 HBM4 동향 썸네일"

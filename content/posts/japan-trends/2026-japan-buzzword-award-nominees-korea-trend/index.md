@@ -6,7 +6,7 @@ tags: ["2026年 流行語大賞 ノミネート", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月発表の「新語・流行語大賞」ノミネート30語を徹底解説！今年の日本トレンドの特徴や、ランクインした韓国発カルチャー・言語の背景まで詳しく紹介します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-buzzword-award-nominees-korea-trend-thumb.webp"
   alt: "【2026年最新】流行語大賞ノミネート発表！韓国発トレンドも？ サムネイル"

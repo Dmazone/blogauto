@@ -6,7 +6,7 @@ tags: ["2026 가을 단풍 시기", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 가을 단풍 절정 시기와 주요 명소별 개화 일정을 핵심만 정리했습니다. 설악산부터 내장산까지 놓치지 말아야 할 단풍 명소 코스와 실시간 확인 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-autumn-foliage-forecast-guide-thumb.webp"
   alt: "2026 가을 단풍 시기 핵심만 썸네일"

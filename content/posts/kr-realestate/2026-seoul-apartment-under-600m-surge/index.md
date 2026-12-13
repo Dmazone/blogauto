@@ -6,7 +6,7 @@ tags: ["서울 6억 아파트", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 최신 부동산 이슈. 대출 규제 여파로 서울 6억 이하 중저가 아파트 거래량이 4건 중 1건으로 급증한 진짜 이유와 향후 전망을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-seoul-apartment-under-600m-surge-thumb.webp"
   alt: "서울 6억 아파트 거래 급증, 진짜 이유 3가지 썸네일"

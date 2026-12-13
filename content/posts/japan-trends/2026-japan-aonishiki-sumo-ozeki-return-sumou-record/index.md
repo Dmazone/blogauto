@@ -6,7 +6,7 @@ tags: ["安青錦 優勝 7月場所", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "大相撲7月場所で安青錦が巴戦を制し3度目の優勝！全休からの1場所での大関復帰という歴史的快挙の裏側と勝因を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-aonishiki-sumo-ozeki-return-sumou-record-thumb.webp"
   alt: "安青錦が1場所で大関復帰！歴史的快挙を果たせた3つの理由 サムネイル"

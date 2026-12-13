@@ -6,7 +6,7 @@ tags: ["디딤돌대출 한도축소 대안", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 기습 적용된 디딤돌대출 한도 축소로 내 집 마련에 비상이 걸렸습니다. 축소된 대출 한도 계산법과 실수요자가 즉시 활용할 수 있는 대체 자금 마련 3가지 대안을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "didimdol-loan-limit-reduction-countermeasures-2026-thumb.webp"
   alt: "디딤돌대출 한도축소 충격, 대안 3가지 썸네일"

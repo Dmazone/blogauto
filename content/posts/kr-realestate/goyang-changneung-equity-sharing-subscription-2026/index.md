@@ -6,7 +6,7 @@ tags: ["고양창릉 지분적립형", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 12월 공급되는 3기 신도시 고양창릉 지분적립형 공공분양 284가구의 핵심 구조와 분양가 25% 납부 조건, 저리 대출 혜택 및 유불리를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "goyang-changneung-equity-sharing-subscription-2026-thumb.webp"
   alt: "고양창릉 지분적립형 청약, 25%만 내고 진짜 유리할까? 썸네일"

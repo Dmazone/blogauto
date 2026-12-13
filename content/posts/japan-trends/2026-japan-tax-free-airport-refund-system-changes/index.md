@@ -6,7 +6,7 @@ tags: ["日本 免税 2026年11月 空港 還付", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月1日より日本の免税制度が店頭引きから空港還付型へ激変。10月末までの現行ルールとの違いや出国手続きの注意点、韓国の即時還付制度との比較まで分かりやすく徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-tax-free-airport-refund-system-changes-thumb.webp"
   alt: "日本免税が11月激変！空港還付の変更点3選 サムネイル"

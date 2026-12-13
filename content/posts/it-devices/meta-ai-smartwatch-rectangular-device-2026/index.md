@@ -6,7 +6,7 @@ tags: ["메타 AI 스마트워치", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "메타 CTO 보즈워스가 밝힌 스마트워치·직사각형 AI 기기 검토 배경과 뮤즈 생태계 확장, 포스트 스마트폰 경쟁 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "meta-ai-smartwatch-rectangular-device-2026-thumb.webp"
   alt: "메타 AI 스마트워치, 진짜 나올까? 썸네일"

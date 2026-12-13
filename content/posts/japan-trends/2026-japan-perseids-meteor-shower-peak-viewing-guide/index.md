@@ -6,7 +6,7 @@ tags: ["ペルセウス座流星群 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月12日夜から13日未明にかけてピークを迎えるペルセウス座流星群の最新観測ガイド。今年は新月と重なる絶好の条件！方角や時間帯、日韓の夜空レジャートレンドまで分かりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-perseids-meteor-shower-peak-viewing-guide-thumb.webp"
   alt: "2026年ペルセウス座流星群のピーク時間と方角！新月の絶景観測法 サムネイル"

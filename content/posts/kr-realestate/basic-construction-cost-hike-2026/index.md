@@ -6,7 +6,7 @@ tags: ["기본형 건축비 인상", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "국토교통부의 9월 기본형 건축비 4.07% 인상 고시로 강남 3구와 용산 등 분양가 상한제 단지 공급가 상승이 본격화됩니다. 수분양자 청약 전략과 실부담금 변화를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "basic-construction-cost-hike-2026-thumb.webp"
   alt: "기본형 건축비 인상, 내 집 분양가 진짜 뛸까? 썸네일"

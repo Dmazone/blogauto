@@ -6,7 +6,7 @@ tags: ["台風30号 チャンピ 影響", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月下旬に異例の発達を続ける大型台風30号（チャンピ）。沖縄接近に伴う交通網の乱れや本州への影響、韓国気象庁の進路予測比較まで最新情報を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-typhoon-30-champi-okinawa-impact-korea-forecast-thumb.webp"
   alt: "台風30号チャンピ直撃か？沖縄・日本列島影響の3大注意点 サムネイル"

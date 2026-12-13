@@ -6,7 +6,7 @@ tags: ["청년미래보금자리론", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8·13 부동산 대책으로 신설된 청년미래보금자리론 자격 조건과 비거주 1주택자 전세대출 보증 제한 핵심 내용을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "august-13-real-estate-loan-regulations-2026-thumb.webp"
   alt: "8·13 대책 전세대출 제한 썸네일"

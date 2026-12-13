@@ -6,7 +6,7 @@ tags: ["UMPC 외장 그래픽", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "휴대용 게임기 UMPC에 외장 그래픽 eGPU를 연결해 데스크톱급 게이밍 성능을 구현하는 방법과 세팅 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "umpc-egpu-setup-guide-thumb.webp"
   alt: "UMPC 외장 그래픽 연결 가이드 썸네일"

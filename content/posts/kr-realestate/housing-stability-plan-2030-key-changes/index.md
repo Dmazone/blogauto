@@ -6,7 +6,7 @@ tags: ["2030 주거안정플랜", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 21일 발표된 2030 주거안정플랜 핵심 총정리. 공적주택 119만 호 공급 계획과 보편형 공공임대 도입, 청년월세 지원 소득 기준 274만 원 완화 내용과 신청 자격을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "housing-stability-plan-2030-key-changes-thumb.webp"
   alt: "2030주거안정플랜핵심3가지바뀌는점 썸네일"

@@ -6,7 +6,7 @@ tags: ["연말정산 미리보기", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "국세청 홈택스 2026 연말정산 미리보기 서비스 개통에 맞춘 10월~12월 절세 전략과 신용카드 공제 한도 채우는 핵심 노하우를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-preview-tips-thumb.webp"
   alt: "2026 연말정산 미리보기 팁 썸네일"

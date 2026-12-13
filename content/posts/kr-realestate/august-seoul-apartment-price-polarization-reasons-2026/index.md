@@ -6,7 +6,7 @@ tags: ["서울 아파트 가격 양극화", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 3주차 서울 아파트 시장에서 강남권 하락과 비강남권 상승이 동시에 나타난 이유와 향후 내집마련 및 투자 대응 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "august-seoul-apartment-price-polarization-reasons-2026-thumb.webp"
   alt: "8월 서울 집값 양극화 진짜 이유 3가지 썸네일"

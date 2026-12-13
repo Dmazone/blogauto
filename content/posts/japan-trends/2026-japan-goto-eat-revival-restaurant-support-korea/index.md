@@ -6,7 +6,7 @@ tags: ["GoToイート 復活", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月19日に浮上したGoToイート再開の検討発言を受け、関連株が急騰。制度復活の可能性やメリット・懸念点、韓国の民生消費クーポン政策との違いを分かりやすく徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-goto-eat-revival-restaurant-support-korea-thumb.webp"
   alt: "GoToイート復活か？外食支援3つの焦点と株価急騰 サムネイル"

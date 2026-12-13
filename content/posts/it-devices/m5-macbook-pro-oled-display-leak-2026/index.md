@@ -6,7 +6,7 @@ tags: ["M5 맥북 프로 OLED", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 최신 공급망 유출로 드러난 M5 맥북 프로의 탠덤 OLED 디스플레이 적용 여부와 출시일정, 구매 가이드를 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "m5-macbook-pro-oled-display-leak-2026-thumb.webp"
   alt: "M5 맥북 프로 OLED 탑재될까? 썸네일"

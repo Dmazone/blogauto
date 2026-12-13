@@ -6,7 +6,7 @@ tags: ["新米 価格 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年産新米の概算金が前年比大幅安に！スーパーの店頭価格はいつ下がるのか？日韓のコメ事情比較と消費者目線の最適な買い時・保存法を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-new-rice-price-drop-forecast-korea-comparison-thumb.webp"
   alt: "2026年産新米が大幅下落？店頭価格と買い時を徹底解説 サムネイル"

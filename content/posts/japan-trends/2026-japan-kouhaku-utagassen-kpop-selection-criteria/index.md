@@ -6,7 +6,7 @@ tags: ["紅白 2026 出場 予想 K-POP", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年NHK紅白歌合戦の出場歌手発表直前！スポーツ紙の内定報道からK-POPグループの選考基準、韓国メディアやSNSの反応まで最新トレンドを徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-kouhaku-utagassen-kpop-selection-criteria-thumb.webp"
   alt: "紅白2026出場予想！K-POP枠と選考基準の真実 サムネイル"

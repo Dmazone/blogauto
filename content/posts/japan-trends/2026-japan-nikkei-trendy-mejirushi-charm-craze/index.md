@@ -6,7 +6,7 @@ tags: ["目印チャーム 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "日経トレンディ2026年ヒット商品第1位に輝いた「目印チャーム」の爆発的人気の背景と、日韓で広がる持ち歩きデコ文化を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-nikkei-trendy-mejirushi-charm-craze-thumb.webp"
   alt: "目印チャームが2026年1位のワケ徹底解説 サムネイル"

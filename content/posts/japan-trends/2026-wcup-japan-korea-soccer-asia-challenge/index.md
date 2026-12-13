@@ -6,7 +6,7 @@ tags: ["2026年W杯 日韓", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年W杯での日本代表の激闘と韓国メディアの反応から、新時代を迎えたアジアサッカーの本当の課題と未来の「日韓戦」の可能性を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-wcup-japan-korea-soccer-asia-challenge-thumb.webp"
   alt: "2026年W杯日韓戦はなぜ消滅？アジアサッカーの本当の課題 サムネイル"

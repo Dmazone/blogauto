@@ -6,7 +6,7 @@ tags: ["기준금리 3.25%", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 26일 한국은행 기준금리 연 3.25% 인상 이후 대출이자, 전·월세 주거비 부담, 서울·경기 집값 전망 핵심을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "bok-rate-hike-325-jeonse-house-price-2026-thumb.webp"
   alt: "기준금리 3.25% 인상, 전세·집값 진짜 바뀔까? 썸네일"

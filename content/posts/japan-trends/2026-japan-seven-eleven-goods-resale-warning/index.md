@@ -6,7 +6,7 @@ tags: ["セブンイレブン キャラクター商品 転売", "日本トレン
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "セブン-イレブンの限定コラボグッズで相次ぐフライング販売や店舗スタッフによる転売疑惑。本部の異例の警告対応と日韓で話題の理由を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-seven-eleven-goods-resale-warning-thumb.webp"
   alt: "セブン限定グッズ転売問題の裏側！2026年最新の警告と対策 サムネイル"

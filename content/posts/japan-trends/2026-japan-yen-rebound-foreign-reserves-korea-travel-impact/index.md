@@ -6,7 +6,7 @@ tags: ["円高反転 韓国旅行 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月7日の最新外貨準備高発表と為替介入を受け、急激な円高シフトが進む日本。円高反転が秋の韓国旅行やウォン相場、物価に与える影響を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-yen-rebound-foreign-reserves-korea-travel-impact-thumb.webp"
   alt: "円高反転で韓国旅行はどうなる？2026年最新為替影響 サムネイル"

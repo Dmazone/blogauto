@@ -6,7 +6,7 @@ tags: ["코픽스 급등 주담대 6%", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 15일 공시된 9월 코픽스가 0.25%p 급등하며 주택담보대출 변동금리가 6%대를 재돌파했습니다. 금리 인상 원인과 이자 폭탄을 피하는 혼합형 갈아타기 전략을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "cofix-surge-mortgage-rate-6-percent-guide-2026-thumb.webp"
   alt: "코픽스 0.25%p 급등 충격, 주담대 6% 돌파 대처법 썸네일"

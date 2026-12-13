@@ -6,7 +6,7 @@ tags: ["新幹線 特大荷物 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年秋の行楽シーズンに厳格化された新幹線「特大荷物スペース」の最新ルールを徹底解説。予約なしで持ち込んだ場合の追加手数料や韓国人旅行者が直面するトラブル回避法まで網羅。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-shinkansen-oversized-baggage-rules-korea-travel-thumb.webp"
   alt: "新幹線特大荷物2026最新ルール！予約なしの手数料と回避策 サムネイル"

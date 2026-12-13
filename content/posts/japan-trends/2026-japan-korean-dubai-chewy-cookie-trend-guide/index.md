@@ -6,7 +6,7 @@ tags: ["ドバイもちクッキー 日本上陸", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月現在、韓国のSNSで爆発的ブームの「ドバイもちクッキー（두바이 쫀득 쿠키）」が日本にも上陸！流行の背景や買える場所、日本のコンビニスイーツとの違いを徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-korean-dubai-chewy-cookie-trend-guide-thumb.webp"
   alt: "2026年最新！韓国発「ドバイもちクッキー」日本上陸の理由とは？ サムネイル"

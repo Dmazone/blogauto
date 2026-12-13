@@ -6,7 +6,7 @@ tags: ["디딤돌 대출 한도 축소", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 중순 기습 적용된 정책모기지 디딤돌 대출 한도 축소와 방공제(최우선변제금) 적용 기준, 실수요자 자금 마련 전략과 대체 상품 비교를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "didimdol-loan-limit-cut-impact-2026-thumb.webp"
   alt: "2026 디딤돌 대출 한도 축소 충격 진단 썸네일"

@@ -6,7 +6,7 @@ tags: ["IT기기 추천", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 최신 IT 기기 트렌드와 사용 목적에 맞는 대표 기기 선택 가이드를 소개합니다."
-draft: false
+draft: true
 cover:
   image: "latest-it-devices-trends-2026-thumb.webp"
   alt: "2026년 최신 IT 기기 추천 및 트렌드 썸네일"

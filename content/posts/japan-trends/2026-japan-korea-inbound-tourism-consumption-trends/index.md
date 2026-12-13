@@ -6,7 +6,7 @@ tags: ["訪日韓国人 トレンド", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年最新の訪日韓国人旅行者の消費動向と日本での最新トレンドを徹底解説。免税手続きのデジタル化や注目の新体験スポットまで分かりやすくまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-korea-inbound-tourism-consumption-trends-thumb.webp"
   alt: "2026年最新！訪日韓国人旅行者の急増と消費トレンド徹底解説 サムネイル"

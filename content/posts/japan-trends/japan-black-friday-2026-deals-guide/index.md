@@ -6,7 +6,7 @@ tags: ["2026年 ブラックフライデー 日本", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月の日本ブラックフライデー最新セール情報と、お得に買い物をするための事前準備や注目アイテムをわかりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "japan-black-friday-2026-deals-guide-thumb.webp"
   alt: "2026年ブラックフライデー日本でお得に買うコツ サムネイル"

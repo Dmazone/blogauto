@@ -6,7 +6,7 @@ tags: ["Wi-Fi 8 공유기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 컴퓨텍스에서 공개된 차세대 Wi-Fi 8 공유기 트렌드와 특징을 정리합니다. 초저지연 기술과 Wi-Fi 7과의 차이점을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "wifi-8-next-gen-router-trend-2026-thumb.webp"
   alt: "Wi-Fi 8 공유기 진짜 살까? 2026 차세대 네트워크 완전 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["流行語大賞 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年12月1日に発表された流行語大賞で「りくりゅう」が年間大賞に選ばれた理由と背景、日韓のトレンド感覚との接点を分かりやすく整理します。"
-draft: false
+draft: true
 robotsNoIndex: true
 cover:
   image: "2026-japan-buzzword-award-rikuryu-reasons-034230-thumb.webp"

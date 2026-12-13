@@ -6,7 +6,7 @@ tags: ["스팀덱 2 출시", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "스팀덱 2 출시 2027년 연기설과 RDNA 4 APU 탑재 루머 총정리! 지금 스팀덱 OLED를 사도 후회 없을지 경쟁 UMPC 모델들과 가성비, 실사용 배터리를 비교 분석해 드립니다."
-draft: false
+draft: true
 cover:
   image: "steam-deck-2-release-delay-purchase-guide-2026-thumb.webp"
   alt: "스팀덱 2 출시 연기, 지금 사도 될까? 썸네일"

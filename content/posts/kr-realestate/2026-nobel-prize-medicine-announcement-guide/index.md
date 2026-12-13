@@ -6,7 +6,7 @@ tags: ["2026 노벨생리의학상", "한국부동산"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 5일 발표되는 2026 노벨생리의학상 수상자와 연구 성과를 가장 빠르고 정확하게 정리합니다. 유력 후보부터 핵심 선정 이유까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-medicine-announcement-guide-thumb.webp"
   alt: "2026 노벨생리의학상 발표 진짜 핵심 썸네일"

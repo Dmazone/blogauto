@@ -6,7 +6,7 @@ tags: ["메타", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "메타 퀘스트 3S 후속 ‘메타 퀘스트 4’ 조기 투"
-draft: false
+draft: true
 cover:
   image: "it-devices-issue-20260922-thumb.webp"
   alt: "메타 퀘스트 3S 후속 ‘메타 퀘스트 4’ 조기 투 썸네일"

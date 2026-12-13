@@ -6,7 +6,7 @@ tags: ["JAL SKY MUSEUM そらクルーズ", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月1日から羽田で常設オープンしたJAL SKY MUSEUM「そらクルーズ」を徹底解説！VR空飛ぶクルマ体験など注目の3大見どころや予約のコツを紹介。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-sora-cruise-jal-sky-museum-open-thumb.webp"
   alt: "2026年8月最新！JAL空の旅体験「そらクルーズ」の魅力3選 サムネイル"

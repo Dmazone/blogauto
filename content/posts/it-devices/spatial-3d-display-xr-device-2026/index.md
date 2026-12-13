@@ -6,7 +6,7 @@ tags: ["차세대 XR 기기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 대세로 떠오른 차세대 XR 기기와 무안경 3D 디스플레이 트렌드를 완벽 분석합니다. 시각 혁명이 바꿀 IT 기기의 미래를 지금 확인하세요."
-draft: false
+draft: true
 cover:
   image: "spatial-3d-display-xr-device-2026-thumb.webp"
   alt: "2026 차세대 XR 기기 바뀌는 미래 완전 정리 썸네일"

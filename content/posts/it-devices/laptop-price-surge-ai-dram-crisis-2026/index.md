@@ -6,7 +6,7 @@ tags: ["노트북 가격 폭등", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "AI 칩플레이션 여파로 2026년 하반기 노트북과 PC 부품 가격 폭등 및 물량 부족이 현실화되었습니다. 연말 할인 대기 vs 즉시 구매 실익을 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "laptop-price-surge-ai-dram-crisis-2026-thumb.webp"
   alt: "노트북 가격 폭등, 연말 세일 기다리면 손해일까? 썸네일"

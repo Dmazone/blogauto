@@ -6,7 +6,7 @@ tags: ["AI 이어폰 케이스", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 컴퓨텍스에서 공개된 디스플레이 탑재 AI 이어폰 케이스의 실시간 번역, 요약 기능과 장단점을 비교 분석하고 추천 모델을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "smart-case-ai-earbuds-trend-2026-thumb.webp"
   alt: "바뀌는 AI 이어폰 케이스 진짜 살까? 2026 핵심만 정리 썸네일"

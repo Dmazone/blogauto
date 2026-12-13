@@ -6,7 +6,7 @@ tags: ["パスポート 値下げ 出国税 韓国旅行", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年7月より日本のパスポート取得手数料が大幅値下げ！しかし出国税は3倍に引き上げられます。LCCを利用した弾丸韓国旅行への影響や損得勘定を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-passport-fee-reduction-departure-tax-korea-travel-thumb.webp"
   alt: "パスポート値下げ裏の罠？2026年最新の出国税3倍と渡韓への影響 サムネイル"

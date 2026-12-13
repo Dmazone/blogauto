@@ -6,7 +6,7 @@ tags: ["ボジョレーヌーボー 2026 解禁", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月第3木曜日に解禁されるボジョレーヌーボーの最新価格や楽しみ方を徹底解説。近年の低アルコール志向や韓国の最新ワイン・コンビニ酒トレンドとの比較も紹介します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-beaujolais-nouveau-release-korea-wine-trend-thumb.webp"
   alt: "【2026年最新】日本ボジョレーヌーボー解禁と韓国ワイン事情 サムネイル"

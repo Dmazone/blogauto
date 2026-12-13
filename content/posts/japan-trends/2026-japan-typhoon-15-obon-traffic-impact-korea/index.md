@@ -6,7 +6,7 @@ tags: ["台風15号 進路 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月のお盆休みを直撃する台風15号の最新進路予想と交通機関の運休影響を解説。韓国人訪日客への影響や事前に備えるべき3つの対策をまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-typhoon-15-obon-traffic-impact-korea-thumb.webp"
   alt: "2026年お盆を直撃！台風15号の進路と3つの運休対策 サムネイル"

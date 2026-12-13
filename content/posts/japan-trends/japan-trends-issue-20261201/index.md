@@ -6,7 +6,7 @@ tags: ["12", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "日銀・植田和男総裁が12月会合含め利上げ継続に言及、円安"
-draft: false
+draft: true
 cover:
   image: "japan-trends-issue-20261201-thumb.webp"
   alt: "日銀・植田和男総裁が12月会合含め利上げ継続に言及、円安 サムネイル"

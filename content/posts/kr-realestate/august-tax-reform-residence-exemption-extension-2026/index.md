@@ -6,7 +6,7 @@ tags: ["세제개편 실거주 유예", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 10일 기준 8·3 세제개편안 후속 조치로 발표된 세입자 승계 주택 실거주 유예 연장 검토 내용과 실수요자 절세 대책을 완전 분석합니다."
-draft: false
+draft: true
 cover:
   image: "august-tax-reform-residence-exemption-extension-2026-thumb.webp"
   alt: "8월 세제개편 실거주 유예 조건 진짜 바뀌나? 썸네일"

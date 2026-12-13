@@ -6,7 +6,7 @@ tags: ["今永昇太 レンジャーズ 契約", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月末に報じられた今永昇太投手のレンジャーズ3年総額5100万ドル契約合意の背景と起用展望、日韓野球ファンの視点をわかりやすく整理します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-imanaga-shota-rangers-contract-korea-view-thumb.webp"
   alt: "今永昇太レンジャーズ合意はなぜ？5100万ドルの要点 サムネイル"

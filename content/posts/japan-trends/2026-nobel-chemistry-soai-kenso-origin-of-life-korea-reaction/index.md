@@ -6,7 +6,7 @@ tags: ["硤合憲三 ノーベル化学賞 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年ノーベル化学賞を受賞した東京理科大・硤合憲三名誉教授の「不斉自己増殖反応」を徹底解説。生命の起源に迫る大発見の全貌と、韓国学術界の反応・基礎科学への示唆まで分かりやすくまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-nobel-chemistry-soai-kenso-origin-of-life-korea-reaction-thumb.webp"
   alt: "2026ノーベル賞硤合教授の真実 サムネイル"

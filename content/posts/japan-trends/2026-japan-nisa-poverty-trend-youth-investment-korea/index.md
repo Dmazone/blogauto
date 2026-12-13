@@ -6,7 +6,7 @@ tags: ["NISA貧乏", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "電通が発表した2026年最新トレンド「NISA貧乏」を徹底解説。生活費を削ってまで投資に回す日本の若者の実態と、韓国の「ヨンクル（魂までかき集めて投資）」問題との共通点・相違点を比較分析します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-nisa-poverty-trend-youth-investment-korea-thumb.webp"
   alt: "2026最新「NISA貧乏」とは？日韓の若者が陥る投資の罠 サムネイル"

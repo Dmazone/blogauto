@@ -6,7 +6,7 @@ tags: ["低消費コア", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "SNS疲れのZ世代がハマる「低消費コア」とソバーライフを徹底解説！韓国から日本へ広がる2026年最新の消費トレンドと、若者の本音に迫ります。"
-draft: false
+draft: true
 cover:
   image: "2026-low-spend-core-z-generation-trend-japan-korea-thumb.webp"
   alt: "2026年最新！低消費コアが日韓の若者にウケる本当の理由 サムネイル"

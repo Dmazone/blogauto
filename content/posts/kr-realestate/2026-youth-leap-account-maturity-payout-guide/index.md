@@ -6,7 +6,7 @@ tags: ["2026 청년도약계좌 만기", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 본격화된 청년도약계좌 초기 가입자의 만기 도래와 기여금 정산 혜택을 3가지 핵심 축으로 정리하고 환승 재테크 전략을 제시합니다."
-draft: false
+draft: true
 cover:
   image: "2026-youth-leap-account-maturity-payout-guide-thumb.webp"
   alt: "2026 청년도약계좌 만기 숨은 수령액 3가지 썸네일"

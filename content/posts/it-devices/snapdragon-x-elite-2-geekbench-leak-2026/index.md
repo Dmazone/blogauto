@@ -6,7 +6,7 @@ tags: ["스냅드래곤 X2 긱벤치", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 유출된 스냅드래곤 X 엘리트 2세대 긱벤치 실측 점수와 15W 저전력 전성비를 분석하고, 인텔 팬서레이크 대비 구매 가치를 빠르게 비교 정리합니다."
-draft: false
+draft: true
 cover:
   image: "snapdragon-x-elite-2-geekbench-leak-2026-thumb.webp"
   alt: "스냅드래곤 X2 긱벤치 유출, 인텔 살까? 썸네일"

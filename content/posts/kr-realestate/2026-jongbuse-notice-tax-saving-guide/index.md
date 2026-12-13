@@ -6,7 +6,7 @@ tags: ["2026 종부세 고지서", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 종합부동산세 고지서 발송 시기에 맞춰 홈택스 조회 방법부터 분납 신청, 부부공동명의 특례, 합산배제 정정까지 핵심 절세 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-jongbuse-notice-tax-saving-guide-thumb.webp"
   alt: "2026 종부세 고지서, 숨은 절세 3가지 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["勤労感謝の日 3連休 混雑 韓国", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月21日からの勤労感謝の日3連休の最新混雑状況と、円安・紅葉シーズンで急増する韓国人観光客のリアルな動向、日韓の連休文化の違いを徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-kinro-kansha-3day-weekend-korea-travel-crowd-thumb.webp"
   alt: "勤労感謝の日3連休2026年最新！韓国人観光客と混雑徹底解説 サムネイル"

@@ -6,7 +6,7 @@ tags: ["2026년 연말 부동산 세금", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 말 기준 연말 부동산 세금 납부와 잔금 일정을 앞둔 매수자·보유자를 위해 바뀌는 취득세, 종부세 납부 기한 및 절세 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-november-real-estate-tax-changes-guide-thumb.webp"
   alt: "2026년 연말 부동산 취득세·종부세 바뀌는 핵심 정리 썸네일"

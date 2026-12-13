@@ -6,7 +6,7 @@ tags: ["Yahoo!検索大賞 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年12月3日発表のYahoo!検索大賞2026で「りくりゅう」が大賞に選ばれた背景や注目部門、日韓の検索トレンド接点を分かりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-yahoo-search-award-rikuryu-trends-thumb.webp"
   alt: "Yahoo!検索大賞2026はなぜりくりゅうに？ サムネイル"

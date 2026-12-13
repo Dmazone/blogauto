@@ -6,7 +6,7 @@ tags: ["関空 冬ダイヤ 2026 韓国便", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年10月発表の関空冬ダイヤで中国路線が激減する一方、韓国便が週487便超で全体の約4割を占める異例の事態に。日韓路線の増便背景と旅程への影響を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-kankuu-winter-schedule-korea-flights-boom-thumb.webp"
   alt: "関空冬ダイヤ2026韓国便急増のワケ サムネイル"

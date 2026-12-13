@@ -6,7 +6,7 @@ tags: ["月見バーガー 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年秋の月見バーガー商戦が開幕！マクドナルドやモス等の定番から韓国風ピリ辛アレンジまで、絶対に食べるべき新作Best5を徹底比較。日韓のトレンド融合やカロリー、お得な購入法まで分かりやすく解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-tsukimi-burger-trend-korea-taste-best5-thumb.webp"
   alt: "2026年月見バーガー徹底比較！新作＆韓国風Best5 サムネイル"

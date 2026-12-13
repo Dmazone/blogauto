@@ -6,7 +6,7 @@ tags: ["실리콘 배터리 스마트폰", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "두께 8mm대에 9,000mAh 이상 용량을 구현하는 차세대 실리콘-탄소 음극재 스마트폰 배터리 기술 원리와 출시 예정 모델, 발열 및 수명 이슈를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "silicon-carbon-battery-9000mah-smartphone-2026-thumb.webp"
   alt: "실리콘 배터리 스마트폰 진짜 9000mAh 가능할까? 썸네일"

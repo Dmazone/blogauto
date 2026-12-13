@@ -6,7 +6,7 @@ tags: ["新宿 民泊 規制", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月、新宿区が住宅街や学校周辺での民泊新規開設を原則禁止する方針を発表。訪日旅行客や韓国人観光客の宿確保への影響と、今すぐ知るべき宿泊対策3選を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-shinjuku-minpaku-ban-residential-travel-impact-thumb.webp"
   alt: "新宿民泊規制で宿難民？対策3選 サムネイル"

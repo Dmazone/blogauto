@@ -6,7 +6,7 @@ tags: ["安近涼 韓国旅行", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年夏のレジャートレンド「安・近・涼」。物価高と猛暑を避けて国内避暑地よりコスパの良い韓国旅行へ行くべき理由を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-summer-leisure-trend-ankinryo-korea-travel-thumb.webp"
   alt: "2026年最新！夏の安近涼トレンドで韓国旅行が選ばれる理由 サムネイル"

@@ -6,7 +6,7 @@ tags: ["M4 맥북 프로 16GB", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "애플 M4 맥 라인업 발표를 앞두고 기본 램 16GB 상향 탑재 확정 소식과 모델별 출시일 및 변경점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "m4-macbook-pro-16gb-ram-release-thumb.webp"
   alt: "M4 맥북 프로 16GB 램 기본 탑재 썸네일"

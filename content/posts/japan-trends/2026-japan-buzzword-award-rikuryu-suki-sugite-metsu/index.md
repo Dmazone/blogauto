@@ -6,7 +6,7 @@ tags: ["流行語大賞 2026 りくりゅう", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年12月1日に発表された新語・流行語大賞の年間大賞「りくりゅう」とトップ10注目ワードを整理。日韓のカルチャー接点も交えて解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-buzzword-award-rikuryu-suki-sugite-metsu-thumb.webp"
   alt: "2026年最新流行語大賞はなぜりくりゅうに？ サムネイル"

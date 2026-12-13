@@ -6,7 +6,7 @@ tags: ["日本 新規就航 2026年12月", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年12月・2027年1月に韓国各地から日本へ新規就航・増便される注目の航空路線を徹底解説。年末の日本旅行や韓国からの訪日トレンドの最新動向をまとめました。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-december-new-routes-korea-travel-guide-thumb.webp"
   alt: "2026年12月日韓新規就航3選！年末旅行に選ぶべきか？ サムネイル"

@@ -6,7 +6,7 @@ tags: ["2026 연말 주담대 한도", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 말 시중은행 가계대출 총량 관리로 주담대 접수 중단 및 한도 축소가 본격화되고 있습니다. 연말 대출 막차 조건과 대안을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-mortgage-quota-limit-guide-thumb.webp"
   alt: "2026 연말 주담대 막차, 진짜 한도 줄어드나 썸네일"

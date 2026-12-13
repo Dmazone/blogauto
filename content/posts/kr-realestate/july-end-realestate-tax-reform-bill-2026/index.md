@@ -6,7 +6,7 @@ tags: ["부동산 세제 개편", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 말 발표 예정인 정부의 부동산 세제 개편안 핵심 내용을 정리하고 종부세, 양도세 완화 전망과 절세 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "july-end-realestate-tax-reform-bill-2026-thumb.webp"
   alt: "2026년 바뀌는 부동산 세제 개편 핵심만 썸네일"

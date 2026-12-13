@@ -6,7 +6,7 @@ tags: ["侍ジャパン APBC 2026 優勝 韓国", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月15日開催のAPBC決勝・日韓戦で侍ジャパンが5-1で勝利し3年ぶり国際大会制覇！高橋宏斗の好投や西川史礁・正木智也の本塁打、韓国の視点まで徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-apbc-final-korea-samurai-japan-victory-thumb.webp"
   alt: "侍ジャパンAPBC2026優勝！日韓決勝5-1の勝因完全解説 サムネイル"

@@ -6,7 +6,7 @@ tags: ["OCuLink eGPU", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최신 핸드헬드 PC에서 OCuLink를 통한 외장 그래픽 연결 시 발생하는 대역폭 병목 현상과 프레임 최적화 방안을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "umpc-oculink-egpu-bottleneck-research-thumb.webp"
   alt: "UMPC OCuLink eGPU 성능 병목 연구 썸네일"

@@ -6,7 +6,7 @@ tags: ["아이폰18Pro","아이폰Duo","카메라비교"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "iPhone 18 Pro와 iPhone Duo의 카메라 성능을 스펙부터 실사용까지 꼼꼼하게 비교합니다."
-draft: false
+draft: true
 cover:
   image: iphone18-pro-vs-duo-camera-specs-2026-thumb.webp
   alt: "iPhone 18 Pro vs Duo 카메라 스펙 완전 비교: 어떤 게 맞을까?"

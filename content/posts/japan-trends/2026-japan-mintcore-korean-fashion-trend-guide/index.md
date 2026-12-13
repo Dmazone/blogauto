@@ -6,7 +6,7 @@ tags: ["ミントコア 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月現在、日韓のZ世代を中心に話題沸騰中の最新トレンド「ミントコア」。K-POPアイドルの私服コーデ例から日本の秋ファッションへの取り入れ方まで徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-mintcore-korean-fashion-trend-guide-thumb.webp"
   alt: "ミントコアとは？2026年最新韓国ファッショントレンド徹底解説 サムネイル"

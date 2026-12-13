@@ -6,7 +6,7 @@ tags: ["タイムズカー 情報流出", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月末に発覚したタイムズカー約660万件の情報流出。免許証画像まで流出した手口や退会済みの会員への影響、日韓の本人確認セキュリティ比較から今すぐ取るべき対策を徹底解説。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-times-car-data-leak-license-risk-thumb.webp"
   alt: "タイムズカー情報流出の真相！退会者も危険な3つの盲点 サムネイル"

@@ -6,7 +6,7 @@ tags: ["060番号", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年7月開始の「060番号」を徹底解説！新番号導入の背景や詐欺への不安、韓国Z世代で主流のボイスメッセージなど日韓のタイパ通話文化の違いに迫ります。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-060-number-korea-voice-message-trend-thumb.webp"
   alt: "060番号は詐欺か？2026年最新の日韓スマホ通話文化を徹底解説 サムネイル"

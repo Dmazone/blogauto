@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 급성장하는 자율형 AI 에이전트의 최신 동향과 산업 전반에 미치는 기술적 혁신을 심층 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-market-trends-thumb.webp"
   alt: "2026 AI 에이전트 시장 전망과 혁신 썸네일"

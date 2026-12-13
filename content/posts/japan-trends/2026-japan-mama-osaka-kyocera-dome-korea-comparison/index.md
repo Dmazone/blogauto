@@ -6,7 +6,7 @@ tags: ["MAMA 2026 日本開催 理由", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年11月末に京セラドーム大阪で開催される「2026 MAMA AWARDS」が日本・韓国で大きな話題に。日本開催が定着した背景や現地チケット事情、韓国国内の反応や観戦スタイルの違いまで徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-mama-osaka-kyocera-dome-korea-comparison-thumb.webp"
   alt: "【2026年最新】日本MAMA大阪開催はなぜ？韓国との違い徹底解説 サムネイル"

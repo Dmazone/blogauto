@@ -6,7 +6,7 @@ tags: ["화면 자동화 AI 기기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "손대지 않고 말로 끝내는 화면 자동화 AI 기기의 실체와 핵심 기능, 나에게 맞는 추천 디바이스 선택 팁을 완전 정리하여 나만의 스마트한 일상을 만들어 드립니다."
-draft: false
+draft: true
 cover:
   image: "screen-automation-ai-agentic-device-2026-thumb.webp"
   alt: "화면 자동화 AI 기기 진짜 바뀔까 완전 정리 썸네일"

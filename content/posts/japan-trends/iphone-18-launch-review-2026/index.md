@@ -6,7 +6,7 @@ tags: ["iPhone18 発売", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月最新のiPhone 18がついに登場！進化した可変絞りカメラやバッテリー性能、旧モデルからの乗り換え価値を徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-review-2026-thumb.webp"
   alt: "iPhone18発売！買うべきか徹底解説 サムネイル"

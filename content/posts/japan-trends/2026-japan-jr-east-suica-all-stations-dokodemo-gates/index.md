@@ -6,7 +6,7 @@ tags: ["JR東日本 全駅Suica どこでも改札", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年9月発表！JR東日本が管内全駅へSuica導入を目指す「新・どこでも改札」を徹底解説。地方無人駅の利用激変や韓国のT-moneyとの比較まで旅行者必見。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-jr-east-suica-all-stations-dokodemo-gates-thumb.webp"
   alt: "JR東日本全駅Suicaへ！2026年最新「どこでも改札」 サムネイル"

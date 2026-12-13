@@ -6,7 +6,7 @@ tags: ["ヨアジョン 日本", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年夏の猛暑で大ブーム！韓国発グリークヨーグルトアイス「ヨアジョン」が日本で大ヒットした3つの理由と、絶対に試したい人気カスタムトッピングを徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-yoajung-greek-yogurt-ice-trend-thumb.webp"
   alt: "ヨアジョン日本上陸！人気理由3選 サムネイル"

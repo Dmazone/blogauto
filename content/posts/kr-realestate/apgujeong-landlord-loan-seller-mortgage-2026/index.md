@@ -6,7 +6,7 @@ tags: ["압구정 집주인 대출", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 28일 보도된 서울 압구정 50억 원 이상 아파트 매도인 근저당 거래 확산 배경과 권리관계·자금 조달 핵심 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apgujeong-landlord-loan-seller-mortgage-2026-thumb.webp"
   alt: "압구정 집주인 대출, 진짜 위험할까? 썸네일"

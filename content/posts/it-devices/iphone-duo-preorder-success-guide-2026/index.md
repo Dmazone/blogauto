@@ -6,7 +6,7 @@ tags: ["아이폰 듀오 사전예약", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 16일 시작되는 애플 첫 폴더블폰 아이폰 듀오 사전예약 완벽 가이드. 물량 품귀 대비 자급제 카드 할인 팁과 통신사 혜택, 실물 수령 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-duo-preorder-success-guide-2026-thumb.webp"
   alt: "아이폰 듀오 사전예약 성공법 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["M5 맥북 프로", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "TSMC 2나노 공정과 2.5D 패키징으로 시험 양산에 들어간 M5 맥북 프로 루머와 스펙을 정리하고, 현시점 M4 구매 여부를 명쾌하게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "m5-macbook-pro-2nm-production-specs-2026-thumb.webp"
   alt: "M5 맥북 프로 2나노 양산, 지금 살까? 썸네일"

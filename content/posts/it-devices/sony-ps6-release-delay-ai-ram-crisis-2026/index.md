@@ -6,7 +6,7 @@ tags: ["PS6 출시일", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "소니 차세대 콘솔 PS6 출시일이 AI 메모리 대란으로 연기될 가능성이 커졌습니다. 가격 인상 폭과 하드웨어 스펙 변화 핵심을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "sony-ps6-release-delay-ai-ram-crisis-2026-thumb.webp"
   alt: "PS6 출시일 연기? AI 대란이 바꾼 3가지 썸네일"

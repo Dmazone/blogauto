@@ -6,7 +6,7 @@ tags: ["전세대출 규제 반전세 전환", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 시중은행의 전세자금대출 한도 축소와 유주택자 취급 제한 속에서 반전세 계약으로의 갈아타기가 실질 주거비 측면에서 유리한지 전월세전환율과 비교 계산해 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jeonse-loan-restriction-wolse-switch-2026-thumb.webp"
   alt: "전세대출 규제 속 반전세 전환이 진짜 유리할까? 썸네일"

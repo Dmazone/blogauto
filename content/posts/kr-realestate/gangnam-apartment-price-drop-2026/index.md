@@ -6,7 +6,7 @@ tags: ["강남 아파트값 하락", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "최근 송파, 서초, 강남 등 강남3구 아파트값 하락세로 돌아서며 조정장 진입 우려가 커지고 있습니다. 한강벨트까지 번진 부동산 시장 분위기와 배경을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "gangnam-apartment-price-drop-2026-thumb.webp"
   alt: "강남 아파트값 하락세, 진짜 조정장 시작인가? 썸네일"

@@ -6,7 +6,7 @@ tags: ["동탄 아파트값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 KB부동산 발표 기준 동탄 아파트값이 한 달 만에 6.25% 급등하며 역대 최고 상승률을 경신했습니다. 매매·전세가 동반 상승 원인과 실수요자 매수 타이밍을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "dongtan-apartment-price-spike-2026-thumb.webp"
   alt: "동탄 아파트값 6% 급등 진짜 매수할까? 썸네일"

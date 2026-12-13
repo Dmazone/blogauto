@@ -6,7 +6,7 @@ tags: ["HUG 든든전세주택", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 24일부터 시작되는 HUG 든든전세주택 수시 모집! 시세 90% 이하 보증금으로 최장 8년 거주하는 자격 조건과 신청 방법 핵심 정리."
-draft: false
+draft: true
 cover:
   image: "hug-deundeun-jeonse-house-qualification-2026-thumb.webp"
   alt: "HUG 든든전세주택 자격 조건 신청 법 썸네일"

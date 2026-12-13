@@ -6,7 +6,7 @@ tags: ["HUG 전월세 안심신탁", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 20일 국토부와 HUG가 전격 발표한 '전월세 안심신탁'의 구조와 임차인·임대인 혜택, 신청 자격 및 장단점을 3가지 핵심 포인트로 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hug-jeonse-wolse-safety-trust-2026-thumb.webp"
   alt: "HUG 전월세 안심신탁 3가지 핵심 총정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["秋の乗り放題パス 2026", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年秋の乗り放題パスがデジタル改札連携へ大幅刷新！直近72時間で話題となった購入方法の変更点、青春18きっぷや韓国KORAIL Passとの違い、混雑回避ルートまで徹底解説します。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-autumn-unlimited-pass-digital-korea-comparison-thumb.webp"
   alt: "2026秋の乗り放題パス激変！3つの変更点 サムネイル"

@@ -6,7 +6,7 @@ tags: ["기준금리 3.25% 인상", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "한국은행이 2026년 11월 26일 기준금리를 3.25%로 전격 인상하며 주담대 5% 시대가 열렸습니다. 변동금리 대출자 이자 부담과 서울 부동산 시장 영향을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "bok-base-rate-325-mortgage-5-percent-2026-thumb.webp"
   alt: "기준금리 3.25% 인상 주담대 5% 시대 진짜 대응법 썸네일"

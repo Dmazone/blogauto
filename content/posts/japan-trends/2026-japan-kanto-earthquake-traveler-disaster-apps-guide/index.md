@@ -6,7 +6,7 @@ tags: ["地震 関東 防災アプリ", "日本トレンド"]
 categories: ["日本トレンド"]
 series: ["日本トレンド"]
 description: "2026年8月23日未明に関東地方で発生したM5.8地震の最新状況と交通影響を解説。訪日外国人や旅行者が今すぐスマホに入れておくべき必須防災アプリ3選や、韓国の防災システムとの違い、ホテル・移動時の初動対応を徹底まとめ。"
-draft: false
+draft: true
 cover:
   image: "2026-japan-kanto-earthquake-traveler-disaster-apps-guide-thumb.webp"
   alt: "地震が関東で発生！訪日客が今備えるべき防災アプリ3選 サムネイル"
