@@ -152,7 +152,9 @@
 {{- end -}}
 {{- end -}}
 {{- /* robotsNoIndex(cascade 포함)는 사이트맵 제외만으로는 색인이 막히지 않으므로 meta로도 출력 */ -}}
-{{- if or .Params.robotsNoIndex (eq .Kind "section") (eq .Kind "term") (eq .Kind "taxonomy") -}}
+{{- /* AdSense 저가치 콘텐츠 대응(2026-12-14): 대표 글(featured)이 아닌 글은 색인 제외해 얇은 템플릿 글 비중을 낮춘다. */ -}}
+{{- $thinPost := and (eq .Kind "page") (strings.Contains .RelPermalink "/posts/") (not .Params.featured) -}}
+{{- if or .Params.robotsNoIndex $thinPost (eq .Kind "section") (eq .Kind "term") (eq .Kind "taxonomy") -}}
 <meta name="robots" content="noindex, follow" />
 {{- end -}}
 

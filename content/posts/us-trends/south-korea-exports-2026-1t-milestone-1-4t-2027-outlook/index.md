@@ -16,6 +16,9 @@ faq:
     a: "AI memory chips led the surge, with monthly chip exports of $63 billion in November 2026 and total November shipments of $121.6 billion, alongside ships and gains across 4,723 export items."
   - q: "How firm is the $1.4 trillion forecast for 2027?"
     a: "It is a projection assuming sustained AI data center demand; a separate KIET estimate put 2027 exports near $1.32 trillion, so the gap shows model uncertainty."
+featured: true
+robotsNoIndex: false
+hiddenInHomeList: false
 ---
 
 **South Korea exports** broke past the historic $1 trillion annual mark for the first time in 2026 as **AI memory chips** and global trade demand propelled shipments higher. With trade forecasts pointing toward $1.4 trillion in 2027, companies and investors are tracking how this surge reshapes supply chains across Asia and beyond.

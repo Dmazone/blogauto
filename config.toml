@@ -28,8 +28,8 @@ enableGitInfo = true
 [params]
   env = "production"
   author = "트렌드줌"
-  description = "최신기술·경제·사회·인문·연예·건강·IT기기·부동산·여행·스포츠까지. 오늘의 트렌드를 한눈에."
-  keywords = ["최신기술동향", "경제이슈", "사회이슈", "IT기기", "한국부동산", "세계여행지", "건강정보", "스포츠뉴스", "연예이슈", "인문학"]
+  description = "최신기술·경제·사회·건강·IT기기·부동산 핵심 트렌드를 출처와 함께 정리합니다."
+  keywords = ["최신기술동향", "경제이슈", "사회이슈", "IT기기", "한국부동산", "건강정보"]
   defaultTheme = "auto"
   ShowReadingTime = false
   ShowShareButtons = true
@@ -97,16 +97,6 @@ enableGitInfo = true
     url = "/posts/society/"
     weight = 30
   [[menu.main]]
-    identifier = "humanities"
-    name = "인문"
-    url = "/posts/humanities/"
-    weight = 40
-  [[menu.main]]
-    identifier = "entertainment"
-    name = "연예이슈"
-    url = "/posts/entertainment/"
-    weight = 50
-  [[menu.main]]
     identifier = "health"
     name = "건강"
     url = "/posts/health/"
@@ -121,21 +111,6 @@ enableGitInfo = true
     name = "부동산"
     url = "/posts/kr-realestate/"
     weight = 80
-  [[menu.main]]
-    identifier = "world-travel"
-    name = "세계여행"
-    url = "/posts/world-travel/"
-    weight = 90
-  [[menu.main]]
-    identifier = "sports"
-    name = "스포츠"
-    url = "/posts/sports/"
-    weight = 100
-  [[menu.main]]
-    identifier = "trending-picks"
-    name = "🛍️ 트렌드상품"
-    url = "/posts/trending-picks/"
-    weight = 110
 
 [taxonomies]
   category = "categories"

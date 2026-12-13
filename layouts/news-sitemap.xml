@@ -4,7 +4,7 @@
   {{- $now := now }}
   {{- $cutoff := $now.AddDate 0 0 -2 }}
   {{- range where (where .Site.RegularPages "Kind" "page") "Date" "ge" $cutoff }}
-  {{- if not .Params.robotsNoIndex }}
+  {{- if and (not .Params.robotsNoIndex) .Params.featured }}
   {{- $lang := "ko" }}
   {{- if strings.Contains .RelPermalink "japan-trends" }}{{- $lang = "ja" }}{{- end }}
   {{- if strings.Contains .RelPermalink "us-trends" }}{{- $lang = "en" }}{{- end }}
