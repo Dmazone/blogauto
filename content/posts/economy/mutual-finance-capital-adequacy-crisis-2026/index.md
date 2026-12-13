@@ -6,7 +6,7 @@ tags: ["상호금융 부실", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 신협·새마을금고 368곳 자본비율 미달 사태 발생. 내 예금 5천만원 보호 여부와 부실 조합 확인 방법 3가지를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "mutual-finance-capital-adequacy-crisis-2026-thumb.webp"
   alt: "상호금융 부실 위험 진짜 안전할까? 3가지 체크 썸네일"

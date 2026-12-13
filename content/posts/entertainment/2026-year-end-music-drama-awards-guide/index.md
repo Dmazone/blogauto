@@ -6,7 +6,7 @@ tags: ["2026 연말 시상식", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 말부터 시작되는 주요 연말 가요대축제 및 연기대상 공식 일정과 방송사별 관전 포인트, 투표 참여 방법을 한눈에 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-music-drama-awards-guide-thumb.webp"
   alt: "2026 연말 시상식 일정 라인업 핵심만 정리 썸네일"

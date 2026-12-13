@@ -6,7 +6,7 @@ tags: ["SK하이닉스 ETF", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "변동성 공포가 극에 달한 SK하이닉스 ETF 투자, 진짜 위험성과 숨은 수익 기회를 완전 정리했습니다. 손실을 방지하고 안전하게 핵심만 챙기는 실전 투자법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "sk-hynix-etf-volatility-2026-thumb.webp"
   alt: "SK하이닉스 40조 ETF 투자, 지금 사도 안전할까? 썸네일"

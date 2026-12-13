@@ -6,7 +6,7 @@ tags: ["11월 금통위 기준금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 한국은행 금융통화위원회 기준금리 결정 전망과 환율·가계부채 변수, 개인 대출 및 예적금 대응 전략을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nov-2026-bok-rate-freeze-market-impact-thumb.webp"
   alt: "11월 금통위 기준금리, 진짜 동결될까? 썸네일"

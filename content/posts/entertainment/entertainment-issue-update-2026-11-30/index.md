@@ -6,7 +6,7 @@ tags: ["연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 30일 기준 연예이슈 검색 현황과 신규 화제 키워드를 찾고 콘텐츠를 기획할 때 놓치지 말아야 할 핵심 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-update-2026-11-30-thumb.webp"
   alt: "연예이슈 핵심 정리, 진짜 화제될까? 썸네일"

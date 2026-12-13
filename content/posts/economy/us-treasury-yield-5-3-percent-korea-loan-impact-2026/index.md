@@ -6,7 +6,7 @@ tags: ["美 국채금리 5.3%", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 1일 미국 10년물 국채금리가 5.3%를 돌파했습니다. PCE 둔화에도 장기금리가 급등한 원인과 국내 주담대 금리 및 금융 시장에 미칠 파장을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "us-treasury-yield-5-3-percent-korea-loan-impact-2026-thumb.webp"
   alt: "美 국채금리 5.3% 돌파, 내 대출 영향은? 썸네일"

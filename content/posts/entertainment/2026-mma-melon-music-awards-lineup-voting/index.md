@@ -6,7 +6,7 @@ tags: ["2026 MMA 라인업", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026 멜론뮤직어워드(MMA) 출연진 라인업과 부문별 투표 방법, 생중계 일정까지 핵심 정보만 한눈에 정리했습니다. 올해 대상 후보와 관전 포인트를 지금 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-mma-melon-music-awards-lineup-voting-thumb.webp"
   alt: "2026 MMA 라인업, 진짜 핵심만 완전 정리 썸네일"

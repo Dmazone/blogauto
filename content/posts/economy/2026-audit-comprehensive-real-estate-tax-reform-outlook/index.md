@@ -6,7 +6,7 @@ tags: ["2026 국감 종부세 개편", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 5일 국정감사 개막과 함께 기재위 핵심 쟁점으로 떠오른 종합부동산세 개편 방향과 세수 결손 속 1주택자 보유세 영향 및 대응 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-audit-comprehensive-real-estate-tax-reform-outlook-thumb.webp"
   alt: "2026 국감 종부세 개편 진짜 바뀔까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 최신 AI 트렌드인 자율 에이전트 기술과 실무 업무 자동화 도입 방안을 핵심만 정리해 살펴봅니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-automation-trends-thumb.webp"
   alt: "2026 AI 에이전트 전환 가이드 썸네일"

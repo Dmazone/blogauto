@@ -6,7 +6,7 @@ tags: ["백진희 결혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 백진희의 깜짝 결혼 발표! 캐나다 거주 예비신랑과의 장거리 연애 풀스토리와 결혼 후 활동 계획을 핵심만 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "baek-jin-hee-marriage-announcement-2026-thumb.webp"
   alt: "백진희 깜짝 결혼 진짜 이유는? 3가지 썸네일"

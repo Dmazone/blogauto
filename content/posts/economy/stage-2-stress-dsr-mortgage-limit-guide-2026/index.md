@@ -6,7 +6,7 @@ tags: ["2단계 스트레스 DSR", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 1일부터 시행되는 2단계 스트레스 DSR 규제 내용과 수도권 주택담보대출 한도 축소 계산법, 8월 막차 대출 전략을 핵심만 명쾌하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "stage-2-stress-dsr-mortgage-limit-guide-2026-thumb.webp"
   alt: "2단계 스트레스 DSR 핵심 총정리 썸네일"

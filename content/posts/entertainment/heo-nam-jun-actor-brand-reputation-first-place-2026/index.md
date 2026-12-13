@@ -6,7 +6,7 @@ tags: ["허남준 1위", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 브랜드평판 1위를 차지한 배우 허남준의 진짜 인기 비결 3가지와 필모그래피, 차기작 정보까지 핵심만 알차게 분석해 드립니다."
-draft: false
+draft: true
 cover:
   image: "heo-nam-jun-actor-brand-reputation-first-place-2026-thumb.webp"
   alt: "허남준 1위 진짜 비결 3가지 완전 정리 썸네일"

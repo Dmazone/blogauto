@@ -6,7 +6,7 @@ tags: ["AI 에이전트 보안", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 확산되는 자율형 AI 에이전트의 실제 보안 취약점과 기업·개인의 필수 대응 전략 3가지를 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-security-threat-guide-thumb.webp"
   alt: "AI 에이전트 보안, 2026년 진짜 위험할까? 썸네일"

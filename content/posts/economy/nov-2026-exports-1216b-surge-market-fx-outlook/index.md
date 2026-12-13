@@ -6,7 +6,7 @@ tags: ["11월 수출", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 12월 1일 발표된 11월 수출 1,216억 달러(전년比 100.2% 증가) 잠정치와 증시·환율·내수 파급 변수를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nov-2026-exports-1216b-surge-market-fx-outlook-thumb.webp"
   alt: "11월 수출 1,216억 달러 급증, 증시·환율 반등할까? 썸네일"

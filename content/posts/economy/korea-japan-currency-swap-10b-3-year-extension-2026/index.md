@@ -6,7 +6,7 @@ tags: ["한일 통화스와프", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 12월 1일 한일 100억 달러 통화스와프 3년 연장 합의 배경과 연말 외환시장·환율 안정 효과, 투자자 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-japan-currency-swap-10b-3-year-extension-2026-thumb.webp"
   alt: "한일 통화스와프 연장, 진짜 환율 방어될까? 썸네일"

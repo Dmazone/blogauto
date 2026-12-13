@@ -6,7 +6,7 @@ tags: ["국제유가 100달러", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "국제유가 브렌트유 100달러 재돌파와 미 국채금리 변동성이 국내 물가와 주식 시장에 미칠 파장 및 3가지 핵심 대응 전략을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "crude-oil-100-dollar-surge-impact-oct-2026-thumb.webp"
   alt: "국제유가 100달러 돌파 진짜일까? 3가지 충격 썸네일"

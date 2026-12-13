@@ -6,7 +6,7 @@ tags: ["원달러 환율 1410원", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한 달 새 원화 가치가 9.4% 급등하며 원달러 환율이 1,410원대로 급락했습니다. 환율 하락 이유와 달러 예금, 미국 주식 투자자의 필수 대응 전략 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "won-dollar-1410-drop-strategy-2026-thumb.webp"
   alt: "원달러 환율 1410원 급락? 바뀐 전략 3가지 썸네일"

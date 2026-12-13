@@ -6,7 +6,7 @@ tags: ["제니 신곡 1위", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 7월 24일 기습 발매된 제니의 'Less than a Lover' 글로벌 차트 1위 비결과 성과 요약을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "jennie-less-than-a-lover-chart-first-2026-thumb.webp"
   alt: "제니 신곡 차트 1위 진짜 비결은? 썸네일"

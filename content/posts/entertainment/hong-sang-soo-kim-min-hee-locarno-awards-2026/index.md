@@ -6,7 +6,7 @@ tags: ["홍상수 로카르노", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "홍상수 감독 신작이 제79회 로카르노 국제영화제 3관왕에 오르고 배우 김민희가 최우수연기상을 수상했습니다. 수상 배경과 현지 반응을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "hong-sang-soo-kim-min-hee-locarno-awards-2026-thumb.webp"
   alt: "홍상수 로카르노 3관왕 김민희 연기상 썸네일"

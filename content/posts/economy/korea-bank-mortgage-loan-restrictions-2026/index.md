@@ -6,7 +6,7 @@ tags: ["가계대출 규제", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월부터 한은과 금감원의 경고로 시중은행의 주택담보대출 문턱이 대폭 높아집니다. 바뀌는 가계대출 규제 정보와 실수요자 대응 전략을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "korea-bank-mortgage-loan-restrictions-2026-thumb.webp"
   alt: "바뀌는 가계대출 규제, 2026 주담대 제한 완전 정리 썸네일"

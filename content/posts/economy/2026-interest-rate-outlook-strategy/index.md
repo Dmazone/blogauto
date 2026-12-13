@@ -6,7 +6,7 @@ tags: ["2026 기준금리 전망", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 하반기 기준금리 변동 가능성과 이에 따른 개인 투자자의 효율적인 자산 배분 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-interest-rate-outlook-strategy-thumb.webp"
   alt: "2026 하반기 기준금리 전망과 투자 전략 썸네일"

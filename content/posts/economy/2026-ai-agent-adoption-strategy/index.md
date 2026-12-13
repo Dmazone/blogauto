@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "자율 추론과 워크플로우 자동화를 구현하는 차세대 AI 에이전트 기술의 핵심 트렌드와 기업 업무 환경 도입 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-adoption-strategy-thumb.webp"
   alt: "2026 AI 에이전트 도입 전략 썸네일"

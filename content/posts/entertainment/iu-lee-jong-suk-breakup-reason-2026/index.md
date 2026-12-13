@@ -6,7 +6,7 @@ tags: ["아이유 이종석 결별", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "아이유 이종석 4년 열애 끝 결별 진짜 이유와 공식 입장 분석. 두 탑스타의 향후 행보와 과거 발언을 통해 본 결별 원인 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iu-lee-jong-suk-breakup-reason-2026-thumb.webp"
   alt: "아이유 이종석 결별 진짜이유 3가지 썸네일"

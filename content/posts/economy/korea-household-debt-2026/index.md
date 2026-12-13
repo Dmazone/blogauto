@@ -1,7 +1,7 @@
 ---
 title: "2026년 한국 가계부채, 지금 내 지갑이 위험한 진짜 이유"
 date: 2026-05-21T09:05:00+09:00
-draft: false
+draft: true
 slug: "korea-household-debt-2026"
 description: "2026년 한국 가계부채 문제가 임계점에 다가서고 있다. 금리·부동산·소비 심리가 얽힌 구조적 원인과 개인이 지금 당장 취해야 할 실질적 대응법을 분석한다."
 categories: ["경제"]

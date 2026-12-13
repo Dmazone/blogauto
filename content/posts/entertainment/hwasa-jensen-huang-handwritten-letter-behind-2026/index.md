@@ -6,7 +6,7 @@ tags: ["화사 젠슨 황", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "SBS 미운 우리 새끼에서 방송된 가수 화사와 엔비디아 CEO 젠슨 황의 이색적인 인연! 젠슨 황의 샤라웃부터 감사의 손편지 비하인드까지 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "hwasa-jensen-huang-handwritten-letter-behind-2026-thumb.webp"
   alt: "화사 젠슨 황 진짜 관계? 손편지 비하인드 3가지 썸네일"

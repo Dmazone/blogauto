@@ -6,7 +6,7 @@ tags: ["배우 하영 증조부 친일 논란", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 하영의 증조부 친일 행적 의혹에 대한 소속사의 하루 만 입장 번복 경위와 핵심 논란을 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "actress-hayoung-great-grandfather-pro-japanese-controversy-2026-thumb.webp"
   alt: "배우 하영 증조부 친일 논란 하루 만에 번복한 2가지 이유 썸네일"

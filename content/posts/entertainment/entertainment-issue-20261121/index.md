@@ -6,7 +6,7 @@ tags: ["추성훈", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "어제(11월 21일) 서울 고척스카이돔에서 열린 '블랙컴뱃 17: 벤타블랙' 메인 이벤트에서 추성훈(51)이 2010년 UFC 116 패배를 안겼던 크리스 리벤과 16년 만의 은퇴전 겸 설욕전을 치렀으나 1-2 아쉽"
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-20261121-thumb.webp"
   alt: "추성훈, 22년 격투기 인생 마침표 — 고척돔 은퇴 썸네일"

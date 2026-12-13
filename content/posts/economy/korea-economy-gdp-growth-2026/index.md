@@ -1,7 +1,7 @@
 ---
 title: "반도체 훈풍 뒤에 숨은 복병, 2026년 한국 경제성장률 전망과 민생의 온도 차"
 date: 2026-05-21T15:00:00+09:00
-draft: false
+draft: true
 publishDate: 2026-05-21T09:05:00+09:00
 slug: korea-economy-gdp-growth-2026
 categories: ["경제"]

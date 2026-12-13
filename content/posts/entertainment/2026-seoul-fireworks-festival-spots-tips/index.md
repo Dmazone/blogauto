@@ -6,7 +6,7 @@ tags: ["2026 서울세계불꽃축제 명당", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "오늘(10월 3일) 개최되는 2026 서울세계불꽃축제 명당 추천 및 실시간 교통 통제 구역, 인파를 피하는 숨은 관람 포인트와 필수 준비물 꿀팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-seoul-fireworks-festival-spots-tips-thumb.webp"
   alt: "2026 서울세계불꽃축제 명당 진짜 꿀팁 썸네일"

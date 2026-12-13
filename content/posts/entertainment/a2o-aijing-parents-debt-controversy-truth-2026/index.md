@@ -6,7 +6,7 @@ tags: ["A2O 아이찡 빚투", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "이수만 프로듀싱 신인 그룹 A2O LITE 멤버 아이찡이 데뷔 직후 중국 현지 부모 임금 체불 및 빚투 논란에 휩싸였습니다. 사건 전말과 파장을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "a2o-aijing-parents-debt-controversy-truth-2026-thumb.webp"
   alt: "A2O 아이찡 부모 빚투 논란의 진실은? 썸네일"

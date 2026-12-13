@@ -6,7 +6,7 @@ tags: ["은행 대출 중단", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 금융당국 부채 점검으로 잇따른 은행 대출 중단과 신용대출 한도 축소 사태를 정리하고, 실수요자가 당장 활용할 수 있는 대안을 제시합니다."
-draft: false
+draft: true
 cover:
   image: "korea-bank-loan-halt-countermeasures-sep-2026-thumb.webp"
   alt: "은행 대출 중단 3곳과 숨은 해결책 썸네일"

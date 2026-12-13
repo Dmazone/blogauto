@@ -6,7 +6,7 @@ tags: ["주택담보대출 금리 갈아타기", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "은행 주택담보대출 금리가 연 4.66%를 돌파하며 3년 9개월 만에 최고치를 기록했습니다. 고정금리 대환대출 자격, 중도상환수수료 계산 및 갈아타기 실익 기준을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "mortgage-rate-surge-4-66-percent-guide-2026-thumb.webp"
   alt: "주담대 4.66% 돌파, 갈아탈까? 썸네일"

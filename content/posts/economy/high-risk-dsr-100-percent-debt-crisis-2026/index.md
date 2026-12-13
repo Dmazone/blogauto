@@ -6,7 +6,7 @@ tags: ["DSR 100%", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한국은행 금융안정보고서 발표로 드러난 DSR 100% 초과 차주 급증 실태와 이자 부담 폭증 위험, 원리금 감면 및 채무조정 대응법을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "high-risk-dsr-100-percent-debt-crisis-2026-thumb.webp"
   alt: "DSR 100% 대출 위험, 진짜 버틸까? 썸네일"

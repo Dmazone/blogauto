@@ -6,7 +6,7 @@ tags: ["삼성전자 배당", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 27일 삼성전자 30조 원 규모 3분기 배당 지급과 약 15.8조 원 외국인 역송금의 원·달러 환율 및 증시 영향 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "samsung-30-trillion-dividend-fx-rate-2026-thumb.webp"
   alt: "삼성전자 배당 30조, 환율 진짜 흔들까? 썸네일"

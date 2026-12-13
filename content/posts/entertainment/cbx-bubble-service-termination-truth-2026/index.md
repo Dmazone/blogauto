@@ -6,7 +6,7 @@ tags: ["첸백시 버블 종료", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "첸백시(엑소)의 디어유 버블 서비스 일방 종료 공지와 이에 맞선 공식입장 전말을 정리합니다. 갈등의 진짜 배경과 향후 3가지 쟁점을 명쾌하게 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "cbx-bubble-service-termination-truth-2026-thumb.webp"
   alt: "첸백시 버블 종료 진짜 이유와 3가지 쟁점 썸네일"

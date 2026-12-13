@@ -6,7 +6,7 @@ tags: ["2026 연말 배당주", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 말 지금 준비해야 할 연말 배당주 투자 핵심 가이드입니다. 달라진 배당기준일 확인법부터 고배당주 선별 전략까지 한눈에 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-dividend-record-date-guide-thumb.webp"
   alt: "2026 연말 배당주 투자, 진짜 기준일 언제일까? 썸네일"

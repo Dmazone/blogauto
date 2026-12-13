@@ -6,7 +6,7 @@ tags: ["2026년 11월 기준금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 한국은행 금융통화위원회를 앞두고 기준금리 동결 및 인상 전망과 가계대출·예금 금리 변화를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "november-2026-bok-rate-decision-outlook-thumb.webp"
   alt: "2026년 11월 금통위 기준금리, 진짜 인상할까? 썸네일"

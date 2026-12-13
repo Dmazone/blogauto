@@ -6,7 +6,7 @@ tags: ["조보아 동생 조유경", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 조보아 친동생 조유경이 웹예능 '사사로운 만남추구'에서 첫인상 몰표를 받으며 화제입니다. 우월한 비주얼과 직업 스펙, 현실 자매 반응까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "cho-bo-ah-sister-cho-yu-kyung-2026-thumb.webp"
   alt: "조보아 동생 조유경 몰표 받은 3가지 비결 썸네일"

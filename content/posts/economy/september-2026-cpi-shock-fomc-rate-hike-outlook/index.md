@@ -6,7 +6,7 @@ tags: ["9월 CPI FOMC 금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 11일 발표된 미국 8월 CPI가 3.4%로 반등하며 9월 FOMC 금리 인상 확률이 급등했습니다. 주요 지표 분석과 시장 영향, 차주 대응 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "september-2026-cpi-shock-fomc-rate-hike-outlook-thumb.webp"
   alt: "9월 CPI 쇼크 FOMC 금리 올릴까? 썸네일"

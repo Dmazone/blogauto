@@ -6,7 +6,7 @@ tags: ["레버리지 ETF 제한", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 8월 금융당국이 긴급 추진하는 레버리지 ETF 투자한도 제한 및 배율 축소 조치의 진짜 이유와 개인 투자자 영향, 현실적인 대응 전략 완벽 정리."
-draft: false
+draft: true
 cover:
   image: "korea-leverage-etf-limit-regulations-2026-thumb.webp"
   alt: "레버리지 ETF 제한 진짜 이유와 대응법 썸네일"

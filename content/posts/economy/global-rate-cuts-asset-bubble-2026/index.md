@@ -6,7 +6,7 @@ tags: ["금리 인하 자산 버블", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 본격화된 글로벌 금리 인하 속에서 나타나는 자산시장 과열 현상과 생산성 패러독스를 분석하고, 위험을 피할 수 있는 자산 배분 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "global-rate-cuts-asset-bubble-2026-thumb.webp"
   alt: "2026 금리 인하, 자산 버블 진짜 대처법 썸네일"

@@ -6,7 +6,7 @@ tags: ["2027년 예산안 825조", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "825조 원 규모 2027년도 예산안이 본회의를 통과했습니다. 국채 발행 축소와 민생·소상공인 지원 및 시장 영향 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-budget-825-trillion-passed-key-changes-2026-thumb.webp"
   alt: "2027년 예산안 825조 확정, 바뀌는 핵심은? 썸네일"

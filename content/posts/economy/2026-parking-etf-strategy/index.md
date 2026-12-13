@@ -6,7 +6,7 @@ tags: ["파킹형 ETF", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "변동성 장세에서 파킹형 ETF로 안전하게 매일 이자를 챙기는 방법을 알아봅니다. 2026년 최신 상품 비교 및 현금성 대기 자산의 진짜 가치를 통해 계좌 수익을 극대화하는 전략을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-parking-etf-strategy-thumb.webp"
   alt: "파킹형 ETF, 2026년 숨은 수익 완전 정리 썸네일"

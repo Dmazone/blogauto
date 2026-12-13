@@ -6,7 +6,7 @@ tags: ["2026 블랙프라이데이 직구", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 27일 블랙프라이데이를 앞두고 고환율 시대에도 진짜 이득 보는 해외직구 전략을 정리했습니다. 관부가세 면제 한도부터 카드사 숨은 캐시백, 배대지 선택법까지 핵심만 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-black-friday-overseas-shopping-guide-thumb.webp"
   alt: "2026 블랙프라이데이 직구, 숨은 할인 3가지 썸네일"

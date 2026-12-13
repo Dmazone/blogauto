@@ -6,7 +6,7 @@ tags: ["아이유 메타 고소", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "아이유가 악플러 신원 확보를 위해 미국 법원에 메타(Meta) 디스커버리를 신청했습니다. 탈덕수용소에 이은 악플러 처벌 가능성과 최신 진행 상황을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iu-meta-discovery-lawsuit-2026-thumb.webp"
   alt: "아이유 메타 고소, 익명 악플러 100% 잡힐까? 썸네일"

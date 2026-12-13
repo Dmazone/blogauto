@@ -6,7 +6,7 @@ tags: ["이섭의 연애 황민현", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "인기 웹소설 원작 드라마 '이섭의 연애' 남주로 물망에 오른 황민현의 캐스팅 공식 입장과 팬들이 주목하는 관전 포인트 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hwang-min-hyun-yiseob-romance-casting-2026-thumb.webp"
   alt: "이섭의 연애 황민현 확정일까? 3가지 썸네일"

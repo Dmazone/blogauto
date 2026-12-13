@@ -6,7 +6,7 @@ tags: ["달러 투자법", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 하순 글로벌 외환시장 변동성 확대에 따른 원·달러 환율 전망과 개인 투자자를 위한 실전 달러 분할 매수 및 환헤지 전략 핵심 정리."
-draft: false
+draft: true
 cover:
   image: "nov-2026-fx-volatility-dollar-strategy-thumb.webp"
   alt: "2026 연말 환율 변동성, 진짜 달러 투자법은? 썸네일"

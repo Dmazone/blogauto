@@ -6,7 +6,7 @@ tags: ["환율 1540원 돌파", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "환율 1540원 돌파로 자산 가치 하락이 걱정되시나요? 지금 당장 실천할 수 있는 달러 투자 타이밍과 손실을 막는 3가지 헤지 전략을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "won-dollar-1540-fx-investment-thumb.webp"
   alt: "환율 1540원 돌파! 달러 투자 지금 할까? 핵심만 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 30일 기준 연예이슈 검색 공백과 중복 슬러그를 피하며 신선한 화제 주제를 골라내는 실전 기준과 키워드 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-selection-guide-2026-11-30-thumb.webp"
   alt: "연예이슈 선별법, 진짜 바뀔까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["9월", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "9월 신규취급액 코픽스 0.25%p 급등… 주담대 "
-draft: false
+draft: true
 cover:
   image: "economy-issue-20261017-thumb.webp"
   alt: "9월 신규취급액 코픽스 0.25%p 급등… 주담대  썸네일"

@@ -6,7 +6,7 @@ tags: ["미국 AI 규제", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "미국 정부의 AI 빅테크 규제 행정명령 공식 서명! 엔비디아, MS 등 주요 빅테크 주가에 미칠 영향과 핵심 쟁점을 알기 쉽게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "us-ai-regulation-bigtech-stock-impact-2026-thumb.webp"
   alt: "미국 AI 규제 발표! 빅테크 주가 바뀔까 핵심 정리 썸네일"

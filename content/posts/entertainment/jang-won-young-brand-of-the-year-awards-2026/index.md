@@ -6,7 +6,7 @@ tags: ["장원영 브랜드 대상", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "아이브 장원영이 2026 올해의 브랜드 대상 광고모델 부문 2년 연속 대상을 차지했습니다. 대체 불가한 스타성과 트렌드를 이끈 핵심 비결 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jang-won-young-brand-of-the-year-awards-2026-thumb.webp"
   alt: "장원영 브랜드 대상 휩쓴 진짜 비결 3가지 썸네일"

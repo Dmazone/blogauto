@@ -6,7 +6,7 @@ tags: ["팝스타", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "세계적인 팝스타 저스틴 비버(Justin Bieber)가 아내 헤일리 비버와 함께 2013년 첫 내한 공연 이후 무려 13년 만에 예고 없이 한국을 깜짝 방문했습니다. 비버는 23일 개인 SNS에 \"서울에 도착했다\""
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-20261023-thumb.webp"
   alt: "팝스타 저스틴 비버, 13년 만의 기습 방한 및 성 썸네일"

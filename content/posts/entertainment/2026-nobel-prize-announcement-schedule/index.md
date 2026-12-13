@@ -6,7 +6,7 @@ tags: ["2026 노벨상", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "오늘(10월 5일) 생리의학상을 시작으로 발표되는 2026 노벨상 수상 주간 일정과 유력 후보, 실시간 발표 확인 방법 및 분야별 관전 포인트를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-announcement-schedule-thumb.webp"
   alt: "2026 노벨상 시즌 일정 진짜 핵심만 썸네일"

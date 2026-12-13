@@ -6,7 +6,7 @@ tags: ["한국판 국부펀드", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 31일 정부가 발표한 20조원 규모 한국판 국부펀드(전략투자계정) 출범 내용과 핵심 수혜주, 투자 방식까지 한눈에 보기 쉽게 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-sovereign-wealth-fund-20trillion-2026-thumb.webp"
   alt: "한국판 국부펀드 20조원 총정리 썸네일"

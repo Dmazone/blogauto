@@ -6,7 +6,7 @@ tags: ["안은진 안면마비", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 안은진이 드라마 촬영 중 겪은 안면마비(구안와사) 투병과 미스캐스팅 논란을 극복한 진짜 속사정을 요정재형 방송 발언을 바탕으로 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ahn-eun-jin-facial-palsy-confession-2026-thumb.webp"
   alt: "안은진 안면마비 투병 고백 진짜 이유 썸네일"

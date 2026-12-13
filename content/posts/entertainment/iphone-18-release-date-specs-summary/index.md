@@ -6,7 +6,7 @@ tags: ["아이폰18", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 9월 9일 공개된 애플 가을 신제품 아이폰18의 공식 출시일, 사전예약 일정, 핵심 신기능 3가지를 빠르게 요약 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-release-date-specs-summary-thumb.webp"
   alt: "아이폰18 출시일과 진짜 스펙 3가지 썸네일"

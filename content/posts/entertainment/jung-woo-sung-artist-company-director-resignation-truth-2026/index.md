@@ -6,7 +6,7 @@ tags: ["정우성 사내이사 사임", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "정우성이 이정재와 설립한 아티스트컴퍼니 사내이사직을 임기 6개월 앞두고 중도 사임한 배경과 향후 행보 핵심을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jung-woo-sung-artist-company-director-resignation-truth-2026-thumb.webp"
   alt: "정우성 사내이사 사임 진짜 이유 썸네일"

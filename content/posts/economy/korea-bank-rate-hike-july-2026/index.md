@@ -6,7 +6,7 @@ tags: ["금리 인상", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 한국 경제성장률 3.0% 상향에 따른 한국은행 기준금리 인상 긴급 전망과 대출·예적금 투자 전략 핵심 요약."
-draft: false
+draft: true
 cover:
   image: "korea-bank-rate-hike-july-2026-thumb.webp"
   alt: "금리 인상 확정? 한은 전망 핵심만 썸네일"

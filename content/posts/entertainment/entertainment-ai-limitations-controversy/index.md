@@ -6,7 +6,7 @@ tags: ["연예계 AI", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "텍스트 생성에 국한된 AI 한계와 최근 연예 콘텐츠 제작 현장에서 불거진 윤리 및 기술적 논란을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "entertainment-ai-limitations-controversy-thumb.webp"
   alt: "연예계 침투한 AI 한계와 논란 썸네일"

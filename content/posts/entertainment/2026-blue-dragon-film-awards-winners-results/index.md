@@ -6,7 +6,7 @@ tags: ["2026 청룡영화상 수상 결과", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 열린 제47회 청룡영화상 주요 부문 수상 결과와 화제의 수상 소감, 레드카펫 베스트 드레서까지 핵심만 빠르게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-blue-dragon-film-awards-winners-results-thumb.webp"
   alt: "2026 청룡영화상 수상 결과 진짜 승자는 누구인가 썸네일"

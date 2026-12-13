@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 귀속 연말정산에서 꼭 챙겨야 할 바뀌는 세액공제 및 소득공제 혜택과 11월 중순 지금 바로 점검해야 할 절세 전략을 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-deduction-guide-thumb.webp"
   alt: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리 썸네일"

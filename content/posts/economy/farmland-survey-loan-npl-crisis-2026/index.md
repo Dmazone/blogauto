@@ -6,7 +6,7 @@ tags: ["농지 전수조사", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 정부의 농지 전수조사 여파로 거래가 마비되고 지역 농·축협 담보대출 NPL 손실이 급증하고 있습니다. 농지 가격 충격과 대출 회수 파장, 실수요자 영향 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "farmland-survey-loan-npl-crisis-2026-thumb.webp"
   alt: "농지 전수조사 후폭풍 3가지 썸네일"

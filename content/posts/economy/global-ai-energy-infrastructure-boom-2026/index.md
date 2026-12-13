@@ -6,7 +6,7 @@ tags: ["AI 전력망 수혜주", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 폭발하는 AI 전력망 수혜주와 핵심 에너지 인프라 투자 정보를 완전 정리했습니다. 글로벌 원자재 변동성 속에서 수익을 극대화할 숨은 대장주와 ETF 포트폴리오 전략을 확인하고 투자 기회를 선점하세요."
-draft: false
+draft: true
 cover:
   image: "global-ai-energy-infrastructure-boom-2026-thumb.webp"
   alt: "AI 전력망 수혜주 진짜 2026 핵심만 썸네일"

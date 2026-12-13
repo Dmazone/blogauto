@@ -6,7 +6,7 @@ tags: ["가계대출 3% 상향", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "금융당국의 2026년 가계대출 연간 증가율 목표 3% 상향 발표에 따른 중도금·잔금 대출 예외 기준과 실수요자가 확인해야 할 핵심 변경 사항을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "household-loan-target-raised-3percent-impact-2026-thumb.webp"
   alt: "가계대출 3% 상향, 숨은 조건 3가지 썸네일"

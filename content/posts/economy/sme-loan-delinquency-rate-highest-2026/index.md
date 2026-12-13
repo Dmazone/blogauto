@@ -6,7 +6,7 @@ tags: ["대출 연체율", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 6월 기준 시중은행 중소기업 대출 연체율이 10년 만에 최고치를 기록했습니다. 금융위기 전조 증상 분석과 자산 보호를 위한 진짜 재테크 전략을 공개합니다."
-draft: false
+draft: true
 cover:
   image: "sme-loan-delinquency-rate-highest-2026-thumb.webp"
   alt: "대출 연체율 10년만 최고치, 내 돈 지킬 진짜 전략 썸네일"

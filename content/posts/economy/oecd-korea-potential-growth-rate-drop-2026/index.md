@@ -6,7 +6,7 @@ tags: ["OECD 경고", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "OECD 경고로 드러난 2026년 한국 잠재성장률 1.5% 하회 전망의 실체를 분석합니다. 단기 반도체 호황의 착시를 걷어내고, 장기 경기 침체 시나리오 속에서 내 자산을 안전하게 지키고 방어할 수 있는 핵심 투자 대피소와 실전 자산 배분 전략을 160자 이내로 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "oecd-korea-potential-growth-rate-drop-2026-thumb.webp"
   alt: "OECD 경고, 내년 한국 1.5% 붕괴 진짜 위기일까 썸네일"

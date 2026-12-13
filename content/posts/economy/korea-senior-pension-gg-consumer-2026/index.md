@@ -6,7 +6,7 @@ tags: ["노령연금 감액 기준", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 대폭 상향된 노령연금 감액 기준과 신청 자격을 핵심만 요약했습니다. 내가 받을 연금 실수령액이 얼마인지 정확하게 확인하고 은퇴 후 손해 없는 추가 소득 올리는 꿀팁까지 지금 바로 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "korea-senior-pension-gg-consumer-2026-thumb.webp"
   alt: "바뀌는 노령연금 감액 기준 2026 완전 정리 썸네일"

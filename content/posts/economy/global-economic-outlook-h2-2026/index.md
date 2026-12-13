@@ -6,7 +6,7 @@ tags: ["경제 전망", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 하반기 주요 경제 지표와 금리, 글로벌 시장의 핵심 변화 요인을 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "global-economic-outlook-h2-2026-thumb.webp"
   alt: "2026 하반기 글로벌 경제 전망 분석 썸네일"

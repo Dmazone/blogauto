@@ -6,7 +6,7 @@ tags: ["2026 연예계 속보", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 10월 26일 기준 실시간으로 가장 주목받는 최신 연예계 이슈와 속보 전개를 핵심만 압축해 완벽하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-entertainment-latest-breaking-news-summary-thumb.webp"
   alt: "2026 연예계 3대 최신 속보 핵심만 썸네일"

@@ -6,7 +6,7 @@ tags: ["기준금리 동결", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한국은행의 연 3.00% 기준금리 동결 배경과 매파적 기조 유지에 따른 11월 추가 인상 전망 및 대출금리 영향 핵심 분석."
-draft: false
+draft: true
 cover:
   image: "bok-rate-freeze-november-hike-outlook-2026-thumb.webp"
   alt: "기준금리 3% 동결, 11월 인상될까? 썸네일"

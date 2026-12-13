@@ -6,7 +6,7 @@ tags: ["채권금리 급등 대출이자", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "8월 금통위를 앞두고 국고채 금리가 급반등하며 주담대와 신용대출 이자 부담이 커지고 있습니다. 고정·변동금리 유불리와 실전 대응책을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "aug-2026-bond-yield-spike-loan-rate-impact-thumb.webp"
   alt: "8월 채권금리 급등 대출이자 영향 썸네일"

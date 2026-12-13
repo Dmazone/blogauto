@@ -6,7 +6,7 @@ tags: ["2026 청약제도 개편", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 중순 발표된 청약제도 개편안의 핵심 변경 사항 3가지와 특별공급 당첨 전략을 신혼부부·청년 중심으로 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-housing-subscription-system-changes-guide-thumb.webp"
   alt: "2026 청약제도 개편 핵심 3가지 썸네일"

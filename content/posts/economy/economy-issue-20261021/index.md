@@ -6,7 +6,7 @@ tags: ["관세청", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "관세청이 10월 21일 오전 발표한 '2026년 10월 1일~20일 수출입 현황'에 따르면, 10월 중순까지 수출액이 전년 대비 100% 이상 급증한 616억 달러를 기록했습니다. 특히 AI 가속기 및 HBM 중심의"
-draft: false
+draft: true
 cover:
   image: "economy-issue-20261021-thumb.webp"
   alt: "관세청 10월 1~20일 수출 속보치 발표: 연간  썸네일"

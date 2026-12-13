@@ -6,7 +6,7 @@ tags: ["엔비디아 주가 폭락", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "호실적에도 14% 급락하며 52주 신저가를 기록한 엔비디아 주가 폭락 원인과 SEC 회계 조사 쟁점, 투자자 대응 전략을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-stock-crash-sec-probe-2026-thumb.webp"
   alt: "엔비디아 주가 폭락, 진짜 위기 시작인가? 썸네일"

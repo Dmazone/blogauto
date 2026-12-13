@@ -6,7 +6,7 @@ tags: ["기준금리 인상", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 한국은행 기준금리 2.75% 전격 인상에 따른 대출 이자 부담을 줄이는 3가지 핵심 생존 전략과 금융 시장 영향 분석."
-draft: false
+draft: true
 cover:
   image: "korea-bank-rate-hike-july-2026-survival-thumb.webp"
   alt: "2026년 기준금리 인상, 대출자 생존법 3가지 썸네일"

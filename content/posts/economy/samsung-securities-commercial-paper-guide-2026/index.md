@@ -6,7 +6,7 @@ tags: ["삼성증권 발행어음", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "삼성증권의 신규 인가로 시장의 관심이 쏠린 발행어음 상품의 금리 경쟁력과 기존 파킹통장 대비 차이점, 가입 전 반드시 따져봐야 할 3가지 핵심 포인트를 점검합니다."
-draft: false
+draft: true
 cover:
   image: "samsung-securities-commercial-paper-guide-2026-thumb.webp"
   alt: "삼성증권 발행어음 진짜 이득일까? 핵심 3가지 썸네일"

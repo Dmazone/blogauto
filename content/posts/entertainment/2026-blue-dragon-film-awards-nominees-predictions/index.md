@@ -6,7 +6,7 @@ tags: ["2026 청룡영화상 후보", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 제47회 청룡영화상 주요 부문 후보작과 남녀주연상, 신인상 유력 수상 후보를 한눈에 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-blue-dragon-film-awards-nominees-predictions-thumb.webp"
   alt: "2026 청룡영화상 후보 진짜 승자는 누구인가 썸네일"

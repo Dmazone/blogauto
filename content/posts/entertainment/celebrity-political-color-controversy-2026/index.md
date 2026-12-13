@@ -6,7 +6,7 @@ tags: ["연예인 정치색", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 선거철을 맞아 더욱 엄격해진 연예인 정치색 검열 논란의 진짜 이유와 의상, 손가락 포즈 등 주요 해프닝 사례를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "celebrity-political-color-controversy-2026-thumb.webp"
   alt: "2026 연예인 정치색 진짜 조심해야 하는 이유 완전 정리 썸네일"

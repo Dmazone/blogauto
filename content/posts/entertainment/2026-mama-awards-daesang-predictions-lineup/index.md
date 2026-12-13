@@ -6,7 +6,7 @@ tags: ["2026 마마 대상 후보", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 중순 기준 2026 MAMA AWARDS 최종 라인업과 올해의 가수·앨범상 대상 후보 3파전 핵심 분석 및 실시간 투표 반영 비율 총정리."
-draft: false
+draft: true
 cover:
   image: "2026-mama-awards-daesang-predictions-lineup-thumb.webp"
   alt: "2026 마마(MAMA) 대상 후보 3파전, 진짜 주인공은? 썸네일"

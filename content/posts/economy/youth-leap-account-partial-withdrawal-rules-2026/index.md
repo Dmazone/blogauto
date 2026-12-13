@@ -6,7 +6,7 @@ tags: ["청년도약계좌 부분인출", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 본격 시행된 청년도약계좌 일부 인출 제도! 중도해지 없이 정부기여금과 비과세 혜택을 지키는 인출 조건, 한도, 신청 방법을 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "youth-leap-account-partial-withdrawal-rules-2026-thumb.webp"
   alt: "청년도약계좌 부분인출 3가지 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["7월 수출입동향", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 8월 1일 발표된 7월 수출입 동향 결과를 바탕으로 AI 반도체 수출 호조와 무역수지 흐름, 하반기 한국 경제 및 주가 전망을 명확하게 분석합니다."
-draft: false
+draft: true
 cover:
   image: "korea-july-export-import-trend-2026-thumb.webp"
   alt: "2026년 7월 수출 반등 진짜 성공? 핵심 3가지 썸네일"

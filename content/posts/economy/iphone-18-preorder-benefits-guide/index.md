@@ -6,7 +6,7 @@ tags: ["아이폰18 사전예약", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 공개된 아이폰18 사전예약 일정과 통신사별 자급제 카드 할인 비교! 숨은 혜택과 가장 저렴하게 구매하는 팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-preorder-benefits-guide-thumb.webp"
   alt: "아이폰18 사전예약 숨은 혜택 총정리 썸네일"

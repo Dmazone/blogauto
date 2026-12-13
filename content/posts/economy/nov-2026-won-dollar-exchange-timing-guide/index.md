@@ -6,7 +6,7 @@ tags: ["원달러 환율 전망", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 말 급변동하는 원달러 환율 흐름을 분석하고, 해외여행 및 달러 투자자를 위한 실전 환전 타이밍과 수수료 우대 전략 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nov-2026-won-dollar-exchange-timing-guide-thumb.webp"
   alt: "2026 연말 환율 급변동, 달러 환전 진짜 타이밍 3가지 썸네일"

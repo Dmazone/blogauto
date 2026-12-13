@@ -6,7 +6,7 @@ tags: ["BTS 완전체 컴백", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 9월 멤버 전원 군 복무 완료와 함께 공식화된 BTS 완전체 월드투어 일정, 신보 발매일, 제작 비하인드 3가지 핵심 팩트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "bts-full-group-comeback-tour-details-2026-thumb.webp"
   alt: "BTS 완전체 컴백 숨은 3가지 비밀 썸네일"

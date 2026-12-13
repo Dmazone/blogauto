@@ -6,7 +6,7 @@ tags: ["삼성전자 3분기 실적", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 8일 삼성전자 3분기 잠정 실적 발표를 앞두고 코스피 7,000선 수성 여부와 반도체 업황 전망, 외국인 수급 및 주가 반등 핵심 변수를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "samsung-electronics-q3-earnings-kospi-2026-thumb.webp"
   alt: "삼성전자 3분기 실적, 진짜 반등할까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["9월 개인투자용 국채", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 개인투자용 국채 발행 규모 확대와 연 4.92% 확정 금리 적용, 새롭게 도입된 퇴직연금형 청약 자격 및 절세 혜택 분석 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "september-2026-individual-government-bond-guide-thumb.webp"
   alt: "9월 개인투자용 국채 확정 금리 3가지 썸네일"

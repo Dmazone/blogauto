@@ -6,7 +6,7 @@ tags: ["청약통장 전환", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 말 마감을 앞둔 기존 주택청약종합저축 전환 제도 변경점과 혜택, 전환 전 반드시 확인해야 할 유불리 조건 및 신청 절차를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-housing-subscription-switch-guide-thumb.webp"
   alt: "2026 청약통장 전환 핵심만 썸네일"

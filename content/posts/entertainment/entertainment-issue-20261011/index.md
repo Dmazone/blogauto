@@ -6,7 +6,7 @@ tags: ["유재석", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "방송인 유재석이 10월 10일 공개된 유튜브 채널 ‘뜬뜬’의 ‘핑계고’ 영상에서, 지난 9월 데뷔 35년 만에 처음으로 겪은 당일 녹화 취소(SBS ‘틈만나면,’) 사건의 내막을 직접 털어놓았습니다. 고열과 목 통증"
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-20261011-thumb.webp"
   alt: "유재석, 데뷔 35년 만의 첫 당일 녹화 취소 전말 썸네일"

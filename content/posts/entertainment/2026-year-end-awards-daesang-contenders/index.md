@@ -6,7 +6,7 @@ tags: ["2026 연말 시상식 대상", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 중순 기준 주요 방송사 및 가요 시상식 대상 유력 후보와 핵심 관전 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-awards-daesang-contenders-thumb.webp"
   alt: "2026 연말 시상식 대상 진짜 후보는 누구인가 썸네일"

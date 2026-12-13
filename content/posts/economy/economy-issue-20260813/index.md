@@ -6,7 +6,7 @@ tags: ["한국은행", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한국은행 13년 만의 금Gold 매수 추진 및 금 "
-draft: false
+draft: true
 cover:
   image: "economy-issue-20260813-thumb.webp"
   alt: "한국은행 13년 만의 금Gold 매수 추진 및 금  썸네일"

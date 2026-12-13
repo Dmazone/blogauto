@@ -6,7 +6,7 @@ tags: ["코스피", "반도체투자", "ETF전략", "주식투자", "2026증시"
 categories: ["경제"]
 series: ["경제"]
 description: "코스피 8000 돌파 가능성과 AI 반도체 수혜주의 실질적인 기회를 분석하고, 개인 투자자를 위한 3단계 자산 배분 전략을 공개합니다."
-draft: false
+draft: true
 cover:
   image: "economy-1779887604279-thumb.webp"
   alt: "코스피 8000 AI 반도체 투자 전략 썸네일"

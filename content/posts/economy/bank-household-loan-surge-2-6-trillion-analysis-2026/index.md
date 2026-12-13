@@ -6,7 +6,7 @@ tags: ["5대은행 가계대출", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 5대 은행 가계대출이 2.6조 원 급증했습니다. 주담대 규제 강화 속 신용대출 동반 증가 원인과 차주별 금리 대응 전략을 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "bank-household-loan-surge-2-6-trillion-analysis-2026-thumb.webp"
   alt: "5대은행 가계대출 2.6조 급증 진짜 이유 썸네일"

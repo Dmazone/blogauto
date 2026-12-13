@@ -6,7 +6,7 @@ tags: ["장기하 윤가이 열애", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "장기하와 윤가이가 18살 나이 차이를 극복하고 열애를 공식 인정했습니다. 두 사람의 만남 계기와 프로필, 나이 차이 등 핵심만 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "chang-ki-ha-yoon-ga-i-dating-2026-thumb.webp"
   alt: "장기하 윤가이 18살 극복 진짜 열애 핵심만 썸네일"

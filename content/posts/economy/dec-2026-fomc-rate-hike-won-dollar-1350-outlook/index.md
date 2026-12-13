@@ -6,7 +6,7 @@ tags: ["12월 FOMC", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 12월 FOMC를 앞두고 25bp 인상, 동결, 매파적 발언 등 시나리오별로 원·달러 환율이 1,300~1,350원 구간에서 어떻게 움직일지 전망합니다."
-draft: false
+draft: true
 cover:
   image: "dec-2026-fomc-rate-hike-won-dollar-1350-outlook-thumb.webp"
   alt: "12월 FOMC 금리 인상 유력, 진짜 환율 1350원 갈까 썸네일"

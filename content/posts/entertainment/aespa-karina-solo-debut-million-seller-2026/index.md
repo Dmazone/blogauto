@@ -6,7 +6,7 @@ tags: ["카리나 솔로", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 10월 에스파 카리나의 첫 솔로 앨범이 초동 100만 장을 돌파하며 역대급 기록을 세웠습니다. 타이틀곡 매력과 차트 성적, 향후 행보까지 핵심만 완전 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "aespa-karina-solo-debut-million-seller-2026-thumb.webp"
   alt: "카리나 솔로 진짜 100만장? 숨은 비결 3가지 썸네일"

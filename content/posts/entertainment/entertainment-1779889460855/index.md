@@ -6,7 +6,7 @@ tags: ["BTS", "방탄소년단", "2026AMA", "K팝", "아메리칸뮤직어워드
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "방탄소년단이 2026 아메리칸 뮤직 어워드에서 올해의 아티스트 통산 2번째 수상을 달성했습니다. 현장 반응, 수상 데이터 분석, 입덕 가이드까지 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "entertainment-1779889460855-thumb.webp"
   alt: "BTS 2026 AMA 올해의 아티스트 수상 썸네일"

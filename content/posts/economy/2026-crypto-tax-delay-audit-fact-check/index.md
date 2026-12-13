@@ -6,7 +6,7 @@ tags: ["가상자산 과세 유예", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 국감에서 불붙은 가상자산 소득세 유예 vs 2027년 시행 쟁점과 22% 세금 폭탄을 피하기 위한 핵심 계산법 및 실전 대응 전략을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-crypto-tax-delay-audit-fact-check-thumb.webp"
   alt: "가상자산 과세 유예? 2027 진짜 시행 팩트 썸네일"

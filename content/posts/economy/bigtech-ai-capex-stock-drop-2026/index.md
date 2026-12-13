@@ -6,7 +6,7 @@ tags: ["빅테크 AI 투자", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 2분기 빅테크 4사의 AI 인프라 설비투자(CapEx)가 80% 폭증했음에도 기술주가 조정받는 배경을 핵심만 분석합니다. 잉여현금흐름 악화 우려와 서학개미 대응 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "bigtech-ai-capex-stock-drop-2026-thumb.webp"
   alt: "빅테크 AI 투자 폭증에도 급락한 진짜 이유 3가지 썸네일"

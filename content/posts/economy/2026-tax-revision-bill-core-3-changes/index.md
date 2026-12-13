@@ -6,7 +6,7 @@ tags: ["2026 세제개편안", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 세제개편안 국무회의 의결에 따른 실거주 1주택자 보유세 감세, 생산적금융 ISA 도입, 월세 공제 확대 등 핵심 3가지 변화를 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-tax-revision-bill-core-3-changes-thumb.webp"
   alt: "2026 세제개편안 핵심 3가지 바뀐점 썸네일"

@@ -6,7 +6,7 @@ tags: ["차정원 하정우 결혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 하정우와 차정원의 깜짝 12월 결혼 발표와 생일 심경 공개로 관심이 집중되고 있습니다. 두 사람의 인연 시작부터 결혼 결심 배경까지 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "cha-jung-won-ha-jung-woo-marriage-truth-2026-thumb.webp"
   alt: "차정원 하정우 결혼 진짜 이유 3가지 썸네일"

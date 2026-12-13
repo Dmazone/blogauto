@@ -6,7 +6,7 @@ tags: ["미국 9월 CPI", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 14일 발표된 미국 9월 CPI가 3.7%로 반등했습니다. 예상치를 웃돈 물가 쇼크 원인과 10월 FOMC 추가 금리 인상 가능성, 환율 및 증시 대응법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "us-sep-2026-cpi-shock-fomc-rate-hike-impact-thumb.webp"
   alt: "미국 9월 CPI 3.7% 쇼크, 금리 또 올릴까? 썸네일"

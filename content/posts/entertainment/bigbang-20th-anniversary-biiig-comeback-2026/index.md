@@ -6,7 +6,7 @@ tags: ["빅뱅 BiiiG 컴백", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 8월 데뷔 20주년을 맞이한 빅뱅(BIGBANG)의 3인 체제 신곡 BiiiG 발매와 월드투어 핵심 관전 포인트를 신속하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "bigbang-20th-anniversary-biiig-comeback-2026-thumb.webp"
   alt: "빅뱅 20주년 신곡 BiiiG 컴백 3가지 포인트 썸네일"

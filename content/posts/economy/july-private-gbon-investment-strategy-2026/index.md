@@ -6,7 +6,7 @@ tags: ["국채 투자", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "7월 1,600억 원 규모로 발행되는 개인투자용 국채 투자의 장단점과 수익률 완전 정리! 내 자산에 진짜 이득이 되는지 지금 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "july-private-gbon-investment-strategy-2026-thumb.webp"
   alt: "2026 국채 투자, 지금 사면 진짜 이득일까? 썸네일"

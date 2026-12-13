@@ -6,7 +6,7 @@ tags: ["2026 노벨상 발표", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "10월 첫째 주 시작된 2026년 노벨상 발표 일정과 생리의학상부터 평화상까지 유력 후보, 실시간 중계 시청 방법과 핵심 관전 포인트를 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-announcement-schedule-key-points-thumb.webp"
   alt: "2026 노벨상 발표 일정과 숨은 관전포인트 3가지 썸네일"

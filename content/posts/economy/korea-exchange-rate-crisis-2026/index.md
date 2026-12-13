@@ -6,7 +6,7 @@ tags: ["환율 1500원", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 5월 고환율 쇼크로 원달러 환율이 1500원 선을 돌파했습니다. 중동 분쟁 장기화와 유가 상승 속에서 내 자산을 안전하게 지켜낼 현실적인 재테크 액션 플랜을 제안합니다."
-draft: false
+draft: true
 cover:
   image: "korea-exchange-rate-crisis-2026-thumb.webp"
   alt: "환율 1500원대 돌파! 내 지갑 지키는 생존 재테크 전략 3가지 썸네일"

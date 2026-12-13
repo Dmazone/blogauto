@@ -6,7 +6,7 @@ tags: ["한은 기준금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 22일 한은 금통위를 일주일 앞두고 3.00% 동결과 3.25% 추가 인상 가능성이 팽팽합니다. 가계대출·환율 변수와 주담대 차주 대응 전략을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "october-2026-bok-rate-decision-scenarios-thumb.webp"
   alt: "한은 기준금리 인상일까 동결일까 핵심 3가지 썸네일"

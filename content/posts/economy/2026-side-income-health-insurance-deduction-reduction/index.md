@@ -6,7 +6,7 @@ tags: ["월급외소득 건보료", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 발표된 직장인 월급 외 부수입 건보료 공제 1,000만 원 축소 개편안 핵심 개정과 178만 명 직장인의 건보료 폭탄 방지 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-side-income-health-insurance-deduction-reduction-thumb.webp"
   alt: "월급외소득 건보료 1000만원 축소 진짜 피하는법 썸네일"

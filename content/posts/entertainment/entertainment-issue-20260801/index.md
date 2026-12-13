@@ -6,7 +6,7 @@ tags: ["놀면", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "8월 1일 방송된 MBC 예능 *'놀면 뭐하니?'*에서 유재석이 숏폼 드라마 시즌2 제작 소식을 발표했습니다. 특히 공효진, 정준원 등 초호화 배우진이 프로젝트에 대거 합류한다는 소식이 전해지면서 방송 직후 커뮤니티"
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-20260801-thumb.webp"
   alt: "'놀면 뭐하니?' 유재석의 숏폼 드라마 시즌2 제작 썸네일"

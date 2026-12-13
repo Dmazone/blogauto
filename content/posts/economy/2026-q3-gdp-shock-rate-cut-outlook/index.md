@@ -6,7 +6,7 @@ tags: ["2026년 3분기 GDP 성장률 속보치", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한국은행 2026년 3분기 GDP 속보치 쇼크와 수출 둔화 우려 속에서 향후 기준금리 인하 전망과 금융 시장 영향을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-q3-gdp-shock-rate-cut-outlook-thumb.webp"
   alt: "3분기 GDP 충격, 금리 인하 빨라질까 썸네일"

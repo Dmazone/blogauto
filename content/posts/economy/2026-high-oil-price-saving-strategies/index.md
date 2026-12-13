@@ -6,7 +6,7 @@ tags: ["고유가 절약", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "고유가 시대를 버티는 진짜 방법이 궁금하신가요? 2026년 급등하는 물가 속에서 숨은 지출을 줄이고 자산을 지키는 실전 절약 전략과 핵심 노하우를 지금 바로 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-high-oil-price-saving-strategies-thumb.webp"
   alt: "2026 고유가 시대, 진짜 안 오르는 숨은 절약법 핵심 정리 썸네일"

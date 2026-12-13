@@ -6,7 +6,7 @@ tags: ["10월 물가 3%", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "한국은행이 경고한 10월 소비자물가상승률 3%대 재반등 배경과 유가 급등 영향, 4분기 기준금리 인하 지연 전망 및 대출·예적금 대응 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "october-2026-cpi-rebound-rate-freeze-outlook-thumb.webp"
   alt: "10월 물가 3% 재반등 진짜 올까? 썸네일"

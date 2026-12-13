@@ -6,7 +6,7 @@ tags: ["금리 인하 수혜주", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 하반기 글로벌 기준금리 인하 기조에 맞춰 주목해야 할 핵심 수혜 업종과 숨은 유망 종목 3가지를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-h2-interest-rate-cut-beneficiary-stocks-thumb.webp"
   alt: "2026 하반기 금리 인하 수혜주 3가지 썸네일"

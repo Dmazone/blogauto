@@ -6,7 +6,7 @@ tags: ["집단소송법 전 산업 확대", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 29일 부상한 집단소송법 전 산업 확대와 옵트아웃·소급 적용 추진이 기업 배상 책임과 국내 증시에 미칠 영향을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "class-action-law-expansion-all-industries-2026-thumb.webp"
   alt: "집단소송법 전 산업 확대, 진짜 바뀔까? 썸네일"

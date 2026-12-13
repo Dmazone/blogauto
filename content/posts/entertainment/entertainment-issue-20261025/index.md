@@ -6,7 +6,7 @@ tags: ["배우", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "소속사 고스트스튜디오가 10월 21일 오후 공식 입장을 통해 \"음문석이 모델로 활동 중인 연인과 내년 1월 백년가약을 맺는다\"고 공식 발표했습니다. 영화 '호프' 및 다수의 드라마에서 독보적인 개성파 배우로 전성기를"
-draft: false
+draft: true
 cover:
   image: "entertainment-issue-20261025-thumb.webp"
   alt: "배우 음문석, 모델 연인과 깜짝 결혼 발표 내년 1 썸네일"

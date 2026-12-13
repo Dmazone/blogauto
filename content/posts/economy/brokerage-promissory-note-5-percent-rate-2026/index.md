@@ -6,7 +6,7 @@ tags: ["발행어음 금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "기준금리 3.25% 인상 이후 증권사 연 5%대 발행어음 금리 경쟁 현황과 단기 자금 운용 시 챙길 핵심 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "brokerage-promissory-note-5-percent-rate-2026-thumb.webp"
   alt: "발행어음 금리 5%대, 진짜 유리할까? 썸네일"

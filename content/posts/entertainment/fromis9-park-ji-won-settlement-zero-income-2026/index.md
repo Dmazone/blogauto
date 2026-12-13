@@ -6,7 +6,7 @@ tags: ["박지원 7년 수입 0원", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "프로미스나인 박지원이 방송에서 고백한 7년 차까지 수입 0원과 용돈 생활의 충격적인 정산 전말, 아이돌 손익분기점 구조를 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "fromis9-park-ji-won-settlement-zero-income-2026-thumb.webp"
   alt: "박지원 7년 수입 0원 충격 정산의 전말 썸네일"

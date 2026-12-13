@@ -6,7 +6,7 @@ tags: ["새마을금고 신협 자본잠식 예금자보호", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 국감에서 드러난 신협과 새마을금고의 적자 및 자본잠식 실태와 금융위원장의 구조조정 방침에 따른 예금자보호 한도 및 안전성 확인법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "credit-union-capital-impairment-safety-check-2026-thumb.webp"
   alt: "새마을금고·신협 적자 비상 예금 안전할까 썸네일"

@@ -6,7 +6,7 @@ tags: ["11월 FOMC 금리 인하 파월 발언", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "미 연준의 11월 기준금리 25bp 인하 결정과 파월 의장의 속도 조절 발언 배경, 그리고 12월 동결 가능성이 국내 금융 시장과 투자자에게 미칠 영향을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "fed-fomc-rate-cut-december-pause-outlook-thumb.webp"
   alt: "美 금리인하 속 12월 동결 경고 왜? 썸네일"

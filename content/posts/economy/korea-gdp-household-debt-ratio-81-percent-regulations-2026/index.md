@@ -6,7 +6,7 @@ tags: ["가계부채 비율 81%", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 GDP 대비 가계부채 비율이 81%대로 10년 만에 최저치를 기록하며 목표 조기 달성을 앞두고 있습니다. 금융당국의 대출 총량 규제 유지 배경과 내 대출 한도 영향, 향후 금리 전망을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-gdp-household-debt-ratio-81-percent-regulations-2026-thumb.webp"
   alt: "가계부채비율 81% 진짜 규제풀릴까? 썸네일"

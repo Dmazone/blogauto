@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 귀속 연말정산 대비 필수 체크리스트! 올해부터 새롭게 바뀌는 소득·세액공제 항목과 환급금을 늘리는 절세 전략 핵심만 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-changes-guide-thumb.webp"
   alt: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["2분기 GDP 깜짝 성장", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 2분기 GDP 0.6% 깜짝 성장 발표! 연간 3%대 성장률 전망과 함께 다가오는 한국은행 기준금리 추가 인상 여부 및 시장 영향을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-q2-gdp-surprise-growth-rate-hike-outlook-thumb.webp"
   alt: "2분기 GDP 깜짝 성장! 기준금리 또 올릴까? 썸네일"

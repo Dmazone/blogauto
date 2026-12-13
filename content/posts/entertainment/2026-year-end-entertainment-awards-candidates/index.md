@@ -6,7 +6,7 @@ tags: ["2026 연말 연예대상", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 11월 중순 기준 지상파 3사 연말 연예대상 유력 후보와 주요 활약상, 올해 대상 판도를 바꿀 핵심 변수를 한눈에 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-entertainment-awards-candidates-thumb.webp"
   alt: "2026 연말 연예대상 유력 후보 3인, 진짜 주인공은? 썸네일"

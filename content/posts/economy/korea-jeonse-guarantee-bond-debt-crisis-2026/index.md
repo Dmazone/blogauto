@@ -6,7 +6,7 @@ tags: ["전세보증 구상채권", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "주택금융공사 전세보증 구상채권 잔액이 2조 원에 육박하고 회수율이 7%대로 급감했습니다. 전세사고 급증 원인과 세입자 보증금 보호 핵심 대책을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-jeonse-guarantee-bond-debt-crisis-2026-thumb.webp"
   alt: "전세보증 구상채권 2조 폭증, 내 보증금 안전할까? 썸네일"

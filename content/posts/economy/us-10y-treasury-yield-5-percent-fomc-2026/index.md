@@ -6,7 +6,7 @@ tags: ["미 국채 금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 미 국채 10년물 금리가 연 5% 선을 위협하며 글로벌 증시가 긴장하고 있습니다. 장기 국채 수익률 급등 배경과 9월 FOMC 대비 자산 배분 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "us-10y-treasury-yield-5-percent-fomc-2026-thumb.webp"
   alt: "미 국채 금리 급등, 진짜 5% 갈까? 썸네일"

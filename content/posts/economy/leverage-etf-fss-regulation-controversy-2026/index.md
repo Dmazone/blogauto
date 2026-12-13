@@ -6,7 +6,7 @@ tags: ["레버리지 ETF 규제", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "금감원의 단일종목 레버리지 ETF 졸속 심사 인정과 규제 강화 착수. 상장 폐지 가능성부터 개인 투자자 대응 전략까지 핵심만 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "leverage-etf-fss-regulation-controversy-2026-thumb.webp"
   alt: "레버리지 ETF 금감원 규제, 진짜 폐지될까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["이주비 대출 규제 완화", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 10월 19일 금융위가 발표한 정비사업 이주비 대출 규제 완화 정책을 정리했습니다. 한도 1억 원 확대 및 주금공 보증 신설 조건과 신청 전 필수 점검 항목을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-relocation-loan-expansion-100m-guide-thumb.webp"
   alt: "이주비 대출 규제 완화, 1억 더 나온다? 썸네일"

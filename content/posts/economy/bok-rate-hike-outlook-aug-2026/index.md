@@ -6,7 +6,7 @@ tags: ["8월 한은 기준금리", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 8월 한국은행 금융통화위원회를 앞두고 기준금리 연속 인상 여부와 가계 대출이자 및 예적금 금리에 미칠 핵심 파급 효과를 심층 분석합니다."
-draft: false
+draft: true
 cover:
   image: "bok-rate-hike-outlook-aug-2026-thumb.webp"
   alt: "8월 한은 기준금리 인상할까? 3대 핵심 썸네일"

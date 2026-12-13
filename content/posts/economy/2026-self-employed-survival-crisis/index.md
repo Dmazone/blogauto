@@ -6,7 +6,7 @@ tags: ["자영업 폐업 지원금", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 급증하는 자영업 폐업 위기 속에서 소상공인이 진짜 받을 수 있는 정부 폐업 지원금 신청 자격, 점포 철거비 지원 및 업종 전환 혜택을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-self-employed-survival-crisis-thumb.webp"
   alt: "2026 자영업 폐업 지원금 진짜 받는 법 썸네일"

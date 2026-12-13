@@ -6,7 +6,7 @@ tags: ["FOMC 금리인하 수혜주", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 9월 미국 FOMC 기준금리 인하 결정을 앞두고 부각되는 핵심 수혜 업종 3가지와 포트폴리오 대응 전략을 신속하게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "september-2026-fomc-rate-cut-stocks-outlook-thumb.webp"
   alt: "9월 FOMC 금리인하 수혜주 3가지 썸네일"

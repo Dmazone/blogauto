@@ -6,7 +6,7 @@ tags: ["코스닥 상장폐지", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 금융당국의 코스닥 상장폐지 요건 강화 정책과 거래대금 급감에 따른 바이오·중소형주 영향 및 투자자 대응 전략을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kosdaq-delisting-criteria-tightening-impact-2026-thumb.webp"
   alt: "코스닥 상장폐지 강화 진짜 당할까? 영향 분석 썸네일"

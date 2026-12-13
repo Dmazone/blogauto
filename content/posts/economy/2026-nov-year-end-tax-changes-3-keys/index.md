@@ -6,7 +6,7 @@ tags: ["2026 연말정산 바뀌는 공제", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 11월 연말정산 미리보기 시즌, 올해부터 새롭게 바뀌는 소득공제·세액공제 핵심 3가지와 환급금을 늘리는 실전 체크리스트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-nov-year-end-tax-changes-3-keys-thumb.webp"
   alt: "2026 연말정산 바뀌는 공제 3가지 핵심만 썸네일"

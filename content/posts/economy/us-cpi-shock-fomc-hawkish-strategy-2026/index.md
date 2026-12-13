@@ -6,7 +6,7 @@ tags: ["고금리 장기화", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "연준의 매파적 금리 동결과 고금리 장기화 기조 속에서 내 자산을 지키는 핵심 행동 지침을 공유합니다. 대출 이자 절감 팁과 예·적금 막차 타기 전략을 통해 고물가 시대를 현명하게 버티는 실질적인 혜택을 누려보세요."
-draft: false
+draft: true
 cover:
   image: "us-cpi-shock-fomc-hawkish-strategy-2026-thumb.webp"
   alt: "금리 동결! 2026 고금리 버티는 숨은 생존법 썸네일"

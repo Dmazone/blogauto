@@ -6,7 +6,7 @@ tags: ["DJ DOC 컴백", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "15년 만의 DJ DOC 완전체 컴백 선언 직후 김창열의 반박으로 불거진 컴백 무산 위기와 갈등의 진짜 이유 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "dj-doc-comeback-lee-ha-neul-kim-chang-yeol-conflict-2026-thumb.webp"
   alt: "DJ DOC 컴백 무산? 진짜 이유 3가지 썸네일"

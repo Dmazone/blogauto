@@ -6,7 +6,7 @@ tags: ["코스피 4700 붕괴", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "엔비디아 14% 폭락 여파로 오늘(23일) 코스피 4,700선이 무너졌습니다. 정부가 꺼내 든 증시안정펀드(증안펀드)의 실제 가동 조건과 개인 투자자 대응 전략 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "kospi-4700-crash-stabilization-fund-2026-thumb.webp"
   alt: "코스피 4700 붕괴, 증안펀드 투입 진짜 조건 3가지 썸네일"

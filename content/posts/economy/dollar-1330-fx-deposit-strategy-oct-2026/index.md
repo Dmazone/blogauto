@@ -6,7 +6,7 @@ tags: ["외화예금 달러 투자", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "원·달러 환율이 1,330원대로 급락하며 외화예금에 자금이 쏠리고 있습니다. 환차익 세금 혜택부터 은행별 외화통장 금리 비교, 분할 매수 전략까지 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "dollar-1330-fx-deposit-strategy-oct-2026-thumb.webp"
   alt: "달러 1330원 급락, 지금 외화예금 넣을까? 썸네일"

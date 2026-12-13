@@ -6,7 +6,7 @@ tags: ["삼성전자 브로드컴 2나노", "경제"]
 categories: ["경제"]
 series: ["경제"]
 description: "2026년 7월 25일 삼성전자가 브로드컴과 2000억 달러 규모 AI 반도체 파운드리 협력을 체결했습니다. 2나노 수주의 진짜 의미와 주가 영향 분석."
-draft: false
+draft: true
 cover:
   image: "samsung-broadcom-2nm-foundry-deal-2026-thumb.webp"
   alt: "삼성전자 292조 대박! 브로드컴 2나노 수주 진짜 배경 썸네일"
