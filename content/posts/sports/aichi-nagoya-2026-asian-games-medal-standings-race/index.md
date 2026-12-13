@@ -6,7 +6,7 @@ tags: ["2026 아시안게임", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 아이치·나고야 아시안게임 개막 직후 대한민국 대표팀의 메달 순위 경쟁 구도와 주요 격전 종목별 판도를 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "aichi-nagoya-2026-asian-games-medal-standings-race-thumb.webp"
   alt: "2026 아시안게임 메달순위 진짜 바뀔까? 썸네일"

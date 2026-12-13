@@ -6,7 +6,7 @@ tags: ["2027 수능 이후 논술", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 대학수학능력시험 직후 시작되는 대학별 논술 및 면접 고사 일정과 올해 달라진 출제 경향, 합격을 가르는 실전 대비 핵심 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2027-post-csat-essay-interview-strategy-thumb.webp"
   alt: "2027 수능 이후 논술·면접, 진짜 바뀌는 핵심 전략 3가지 썸네일"

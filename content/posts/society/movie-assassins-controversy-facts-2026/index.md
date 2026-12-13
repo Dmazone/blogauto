@@ -6,7 +6,7 @@ tags: ["영화 암살자들 논란", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "영화 '암살자(들)' 역사 왜곡 논란과 국정감사 파행의 핵심 쟁점을 분석합니다. 육영수 여사 피격 사건 배후 묘사 논란부터 상영 중단 사태, 실제 역사적 사료와의 차이점 3가지를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "movie-assassins-controversy-facts-2026-thumb.webp"
   alt: "영화 암살자들 논란, 진짜 팩트 3가지 썸네일"

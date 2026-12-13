@@ -6,7 +6,7 @@ tags: ["2026 독감 예방접종", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 하반기 독감 예방접종 무료 지원 대상과 일정, 달라진 접종 기준을 완벽하게 정리해드립니다. 지정 병원 확인 방법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "flu-vaccination-schedule-2026-thumb.webp"
   alt: "2026 독감 예방접종 무료 대상, 진짜 달라진 기준 썸네일"

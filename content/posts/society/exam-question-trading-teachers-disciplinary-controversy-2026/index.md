@@ -6,7 +6,7 @@ tags: ["문항거래 교사 징계", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 국정감사에서 드러난 사교육업체 문항거래 교사 176명의 징계 실태와 89% 경징계 처분 논란, 소청심사 불복 현황 및 향후 감사원 감사 쟁점을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "exam-question-trading-teachers-disciplinary-controversy-2026-thumb.webp"
   alt: "문항거래 교사 징계 솜방망이 논란 진짜 이유는? 썸네일"

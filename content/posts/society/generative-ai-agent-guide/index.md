@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "업무 자동화와 생산성 혁신을 이끄는 생성형 AI 에이전트의 핵심 기능과 실무 도입 전략을 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "generative-ai-agent-guide-thumb.webp"
   alt: "생성형 AI 에이전트 도입 가이드 썸네일"

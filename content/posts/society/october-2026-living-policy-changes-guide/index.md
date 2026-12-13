@@ -6,7 +6,7 @@ tags: ["10월 바뀌는 생활정책", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월부터 이동통신 최적요금제 고지, 재난문자 글자 수 확대, 모바일 신분증 민간 앱 확대 등 주요 생활 변화 핵심 정리"
-draft: false
+draft: true
 cover:
   image: "october-2026-living-policy-changes-guide-thumb.webp"
   alt: "10월 바뀌는 생활정책 5가지 썸네일"

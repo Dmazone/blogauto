@@ -6,7 +6,7 @@ tags: ["옥스 알파", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오픈라우터에 기습 공개된 익명 AI 옥스 알파(Ox Alpha)의 100만 토큰 스펙, 코딩 성능 비교 및 무료 API 연동 가이드를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ox-alpha-stealth-ai-openrouter-2026-thumb.webp"
   alt: "옥스 알파 무료 AI 진짜 좋을까? 3가지 핵심 썸네일"

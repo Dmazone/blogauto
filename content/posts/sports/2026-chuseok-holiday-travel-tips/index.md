@@ -6,7 +6,7 @@ tags: ["2026 추석 황금연휴", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 10월 개천절과 연결된 추석 황금연휴를 알차게 보내기 위한 실시간 교통 회피 경로, 대체공휴일 혜택, 응급의료 및 비상 진료 정보 완벽 정리."
-draft: false
+draft: true
 cover:
   image: "2026-chuseok-holiday-travel-tips-thumb.webp"
   alt: "2026 추석 황금연휴 숨은 꿀팁 썸네일"

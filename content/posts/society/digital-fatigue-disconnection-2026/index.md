@@ -1,7 +1,7 @@
 ---
 title: "접속을 끊는 사람들, 2026년 디지털 피로 탈출 트렌드"
 date: 2026-05-21T09:10:00+09:00
-draft: false
+draft: true
 slug: "digital-fatigue-disconnection-2026"
 description: "스마트폰 평균 사용 시간이 하루 7시간을 넘어선 2026년, 오히려 의도적 단절을 선택하는 흐름이 확산되고 있다. 디지털 디톡스 현상의 배경과 사회적 의미를 분석한다."
 categories: ["사회"]

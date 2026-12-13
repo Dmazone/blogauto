@@ -6,7 +6,7 @@ tags: ["AI 칩 다변화", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오픈AI·앤트로픽의 AMD 및 자체 칩 도입 움직임과 엔비디아 독주 구도 변화 가능성, 인프라 전환 핵심 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "openai-anthropic-ai-chip-diversification-nvidia-2026-thumb.webp"
   alt: "AI 칩 다변화, 엔비디아 독주 진짜 흔들릴까? 썸네일"

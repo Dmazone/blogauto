@@ -6,7 +6,7 @@ tags: ["독감 유행주의보", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 11일 질병관리청이 예년보다 이른 독감 유행주의보를 발령했습니다. 달라진 무료 예방접종 대상, 최적의 접종 시기 및 고위험군 관리 수칙을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "flu-epidemic-warning-2026-guidelines-thumb.webp"
   alt: "독감 유행주의보 2026, 진짜 바뀐 접종 기준은? 썸네일"

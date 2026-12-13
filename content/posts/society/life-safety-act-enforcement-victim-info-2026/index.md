@@ -6,7 +6,7 @@ tags: ["생명안전법 시행", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 12월 3일 시행된 생명안전기본법 시행령의 사고정보 요청권과 10일 이내 답변 의무, 피해자 범위와 실무 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "life-safety-act-enforcement-victim-info-2026-thumb.webp"
   alt: "생명안전법 시행, 진짜 바뀌는 3가지? 썸네일"

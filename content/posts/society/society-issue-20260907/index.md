@@ -6,7 +6,7 @@ tags: ["집중호우", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "서울대 기후테크센터 분석 보고서 발표(9월 5~6일 보도)를 통해 최근 수년간 발생한 국내 집중호우 피해 손실의 82%가 보험 보장을 전혀 받지 못하는 ‘보장격차(사각지대)’에 방치되어 있다는 사실이 집중 조명되었습"
-draft: false
+draft: true
 cover:
   image: "society-issue-20260907-thumb.webp"
   alt: "집중호우 피해 82%가 보험 사각지대… ‘기후재난  썸네일"

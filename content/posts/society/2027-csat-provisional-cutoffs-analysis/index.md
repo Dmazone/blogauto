@@ -6,7 +6,7 @@ tags: ["2027 수능 등급컷", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 대학수학능력시험 직후 발표된 입시기관별 가채점 예상 등급컷과 과목별 체감 난이도, 정시 지원 전략까지 핵심만 빠르게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-provisional-cutoffs-analysis-thumb.webp"
   alt: "2027 수능 가채점 등급컷, 진짜 변수는? 썸네일"

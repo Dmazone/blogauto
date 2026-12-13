@@ -6,7 +6,7 @@ tags: ["2027 수능 개편", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 대학수학능력시험 개편안의 핵심 변화 3가지와 고교학점제 연계 입시 전략, 수험생 대비법을 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-reform-key-changes-guide-thumb.webp"
   alt: "2027 수능 개편 핵심 3가지 총정리 썸네일"

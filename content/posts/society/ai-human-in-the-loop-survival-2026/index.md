@@ -6,7 +6,7 @@ tags: ["휴먼인더루프", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "AI 시대, 휴먼인더루프란 무엇이며 인간의 역할은 어떻게 바뀌는가? AI 기술의 한계를 극복하고 나만의 경쟁력을 만드는 핵심 전략과 실전 활용법을 완벽히 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ai-human-in-the-loop-survival-2026-thumb.webp"
   alt: "AI 시대 생존 전략, 휴먼인더루프 완전 정리(진짜 중요) 썸네일"

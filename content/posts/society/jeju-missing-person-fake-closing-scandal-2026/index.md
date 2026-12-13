@@ -6,7 +6,7 @@ tags: ["제주 실종 허위종결", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "제주 실종 사건 담당 경찰관의 허위종결 및 긴급체포 전말과 전국 전수조사 쟁점을 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jeju-missing-person-fake-closing-scandal-2026-thumb.webp"
   alt: "제주 실종 허위종결 왜 반복되나? 썸네일"

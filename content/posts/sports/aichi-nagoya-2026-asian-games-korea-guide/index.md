@@ -6,7 +6,7 @@ tags: ["2026 아시안게임", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 아이치·나고야 아시안게임 개막 D-2! 대한민국 축구 4연속 금메달 도전부터 야구 경기 일정, 지상파 3사 및 OTT 실시간 중계 채널 시청 팁까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "aichi-nagoya-2026-asian-games-korea-guide-thumb.webp"
   alt: "2026 아시안게임 일정 진짜 핵심만 완전정리 썸네일"

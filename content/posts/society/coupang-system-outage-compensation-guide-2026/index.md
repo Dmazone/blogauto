@@ -6,7 +6,7 @@ tags: ["쿠팡 먹통 오류 보상", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 9일 새벽 발생한 쿠팡·쿠팡이츠·쿠팡플레이 전산 장애 보상 대상과 쿠팡캐시 지급 신청 절차를 빠르고 명확하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "coupang-system-outage-compensation-guide-2026-thumb.webp"
   alt: "쿠팡 먹통 오류 보상 5천원 받는 법 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 추석 문 여는 병원", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 추석 연휴 응급실과 당직 병·의원, 약국 조회 방법부터 경증 환자 본인부담금 인상 기준 및 응사의 앱 활용 꿀팁까지 핵심만 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "chuseok-2026-emergency-hospital-guide-thumb.webp"
   alt: "2026 추석 문 여는 병원 찾는 법 썸네일"

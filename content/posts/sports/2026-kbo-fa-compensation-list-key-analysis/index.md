@@ -6,7 +6,7 @@ tags: ["2026 KBO FA 보상선수", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 11월 KBO 스토브리그 FA 이적에 따른 보호선수 20인 외 보상선수 지명 일정과 구단별 유출 위기 핵심 유망주 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-fa-compensation-list-key-analysis-thumb.webp"
   alt: "2026 KBO FA 보상선수 명단, 진짜 핵심 3가지 썸네일"

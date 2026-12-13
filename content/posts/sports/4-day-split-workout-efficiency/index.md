@@ -6,7 +6,7 @@ tags: ["분할 운동", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "주 4일 분할 근력 운동 루틴이 근비대와 회복에 미치는 효율적인 효과를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "4-day-split-workout-efficiency-thumb.webp"
   alt: "주 4일 분할 운동 효과 분석 썸네일"

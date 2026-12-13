@@ -6,7 +6,7 @@ tags: ["미국 FAA 통신장애", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 미국 항공청(FAA) 통신장애와 대규모 지상 통제 중단 사태로 인한 인천공항 미주행 항공편 결항 및 해외 스포츠 직관 여행객 대처법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-faa-outage-sports-travel-disruption-thumb.webp"
   alt: "미국 FAA 통신장애 결항, 해외 원정 스포츠 직관 대란 썸네일"

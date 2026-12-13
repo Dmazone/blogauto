@@ -6,7 +6,7 @@ tags: ["AI 커닝 세무사 수석", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "세무사 시험 수석 합격자의 AI 부정행위 자수와 공소청 구속영장 청구 배경, 시험 공정성 논란과 제도 보완 과제를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ai-cheating-tax-exam-top-scorer-warrant-2026-thumb.webp"
   alt: "AI 커닝 세무사 수석, 진짜 구속될까? 썸네일"

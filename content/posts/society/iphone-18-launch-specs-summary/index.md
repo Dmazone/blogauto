@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 공개된 아이폰18의 출시일, 가격, 핵심 스펙 변화를 완벽 정리했습니다. 전작 대비 달라진 성능과 사전예약 혜택까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-specs-summary-thumb.webp"
   alt: "아이폰18 출시일 스펙 총정리: 바뀐 점 썸네일"

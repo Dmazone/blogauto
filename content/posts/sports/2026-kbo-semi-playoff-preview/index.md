@@ -6,7 +6,7 @@ tags: ["2026 KBO 준플레이오프", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 준플레이오프에 대한 2026년 최신 정보와 트렌드를 알아보세요."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-semi-playoff-preview-thumb.webp"
   alt: "2026 KBO 준플레이오프 핵심 정리 썸네일"

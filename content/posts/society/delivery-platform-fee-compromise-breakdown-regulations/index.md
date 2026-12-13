@@ -6,7 +6,7 @@ tags: ["배달 플랫폼 수수료 상생안 결렬", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "배달 플랫폼과 소상공인 간 수수료 상생안이 최종 결렬되며 국감 직후 온플법 및 강제 규제 법안 추진 논의가 급물살을 타고 있습니다."
-draft: false
+draft: true
 cover:
   image: "delivery-platform-fee-compromise-breakdown-regulations-thumb.webp"
   alt: "배달앱 상생안 결렬, 수수료 강제 상한제 도입되나 썸네일"

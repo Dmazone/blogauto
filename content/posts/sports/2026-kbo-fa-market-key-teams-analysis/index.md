@@ -6,7 +6,7 @@ tags: ["2026 KBO FA", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 11월 개장한 KBO 스토브리그 FA 시장의 핵심 관전 포인트와 대어급 선수 영입전 판도, 구단별 전력 보강 전략을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-fa-market-key-teams-analysis-thumb.webp"
   alt: "2026 KBO FA 시장, 진짜 승자 3팀은 누구일까 썸네일"

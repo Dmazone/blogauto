@@ -6,7 +6,7 @@ tags: ["스포츠 AI 코칭", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "언어 모델과 AI 기술이 스포츠 트레이닝에 적용될 때 나타나는 기술적 한계와 현장 도입 가능성을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-sports-coaching-limitations-thumb.webp"
   alt: "스포츠 AI 코칭의 현실과 한계 썸네일"

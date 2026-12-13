@@ -6,7 +6,7 @@ tags: ["2026 근본이즘 트렌드", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "AI 시대에 역설적으로 뜨는 2026 근본이즘 트렌드를 분석합니다. 아날로그 감성과 오리지널리티가 왜 소비 트렌드의 중심이 되었는지 확인하세요."
-draft: false
+draft: true
 cover:
   image: "originalism-authenticity-trend-2026-thumb.webp"
   alt: "진짜에 열광하는 2026 근본이즘 트렌드 완전 정리 썸네일"

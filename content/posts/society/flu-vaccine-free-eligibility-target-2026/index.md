@@ -6,7 +6,7 @@ tags: ["독감 예방접종 무료 대상", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 본격 확대 시행되는 독감 예방접종 무료 지원 대상 3가지와 지정 병원 찾는 법, 접종 전 꼭 확인해야 할 유의사항을 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "flu-vaccine-free-eligibility-target-2026-thumb.webp"
   alt: "2026 독감 예방접종 무료 대상 3가지 썸네일"

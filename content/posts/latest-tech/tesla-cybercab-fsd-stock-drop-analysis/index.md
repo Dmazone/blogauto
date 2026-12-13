@@ -6,7 +6,7 @@ tags: ["테슬라 사이버캡", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "운전대와 페달 없는 테슬라 사이버캡 공개 직후 주가가 급락한 핵심 배경과 규제 허들, FSD 상용화 일정 지연 리스크를 3가지 관점에서 집중 분석합니다."
-draft: false
+draft: true
 cover:
   image: "tesla-cybercab-fsd-stock-drop-analysis-thumb.webp"
   alt: "사이버캡 공개 후 주가 폭락 진짜 이유 3가지 썸네일"

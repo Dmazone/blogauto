@@ -6,7 +6,7 @@ tags: ["마약범죄 전면전", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 30일 열리는 마약범죄 전면전 범정부 전략회의 핵심 의제와 청년 확산 대응, 단속·치료·재활 과제를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "drug-crime-all-out-war-strategy-meeting-2026-thumb.webp"
   alt: "마약범죄 전면전, 바뀌는 단속·재활 3가지 썸네일"

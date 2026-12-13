@@ -6,7 +6,7 @@ tags: ["난방비 지원금", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 겨울철 난방비 지원금과 에너지바우처 신청 방법, 대상자 조건, 숨은 할인 혜택 3가지를 한눈에 정리했습니다. 지금 바로 확인하고 난방비 부담을 줄여보세요."
-draft: false
+draft: true
 cover:
   image: "heating-bill-support-2026-guide-thumb.webp"
   alt: "난방비 지원금 2026 숨은 혜택 3가지 썸네일"

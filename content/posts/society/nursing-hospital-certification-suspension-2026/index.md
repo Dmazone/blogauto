@@ -6,7 +6,7 @@ tags: ["요양병원 인증 강제화", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 7일 기준, 요양병원 인증 강제화로 미인증 33곳이 업무정지 처분을 받았습니다. 이 사태의 진짜 이유와 환자 및 보호자의 현명한 대처 방법을 완벽히 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nursing-hospital-certification-suspension-2026-thumb.webp"
   alt: "요양병원 인증 강제화, 33곳 업무정지 진짜 이유? 썸네일"

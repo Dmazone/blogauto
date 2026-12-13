@@ -6,7 +6,7 @@ tags: ["AI 동반자", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "외로움은 싫지만 인간관계는 피곤한 현대인을 위한 2026년 AI 동반자 트렌드! 감정 소모 없는 관계 가성비의 진짜 매력과 맞춤형 서비스 활용 팁을 핵심만 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "ai-companion-relationship-economy-2026-thumb.webp"
   alt: "사람은 피곤해? 2026 AI 동반자 진짜 매력 완전 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["유니트리 상장", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "유니트리 상하이 상장과 WRC 2026으로 불붙은 휴머노이드 로봇 상용화! 양산 성공 뒤에 숨겨진 적자 구조와 실제 기업 도입 ROI를 팩트 기반으로 완전 분석합니다."
-draft: false
+draft: true
 cover:
   image: "unitree-ipo-humanoid-profitability-2026-thumb.webp"
   alt: "유니트리 상장, 진짜 돈 될까? 썸네일"

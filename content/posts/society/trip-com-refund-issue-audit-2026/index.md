@@ -6,7 +6,7 @@ tags: ["트립닷컴 환불 불가", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "국정감사에서 드러난 트립닷컴의 항공권 취소 시 바우처 강제 지급 및 통신판매업 미신고 논란을 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "trip-com-refund-issue-audit-2026-thumb.webp"
   alt: "트립닷컴 항공권 환불 거부 논란 썸네일"

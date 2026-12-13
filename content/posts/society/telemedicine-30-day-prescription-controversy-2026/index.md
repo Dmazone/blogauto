@@ -6,7 +6,7 @@ tags: ["비대면진료", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 19일 입법예고된 비대면 진료 시행규칙 개정안 핵심 내용과 30일 처방 확대 논란, 의협 보이콧 쟁점을 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "telemedicine-30-day-prescription-controversy-2026-thumb.webp"
   alt: "비대면진료 30일 처방, 진짜 안전할까? 썸네일"

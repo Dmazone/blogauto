@@ -6,7 +6,7 @@ tags: ["단기 육아휴직", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 새롭게 도입된 단기 육아휴직 신청 조건과 급여 계산법, 분할 사용 기준을 한눈에 정리합니다. 사업주 거부 시 대처법과 숨은 주의사항까지 지금 바로 확인하세요."
-draft: false
+draft: true
 cover:
   image: "short-term-parental-leave-guide-2026-thumb.webp"
   alt: "단기 육아휴직 2026 바뀌는 3가지 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["OpenAI Dots", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 10월 OpenAI가 발표한 상시형 AI 에이전트 Dots와 GPT-6.1 Sol의 핵심 기능, 가격 정책, 실제 업무 자동화 변화를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "openai-dots-agent-gpt-6-1-sol-analysis-2026-thumb.webp"
   alt: "OpenAI Dots 발표, 진짜 바뀔까? 썸네일"

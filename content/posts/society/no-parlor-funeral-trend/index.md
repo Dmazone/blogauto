@@ -6,7 +6,7 @@ tags: ["무빈소 장례", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "최근 10명 중 7명이 찬성하는 무빈소 장례 비용과 장단점을 비교분석합니다. 합리적인 고인 추모와 상조 서비스 선택을 위한 핵심 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "no-parlor-funeral-trend-thumb.webp"
   alt: "무빈소 장례 진짜 확산, 장단점 비용 완전 정리 썸네일"

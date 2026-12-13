@@ -6,7 +6,7 @@ tags: ["수능 서논술형 도입", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "국가교육위원회가 2026년 10월 21일 수능 서논술형 도입안 등이 담긴 국가교육발전계획 시안 발표를 전격 연기했습니다. 대입 혼란과 핵심 쟁점, 향후 일정을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "csat-essay-type-question-delay-controversy-2026-thumb.webp"
   alt: "수능 서논술형 도입 연기될까? 진짜 이유 썸네일"

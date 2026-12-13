@@ -6,7 +6,7 @@ tags: ["초고령사회 청년부담", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "초고령사회 진입에 따른 청년층의 사회적·경제적 부양 부담 실태와 이를 완화하기 위한 정책적 지원 방안을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "super-aged-society-youth-burden-solution-thumb.webp"
   alt: "초고령사회 청년부담 완화 정책 해법 썸네일"

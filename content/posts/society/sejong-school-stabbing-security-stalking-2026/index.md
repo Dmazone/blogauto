@@ -6,7 +6,7 @@ tags: ["세종 교내 피습", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "세종시 중학교 교직원 피습 사망 사건 이후 드러난 학교 출입 통제와 스토킹 피해자 보호 대책 쟁점을 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "sejong-school-stabbing-security-stalking-2026-thumb.webp"
   alt: "세종 교내 피습 사건, 진짜 구멍 난 곳은? 썸네일"

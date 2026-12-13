@@ -6,7 +6,7 @@ tags: ["검찰", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "검찰 '보완수사권 폐지' 국회 통과 및 수뇌부 전격"
-draft: false
+draft: true
 cover:
   image: "society-issue-20260801-thumb.webp"
   alt: "검찰 '보완수사권 폐지' 국회 통과 및 수뇌부 전격 썸네일"

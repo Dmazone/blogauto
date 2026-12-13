@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 귀속 연말정산에서 바뀌는 공제 항목과 환급금을 늘리는 진짜 핵심 팁을 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-changes-thumb.webp"
   alt: "2026 연말정산 달라지는 점 핵심만 총정리 썸네일"

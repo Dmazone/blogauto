@@ -6,7 +6,7 @@ tags: ["제주 학폭 은폐", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8월 21일 제주 다문화 초등생 학폭 은폐 사태로 교육감과 학교 관리자가 형사고발되었습니다. 서류 누락 경위와 수사 쟁점을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jeju-school-violence-coverup-lawsuit-2026-thumb.webp"
   alt: "제주 학폭 은폐, 교육감 고발된 진짜 이유 3가지 썸네일"

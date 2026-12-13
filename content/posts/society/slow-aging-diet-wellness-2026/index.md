@@ -6,7 +6,7 @@ tags: ["저속노화 식단", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 대세인 저속노화 식단의 진짜 효과와 일상에서 바로 실천하는 밥상 레시피, 구체적인 건강 이익까지 핵심만 명확하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "slow-aging-diet-wellness-2026-thumb.webp"
   alt: "2026 저속노화 식단 진짜 효과 있을까? 핵심 정리 썸네일"

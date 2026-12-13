@@ -6,7 +6,7 @@ tags: ["양자 암호 보안", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 본격화되는 양자 암호 보안 패러다임의 변화와 금융 금융 자산 보호 방안을 핵심만 정리했습니다. 양자 컴퓨터 위협에 대비해 내 자산을 지키는 진짜 솔루션을 지금 확인하세요!"
-draft: false
+draft: true
 cover:
   image: "post-quantum-cryptography-financial-security-thumb.webp"
   alt: "양자 암호 보안, 2026년 진짜 바뀌는 핵심 정리 썸네일"

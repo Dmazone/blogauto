@@ -6,7 +6,7 @@ tags: ["본인부담상한제 환급금", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 본인부담상한액 초과 의료비 환급금 지급이 본격화되었습니다. 1인 평균 136만 원 대상자 조건과 국민건강보험공단 환급금 신청 방법을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "medical-expense-refund-cap-2026-thumb.webp"
   alt: "본인부담상한제 환급금 136만원 받을까 썸네일"

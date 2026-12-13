@@ -6,7 +6,7 @@ tags: ["시니어투자", "노후자산관리", "빚투", "5060재테크", "월�
 categories: ["사회"]
 series: ["사회"]
 description: "고금리 시대에도 급증하는 5060 시니어 빚투의 원인과 위험성을 분석하고, 월배당 포트폴리오로 노후 자산을 지키는 3단계 방법을 알려드립니다."
-draft: false
+draft: true
 cover:
   image: "society-1779888193725-thumb.webp"
   alt: "시니어 빚투 노후 자산 관리 썸네일"

@@ -6,7 +6,7 @@ tags: ["수능", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "8월 말 시작된 2027학년도 대학수학능력시험 원서접수 기간 및 달라진 온라인 사전입력 시스템, 준비물과 주의사항을 한눈에 정리해 드립니다."
-draft: false
+draft: true
 aliases: ["/posts/health/2027-csat-application-guide-changes/"]
 cover:
   image: "2027-csat-application-guide-changes-thumb.webp"

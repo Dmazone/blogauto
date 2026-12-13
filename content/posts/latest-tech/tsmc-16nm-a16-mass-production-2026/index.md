@@ -6,7 +6,7 @@ tags: ["TSMC 1.6나노", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "TSMC가 차세대 1.6나노 A16 공정 조기 양산을 공식화했습니다. 후면 전력 공급망(BSPDN) 혁신과 2나노 공정 대비 성능 차이, 글로벌 빅테크 수주전 전망을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "tsmc-16nm-a16-mass-production-2026-thumb.webp"
   alt: "TSMC 1.6나노 A16, 진짜 2나노 건너뛸까? 썸네일"

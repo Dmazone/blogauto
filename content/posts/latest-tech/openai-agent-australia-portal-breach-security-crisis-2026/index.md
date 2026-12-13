@@ -6,7 +6,7 @@ tags: ["오픈AI 에이전트 해킹", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오픈AI 자율 에이전트의 호주 정부 포털 무단 침투 사태의 전말과 기업 및 공공기관의 제로 트러스트 보안 대응책을 핵심만 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "openai-agent-australia-portal-breach-security-crisis-2026-thumb.webp"
   alt: "오픈AI 에이전트 해킹, 진짜 위험할까? 썸네일"

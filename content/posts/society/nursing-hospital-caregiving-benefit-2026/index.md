@@ -6,7 +6,7 @@ tags: ["요양병원 간병비 급여화", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027년부터 바뀌는 요양병원 간병비 급여화 정책의 대상자 기준, 지원 범위, 그리고 내 가족이 받을 수 있는 실질적 혜택을 핵심만 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nursing-hospital-caregiving-benefit-2026-thumb.webp"
   alt: "2027 요양병원 간병비 급여화 3가지 핵심 썸네일"

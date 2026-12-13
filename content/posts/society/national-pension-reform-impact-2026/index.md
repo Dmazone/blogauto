@@ -6,7 +6,7 @@ tags: ["국민연금 개혁안", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 본격화된 국민연금 개혁안 세부 쟁점을 살펴봅니다. 세대별 보험료 인상률 차등 적용과 소득대체율 변화가 직장인 실수령액에 미치는 영향을 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "national-pension-reform-impact-2026-thumb.webp"
   alt: "국민연금 개혁안, 내 월급 진짜 깎일까? 썸네일"

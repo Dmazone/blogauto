@@ -6,7 +6,7 @@ tags: ["제로 트러스트", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "제로 트러스트란 무엇인가? AI 시대 필수 보안 전략의 핵심을 완전히 정리해 드립니다. 지금 당장 적용 가능한 보안 모델과 독자가 얻을 수 있는 데이터 안전 관리 비법까지 상세히 담았습니다."
-draft: false
+draft: true
 cover:
   image: "zero-trust-ai-security-future-2026-thumb.webp"
   alt: "제로 트러스트 보안, AI 시대 바뀌는 핵심은? 썸네일"

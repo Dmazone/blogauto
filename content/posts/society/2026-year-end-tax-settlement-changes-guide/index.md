@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 국세청 연말정산 미리보기 서비스 개통에 맞춰 올해 새롭게 바뀌는 소득·세액공제 핵심 기준과 절세 전략을 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-changes-guide-thumb.webp"
   alt: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리 썸네일"

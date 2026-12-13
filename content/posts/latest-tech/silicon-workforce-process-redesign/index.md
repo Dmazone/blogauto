@@ -6,7 +6,7 @@ tags: ["AI 동료", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 하반기 핵심 트렌드인 에이전틱 AI와 'AI 동료'의 등장! 실리콘 노동력 시대에 맞춰 완전히 바뀌는 직장인의 업무 프로세스 재설계 가이드와 생존 전략을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "silicon-workforce-process-redesign-thumb.webp"
   alt: "2026년 바뀌는 AI 동료와 진짜 일 잘하는 법 완전 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["미코노미 트렌드", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 대세로 떠오른 미코노미 트렌드의 본질을 분석하고, 타인의 시선에서 벗어나 내 삶의 질과 행복을 극대화하는 초개인화 라이프스타일 실천법을 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "me-conomy-lifestyle-trend-2026-thumb.webp"
   alt: "진짜 나를 찾는 2026 미코노미 트렌드 핵심 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["아이폰18 사전예약", "사회"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 출시된 아이폰18 사전예약 통신 3사 및 자급제 혜택을 완벽 비교합니다. 카드사 즉시 할인율과 보상 판매 팁까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-preorder-benefits-guide-thumb.webp"
   alt: "아이폰18 사전예약 혜택 비교 썸네일"

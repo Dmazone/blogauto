@@ -6,7 +6,7 @@ tags: ["윤석열 1심 선고", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 7월 27일 윤석열 전 대통령의 공직선거법 위반 1심 선고 결과와 397억 원 선거보전금 반환 가능성, 항소심 법적 쟁점을 핵심만 요약 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "yoon-first-trial-verdict-appeal-consequences-2026-thumb.webp"
   alt: "윤석열 1심 집행유예 선고, 397억 반환 진짜 가능할까? 썸네일"

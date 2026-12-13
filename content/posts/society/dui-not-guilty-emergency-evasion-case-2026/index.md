@@ -6,7 +6,7 @@ tags: ["음주운전 긴급피난", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "성폭행 위협을 피해 음주운전을 한 운전자에게 법원이 형법상 긴급피난을 인정해 무죄를 선고했습니다. 실제 재판부가 판단한 위법성 조각 3가지 기준과 일반 사건 적용 한계를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "dui-not-guilty-emergency-evasion-case-2026-thumb.webp"
   alt: "음주운전 무죄 판결, 진짜 긴급피난 인정될까? 썸네일"

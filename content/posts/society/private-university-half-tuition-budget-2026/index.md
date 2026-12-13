@@ -6,7 +6,7 @@ tags: ["사립대 반값 등록금", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "국회 교육위 예결소위를 통과한 2조 7,337억 원 규모의 사립대 반값 등록금 예산안과 지원 대상, 국공립대 비교, 향후 통과 전망까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "private-university-half-tuition-budget-2026-thumb.webp"
   alt: "사립대 반값 등록금, 바뀌는 조건 3가지 핵심만 썸네일"

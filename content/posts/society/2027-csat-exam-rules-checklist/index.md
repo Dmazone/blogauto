@@ -6,7 +6,7 @@ tags: ["2027 수능 유의사항", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 수능 D-6 필수 체크! 종료령 후 가채점표 작성 금지부터 스마트안경 등 반입금지 물품, 탐구영역 응시 규칙까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-exam-rules-checklist-thumb.webp"
   alt: "2027 수능 유의사항, 바뀌는 부정행위 5가지 핵심만 썸네일"

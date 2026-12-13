@@ -6,7 +6,7 @@ tags: ["2026 김장물가", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 본격적인 김장철을 맞아 치솟은 배추값과 김장물가 현황을 분석하고, 정부 할인 지원 및 직거래로 비용을 아끼는 핵심 방법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-kimchi-season-cabbage-price-saving-tips-thumb.webp"
   alt: "2026 김장물가 배추값 폭등, 진짜 저렴하게 사는 3가지 법 썸네일"

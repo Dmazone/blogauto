@@ -6,7 +6,7 @@ tags: ["공무원연금 소득공백", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "정년 60세 퇴직 후 연금 개시 65세까지 발생하는 5년 소득 크레바스! 헌재 합헌 결정 이후 공무원연금 소득공백을 메우는 현실적인 대안 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "civil-servant-pension-income-gap-solutions-2026-thumb.webp"
   alt: "공무원연금 소득공백 3가지 해법 썸네일"

@@ -6,7 +6,7 @@ tags: ["2027 수시 원서접수", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 둘째 주 본격 시작되는 2027학년도 대입 수시 원서접수 기간, 주요 대학별 마감 시각과 필수 유의사항을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2027-college-early-admissions-guide-thumb.webp"
   alt: "2027 수시 원서접수 일정 핵심만 썸네일"

@@ -6,7 +6,7 @@ tags: ["아이폰18 출시", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 공개된 아이폰18의 핵심 스펙 변화와 사전예약 혜택, 전작 대비 실사용 체감 차이를 한눈에 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-review-2026-thumb.webp"
   alt: "아이폰18 출시 핵심만 정리 썸네일"

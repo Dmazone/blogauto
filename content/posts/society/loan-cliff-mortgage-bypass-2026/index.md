@@ -6,7 +6,7 @@ tags: ["대출 절벽", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 하반기 시중은행의 대출 절벽 위기 속에서 내 집 마련 실수요자가 생존할 수 있는 잔금대출 우회 전략과 금융권별 대안을 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "loan-cliff-mortgage-bypass-2026-thumb.webp"
   alt: "대출 절벽 2026 하반기 잔금대출 우회로 진짜 없나 썸네일"

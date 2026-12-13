@@ -6,7 +6,7 @@ tags: ["학폭 기록 대입 반영", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026학년도 대입부터 학폭 기록 의무 반영으로 가해 학생 불합격률이 93%에 달했습니다. 수시·정시 감점 기준과 합불을 가른 실질적인 원인을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "school-violence-record-college-admission-failure-2026-thumb.webp"
   alt: "학폭 기록 대입 반영, 진짜 불합격 부른 핵심 기준 3가지 썸네일"

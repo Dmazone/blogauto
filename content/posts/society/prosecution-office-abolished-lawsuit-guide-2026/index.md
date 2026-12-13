@@ -6,7 +6,7 @@ tags: ["공소청 출범 고소방법", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 검찰청 폐지 및 공소청 출범으로 완전히 달라진 형사 고소·고발 접수처와 수사 절차, 이의신청 핵심 주의사항을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "prosecution-office-abolished-lawsuit-guide-2026-thumb.webp"
   alt: "공소청 출범, 사기 고소는 어디로 바뀔까? 썸네일"

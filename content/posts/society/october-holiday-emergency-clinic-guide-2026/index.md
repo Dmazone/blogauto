@@ -6,7 +6,7 @@ tags: ["연휴 응급실 진료", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "10월 초 연휴 기간 문 여는 병의원 및 약국 실시간 조회 방법, 비상진료체계 이용 팁과 비용 부담 완화 정보를 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "october-holiday-emergency-clinic-guide-2026-thumb.webp"
   alt: "국군의 날 연휴 응급실 진료 병원 찾기 썸네일"

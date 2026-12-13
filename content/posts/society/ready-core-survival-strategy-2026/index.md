@@ -6,7 +6,7 @@ tags: ["레디코어", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "불확실성의 시대, 2026년 핵심 트렌드인 레디코어(Ready-core)의 모든 것을 파헤칩니다. 내 자산과 일상을 지키는 진짜 대비책과 실질적인 혜택을 지금 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ready-core-survival-strategy-2026-thumb.webp"
   alt: "레디코어 라이프: 2026년 진짜 생존 전략 썸네일"

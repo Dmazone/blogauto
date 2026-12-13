@@ -6,7 +6,7 @@ tags: ["테슬라 로드스터 2026", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오늘(2026년 10월 15일) 드디어 실물 공개된 테슬라 로드스터 2026의 충격적인 제로백과 스페이스X 패키지 스펙, 예상 가격 및 출시 일정 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "tesla-roadster-unveil-specs-pricing-2026-thumb.webp"
   alt: "테슬라 로드스터 2026 핵심 3가지 썸네일"

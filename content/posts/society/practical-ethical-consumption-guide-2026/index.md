@@ -6,7 +6,7 @@ tags: ["실용 소비", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "고물가 시대에 지갑을 지키면서도 가치를 더하는 2026년형 실용 소비 트렌드와 구체적인 실천 가이드를 완전 정리하여 소개합니다."
-draft: false
+draft: true
 cover:
   image: "practical-ethical-consumption-guide-2026-thumb.webp"
   alt: "진짜 돈 아끼는 2026 실용 소비 완전 정리 썸네일"

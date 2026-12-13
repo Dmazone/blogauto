@@ -6,7 +6,7 @@ tags: ["수능 스마트안경 단속", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "세무사 수석 AI 스마트안경 부정행위 의혹부터 2027 수능 시험장 스마트안경 전담 단속 기준과 적발 시 처벌 수위까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "csat-smart-glasses-crackdown-tax-exam-ai-cheating-2026-thumb.webp"
   alt: "수능 스마트안경 단속, 세무사 AI 부정행위 진짜인가? 썸네일"

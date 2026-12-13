@@ -6,7 +6,7 @@ tags: ["4시간 근무 휴게시간", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 12월 10일 시행되는 개정 근로기준법의 4시간 근무 휴게시간 면제 요건, 신청 방법, 실무 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "four-hour-work-rest-break-exemption-2026-thumb.webp"
   alt: "4시간 근무 휴게시간 면제, 진짜 바로 퇴근할까? 썸네일"

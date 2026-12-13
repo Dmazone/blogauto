@@ -6,7 +6,7 @@ tags: ["2026 KBO 플레이오프 1차전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 플레이오프 1차전 삼성 라이온즈와 KIA 타이거즈의 맞대결! 페덱과 네일의 선발 투수 분석, 불펜 변수, 타선 매치업 핵심 포인트를 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-playoff-game1-samsung-vs-kia-analysis-thumb.webp"
   alt: "2026 KBO PO 1차전 삼성 KIA 승부처는? 썸네일"

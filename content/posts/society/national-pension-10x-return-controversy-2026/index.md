@@ -6,7 +6,7 @@ tags: ["국민연금 10배 수령", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "국민연금 보험료 833만 원을 내고 1억 원 넘게 받은 2만 명의 실체가 국감에서 공개됐습니다. 10배 수급자가 탄생한 제도적 배경과 청년 세대 형평성 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "national-pension-10x-return-controversy-2026-thumb.webp"
   alt: "국민연금 10배 수령의 진짜 비밀은 썸네일"

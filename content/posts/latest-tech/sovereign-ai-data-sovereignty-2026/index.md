@@ -6,7 +6,7 @@ tags: ["소버린 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 글로벌 기술 시장의 핵심인 소버린 AI와 데이터 주권의 개념, 필요성 및 국내외 기업들의 대응 전략을 완전 정리하여 핵심만 전달합니다."
-draft: false
+draft: true
 cover:
   image: "sovereign-ai-data-sovereignty-2026-thumb.webp"
   alt: "2026 소버린 AI 완전 정리: 왜 지금 진짜 바뀔까 썸네일"

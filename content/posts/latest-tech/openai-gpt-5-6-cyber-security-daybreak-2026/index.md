@@ -6,7 +6,7 @@ tags: ["GPT-5.6 사이버", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "OpenAI가 공개한 보안 특화 모델 GPT-5.6-Cyber와 Daybreak 확장 프로그램의 핵심 기능, V8 제로데이 탐지 사례, 기업 인프라 방어 패러다임 변화를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "openai-gpt-5-6-cyber-security-daybreak-2026-thumb.webp"
   alt: "GPT-5.6 사이버 보안 진짜 바뀔까? 썸네일"

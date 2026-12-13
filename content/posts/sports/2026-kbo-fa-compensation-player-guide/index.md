@@ -6,7 +6,7 @@ tags: ["2026 KBO FA 보상선수", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO FA 시장이 본격화되면서 보호선수 20인 명단과 보상선수 지명이 최대 변수로 떠올랐습니다. 등급별 보상 규정부터 구단별 전략, 진짜 알짜 영입 기준까지 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-fa-compensation-player-guide-thumb.webp"
   alt: "2026 KBO FA 보상선수, 진짜 핵심 3가지 썸네일"

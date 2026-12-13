@@ -6,7 +6,7 @@ tags: ["수능", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 2일 시행되는 9월 모의평가 직전 필수 대비 전략과 수시 원서 접수 연계 핵심 분석 가이드입니다."
-draft: false
+draft: true
 aliases: ["/posts/it-devices/2026-september-mock-exam-guide/"]
 cover:
   image: "2026-september-mock-exam-guide-thumb.webp"

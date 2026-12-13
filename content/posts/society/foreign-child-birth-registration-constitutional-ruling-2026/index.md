@@ -6,7 +6,7 @@ tags: ["외국인 아동 출생등록", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8월 헌법재판소의 외국인 아동 출생등록 권리 인정 판결 요지와 향후 가족관계등록법 개정, 달라지는 지원 제도의 3가지 핵심 변화를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "foreign-child-birth-registration-constitutional-ruling-2026-thumb.webp"
   alt: "외국인 아동 출생등록 헌재 판결 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["건강지능", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 새로운 트렌드 건강지능(HQ)의 뜻과 웨어러블 데이터 분석, AI 영양제 추천 등 일상에서 진짜 건강을 관리하는 핵심 핵심 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "health-quotient-lifestyle-2026-thumb.webp"
   alt: "2026 건강지능 높이는 진짜 맞춤형 관리법 썸네일"

@@ -6,7 +6,7 @@ tags: ["강릉 산불", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 12월 1일 강원 강릉시 성산면 산불 발생과 진화 경과, 강풍·건조기 산불 대피 요령과 안전 수칙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gangneung-seongsan-wildfire-evacuation-2026-thumb.webp"
   alt: "강릉 산불, 숨은 대피 수칙 3가지 썸네일"

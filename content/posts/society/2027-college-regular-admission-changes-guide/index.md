@@ -6,7 +6,7 @@ tags: ["2027 정시 모집요강", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 말 기준 2027학년도 대학 정시 모집요강의 주요 변경점과 대학별 수능 반영 비율 및 전형 일정을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-college-regular-admission-changes-guide-thumb.webp"
   alt: "2027 정시 모집요강, 진짜 바뀌는 핵심 3가지 썸네일"

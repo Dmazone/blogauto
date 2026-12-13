@@ -6,7 +6,7 @@ tags: ["813대책 결혼페널티", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8월 13일 발표된 8·13 대책으로 신혼부부 및 청년층의 정책대출 결혼 페널티가 전면 개편되었습니다. 주요 변경 조건과 신청 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "813-real-estate-marriage-penalty-2026-thumb.webp"
   alt: "813대책 결혼페널티 폐지 조건 진짜 바뀔까? 썸네일"

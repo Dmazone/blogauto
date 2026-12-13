@@ -6,7 +6,7 @@ tags: ["아이폰Duo","사전예약","애플폴더블"]
 categories: ["사회"]
 series: ["사회"]
 description: "아이폰 Duo 사전예약 일정(10월 16일)과 통신사별 혜택, 가격, 구매 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: iphone-duo-preorder-guide-october-2026-thumb.webp
   alt: "아이폰 Duo 사전예약 방법·혜택·일정 완벽 정리 (10월 16일)"

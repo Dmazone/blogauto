@@ -6,7 +6,7 @@ tags: ["반도체 장비 규제", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 27일 미국 반도체 장비 수출 규제 논의와 ASML의 경고, 글로벌 반도체 공급망 영향과 핵심 변수를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "semiconductor-equipment-export-controls-asml-2026-thumb.webp"
   alt: "반도체 장비 규제, 진짜 중국 자립 앞당길까? 썸네일"

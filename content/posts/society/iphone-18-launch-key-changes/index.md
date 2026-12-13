@@ -6,7 +6,7 @@ tags: ["아이폰18 출시", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 9월 하순 정식 공개 및 출시가 시작된 아이폰18 시리즈의 주요 변화와 사전예약 실구매 팁, 전작 대비 핵심 차이점을 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-key-changes-thumb.webp"
   alt: "아이폰18 출시일 진짜 바뀐 핵심 3가지 썸네일"

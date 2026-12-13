@@ -6,7 +6,7 @@ tags: ["1인 가구 지원 정책", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "사회적 문제로 대두된 1인 가구의 고립 실태와 이를 예방하기 위한 맞춤형 복지 지원 혜택 및 신청 방법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "single-person-household-isolation-policy-thumb.webp"
   alt: "1인 가구 고립 예방 지원 정책 총정리 썸네일"

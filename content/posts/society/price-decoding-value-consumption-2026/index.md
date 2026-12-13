@@ -6,7 +6,7 @@ tags: ["가치 소비", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 고물가 시대의 새로운 소비 트렌드, 프라이스 디코딩과 가치 소비의 개념 및 기업의 대응 전략을 핵심만 명확하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "price-decoding-value-consumption-2026-thumb.webp"
   alt: "가치 소비 2026 진짜 바뀌는 가격 기준 완전 정리 썸네일"

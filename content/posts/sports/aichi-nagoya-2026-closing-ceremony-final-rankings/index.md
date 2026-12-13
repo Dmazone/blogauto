@@ -6,7 +6,7 @@ tags: ["2026 아시안게임 폐막", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 아이치·나고야 아시안게임이 오늘 폐막합니다. 최종 메달 순위와 종합 3위 성적표, 축구·배드민턴 결승 결과 및 향후 세대교체 과제를 완벽히 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "aichi-nagoya-2026-closing-ceremony-final-rankings-thumb.webp"
   alt: "2026 아시안게임 폐막 종합3위 진짜이유 썸네일"

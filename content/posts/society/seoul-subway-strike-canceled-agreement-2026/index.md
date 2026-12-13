@@ -6,7 +6,7 @@ tags: ["서울 지하철 파업", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 25일 서울교통공사 1·2·3노조 임단협 극적 타결! 출근길 정상 운행 여부와 임금 3.5% 인상, 500명 신규채용 등 핵심 합의 내용을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "seoul-subway-strike-canceled-agreement-2026-thumb.webp"
   alt: "서울 지하철 파업 철회! 3가지 핵심 합의안 썸네일"

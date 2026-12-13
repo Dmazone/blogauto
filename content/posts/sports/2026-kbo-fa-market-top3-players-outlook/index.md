@@ -6,7 +6,7 @@ tags: ["2026 KBO FA", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 한국시리즈 종료 직후 개막한 프로야구 스토브리그 FA 시장 공식 명단과 100억 원대 대형 계약이 유력한 핵심 대어 3인방의 영입 경쟁 구도를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-fa-market-top3-players-outlook-thumb.webp"
   alt: "2026 KBO FA 시장 개막, 100억 대어 3인은 누구인가 썸네일"

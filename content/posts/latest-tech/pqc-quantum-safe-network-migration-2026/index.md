@@ -6,7 +6,7 @@ tags: ["PQC 양자내성암호", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 10월 본격화된 양자내성암호(PQC) 통신망 전환 표준과 레거시 시스템 호환 시 주의해야 할 핵심 변경 사항 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "pqc-quantum-safe-network-migration-2026-thumb.webp"
   alt: "PQC 양자내성암호 바뀐 핵심 3가지 썸네일"

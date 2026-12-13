@@ -6,7 +6,7 @@ tags: ["1.5가구", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "혼자 살지만 느슨하게 연결되기를 원하는 2026년 새로운 주거 및 관계 트렌드인 1.5가구의 등장 배경과 실제 사례, 장단점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "one-half-household-lifestyle-2026-thumb.webp"
   alt: "3가지 사례로 본 1.5가구 트렌드와 외로움 해소법 썸네일"

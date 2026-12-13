@@ -6,7 +6,7 @@ tags: ["금융사 AI 해킹", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "금융사 16곳 대상 AI 해킹 사태와 10만 건 개인정보 유출 피해 현황을 파악하고, 내 금융 정보 유출 여부 확인 및 2차 피해 방지 3단계를 상세히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "financial-ai-hacking-leak-check-2026-thumb.webp"
   alt: "금융사 AI 해킹 진짜 피해 조회법 3단계 썸네일"

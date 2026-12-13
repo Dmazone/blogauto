@@ -6,7 +6,7 @@ tags: ["웨어러블 생체인식 보안", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "지문을 넘어 심박수와 홍채로 진화하는 웨어러블 생체인식 보안 기술의 실질적인 변화와 미래 가치를 생생하게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "wearable-biometric-security-future-thumb.webp"
   alt: "웨어러블 생체인식 보안 결국 지문 추월한다 썸네일"

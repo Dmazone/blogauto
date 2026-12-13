@@ -6,7 +6,7 @@ tags: ["쉬운 판결문", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "대법원이 도입한 취약계층 맞춤형 '쉬운 판결문(이지리드)' 제도의 지원 대상, 신청 자격 기준, 실제 적용 범위 및 활용 절차를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "easy-read-court-verdict-support-2026-thumb.webp"
   alt: "쉬운 판결문 도입, 나도 신청할 수 있을까? 썸네일"

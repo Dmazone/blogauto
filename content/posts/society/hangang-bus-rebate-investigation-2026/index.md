@@ -6,7 +6,7 @@ tags: ["한강버스 리베이트", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "서울시가 전격 수사 의뢰한 한강버스 선박 건조 리베이트 및 SH 연루 의혹의 핵심 쟁점 3가지와 향후 수사 향방을 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hangang-bus-rebate-investigation-2026-thumb.webp"
   alt: "한강버스 리베이트 의혹 진짜 전말 3가지 썸네일"

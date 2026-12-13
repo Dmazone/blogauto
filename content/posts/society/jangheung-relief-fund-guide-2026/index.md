@@ -6,7 +6,7 @@ tags: ["장흥군 지원금", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8월 31일부터 접수를 시작하는 장흥군 민생안정지원금 30만원 신청 대상, 지급 기준 및 사용처를 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jangheung-relief-fund-guide-2026-thumb.webp"
   alt: "장흥군 지원금 30만원 신청법 썸네일"

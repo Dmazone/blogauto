@@ -6,7 +6,7 @@ tags: ["서울 폭염중대경보", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8월 서울 첫 폭염중대경보 발령! 온열질환 예방을 위해 진짜 바뀐 휴식시간제 가이드라인과 시민·노동자 필수 행동요령 3가지를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-heatwave-emergency-alert-2026-thumb.webp"
   alt: "서울 폭염중대경보! 진짜 달라지는 3가지 썸네일"

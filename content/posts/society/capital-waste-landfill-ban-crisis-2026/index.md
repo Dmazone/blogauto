@@ -6,7 +6,7 @@ tags: ["수도권 매립 금지", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 본격화된 수도권 생활폐기물 직매립 금지 제도와 쓰레기 대란 우려, 지자체 소각장 갈등 현황 및 가구별 대처법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "capital-waste-landfill-ban-crisis-2026-thumb.webp"
   alt: "2026 쓰레기 대란 진짜 오나? 수도권 매립 금지 핵심 정리 썸네일"

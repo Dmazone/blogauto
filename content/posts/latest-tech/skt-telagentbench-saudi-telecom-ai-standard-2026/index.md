@@ -6,7 +6,7 @@ tags: ["SKT 텔에이전트벤치", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "SKT의 통신 AI 에이전트 평가체계 '텔에이전트벤치'가 사우디 stc 및 KAUST 공동 연구에서 핵심 벤치마크로 채택된 이유와 3가지 핵심 포인트를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "skt-telagentbench-saudi-telecom-ai-standard-2026-thumb.webp"
   alt: "SKT 텔에이전트벤치 사우디 표준 채택! 통신 AI 3가지 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["서울 1인가구 지원", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "서울시가 10월부터 전면 개편 시행하는 1인가구 지원 조례 핵심 내용과 주거·돌봄·일자리 지원 대상 및 신청 혜택을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-single-household-policy-reform-2026-thumb.webp"
   alt: "서울 1인가구 지원금 진짜 바뀔까? 썸네일"

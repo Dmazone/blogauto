@@ -6,7 +6,7 @@ tags: ["HUG 미회수 채권", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026 국감서 드러난 HUG 미회수 채권 12조 원 돌파 사태의 실체와 기업보증 부실 원인, 세입자가 전세보증금을 지키기 위해 확인해야 할 3대 체크포인트를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "hug-uncollected-bonds-12-trillion-risk-2026-thumb.webp"
   alt: "HUG 미회수 채권 12조, 내 전세금 안전할까? 썸네일"

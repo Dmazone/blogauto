@@ -6,7 +6,7 @@ tags: ["광복절 가석방", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 8·15 광복절 특별사면 제외와 교정시설 과밀 해소를 위한 일반 모범수 가석방 확대 배경 및 핵심 쟁점을 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "liberation-day-2026-parole-expansion-issues-thumb.webp"
   alt: "2026 광복절 가석방 확대 숨은 쟁점 썸네일"

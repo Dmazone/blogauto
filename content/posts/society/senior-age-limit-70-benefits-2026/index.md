@@ -6,7 +6,7 @@ tags: ["노인 나이 70세", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 대두된 노인 나이 70세 상향 논의와 지하철 무임승차, 국민연금 수령 나이 등 내 삶에 직접 바뀌는 복지 혜택 변화를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "senior-age-limit-70-benefits-2026-thumb.webp"
   alt: "노인 나이 70세 상향? 바뀌는 혜택 완전 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["버스하우스 청년주택", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "폐버스 개조 버스하우스 청년주택 제안 논란의 배경과 청년 주거 정책의 문제점, 실효성 여부를 핵심만 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "youth-bus-house-housing-issue-2026-thumb.webp"
   alt: "버스하우스 청년주택 진짜 해법일까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["피지컬 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "공장과 일상으로 들어온 피지컬 AI 로봇의 최신 트렌드와 핵심 변화를 정리했습니다. 미래 일자리와 기술 투자 기회를 선점하는 실질적인 인사이트를 얻어보세요."
-draft: false
+draft: true
 cover:
   image: "physical-ai-humanoid-robotics-2026-thumb.webp"
   alt: "피지컬 AI 로봇 진짜 상용화될까? 2026 트렌드 썸네일"

@@ -6,7 +6,7 @@ tags: ["AI 정부실험실", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 행정안전부가 발표한 AI 정부실험실 운영 성과와 현업 공무원이 직접 대화형 코딩으로 바꾼 공공 AX 행정 혁신 사례를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-government-lab-innovation-2026-thumb.webp"
   alt: "AI 정부실험실 공무원이 진짜 바꾼 3가지 변화 썸네일"

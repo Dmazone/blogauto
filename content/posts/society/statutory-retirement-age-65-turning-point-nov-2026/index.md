@@ -6,7 +6,7 @@ tags: ["법정 정년 65세", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 27일 정년연장 특위 분수령과 양대 노총 연내 입법 촉구, 임금·고용 쟁점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "statutory-retirement-age-65-turning-point-nov-2026-thumb.webp"
   alt: "법정 정년 65세 연장, 오늘 분수령 진짜 올까? 썸네일"

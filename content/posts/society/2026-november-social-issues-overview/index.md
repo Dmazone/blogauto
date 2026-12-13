@@ -6,7 +6,7 @@ tags: ["2026 연말 사회 이슈", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 말 기준 국내 사회 분야에서 주목받는 주요 정책 변화와 생활 밀착형 현안의 핵심 쟁점을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-november-social-issues-overview-thumb.webp"
   alt: "2026 연말 사회 주요 현안 핵심만 정리 썸네일"

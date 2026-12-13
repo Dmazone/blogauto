@@ -6,7 +6,7 @@ tags: ["학교 비정규직 총파업", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 27일 전국 학교 비정규직 약 4만 명 총파업에 따른 급식·돌봄 차질 우려와 교육당국 비상 대응 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "school-nonregular-workers-general-strike-nov-2026-thumb.webp"
   alt: "학교 비정규직 총파업, 급식 공백 진짜 클까? 썸네일"

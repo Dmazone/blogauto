@@ -6,7 +6,7 @@ tags: ["IT 플랫폼 노사갈등", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 7월 카카오 파업과 네이버 통합교섭 요구로 폭발한 IT 플랫폼 노사 갈등의 배경과 핵심 쟁점 3가지를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "it-platform-strike-labor-conflict-2026-thumb.webp"
   alt: "카카오 파업과 네이버 교섭, 진짜 바뀌는 것 3가지 썸네일"

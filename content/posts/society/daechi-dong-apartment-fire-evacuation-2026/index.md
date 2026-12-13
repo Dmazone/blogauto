@@ -6,7 +6,7 @@ tags: ["대치동 아파트 화재", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 29일 서울 대치동 아파트 화재 사상자 발생과 겨울철 공동주택 화재 대피 요령, 방화문·완강기 점검 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "daechi-dong-apartment-fire-evacuation-2026-thumb.webp"
   alt: "대치동 아파트 화재, 진짜 대피법은? 썸네일"

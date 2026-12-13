@@ -6,7 +6,7 @@ tags: ["2026 APBC 한일전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 APBC 호주전 역전패 후 벼랑 끝에 몰린 한국 야구 대표팀의 한일전 선발 투수, 경기 일정, 결승 진출 경우의 수(TQB)를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-apbc-korea-japan-final-scenarios-thumb.webp"
   alt: "2026 APBC 한일전 한국 결승 진출 가능할까 썸네일"

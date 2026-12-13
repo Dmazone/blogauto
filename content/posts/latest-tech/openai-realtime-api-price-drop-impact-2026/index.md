@@ -6,7 +6,7 @@ tags: ["오픈AI 실시간 API", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오픈AI가 실시간 음성·비디오 추론 API 비용을 60% 인하하고 초경량 모델을 전격 배포했습니다. 가격 변화와 개발 생태계 파급 효과 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "openai-realtime-api-price-drop-impact-2026-thumb.webp"
   alt: "오픈AI 실시간 API 폭락, 진짜 혜택 3가지 썸네일"

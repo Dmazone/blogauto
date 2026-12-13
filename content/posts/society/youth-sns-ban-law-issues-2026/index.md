@@ -6,7 +6,7 @@ tags: ["청소년 SNS 금지", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 7월 최신 화제인 청소년 SNS 이용 금지 법안 도입 논란! 실효성, 표현의 자유, 해외 사례 등 3가지 핵심 쟁점을 빠르게 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "youth-sns-ban-law-issues-2026-thumb.webp"
   alt: "청소년 SNS 금지 법안 진짜 시행될까? 3가지 쟁점 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["OpenAI Decisions API", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "출력 토큰 과금을 면제하며 10배 빠른 응답 속도를 제공하는 OpenAI Decisions API의 특징과 에이전트 비용 절감 연동법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "openai-decisions-api-cost-optimization-thumb.webp"
   alt: "OpenAI 신규 API로 에이전트 비용 90% 줄이기 썸네일"

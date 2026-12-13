@@ -6,7 +6,7 @@ tags: ["2026 KBO 스토브리그", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 11월 본격화된 KBO 스토브리그 판도와 구단별 전력 보강 핵심 포인트를 완벽하게 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-kbo-stovepipe-league-winners-analysis-thumb.webp"
   alt: "2026 KBO 스토브리그, 진짜 승자는 누구인가 썸네일"

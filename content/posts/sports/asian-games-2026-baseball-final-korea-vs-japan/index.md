@@ -6,7 +6,7 @@ tags: ["한일전 야구 결승전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 아이치·나고야 아시안게임 야구 결승 한일전이 오늘 펼쳐집니다. 슈퍼라운드 0-5 완패를 설욕하고 대회 5연패를 달성할 수 있을지 핵심 전력과 선발 매치업, 관전 포인트를 완전 분석합니다."
-draft: false
+draft: true
 cover:
   image: "asian-games-2026-baseball-final-korea-vs-japan-thumb.webp"
   alt: "한일전 야구 결승전 진짜 복수할까? 썸네일"

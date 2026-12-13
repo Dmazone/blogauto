@@ -6,7 +6,7 @@ tags: ["저출생 주거 지원", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 저출생 극복을 위한 주거 지원 정책의 실효성을 분석합니다. 신생아 특례대출, 청년 주택드림 통장의 명암과 청년들의 실제 반응을 알아보세요."
-draft: false
+draft: true
 cover:
   image: "low-birth-housing-2026-thumb.webp"
   alt: "저출생 주거정책 2026, 청년의 현실은? 썸네일"

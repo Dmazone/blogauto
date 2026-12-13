@@ -6,7 +6,7 @@ tags: ["중수청 임은정 감찰", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 16일 전격 단행된 중대범죄수사청(중수청) 본청의 임은정 광주청장 비공개 감찰 면담 전말과 핵심 쟁점 3가지를 법리적 관점에서 정리합니다."
-draft: false
+draft: true
 cover:
   image: "cso-lim-eun-jeong-inspection-issues-2026-thumb.webp"
   alt: "중수청 임은정 감찰 쟁점 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["오픈AI IPO", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 상장을 기대했던 오픈AI가 IPO를 전격 철회한 핵심 배경과 안전성 리스크, 월가와 AI 반도체 시장에 미치는 파장을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "openai-ipo-postponed-safety-clash-2026-thumb.webp"
   alt: "오픈AI IPO 철회, 진짜 이유 3가지 썸네일"

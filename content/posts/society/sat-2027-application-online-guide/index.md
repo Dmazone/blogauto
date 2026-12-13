@@ -6,7 +6,7 @@ tags: ["2027 수능 원서접수", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 수능 응시원서 접수가 8월 24일부터 시작됩니다. 8월 20일 개방되는 온라인 사전입력 방법, 현장 방문 본인 확인 절차, 준비물 및 응시 수수료 면제 조건까지 핵심 정보를 완벽히 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "sat-2027-application-online-guide-thumb.webp"
   alt: "2027 수능 원서접수 20일 사전입력! 꼭 챙길 3가지 썸네일"

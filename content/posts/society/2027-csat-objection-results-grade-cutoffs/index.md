@@ -6,7 +6,7 @@ tags: ["2027 수능 이의신청 결과", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 11월 19일 치러진 2027학년도 대학수학능력시험의 이의신청 마감 및 평가원 최종 정답 발표 일정과 영역별 등급컷 변동 핵심 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-objection-results-grade-cutoffs-thumb.webp"
   alt: "2027 수능 이의신청 결과 발표, 바뀌는 등급컷 3가지 썸네일"

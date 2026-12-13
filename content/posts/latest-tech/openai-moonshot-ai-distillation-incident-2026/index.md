@@ -6,7 +6,7 @@ tags: ["문샷AI 오픈AI추론", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "오픈AI가 발표한 문샷 AI 연계 대규모 추론 모델 증류 침해 사건의 전말과 프런티어 AI 지적재산권 전쟁의 파장을 3가지 핵심 쟁점으로 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "openai-moonshot-ai-distillation-incident-2026-thumb.webp"
   alt: "문샷AI 오픈AI추론 탈취? 진짜 파장 3가지 썸네일"

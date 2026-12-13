@@ -6,7 +6,7 @@ tags: ["국군의 날 임시공휴일", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "2026년 10월 1일 국군의 날 임시공휴일 지정에 따른 유급휴일 수당 계산법과 병원·은행 휴무 현황, 고속도로 통행료 및 주요 시설 할인 혜택을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "armed-forces-day-temporary-holiday-benefits-2026-thumb.webp"
   alt: "국군의 날 임시공휴일 혜택 3가지 썸네일"

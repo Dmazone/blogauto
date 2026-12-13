@@ -6,7 +6,7 @@ tags: ["쿠팡 개인정보 유출 배상", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "소비자분쟁조정위의 쿠팡 개인정보 유출 1인당 10만원 배상 결정에 따른 대상자 확인 및 신청 방법, 수령 절차 핵심 요약."
-draft: false
+draft: true
 cover:
   image: "coupang-data-breach-compensation-guide-2026-thumb.webp"
   alt: "쿠팡 개인정보 유출 10만원 배상 대상 신청 진짜 핵심 썸네일"

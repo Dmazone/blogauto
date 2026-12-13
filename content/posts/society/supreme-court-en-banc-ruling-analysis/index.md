@@ -6,7 +6,7 @@ tags: ["대법원 전원합의체", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "최근 대법원 전원합의체 주요 판결의 쟁점과 사회적 파장 및 법률적 해석 포인트를 핵심 요약해 정리합니다."
-draft: false
+draft: true
 cover:
   image: "supreme-court-en-banc-ruling-analysis-thumb.webp"
   alt: "대법원 전원합의체 판결 분석 썸네일"

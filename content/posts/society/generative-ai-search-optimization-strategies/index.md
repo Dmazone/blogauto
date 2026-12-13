@@ -6,7 +6,7 @@ tags: ["생성형 AI 검색 최적화", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "생성형 AI 기반 검색 엔진 도입에 맞춰 웹사이트 가시성을 극대화하고 유기적 트래픽을 선점하기 위한 최신 최적화 전략과 실행 가이드를 제공합니다."
-draft: false
+draft: true
 cover:
   image: "generative-ai-search-optimization-strategies-thumb.webp"
   alt: "생성형 AI 검색 최적화 핵심 전략 썸네일"

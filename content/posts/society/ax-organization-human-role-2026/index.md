@@ -6,7 +6,7 @@ tags: ["AX 조직", "사회"]
 categories: ["사회"]
 series: ["사회"]
 description: "생성형 AI가 직장의 표준이 된 2026년 현재, AX 조직의 핵심인 '휴먼 인 더 루프' 개념을 쉽게 풀어드립니다. 이 글을 통해 AI 시대에 대체되지 않고 몸값을 올리는 인간 고유의 커리어 생존 전략과 실무 적용 장단점을 완벽하게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ax-organization-human-role-2026-thumb.webp"
   alt: "AX 조직 AI 시대 살아남는 숨은 핵심 2가지 썸네일"
