@@ -1,15 +1,15 @@
 ---
-title: "트렌드 상품 추천 TOP3"
+title: "데스크 아이템 3종 — MX Master 3S·에어건·목어깨 마사지기"
 date: 2026-10-15T08:00:00+09:00
 slug: trending-picks-20261015
 tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
-description: "지금 가장 인기 있는 트렌드 상품 TOP3를 비교·추천합니다."
+description: "데스크 아이템 3종 — MX Master 3S·에어건·목어깨 마사지기. 가격대별 핵심 스펙과 선택 기준을 비교했습니다."
 draft: false
 cover:
   image: "trending-picks-20261015-thumb.webp"
-  alt: "트렌드 상품 추천 TOP3 썸네일"
+  alt: "데스크 아이템 3종 — MX Master 3S·에어건·목어깨 마사지기 대표 이미지"
   hiddenInSingle: true
 faq:
   - q: "쿠팡 로켓배송 상품은 얼마나 빨리 받을 수 있나요?"

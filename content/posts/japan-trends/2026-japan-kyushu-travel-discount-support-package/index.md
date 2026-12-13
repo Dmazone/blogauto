@@ -1,5 +1,6 @@
 ---
-title: "九州旅行割は最大60%？2026年最新の観光復興策まとめ"
+robotsNoIndex: false
+title: "규슈 여행 할인 최대 60%? 2026 관광 부흥 지원책 정리"
 date: 2026-08-28T07:30:00+09:00
 slug: 2026-japan-kyushu-travel-discount-support-package
 tags: ["九州旅行割 2026", "日本トレンド"]

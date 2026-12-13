@@ -1,5 +1,6 @@
 ---
-title: "2026お盆Uターン混雑ピーク！日韓の帰省ラッシュ3つの違い"
+robotsNoIndex: false
+title: "2026 오봉 귀성 혼잡 피크 — 한일 귀성 러시 차이 비교"
 date: 2026-08-16T07:30:00+09:00
 slug: 2026-japan-obon-u-turn-peak-korea-chuseok-comparison
 tags: ["お盆 Uターンラッシュ 2026", "日本トレンド"]
