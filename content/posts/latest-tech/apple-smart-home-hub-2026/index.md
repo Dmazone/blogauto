@@ -6,7 +6,7 @@ tags: ["애플 스마트홈 허브", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 10월 공개를 앞둔 애플의 신규 스마트홈 허브와 Siri AI 탑재 기능, 예상 스펙과 가격 정보를 완벽하게 정리해드립니다."
-draft: false
+draft: true
 cover:
   image: "apple-smart-home-hub-2026-thumb.webp"
   alt: "애플 스마홈 허브, 진짜 혁신일까? 썸네일"

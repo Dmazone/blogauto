@@ -6,7 +6,7 @@ tags: ["AI 에이전트 보안", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "자율형 AI 에이전트 확산과 함께 대두된 최신 보안 위협과 기업·개인의 필수 대응 전략 3가지를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ai-agent-autonomous-security-risk-2026-thumb.webp"
   alt: "AI 에이전트 보안 위협, 진짜 위험할까? 썸네일"

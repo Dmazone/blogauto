@@ -6,7 +6,7 @@ tags: ["HBM 대체 D램", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "엔비디아와 인텔이 치솟는 HBM 가격에 대응해 저전력 D램 도입과 TSMC 베이스다이 단일화를 추진합니다. 반도체 시장 판도 변화와 한국 메모리 기업에 미칠 영향을 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-intel-hbm-replacement-lpddr-tsmc-2026-thumb.webp"
   alt: "HBM 대체 D램, 엔비디아의 진짜 노림수는? 썸네일"

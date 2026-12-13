@@ -6,7 +6,7 @@ tags: ["반도체 벨트 집값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "최근 20억을 돌파한 경기 남부 반도체 벨트 집값 폭등 원인과 직주근접 셔세권 대장 아파트 분석을 통해, 실수요자가 지금 진입해도 좋을지 후회 없는 매수 타이밍과 실전 투자 전략을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "semiconductor-belt-property-boom-2026-thumb.webp"
   alt: "반도체 벨트 집값 20억 돌파, 진짜 살 타이밍일까? 썸네일"

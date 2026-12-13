@@ -6,7 +6,7 @@ tags: ["앤스로픽 IPO", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앤스로픽 IPO(기업공개) 기습 신청이 가져올 AI 주식 시장의 격변과 오픈AI의 대응 시나리오를 완벽 정리했습니다. 급변하는 테크 투자 기회를 선점하세요."
-draft: false
+draft: true
 cover:
   image: "anthropic-ipo-wall-street-ai-clash-thumb.webp"
   alt: "앤스로픽 IPO! AI 주식 시장 판도 바뀔까? 썸네일"

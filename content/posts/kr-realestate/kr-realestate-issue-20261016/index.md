@@ -6,7 +6,7 @@ tags: ["청약", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 15일 국회 국토교통위원회 국정감사에서 복기왕 의원이 청약홈 집계 자료를 공개하며 파장이 일었습니다. 최근 5년간 아파트 청약에 당첨되고도 무주택 기간 산정, 부양가족 수 오기 등 ‘단순 입력 착오"
-draft: false
+draft: true
 cover:
   image: "kr-realestate-issue-20261016-thumb.webp"
   alt: "청약 가점 단순 계산 착오로 5.4만 명 당첨 무효 썸네일"

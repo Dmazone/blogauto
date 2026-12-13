@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 FE", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 8월 깜짝 공개된 갤럭시 S26 FE의 핵심 온디바이스 AI 기능, 출고 가격 및 플래그십 대비 스펙 변화 3가지를 총정리합니다. 진짜 살만한 가성비인지 지금 비교해보세요."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-fe-specs-price-2026-thumb.webp"
   alt: "갤럭시 S26 FE 진짜 살만할까? 핵심 3가지 썸네일"

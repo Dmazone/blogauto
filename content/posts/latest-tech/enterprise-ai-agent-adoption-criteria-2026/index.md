@@ -6,7 +6,7 @@ tags: ["엔터프라이즈 AI 에이전트", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 기업 현장에서 빠르게 확산 중인 자율형 엔터프라이즈 AI 에이전트의 실제 도입 기준, 보안 검증 방식, ROI 측정 핵심 전략을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "enterprise-ai-agent-adoption-criteria-2026-thumb.webp"
   alt: "2026 엔터프라이즈 AI 에이전트, 진짜 도입 기준 3가지 썸네일"

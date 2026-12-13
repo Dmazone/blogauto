@@ -6,7 +6,7 @@ tags: ["2026 연말정산 미리보기", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 10월 오픈된 홈택스 연말정산 미리보기 서비스 활용법과 13월의 월급을 극대화하는 3가지 필수 세액공제 점검 전략을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-settlement-preview-tips-thumb.webp"
   alt: "2026 연말정산 미리보기 3가지 꿀팁 썸네일"

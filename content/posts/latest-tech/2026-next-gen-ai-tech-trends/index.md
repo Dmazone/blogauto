@@ -6,7 +6,7 @@ tags: ["최신 기술 동향", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 주목해야 할 최신 연구 성과와 차세대 인공지능 기술의 핵심 동향을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-next-gen-ai-tech-trends-thumb.webp"
   alt: "2026 차세대 AI 기술 혁신 트렌드 썸네일"

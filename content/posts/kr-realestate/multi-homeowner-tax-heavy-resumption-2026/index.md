@@ -6,7 +6,7 @@ tags: ["양도세 중과", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 5월 종료된 양도세 중과 유예와 재개에 따른 핵심 변화를 완벽 분석합니다. 다주택자가 취할 수 있는 가장 유리한 절세 시나리오와 매도·증여·보유별 실익을 비교하여 수천만 원을 아끼는 실질적인 혜택을 드립니다."
-draft: false
+draft: true
 cover:
   image: "multi-homeowner-tax-heavy-resumption-2026-thumb.webp"
   alt: "바뀌는 양도세 중과 완전 정리 썸네일"

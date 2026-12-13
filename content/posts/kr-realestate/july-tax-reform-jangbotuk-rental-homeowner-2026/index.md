@@ -6,7 +6,7 @@ tags: ["세제 개편안", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 말 발표될 부동산 세제 개편안의 핵심인 1주택자 장기보유특별공제 실거주 재편 및 등록 주택임대사업자 혜택 축소 내용을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "july-tax-reform-jangbotuk-rental-homeowner-2026-thumb.webp"
   alt: "바뀌는 장보특! 1주택 실거주 세제 개편안 완전 정리 썸네일"

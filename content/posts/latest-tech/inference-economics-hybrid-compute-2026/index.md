@@ -6,7 +6,7 @@ tags: ["하이브리드 컴퓨팅", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "폭발하는 AI 추론 비용을 획기적으로 절감하는 하이브리드 컴퓨팅과 인프런스 이코노미 트렌드의 핵심 구조 및 온프레미스 전환 가이드를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "inference-economics-hybrid-compute-2026-thumb.webp"
   alt: "AI 비용 반값 줄이는 하이브리드 컴퓨팅 핵심만 썸네일"

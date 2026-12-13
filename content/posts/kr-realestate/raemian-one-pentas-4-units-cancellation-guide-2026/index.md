@@ -6,7 +6,7 @@ tags: ["원펜타스 줍줍", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "반포 래미안 원펜타스 부정청약 적발로 전용 84㎡ 4가구 취소후 재공급이 임박했습니다. 40억 시세차익 무순위 청약 자격과 자금 계획 핵심을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "raemian-one-pentas-4-units-cancellation-guide-2026-thumb.webp"
   alt: "원펜타스 4가구 줍줍 자격 조건 3가지 썸네일"

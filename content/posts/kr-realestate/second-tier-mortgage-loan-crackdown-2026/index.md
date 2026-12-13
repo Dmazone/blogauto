@@ -6,7 +6,7 @@ tags: ["2금융권 주담대", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "시중은행 대출 중단으로 촉발된 제2금융권 풍선효과에 금융당국이 긴급 점검에 나섰습니다. 보험사·상호금융 주담대 한도 축소와 실수요자 대응 전략을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "second-tier-mortgage-loan-crackdown-2026-thumb.webp"
   alt: "2금융권 주담대 막차? 달라지는 3가지 썸네일"

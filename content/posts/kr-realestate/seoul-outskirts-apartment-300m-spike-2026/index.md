@@ -6,7 +6,7 @@ tags: ["서울 외곽 아파트 신고가", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 18일 봉천·길음 등 서울 중저가 외곽 아파트가 3억 원 이상 폭등하며 신고가를 경신했습니다. 15억 이하 대출 가능 단지의 매수세 유입 원인을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-outskirts-apartment-300m-spike-2026-thumb.webp"
   alt: "봉천 길음 3억 폭등, 서울 외곽 신고가 터진 진짜 이유 썸네일"

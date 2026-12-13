@@ -6,7 +6,7 @@ tags: ["AWS AI 투자", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 7월 31일 발표된 아마존 AWS의 2,200억 달러 AI 설비투자 증액과 메모리 반도체 비용 상승이 빅테크 및 시장에 미치는 파급력을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "aws-ai-capex-surge-2026-thumb.webp"
   alt: "AWS AI투자 2200억불 폭증의 진짜 이유 썸네일"

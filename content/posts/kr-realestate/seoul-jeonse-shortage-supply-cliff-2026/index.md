@@ -6,7 +6,7 @@ tags: ["서울 전세 매물", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 대출 규제와 입주 물량 절벽으로 급감한 서울 아파트 전세 매물 현황과 원인을 짚어보고, 실수요자를 위한 전세 구하기 대안을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-jeonse-shortage-supply-cliff-2026-thumb.webp"
   alt: "서울 전세 매물 실종, 내 집 없을까? 썸네일"

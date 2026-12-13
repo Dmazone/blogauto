@@ -6,7 +6,7 @@ tags: ["크롬 제미나이 오토브라우즈", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "구글 크롬에 도입된 제미나이 오토브라우즈 기능의 핵심 변화 3가지와 웹 에이전트 활용법, 보안 유의점을 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "chrome-gemini-auto-browse-update-2026-thumb.webp"
   alt: "크롬 제미나이 오토브라우즈 3가지 변화 썸네일"

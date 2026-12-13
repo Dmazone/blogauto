@@ -6,7 +6,7 @@ tags: ["엔비디아 10-Q", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 12월 엔비디아 분기보고서(10-Q) 제출 연기와 내부통제 취약점 이슈를 짚고 AI 반도체 시장과 공급망 변수를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-10q-delay-internal-control-2026-thumb.webp"
   alt: "엔비디아 10-Q 연기, 진짜 위기일까? 썸네일"

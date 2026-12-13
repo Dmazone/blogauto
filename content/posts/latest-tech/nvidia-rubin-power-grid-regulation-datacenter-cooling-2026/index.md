@@ -6,7 +6,7 @@ tags: ["엔비디아 루빈 전력", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 차세대 엔비디아 루빈 GPU 랙의 140kW급 전력 폭증으로 촉발된 데이터센터 전력망 규제 이슈와 액체냉각 등 핵심 돌파구 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-rubin-power-grid-regulation-datacenter-cooling-2026-thumb.webp"
   alt: "엔비디아 루빈 전력 규제 진짜 올까? 생존 기술 3가지 썸네일"

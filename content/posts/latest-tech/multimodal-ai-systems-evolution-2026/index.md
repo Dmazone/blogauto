@@ -6,7 +6,7 @@ tags: ["멀티모달 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 테크 트렌드의 중심인 멀티모달 AI의 핵심 기술 변화와 실무 활용법, 글로벌 기업들의 솔루션 비교 분석 및 미래 전망을 완벽하게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "multimodal-ai-systems-evolution-2026-thumb.webp"
   alt: "2026 진짜 바뀌는 멀티모달 AI 핵심 기술 완전 정리 썸네일"

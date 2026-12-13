@@ -6,7 +6,7 @@ tags: ["초고가주택 종부세 세법개정안", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 30일 당정협의에서 논의된 초고가 주택 종부세 핀셋 인상안과 세법개정 주요 내용 및 시장 파급 효과를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ultra-expensive-home-jongbuse-tax-reform-2026-thumb.webp"
   alt: "초고가주택 종부세 3배? 바뀌는 세법 핵심만 썸네일"

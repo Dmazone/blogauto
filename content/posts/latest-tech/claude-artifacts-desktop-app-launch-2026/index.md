@@ -6,7 +6,7 @@ tags: ["클로드 아티팩츠", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앤트로픽 클로드 아티팩츠의 맥·윈도우 데스크톱 앱 설치 기능 출시 배경과 바이브 코딩 변화, 실사용 장단점 및 보안 점검법을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "claude-artifacts-desktop-app-launch-2026-thumb.webp"
   alt: "클로드 아티팩츠 앱 설치, 진짜 코딩 바뀔까? 썸네일"

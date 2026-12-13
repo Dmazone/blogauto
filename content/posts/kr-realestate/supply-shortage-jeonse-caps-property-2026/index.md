@@ -6,7 +6,7 @@ tags: ["2026 아파트 시장", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "공급절벽이 찾아온 2026 아파트 시장에서 치솟는 전세가가 매매가를 지지하는 현상을 분석합니다. 무주택자와 갈아타기족이 손해 보지 않고 내 집 마련 타이밍을 잡는 실전 전략을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "supply-shortage-jeonse-caps-property-2026-thumb.webp"
   alt: "공급절벽 2026 아파트 시장, 진짜 전세가 매매가 밀어 올릴까 썸네일"

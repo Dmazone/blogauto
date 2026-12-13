@@ -6,7 +6,7 @@ tags: ["2026 엔비디아 AI 가속기", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 기준 최신 AI 반도체 시장의 핵심 변수인 차세대 AI 가속기 아키텍처 변화와 데이터센터 전력 효율, 국내외 빅테크 도입 전망을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-next-gen-ai-accelerator-2026-analysis-thumb.webp"
   alt: "2026 엔비디아 차세대 AI 가속기, 진짜 판도 바뀔까 썸네일"

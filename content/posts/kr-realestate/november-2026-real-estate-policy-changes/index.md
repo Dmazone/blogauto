@@ -6,7 +6,7 @@ tags: ["2026년 11월 부동산 규제", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 시행 및 논의 중인 핵심 부동산 규제와 대출 정책 변화를 한눈에 정리했습니다. 실수요자와 1주택자가 반드시 챙겨야 할 대응 전략을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "november-2026-real-estate-policy-changes-thumb.webp"
   alt: "2026년 11월 부동산 규제, 진짜 바뀌는 핵심은? 썸네일"

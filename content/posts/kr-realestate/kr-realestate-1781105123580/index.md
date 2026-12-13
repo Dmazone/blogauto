@@ -6,7 +6,7 @@ tags: ["한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "한국부동산에 대한 2026년 최신 정보와 트렌드를 알아보세요."
-draft: false
+draft: true
 cover:
   image: "kr-realestate-1781105123580-thumb.webp"
   alt: "한국부동산 최신 트렌드 썸네일"

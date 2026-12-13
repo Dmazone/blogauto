@@ -6,7 +6,7 @@ tags: ["OpenAI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "OpenAI 프런티어 모델의 구글 클라우드 전격 공"
-draft: false
+draft: true
 cover:
   image: "latest-tech-issue-20261023-thumb.webp"
   alt: "OpenAI 프런티어 모델의 구글 클라우드 전격 공 썸네일"

@@ -6,7 +6,7 @@ tags: ["서울 아파트값 양극화", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "강남권 하락과 강북·외곽 중저가 아파트 상승세가 엇갈리는 서울 아파트값 양극화 현상의 진짜 이유 3가지와 대출 규제 여파, 향후 매수 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-polarization-reasons-september-2026-thumb.webp"
   alt: "서울 아파트값 양극화 진짜 이유 3가지 썸네일"

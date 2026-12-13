@@ -6,7 +6,7 @@ tags: ["서울 아파트 청약", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 기준 서울 주요 아파트 청약 당첨 시 필요한 실제 현금 비중과 대출 규제 변화를 완전 정리해드립니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-subscription-cash-requirement-2026-thumb.webp"
   alt: "서울 청약 현금 7억? 진짜 바뀌는 대출 규제 핵심만 썸네일"

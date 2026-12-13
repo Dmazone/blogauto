@@ -6,7 +6,7 @@ tags: ["서울 전월세", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 12월 2일 기준 서울 전·월세 6%대 상승 전망과 전세·월세·경기 남부 매수 전환 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-jeonse-6pct-surge-south-gyeonggi-buying-2026-thumb.webp"
   alt: "서울 전월세 6% 상승 전망, 진짜 매수할까? 썸네일"

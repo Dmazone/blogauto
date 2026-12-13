@@ -6,7 +6,7 @@ tags: ["AI 속도조절", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앤트로픽과 오픈AI가 동의한 프론티어 AI 개발 속도조절 선언의 핵심 배경과 글로벌 반도체 시장에 미치는 파장 3가지를 집중 분석합니다."
-draft: false
+draft: true
 cover:
   image: "frontier-ai-slowdown-pact-2026-thumb.webp"
   alt: "AI 속도조절 선언, 진짜 멈출까? 3가지 충격 썸네일"

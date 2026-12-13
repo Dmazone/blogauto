@@ -6,7 +6,7 @@ tags: ["국토부", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "국토교통부가 12월 2일 2023년부터 2026년 상반기까지 거래 신고된 전국 아파트 약 161만 건 가운데 잔금일 후 60일 이내 소유권 이전 등기를 마치지 않았거나 30일 이내 거래 해제 신고를 하지 않은 1,5"
-draft: false
+draft: true
 cover:
   image: "kr-realestate-issue-20261202-thumb.webp"
   alt: "국토부, 허위 '집값 띄우기' 의심 미등기 아파트  썸네일"

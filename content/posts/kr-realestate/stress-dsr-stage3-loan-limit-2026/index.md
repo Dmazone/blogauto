@@ -6,7 +6,7 @@ tags: ["스트레스 DSR 3단계", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 6월 본격 도입되는 스트레스 DSR 3단계 핵심 내용을 정리했습니다. 줄어드는 주택담보대출 한도를 미리 계산해보고, 내 집 마련 자금 조달 계획을 완벽하게 세우는 실질적인 전략과 숨은 팁을 지금 확인하세요."
-draft: false
+draft: true
 cover:
   image: "stress-dsr-stage3-loan-limit-2026-thumb.webp"
   alt: "바뀌는 스트레스 DSR 3단계 대출 한도 완전 정리 썸네일"

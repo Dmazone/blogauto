@@ -6,7 +6,7 @@ tags: ["서울아파트", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "금리 인상과 대출 조이기 규제 속에서도 83주 연속 상승한 서울 아파트값의 숨은 원인과 유동성 흐름, 실수요자 대응 전략을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-83week-surge-liquidity-reality-thumb.webp"
   alt: "서울아파트 83주상승 진짜이유는 썸네일"

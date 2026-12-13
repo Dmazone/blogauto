@@ -6,7 +6,7 @@ tags: ["키미 K3", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "중국 문샷 AI가 발표한 키미 K3(Kimi K3)의 압도적 가성비와 성능, 기존 AI 반도체 및 LLM 시장에 미치는 파장과 핵심 이슈를 명확하게 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kimi-k3-moonshot-ai-shock-2026-thumb.webp"
   alt: "키미 K3 진짜 성능 가성비 AI 반토막 혁명일까? 썸네일"

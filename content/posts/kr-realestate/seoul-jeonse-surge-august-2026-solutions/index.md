@@ -6,7 +6,7 @@ tags: ["서울 전세 급등", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 4주 서울 아파트 전세가격 0.22% 급등 원인과 가을 이사철을 앞두고 무주택자가 챙겨야 할 실질 대책 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-jeonse-surge-august-2026-solutions-thumb.webp"
   alt: "서울 전세 급등 속 진짜 대책 3가지 썸네일"

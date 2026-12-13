@@ -6,7 +6,7 @@ tags: ["서울 전세 재계약", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 서울 아파트 평균 전셋값이 역대 최고가를 경신하며 2년 전 대비 8천만 원 이상 급등했습니다. 가을 이사철 세입자를 위한 전세 재계약 및 대출 자금 조달 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "october-seoul-jeonse-deposit-surge-solutions-thumb.webp"
   alt: "서울 전세 8천만원 급등 재계약할까 썸네일"

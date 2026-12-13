@@ -6,7 +6,7 @@ tags: ["애플워치Series10","애플워치건강","스마트워치"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "애플워치 Series 10의 혈당 측정, 수면 분석, 심전도 기능을 실사용 관점에서 분석합니다."
-draft: false
+draft: true
 cover:
   image: apple-watch-series10-health-tracking-2026-thumb.webp
   alt: "애플워치 Series 10 건강 기능 총정리: 혈당·수면·심전도 실사용 분석"

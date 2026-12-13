@@ -6,7 +6,7 @@ tags: ["퓨리오사AI 3세대", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "퓨리오사AI가 차세대 3세대 AI 칩에 HBM 12개를 탑재하며 승부수를 던졌습니다. 엔비디아 대항마로 하이퍼스케일러 시장 공략이 가능할지 핵심 스펙과 조달 과제를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "furiosaai-gen3-chip-hbm-datacenter-challenge-2026-thumb.webp"
   alt: "퓨리오사AI 3세대 칩 HBM12개 승부수 통할까? 썸네일"

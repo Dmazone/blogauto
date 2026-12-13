@@ -6,7 +6,7 @@ tags: ["서울 아파트 재산세", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 서울 아파트 재산세가 사상 처음 3조 원을 돌파했습니다. 자치구별 세부담 양극화 원인과 1주택자 체감 영향, 절세 체크포인트를 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-property-tax-3trillion-2026-thumb.webp"
   alt: "서울 아파트 재산세 폭탄일까? 썸네일"

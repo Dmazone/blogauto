@@ -6,7 +6,7 @@ tags: ["젠슨 황 사임 엔비디아", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 12일 젠슨 황 엔비디아 CEO 전격 사임 이후 한국 기업과의 GPU 공급 계약과 피지컬 AI 동맹에 어떤 변화가 생길지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "jensen-huang-resignation-nvidia-korea-ai-alliance-2026-thumb.webp"
   alt: "젠슨 황 사임 후 엔비디아, 한국 AI 동맹 바뀔까 썸네일"

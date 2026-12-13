@@ -6,7 +6,7 @@ tags: ["청년미래보금자리론", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 신설된 청년미래보금자리론의 4억 이하 비아파트 대상 기준, 대출 한도 및 금리 혜택과 실수요자 역차별 논란의 핵심 쟁점을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "youth-future-bogeumjari-loan-villa-2026-thumb.webp"
   alt: "청년미래보금자리론 4억 빌라 숨은 조건 썸네일"

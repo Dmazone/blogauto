@@ -6,7 +6,7 @@ tags: ["재개발 동의율 70%", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "재개발 조합설립 동의율이 75%에서 70%로 완화되는 도정법 개정안의 주요 내용과 사업 기간 단축 효과, 서울 노후 주거지 중 직접적인 수혜를 입는 핵심 정비구역을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "redevelopment-consent-rate-70-percent-beneficiary-2026-thumb.webp"
   alt: "재개발 동의율 70% 완화, 숨은 수혜지 3곳 썸네일"

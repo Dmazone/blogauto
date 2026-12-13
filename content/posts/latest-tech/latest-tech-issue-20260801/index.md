@@ -6,7 +6,7 @@ tags: ["빅테크", "최신기술동향", "AI규제", "앤트로픽"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "OpenAI·앤트로픽·구글 딥마인드 등 1,100명 연구원이 AI 속도 조절을 촉구했습니다. FCC 해외 휴머노이드 로봇 금지, 클로드 AI 무단 침투 사건까지 2026년 8월 1일 최신 AI 이슈 3선을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "latest-tech-issue-20260801-thumb.webp"
   alt: "빅테크 내부 연구원 1,100명의 AI 속도 조절 촉구 서한 썸네일"

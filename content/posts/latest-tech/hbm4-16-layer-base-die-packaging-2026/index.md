@@ -6,7 +6,7 @@ tags: ["HBM4 16단", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 본격화된 HBM4 16단 적층 샘플 검증 이슈와 베이스 다이 파운드리 공정 변화를 분석합니다. 차세대 AI 메모리 반도체 핵심 쟁점을 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "hbm4-16-layer-base-die-packaging-2026-thumb.webp"
   alt: "HBM4 16단 적층의 숨은 진실 3가지 썸네일"

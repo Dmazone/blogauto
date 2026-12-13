@@ -6,7 +6,7 @@ tags: ["한국 부동산 전망", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 하반기 한국 부동산 시장 흐름과 주요 변수를 바탕으로 한 핵심 투자 및 내집마련 체크포인트."
-draft: false
+draft: true
 cover:
   image: "korea-real-estate-market-outlook-2026-thumb.webp"
   alt: "2026 한국 부동산 시장 핵심 전망 썸네일"

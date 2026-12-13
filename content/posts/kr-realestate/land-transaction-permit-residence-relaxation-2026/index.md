@@ -6,7 +6,7 @@ tags: ["토지거래허가", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 대폭 바뀌는 토지거래허가구역 내 실거주 의무 완화 정책의 핵심 내용과 유예 조건을 명확히 정리했습니다. 나에게 맞는 갭투자 타이밍과 상급지 갈아타기 전략을 확인하고 내 자산을 스마트하게 지키는 실무 팁을 얻어 가세요."
-draft: false
+draft: true
 cover:
   image: "land-transaction-permit-residence-relaxation-2026-thumb.webp"
   alt: "바뀌는 토지거래허가 실거주 완화 총정리 썸네일"

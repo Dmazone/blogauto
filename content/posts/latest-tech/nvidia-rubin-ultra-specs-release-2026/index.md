@@ -6,7 +6,7 @@ tags: ["엔비디아 루빈 울트라", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 최신 AI 반도체 시장의 핵심으로 떠오른 엔비디아 루빈 울트라(Rubin Ultra)의 출시 일정, HBM4 탑재 스펙, 기존 블랙웰 대비 성능 변화를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-rubin-ultra-specs-release-2026-thumb.webp"
   alt: "엔비디아 루빈 울트라 출시일, 진짜 바뀌는 3가지 썸네일"

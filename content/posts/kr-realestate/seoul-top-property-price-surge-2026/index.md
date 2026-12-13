@@ -6,7 +6,7 @@ tags: ["서울 고가주택", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 2일 발표된 서울 상위 5% 고가주택의 세계 2위 폭등 소식과 대출 규제 속 아파트 시장 극단적 양극화 현상을 긴급 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-top-property-price-surge-2026-thumb.webp"
   alt: "서울 고가주택 2위 폭등, 진짜 양극화 아파트 3가지 썸네일"

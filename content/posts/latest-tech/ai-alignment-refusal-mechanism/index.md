@@ -6,7 +6,7 @@ tags: ["AI 정렬", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "AI 모델이 특정 명령 수행을 거절하는 원리와 안전성 정렬 기술을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-alignment-refusal-mechanism-thumb.webp"
   alt: "AI의 거절 응답과 안전성 원리 썸네일"

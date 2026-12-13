@@ -6,7 +6,7 @@ tags: ["서울 그린벨트 해제", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "8·13 대책에 따른 서울 그린벨트 토지거래허가구역 지정과 국토부-서울시 간 해제 갈등 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-greenbelt-release-conflict-2026-thumb.webp"
   alt: "서울 그린벨트 해제 갈등 쟁점 썸네일"

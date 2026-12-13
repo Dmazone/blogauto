@@ -6,7 +6,7 @@ tags: ["CES 2027 혁신상", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 공개된 CES 2027 혁신상 수상작 중 주목해야 할 핵심 기술 3가지를 정리했습니다. 온디바이스 AI, 로보틱스, 디지털 헬스 분야의 최신 트렌드와 국내 기업 성과를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ces-2027-innovation-awards-top-tech-trends-thumb.webp"
   alt: "CES 2027 혁신상, 진짜 바뀌는 기술 3가지 썸네일"

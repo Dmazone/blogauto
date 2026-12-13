@@ -6,7 +6,7 @@ tags: ["대통령 분당 아파트 매도", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 20일 이슈가 된 대통령의 분당 아파트 29억 매도 및 17억 근저당 설정 거래의 세무·법률적 시사점과 시장 영향을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "president-bundang-apartment-sale-mortgage-2026-thumb.webp"
   alt: "대통령 29억 분당 매도와 17억 근저당 설정의 시사점 썸네일"

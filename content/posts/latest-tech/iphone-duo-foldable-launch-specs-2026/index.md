@@ -6,7 +6,7 @@ tags: ["아이폰듀오", "iPhone Duo", "폴더블아이폰", "애플신제품",
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "애플 최초 폴더블 아이폰 Duo의 가격·스펙·출시일을 공식 페이지 기준으로 총정리. 19.3cm 내부 디스플레이, A20 Pro 듀얼 배터리, 카메라 독점 기능까지 구매 전 반드시 확인할 핵심 3가지."
-draft: false
+draft: true
 cover:
   image: "iphone-duo-foldable-launch-specs-2026-thumb.webp"
   alt: "아이폰 듀오 — 애플 최초 폴더블 아이폰"

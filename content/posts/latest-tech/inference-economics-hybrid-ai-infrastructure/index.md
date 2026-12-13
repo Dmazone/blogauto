@@ -6,7 +6,7 @@ tags: ["AI 비용", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "폭증하는 AI 비용 진짜 줄이는 법! 2026년 필수 트렌드인 '추론 경제학'과 하이브리드 인프라 설계 패러다임을 분석하고, 기업과 개발자를 위한 실질적인 비용 최적화 솔루션과 인프라 전환 가이드를 아낌없이 공개합니다."
-draft: false
+draft: true
 cover:
   image: "inference-economics-hybrid-ai-infrastructure-thumb.webp"
   alt: "AI 비용 진짜 줄이는 2026 인프라 핵심만 썸네일"

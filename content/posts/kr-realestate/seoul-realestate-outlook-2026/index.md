@@ -1,7 +1,7 @@
 ---
 title: "2026년 서울·수도권 부동산 전망, 지금 사야 하나 기다려야 하나"
 date: 2026-05-21T09:05:00+09:00
-draft: false
+draft: true
 slug: "seoul-realestate-outlook-2026"
 description: "2026년 서울 아파트 시장이 다시 꿈틀거리고 있다. 금리 인하 기대와 공급 절벽이 맞물린 지금, 실수요자와 투자자가 꼭 알아야 할 부동산 시장 흐름을 분석한다."
 categories: ["한국부동산"]

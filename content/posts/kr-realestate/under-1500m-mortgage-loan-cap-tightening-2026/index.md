@@ -6,7 +6,7 @@ tags: ["15억 이하 대출규제", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "15억 이하 아파트 주담대 6억 한도 규제 강화 논란과 10월 국정감사 쟁점을 짚어보고, 실수요자 자금 마련 전략과 대출 한도 영향 및 대응 방안을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "under-1500m-mortgage-loan-cap-tightening-2026-thumb.webp"
   alt: "15억 이하 대출규제 6억 축소될까? 썸네일"

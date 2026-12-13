@@ -6,7 +6,7 @@ tags: ["네모트론 3.5", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "엔비디아가 공개한 오픈 멀티모달 모델 네모트론 3.5 Super VL 성능과 120B MoE 스펙, 허깅페이스 설치 및 실사용 가이드를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-nemotron-3-5-super-vl-specs-benchmark-guide-2026-thumb.webp"
   alt: "네모트론 3.5 공개, 진짜 쓸만한가? 썸네일"

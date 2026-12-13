@@ -6,7 +6,7 @@ tags: ["서울 집값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "서울 아파트값 상승률이 94주 만에 최저인 0.01%로 둔화하고 강남·한강벨트 하락이 확산된 배경과 실수요자 점검 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-house-price-001-lowest-downturn-2026-thumb.webp"
   alt: "서울 집값 0.01% 최저, 진짜 하락장 올까? 썸네일"

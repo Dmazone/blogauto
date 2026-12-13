@@ -6,7 +6,7 @@ tags: ["신반포22차 분양가", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "서초구 신반포22차(디에이치 신반포 에스테라)가 28가구 일반분양으로 분양가상한제를 회피하며 평당 1억 원 돌파 및 40억 원대 분양가를 예고했습니다. 30가구 미만 청약 조건과 자금 마련 주의점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "shinbanpo-22-30-units-bypass-price-cap-2026-thumb.webp"
   alt: "신반포22차 분양가 40억 진짜일까 썸네일"

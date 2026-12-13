@@ -6,7 +6,7 @@ tags: ["앤스로픽 사이언", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앤스로픽이 20년 역사의 Git을 버리고 새 VCS 사이언(Scion)을 구축했습니다. AI 에이전트의 일일 3만 회 머지를 견디지 못한 깃의 한계와 새 시스템의 아키텍처를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "anthropic-scion-replaces-git-vcs-2026-thumb.webp"
   alt: "앤스로픽 사이언, Git 버린 진짜 이유 썸네일"

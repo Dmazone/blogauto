@@ -6,7 +6,7 @@ tags: ["종부세 20억 실거주", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "1세대 1주택 종부세 비과세 기준 시가 20억 상향 발표와 실거주·비거주 차등 적용 기준, 2026년 세부 감면 혜택을 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "one-homeowner-jongbuse-2000m-resident-exemption-2026-thumb.webp"
   alt: "종부세 20억 비과세 실거주 반전 썸네일"

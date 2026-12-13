@@ -6,7 +6,7 @@ tags: ["2주택자 비율 급감", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 2주택자 보유 비율이 44개월 만에 최저치로 떨어졌습니다. 양도세 중과 및 보유세 압박 속에서 다주택자들이 매물을 쏟아내는 진짜 이유와 시장 영향을 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "multi-homeowner-selling-rush-drop-2026-thumb.webp"
   alt: "2주택자 비율 급감, 진짜 파는 이유 3가지 썸네일"

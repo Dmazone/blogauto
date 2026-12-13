@@ -6,7 +6,7 @@ tags: ["서울 평균 전셋값 5억", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 16일 한국부동산원 발표, 서울 집값 상승폭은 3개월 연속 둔화됐지만 서울 평균 전셋값이 사상 처음 5억원을 돌파한 핵심 원인과 전망을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "seoul-average-jeonse-500m-breakthrough-2026-thumb.webp"
   alt: "서울 평균 전셋값 5억 돌파, 집값 주춤한 진짜 이유 썸네일"

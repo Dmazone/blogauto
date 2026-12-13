@@ -6,7 +6,7 @@ tags: ["10월 주택담보대출 중단", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 4분기 시중은행 주담대 총량 셧다운과 2금융권 규제로 가을 이사철 잔금 마련이 막힌 실수요자를 위한 긴급 대응 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "october-mortgage-loan-shutdown-solutions-thumb.webp"
   alt: "10월 주담대 중단 잔금 대처법 3가지 썸네일"

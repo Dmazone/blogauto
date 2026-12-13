@@ -6,7 +6,7 @@ tags: ["대출 한도", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "연말 가계대출 관리와 부동산 매수·전세 자금 조달 시 꼭 확인해야 할 대출 한도 점검 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "year-end-loan-limit-2026-thumb.webp"
   alt: "연말 대출 한도, 진짜 줄어들까? 썸네일"

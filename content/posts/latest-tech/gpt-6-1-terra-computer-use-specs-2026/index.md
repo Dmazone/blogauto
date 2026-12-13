@@ -6,7 +6,7 @@ tags: ["GPT-6.1 Terra", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "OpenAI가 공개한 컴퓨터 제어 모델 GPT-6.1 Terra의 핵심 성능과 기존 RPA 대비 진짜 바뀐 자동화 기능, 실사용 적용법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gpt-6-1-terra-computer-use-specs-2026-thumb.webp"
   alt: "GPT-6.1 Terra 진짜 바뀐 핵심 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["비거주 1주택 대출", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 14일 발표된 정부의 비거주 1주택 대출 규제와 전세대출 보증비율 축소 정책이 내 대출 한도에 미치는 영향을 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "non-resident-one-homeowner-loan-restriction-2026-thumb.webp"
   alt: "비거주 1주택 대출 제한, 내 전세대출도 줄어들까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["서울 전세가격 폭등", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "12년 8개월 만에 최고치를 기록한 서울 전세가격 폭등 원인을 분석하고, 전세 사기 예방 및 버팀목 전세대출 활용 등 임차인을 위한 숨은 생존 대책을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-jeonse-highest-spike-12years-2026-thumb.webp"
   alt: "서울 전셋값 12년만 폭등, 내 전세금 지킬 숨은 대책 완전 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["AI데이터센터 전력", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "AI 에이전트 도입으로 인한 데이터센터 전력 소비 600배 폭증 이슈와 194GW 전력 전망 상향 조치가 가져올 파급력 및 반도체·에너지 산업에 미칠 영향을 핵심만 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ai-datacenter-power-surge-2026-thumb.webp"
   alt: "AI데이터센터 전력 600배 폭증? 바뀌는 3가지 썸네일"

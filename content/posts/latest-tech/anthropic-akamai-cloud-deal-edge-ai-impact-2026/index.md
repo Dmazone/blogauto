@@ -6,7 +6,7 @@ tags: ["앤트로픽 아카마이", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앤트로픽과 아카마이의 116억 달러 클라우드 계약 체결! 왜 빅테크 GPU를 두고 CDN 분산 인프라를 택했을까요? 핵심 배경과 AI 시장 변화를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "anthropic-akamai-cloud-deal-edge-ai-impact-2026-thumb.webp"
   alt: "앤트로픽 아카마이 동맹 3가지 충격 썸네일"

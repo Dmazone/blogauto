@@ -6,7 +6,7 @@ tags: ["AI 에이전트 보안", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 최신 기술 동향인 자율형 AI 에이전트 도입 확산과 그에 따른 핵심 보안 위협 및 기업 대응 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ai-agent-security-shift-2026-thumb.webp"
   alt: "2026 AI 에이전트 보안 진짜 바뀔까 썸네일"

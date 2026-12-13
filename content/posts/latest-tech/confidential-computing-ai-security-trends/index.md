@@ -6,7 +6,7 @@ tags: ["기밀 컴퓨팅", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 가트너가 선정한 기밀 컴퓨팅 기술의 핵심 원리와 기업 도입 시 필수 체크리스트를 확인하고, 사내 AI 데이터 유출 위기를 완벽하게 방어하는 실무 솔루션을 만나보세요."
-draft: false
+draft: true
 cover:
   image: "confidential-computing-ai-security-trends-thumb.webp"
   alt: "2026 기밀 컴퓨팅, 진짜 AI 보안의 핵심일까 썸네일"

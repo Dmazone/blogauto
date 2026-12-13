@@ -6,7 +6,7 @@ tags: ["반도체 수출", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 7월 초 반도체 수출이 193% 폭증하며 사상 최대치를 기록했습니다. 공급 과잉 우려를 잠재운 핵심 지표와 시장의 향방을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "korea-semiconductor-export-surge-2026-thumb.webp"
   alt: "7월 반도체 193% 폭증, AI 거품론 진짜 끝일까? 썸네일"

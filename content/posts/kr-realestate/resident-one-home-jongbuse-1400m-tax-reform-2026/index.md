@@ -6,7 +6,7 @@ tags: ["실거주 1주택 종부세 14억", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 12월 국회를 통과한 실거주 1주택 종부세 기본공제 14억 원 상향 및 다주택 양도세 중과 한시 완화 핵심 내용과 절세 체크포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "resident-one-home-jongbuse-1400m-tax-reform-2026-thumb.webp"
   alt: "실거주 1주택 종부세 14억 상향, 바뀌는 세금 핵심만 썸네일"

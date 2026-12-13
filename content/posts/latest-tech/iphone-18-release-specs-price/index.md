@@ -6,7 +6,7 @@ tags: ["아이폰18", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 공개된 아이폰18 시리즈의 핵심 스펙 변화와 모델별 국내 출고가, 사전예약 혜택까지 한눈에 비교 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-release-specs-price-thumb.webp"
   alt: "아이폰18 출시일 스펙 총정리 썸네일"

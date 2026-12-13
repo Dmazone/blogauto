@@ -6,7 +6,7 @@ tags: ["딥엘 아우레 v2", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 26일 공개된 딥엘 음성 직통 번역 모델 아우레 v2의 50% 지연 단축 기술, 지원 언어, 기업 도입 시 장단점과 보안 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "deepl-aure-v2-voice-translation-2026-thumb.webp"
   alt: "딥엘 아우레 v2 음성 통역, 진짜 회의 판도 바꿀까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["휴머노이드 DRAM", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "카운터포인트가 발표한 2030년 휴머노이드 로봇용 DRAM 수요 20배 폭증 전망과 삼성전자, SK하이닉스 등 메모리 반도체 공급망에 미칠 파급효과를 핵심만 짚어 분석합니다."
-draft: false
+draft: true
 cover:
   image: "humanoid-robot-dram-demand-surge-2026-thumb.webp"
   alt: "휴머노이드 DRAM 폭증, 진짜 수혜주일까? 썸네일"

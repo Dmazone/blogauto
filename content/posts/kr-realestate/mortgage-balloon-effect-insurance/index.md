@@ -6,7 +6,7 @@ tags: ["주담대 규제 제2금융권 풍선효과", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "대출 규제 이후 1금융권 문턱을 넘지 못한 차주들이 보험사와 2금융권으로 이동하는 주담대 풍선효과 실태와 차주 상환 부담을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "mortgage-balloon-effect-insurance-thumb.webp"
   alt: "1금융 막히자 보험사로 튄 주담대 풍선효과 썸네일"

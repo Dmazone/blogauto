@@ -6,7 +6,7 @@ tags: ["엔비디아 블랙웰 울트라", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 불거진 엔비디아 블랙웰 울트라(GB300) 서버 랙 발열 및 액체 냉각 설계 결함 논란의 핵심 원인과 데이터센터 업계 파장을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-blackwell-ultra-thermal-issue-2026-thumb.webp"
   alt: "엔비디아 블랙웰 울트라 발열 논란, 진짜 원인 3가지 썸네일"

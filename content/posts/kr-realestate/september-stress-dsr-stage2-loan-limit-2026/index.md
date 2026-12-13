@@ -6,7 +6,7 @@ tags: ["스트레스 DSR 2단계", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 1일 전면 시행되는 스트레스 DSR 2단계 가산금리와 한도 축소 계산법, 시중은행별 막차 대출 조건 및 실수요자 핵심 대응 전략을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "september-stress-dsr-stage2-loan-limit-2026-thumb.webp"
   alt: "9월 스트레스 DSR 2단계 바뀌는 3가지 썸네일"

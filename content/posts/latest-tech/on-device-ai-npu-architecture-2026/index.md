@@ -6,7 +6,7 @@ tags: ["온디바이스 AI NPU", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 최신 기술 동향인 차세대 온디바이스 AI NPU 아키텍처의 핵심 변화 3가지와 클라우드 AI 대비 비용·보안·속도 차이를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "on-device-ai-npu-architecture-2026-thumb.webp"
   alt: "차세대 온디바이스 AI NPU, 진짜 바뀌는 3가지 썸네일"

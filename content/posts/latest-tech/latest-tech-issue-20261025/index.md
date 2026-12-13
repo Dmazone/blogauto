@@ -6,7 +6,7 @@ tags: ["Anthropic의", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "Anthropic의 자율 코딩 에이전트 확장 기능 "
-draft: false
+draft: true
 cover:
   image: "latest-tech-issue-20261025-thumb.webp"
   alt: "Anthropic의 자율 코딩 에이전트 확장 기능  썸네일"

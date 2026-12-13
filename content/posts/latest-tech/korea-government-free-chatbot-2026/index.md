@@ -6,7 +6,7 @@ tags: ["모두의 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 하반기 출시되는 과학기술정보통신부 주도 전 국민 무료 챗봇 '모두의 AI'와 K-문샷 프로젝트의 핵심 기능을 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-government-free-chatbot-2026-thumb.webp"
   alt: "2026 정부 무료 챗봇 '모두의 AI' 핵심만 썸네일"

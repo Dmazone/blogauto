@@ -6,7 +6,7 @@ tags: ["인텐트 기반 UI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "앱 스위칭이 사라지고 사용자 의도(Intent) 중심으로 재편되는 차세대 인텐트 기반 UI 기술의 개념, 오픈 인터페이스 혁신, 장단점 및 미래 전망 완전 정리."
-draft: false
+draft: true
 cover:
   image: "intent-native-ui-app-free-future-thumb.webp"
   alt: "앱 사라지는 진짜 미래? 인텐트 기반 UI 핵심만 썸네일"

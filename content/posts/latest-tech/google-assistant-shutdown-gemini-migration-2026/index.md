@@ -6,7 +6,7 @@ tags: ["구글 어시스턴트 종료", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "구글 어시스턴트 공식 종료 발표! 제미니(Gemini) 전면 교체 배경과 온디바이스 AI 시대 사용자 변화 및 대응 방법을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "google-assistant-shutdown-gemini-migration-2026-thumb.webp"
   alt: "구글 어시스턴트 종료, 제미니 전환 필수일까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["국가 AI 컴퓨팅센터 착공", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 8월 3일 전남 해남에서 첫 삽을 뜬 국가 AI 컴퓨팅센터 착공 소식과 삼성SDS 컨소시엄의 GPU 지원 계획, 국내 스타트업 영향까지 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "korea-national-ai-computing-center-breakthrough-2026-thumb.webp"
   alt: "국가 AI 컴퓨팅센터 착공, 스타트업 GPU 가뭄 해소될까? 썸네일"

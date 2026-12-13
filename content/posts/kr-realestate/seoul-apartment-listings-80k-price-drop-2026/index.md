@@ -6,7 +6,7 @@ tags: ["서울 아파트 매물 8만 건", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 서울 아파트 매물이 8만 건을 돌파하고 강남·서초에 이어 성동·강동까지 하락 전환했습니다. 매물 적체 원인과 향후 집값 전망을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-listings-80k-price-drop-2026-thumb.webp"
   alt: "서울 아파트 매물 8만 건 돌파, 집값 하락 시작될까 썸네일"

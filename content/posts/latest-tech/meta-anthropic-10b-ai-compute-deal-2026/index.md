@@ -6,7 +6,7 @@ tags: ["메타 앤스로픽 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "메타와 앤스로픽의 100억 달러 규모 AI 컴퓨팅 임대 계약과 Meta Compute 사업 가속화가 IT 시장에 미칠 파장과 핵심 수혜 포인트를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "meta-anthropic-10b-ai-compute-deal-2026-thumb.webp"
   alt: "메타 앤스로픽 100억 달러 AI 진짜 수혜는? 썸네일"

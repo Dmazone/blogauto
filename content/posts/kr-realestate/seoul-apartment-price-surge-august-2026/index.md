@@ -6,7 +6,7 @@ tags: ["서울 아파트값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "한국부동산원 2026년 8월 1주차 동향 분석! 서울 아파트값이 0.26% 상승하며 2주 연속 오름폭을 확대했습니다. 중구, 중랑구 등 강북권 급등 원인과 시장 전망을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-price-surge-august-2026-thumb.webp"
   alt: "서울 아파트값 또 급등! 상승 폭 키운 핵심 지역 3곳 썸네일"

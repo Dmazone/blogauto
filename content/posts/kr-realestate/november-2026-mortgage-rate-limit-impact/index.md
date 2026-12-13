@@ -6,7 +6,7 @@ tags: ["2026년 11월 주담대 금리", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 시중은행 주택담보대출 금리 변동 현황과 스트레스 DSR 적용에 따른 실제 대출 한도 변화 및 대응 전략을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "november-2026-mortgage-rate-limit-impact-thumb.webp"
   alt: "2026년 11월 주담대 금리 인상, 내 한도는 얼마? 썸네일"

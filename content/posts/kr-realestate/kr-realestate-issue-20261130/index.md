@@ -6,7 +6,7 @@ tags: ["LH", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "국회 재정경제기획위원회 조세소위와 전체회의가 11월 30일 1주택자 종합부동산세 기본공제 금액을 실거주 여부에 따라 차등 적용하는 종부세법 개정안을 통과시키며 본회의 부의를 앞두고 있습니다. 실거주 1주택자는 공시가"
-draft: false
+draft: true
 cover:
   image: "kr-realestate-issue-20261130-thumb.webp"
   alt: "'LH 미분양 매입확약' 수도권 규제지역 민간택지까 썸네일"

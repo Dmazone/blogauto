@@ -6,7 +6,7 @@ tags: ["엔비디아 칩 규제", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 12월 초 엔비디아 AI 칩 수출 규제 로비 중단과 의회 청문회·상원 면담 동향을 짚고 반도체 공급망과 시장 변수를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-chip-export-lobbying-pause-hearing-2026-thumb.webp"
   alt: "엔비디아 칩 규제 로비 중단, 진짜 바뀔까? 썸네일"

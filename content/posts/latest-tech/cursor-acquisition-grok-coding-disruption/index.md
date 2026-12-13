@@ -6,7 +6,7 @@ tags: ["Grok4.5 커서 인수", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 7월 일론 머스크의 Grok 4.5 개발 데이터 학습 발표와 스페이스X의 커서(Cursor) 인수가 개발자 생태계에 미칠 파급력을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "cursor-acquisition-grok-coding-disruption-thumb.webp"
   alt: "Grok4.5 커서 인수! 개발자 밥그릇 바뀔까? 썸네일"

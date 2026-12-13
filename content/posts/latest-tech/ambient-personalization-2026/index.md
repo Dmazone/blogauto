@@ -6,7 +6,7 @@ tags: ["앰비언트 개인화", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 디지털 마케팅 판도를 뒤바꿀 앰비언트 개인화 기술의 핵심만 정리했습니다. 기존 웹 경험을 혁신하고 전환율을 극대화하는 실무 노하우를 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "ambient-personalization-2026-thumb.webp"
   alt: "앰비언트 개인화, 2026년 진짜 핵심만 썸네일"

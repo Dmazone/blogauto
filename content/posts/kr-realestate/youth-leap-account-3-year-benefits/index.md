@@ -6,7 +6,7 @@ tags: ["청년도약계좌 3년", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "청년도약계좌 3년 유지 후 중도해지 시 비과세 혜택과 정부기여금 매칭 비율 변경 사항을 한눈에 정리합니다. 지금 해약할지 유지할지 고민이라면 필독!"
-draft: false
+draft: true
 cover:
   image: "youth-leap-account-3-year-benefits-thumb.webp"
   alt: "청년도약계좌 3년 유지 혜택 정리 썸네일"

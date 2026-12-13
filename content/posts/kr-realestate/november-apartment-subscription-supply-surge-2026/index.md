@@ -6,7 +6,7 @@ tags: ["11월 아파트 분양", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 11월 전국 4.4만 가구 분양 폭탄 속 서울 일반분양 축소와 양극화 장세에서 내 집 마련 청약 통장 사용 전략을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "november-apartment-subscription-supply-surge-2026-thumb.webp"
   alt: "11월 아파트 분양 진짜 청약할까? 썸네일"

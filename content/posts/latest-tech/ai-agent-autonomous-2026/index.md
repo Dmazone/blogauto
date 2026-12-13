@@ -1,7 +1,7 @@
 ---
 title: "챗봇의 시대는 끝났다, 2026년 자율형 AI 에이전트가 바꾸는 일상"
 date: 2026-05-21T09:00:00+09:00
-draft: false
+draft: true
 slug: "ai-agent-autonomous-2026"
 description: "2026년 AI 에이전트 기술이 단순 대화를 넘어 자율 실행으로 진화했다. 업무·일정·구매까지 스스로 처리하는 AI 에이전트의 현재와 미래를 실질적으로 분석한다."
 categories: ["최신기술동향"]

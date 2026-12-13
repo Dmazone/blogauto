@@ -6,7 +6,7 @@ tags: ["10월 분양 청약", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 전국 3만 가구 분양 대전을 앞두고 폭등한 분양가와 대출 규제 속에서 청약 전 반드시 확인해야 할 필수 자금 조달 전략 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "october-apartment-subscription-funds-2026-thumb.webp"
   alt: "10월 분양 3만가구 청약 자금 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["부동산 세금", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 7월 발표될 부동산 세제 개편안 핵심 내용을 정리하고, 다주택자와 1주택자의 보유세 및 양도세 변화에 따른 맞춤형 매도·매수 타이밍을 비교분석합니다."
-draft: false
+draft: true
 cover:
   image: "july-tax-reform-holding-capital-gains-2026-thumb.webp"
   alt: "바뀌는 부동산 세금, 2026년 7월 전 꼭 팔아야 할까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["구글 픽셀드롭", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 배포된 구글 픽셀드롭의 핵심 변화 3가지를 정리합니다. 온디바이스 스캠 탐지와 포즈 포인트 기능의 실사용 가치를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "google-pixel-drop-september-2026-features-thumb.webp"
   alt: "구글 픽셀드롭 3가지 진짜 변화 핵심만 썸네일"

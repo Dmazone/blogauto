@@ -6,7 +6,7 @@ tags: ["한국 부동산 전망", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 최신 시장 흐름과 주요 금리 정책 변화를 바탕으로 살펴본 한국 부동산 핵심 전망 및 투자 전략."
-draft: false
+draft: true
 cover:
   image: "korea-real-estate-market-trends-2026-thumb.webp"
   alt: "2026 한국 부동산 전망 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["입주 가뭄", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 서울 아파트 입주 가뭄 속에서 급변하는 임대차 시장 트렌드를 분석하고, 치솟는 전월세 비용을 절감할 수 있는 실질적인 주거비 방어 가이드와 정책 자금 활용 혜택을 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-supply-drought-rent-crisis-2026-thumb.webp"
   alt: "입주 가뭄 속 바뀌는 전세 대책 완전 정리 썸네일"

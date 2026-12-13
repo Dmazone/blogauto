@@ -6,7 +6,7 @@ tags: ["RTX 스파크", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "엔비디아가 공개한 온디바이스 AI 랩톱 플랫폼 RTX 스파크의 핵심 스펙과 주요 변화 3가지를 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-rtx-spark-laptop-launch-specs-2026-thumb.webp"
   alt: "RTX 스파크 출시, 바뀔 3가지 썸네일"

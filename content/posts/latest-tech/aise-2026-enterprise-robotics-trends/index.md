@@ -6,7 +6,7 @@ tags: ["AISE 2026", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 8월 19일 코엑스에서 개막한 AISE 2026 현장 속 피지컬 AI 및 휴머노이드 B2B 실증 트렌드와 기업 도입 핵심 전략을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "aise-2026-enterprise-robotics-trends-thumb.webp"
   alt: "AISE 2026 진짜 바뀌는 로봇 트렌드 3가지 썸네일"

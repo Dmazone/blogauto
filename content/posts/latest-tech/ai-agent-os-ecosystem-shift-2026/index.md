@@ -6,7 +6,7 @@ tags: ["AI 에이전트 OS", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 빅테크들이 주도하는 AI 에이전트 OS 전환의 핵심 변화와 기존 앱 생태계에 미치는 실질적인 영향을 4가지 핵심 기준으로 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-agent-os-ecosystem-shift-2026-thumb.webp"
   alt: "2026 AI 에이전트 OS 시대 진짜 바뀔까 썸네일"

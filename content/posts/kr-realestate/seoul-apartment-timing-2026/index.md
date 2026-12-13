@@ -6,7 +6,7 @@ tags: ["서울 아파트 2026 매매", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 서울 아파트 시장의 현황과 전망을 분석했습니다. 금리 변화, 공급 동향, 정부 규제를 종합해 실수요자가 지금 어떻게 접근해야 하는지 알아봅니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-timing-2026-thumb.webp"
   alt: "서울 아파트 2026, 지금 사야 할 타이밍인가? 썸네일"

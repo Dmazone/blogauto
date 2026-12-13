@@ -6,7 +6,7 @@ tags: ["2026 청약 제도", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 하반기 본격 시행되는 청약 제도 개편안 핵심 3가지와 무주택 청년·신혼부부 맞춤형 당첨 전략을 한눈에 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-korea-housing-subscription-system-changes-thumb.webp"
   alt: "2026 청약 제도 개편 핵심 3가지 썸네일"

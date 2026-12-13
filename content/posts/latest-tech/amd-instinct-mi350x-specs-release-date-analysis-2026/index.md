@@ -6,7 +6,7 @@ tags: ["AMD MI350X", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "AMD가 긴급 양산을 확정한 인스팅트 MI350X의 3nm 아키텍처 스펙, HBM3E 용량, 엔비디아 루빈 대비 가격 경쟁력 및 데이터센터 도입 핵심 분석."
-draft: false
+draft: true
 cover:
   image: "amd-instinct-mi350x-specs-release-date-analysis-2026-thumb.webp"
   alt: "AMD MI350X 진짜 스펙과 출시일 정리 썸네일"

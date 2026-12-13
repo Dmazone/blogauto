@@ -6,7 +6,7 @@ tags: ["서울 집값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 서울시 국감에서 제기된 '내년 초까지 서울 집값 우상향' 발언 배경과 전세 품귀, 서울 외곽 매매가 불안 등 핵심 이유 3가지를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-house-price-early-next-year-outlook-facts-thumb.webp"
   alt: "서울 집값 내년 초 진짜 오를까? 3가지 팩트 썸네일"

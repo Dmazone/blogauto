@@ -6,7 +6,7 @@ tags: ["AWS 리인벤트 2026", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 말 개막을 앞둔 AWS 리인벤트 2026의 주요 관전 포인트와 차세대 AI 인프라, 신규 클라우드 서비스 전망을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "aws-reinvent-2026-ai-key-updates-thumb.webp"
   alt: "AWS 리인벤트 2026, 바뀌는 AI 핵심 3가지 썸네일"

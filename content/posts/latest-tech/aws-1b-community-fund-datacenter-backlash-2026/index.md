@@ -6,7 +6,7 @@ tags: ["AWS 데이터센터", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 10월 AWS가 AI 데이터센터 주민 반발에 10억 달러 상생기금을 투입합니다. 전력망 과부하와 소음 갈등, 빅테크 인프라 확장 뒤에 숨은 실체를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "aws-1b-community-fund-datacenter-backlash-2026-thumb.webp"
   alt: "AWS 데이터센터 갈등, 1조 푼 진짜 이유? 썸네일"

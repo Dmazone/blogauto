@@ -6,7 +6,7 @@ tags: ["엣지 AI 칩, 온디바이스 AI, AI 반도체", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년, 엣지 AI 칩이 바꿀 미래 5가지 변화를 분석합니다. 온디바이스 AI 시대, 삼성, SK하이닉스 등 국내 기업의 혁신과 기회, 그리고 전력, 보안 과제까지 깊이 있게 다룹니다."
-draft: false
+draft: true
 cover:
   image: "edge-ai-chip-future-2026-thumb.webp"
   alt: "진짜 혁명? 엣지 AI 칩, 2026년 미래 5가지 변화 썸네일"

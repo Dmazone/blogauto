@@ -6,7 +6,7 @@ tags: ["토허구역 1년 집값", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "토지거래허가구역 확대 1년 만에 경기 12곳 중 11곳의 집값 상승폭이 커졌습니다. 실거주 의무 부작용과 전세 매물 잠김 등 시장 역효과 원인을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "land-transaction-permit-zone-1year-price-spike-2026-thumb.webp"
   alt: "토허구역 1년 집값 폭등 진짜 이유 3가지 썸네일"

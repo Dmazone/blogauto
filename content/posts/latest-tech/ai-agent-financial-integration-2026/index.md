@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "최신기술동향", "에이전틱AI", "스테이블�
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 5월 최신 IT 트렌드인 AI 에이전트와 금융 인프라의 결합 현상을 분석합니다. 단순한 명령 수행을 넘어 스스로 판단하고 스테이블코인으로 자동 결제까지 처리하는 에이전틱 AI의 현재와 미래 비즈니스 가치를 깊이 있게 다룹니다."
-draft: false
+draft: true
 cover:
   image: "ai-agent-financial-integration-2026-thumb.webp"
   alt: "AI 에이전트 금융 결합 트렌드 썸네일"

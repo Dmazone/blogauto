@@ -6,7 +6,7 @@ tags: ["AI 에이전트 보안", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 최신 AI 에이전트 권한 탈취 및 데이터 유출 이슈의 원인과 기업·개인이 당장 적용해야 할 핵심 보안 대응책을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ai-agent-enterprise-security-breach-2026-thumb.webp"
   alt: "2026 AI 에이전트 보안 사고 3가지와 진짜 대응법 썸네일"

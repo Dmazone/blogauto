@@ -6,7 +6,7 @@ tags: ["AI 결제", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "AI 결제가 주도하는 자율 경제의 시작! 인간 없이 스스로 소비하는 AI 에이전트 시대의 숨은 마케팅 기회와 핀테크 변화를 핵심만 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "autonomous-economy-agentic-payments-thumb.webp"
   alt: "AI 결제 시대, 바뀌는 마케팅 핵심만 썸네일"

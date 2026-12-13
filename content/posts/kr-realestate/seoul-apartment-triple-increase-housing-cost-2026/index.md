@@ -6,7 +6,7 @@ tags: ["서울 아파트", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 매매, 전세, 월세가 동시에 폭등하는 서울 아파트 시장 트리플 강세 현상의 원인을 분석하고 무주택자를 위한 현실적인 주거 전략을 제시합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-triple-increase-housing-cost-2026-thumb.webp"
   alt: "2026 서울 아파트 폭등, 지금 월세가 답일까? 썸네일"

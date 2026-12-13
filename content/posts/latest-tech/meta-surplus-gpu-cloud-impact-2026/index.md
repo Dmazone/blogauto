@@ -6,7 +6,7 @@ tags: ["메타 잉여 GPU", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "메타의 잉여 AI GPU 파워 외부 판매 개시와 클라우드 시장 재편, 네오클라우드 충격 및 기업 AI 컴퓨팅 비용 영향 완벽 정리."
-draft: false
+draft: true
 cover:
   image: "meta-surplus-gpu-cloud-impact-2026-thumb.webp"
   alt: "메타 잉여 GPU 판매 폭락 실체 분석 썸네일"

@@ -6,7 +6,7 @@ tags: ["서울 장기전세 20년 만기", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "오세훈 서울시장이 장기전세 20년 만기 후 거주 연장 및 분양전환 요구를 일축하고 예외 없는 퇴거 원칙을 재확인했습니다. 내년부터 쏟아지는 9,300가구 퇴거 일정과 신혼부부 미리내집 재공급 계획을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-shift-20year-expiration-eviction-2026-thumb.webp"
   alt: "서울 장기전세 20년 만기 퇴거, 진짜 연장 불가능할까? 썸네일"

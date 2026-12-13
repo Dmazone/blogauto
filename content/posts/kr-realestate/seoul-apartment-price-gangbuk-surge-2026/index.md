@@ -6,7 +6,7 @@ tags: ["서울 아파트값 중구 중랑구", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 8월 1주 서울 아파트 매매가격 상승폭이 확대된 가운데 강남을 제치고 중구와 중랑구가 집값 상승을 주도하는 배경과 핵심 전망을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-apartment-price-gangbuk-surge-2026-thumb.webp"
   alt: "서울 아파트값 중구 중랑구 급등 원인 3가지 썸네일"

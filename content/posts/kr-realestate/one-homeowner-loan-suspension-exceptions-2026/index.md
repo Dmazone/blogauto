@@ -6,7 +6,7 @@ tags: ["1주택자 대출 중단", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 9월 주요 시중은행의 1주택자 주담대 및 전세대출 전면 중단 속에서 실수요자가 활용할 수 있는 핵심 예외 인정 기준 3가지와 잔금 자금 조달 대응 전략을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "one-homeowner-loan-suspension-exceptions-2026-thumb.webp"
   alt: "1주택자 대출 중단 예외 기준 3가지 썸네일"

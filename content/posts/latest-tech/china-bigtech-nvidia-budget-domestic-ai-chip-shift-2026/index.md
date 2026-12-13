@@ -6,7 +6,7 @@ tags: ["텐센트 알리바바 엔비디아 국산 AI 반도체", "최신기술�
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "미국의 대중 AI 칩 수출 통제 강화에 맞서 텐센트·알리바바·바이트댄스가 엔비디아 예산을 국산 AI 반도체로 돌리는 움직임과 글로벌 공급망 영향을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "china-bigtech-nvidia-budget-domestic-ai-chip-shift-2026-thumb.webp"
   alt: "텐센트·알리바바 엔비디아 예산 절반 전환, 칩 판도 바뀔까? 썸네일"

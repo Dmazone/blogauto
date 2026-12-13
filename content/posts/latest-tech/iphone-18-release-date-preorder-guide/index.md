@@ -6,7 +6,7 @@ tags: ["아이폰18", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 말 정식 공개된 아이폰18의 출시일, 사전예약 일정과 전작 대비 눈에 띄게 달라진 3가지 핵심 스펙을 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-release-date-preorder-guide-thumb.webp"
   alt: "아이폰18 출시일 사전예약 3가지 바뀐점 썸네일"

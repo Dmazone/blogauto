@@ -6,7 +6,7 @@ tags: ["아이폰18 사전예약", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 애플 신제품 발표 직후 시작되는 아이폰18 사전예약 통신사별 혜택과 자급제 카드 할인 비교, 성공 팁을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-preorder-benefits-comparison-thumb.webp"
   alt: "아이폰18 사전예약 혜택 비교 핵심만 썸네일"

@@ -6,7 +6,7 @@ tags: ["소버린클라우드", "데이터주권", "클라우드보안", "디지
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "소버린 클라우드의 개념부터 글로벌 도입 사례, 한국 기업이 준비해야 할 대응 전략까지 2026년 데이터 주권 트렌드를 완전히 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "latest-tech-1779887043461-thumb.webp"
   alt: "소버린 클라우드 데이터 주권 2026 썸네일"

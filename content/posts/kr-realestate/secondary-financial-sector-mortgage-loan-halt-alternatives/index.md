@@ -6,7 +6,7 @@ tags: ["2금융권 주택담보대출 중단", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "상호금융과 새마을금고의 주택담보대출 일제 축소 및 중단 조치로 인한 잔금 대출 절벽 속 실수요자 대응 방안 정리."
-draft: false
+draft: true
 cover:
   image: "secondary-financial-sector-mortgage-loan-halt-alternatives-thumb.webp"
   alt: "2금융권 주담대 중단 실수요자 대안 썸네일"

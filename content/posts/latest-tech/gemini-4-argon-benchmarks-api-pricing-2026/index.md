@@ -6,7 +6,7 @@ tags: ["Gemini 4 Argon", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "구글 최신 플래그십 AI 모델 Gemini 4 Argon의 실측 벤치마크 점수, API 가격 정책, 경쟁 모델 대비 차별화된 핵심 성능 변화를 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "gemini-4-argon-benchmarks-api-pricing-2026-thumb.webp"
   alt: "Gemini 4 Argon 진짜 성능은? 핵심 정리 썸네일"

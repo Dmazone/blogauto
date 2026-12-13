@@ -6,7 +6,7 @@ tags: ["수도권 착공 37%", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 10월 정부 첫 주택공급 정례브리핑에서 공개된 수도권 주택 착공 달성률 37% 쇼크 원인과 2~3년 뒤 입주 절벽 및 전월세 대응책을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-metro-housing-start-37-percent-shock-2026-thumb.webp"
   alt: "수도권 착공 37% 진짜 위기일까? 썸네일"

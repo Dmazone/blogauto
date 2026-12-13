@@ -6,7 +6,7 @@ tags: ["아이폰 울트라 폴더블", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 9월 9일 애플 키노트 공개 직전 유출된 아이폰 울트라 폴더블의 핵심 스펙, 4.5mm 초슬림 두께, 예상 출고가와 주름 개선 기술을 완전 분석합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-ultra-foldable-specs-price-2026-thumb.webp"
   alt: "아이폰 울트라 폴더블 바뀐 스펙 3가지 썸네일"

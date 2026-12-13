@@ -6,7 +6,7 @@ tags: ["카카오 파업 네이버 AI", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 7월 AI 대전환기를 맞은 네이버와 카카오의 노사 갈등이 폭발했습니다. 구조조정 우려와 인력 재배치 문제 등 현황을 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "korea-it-platform-labor-conflict-2026-thumb.webp"
   alt: "카카오 파업과 네이버 갈등, AI 전환의 그늘 썸네일"

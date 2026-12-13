@@ -6,7 +6,7 @@ tags: ["2030 영끌", "한국부동산"]
 categories: ["한국부동산"]
 series: ["한국부동산"]
 description: "2026년 하반기 전월세 상승 전망 속에서 다시 불붙는 2030 영끌 현상의 원인과 청년 주택담보대출 활용법 및 실수요 매수 가이드를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "young-generation-panic-buying-jeonse-spike-2026-thumb.webp"
   alt: "2030 영끌 재점화, 전세 폭등 속 진짜 살까? 썸네일"

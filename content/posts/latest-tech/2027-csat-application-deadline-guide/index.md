@@ -6,7 +6,7 @@ tags: ["2027 수능 원서접수", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 8월 말부터 9월 초까지 진행되는 2027학년도 대학수학능력시험 응시원서 접수 기간, 필수 준비물, N수생 접수처 및 유의사항을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-application-deadline-guide-thumb.webp"
   alt: "2027 수능 원서접수 마감 핵심 썸네일"

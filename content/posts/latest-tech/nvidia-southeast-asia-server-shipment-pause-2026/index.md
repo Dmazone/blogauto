@@ -6,7 +6,7 @@ tags: ["엔비디아 동남아 서버", "최신기술동향"]
 categories: ["최신기술동향"]
 series: ["최신기술동향"]
 description: "2026년 11월 말 엔비디아의 동남아시아 서버 출하 일시 중단 배경과 미국 수출 규제·AI 컴퓨팅 공급망 영향을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nvidia-southeast-asia-server-shipment-pause-2026-thumb.webp"
   alt: "엔비디아 동남아 서버 중단, 진짜 이유? 썸네일"
