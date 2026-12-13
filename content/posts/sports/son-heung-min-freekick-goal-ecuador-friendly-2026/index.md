@@ -6,7 +6,7 @@ tags: ["손흥민 프리킥 골", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 9월 24일 에콰도르전에서 터진 손흥민의 환상적인 감아차기 프리킥 골과 신임 사령탑 체제에서 새롭게 바뀐 대표팀 전술 포인트 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "son-heung-min-freekick-goal-ecuador-friendly-2026-thumb.webp"
   alt: "손흥민 프리킥 골 바꾼 3가지 썸네일"

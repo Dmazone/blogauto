@@ -6,7 +6,7 @@ tags: ["무선 구강세정기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 실사용 후기 검증! 잇몸 건강과 치아 교정 필수템 무선 구강세정기 가성비부터 프리미엄 TOP3 스펙 비교와 예산별 추천 가이드를 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "portable-water-flosser-top3-2026-thumb.webp"
   alt: "무선 구강세정기 추천 TOP3 비교 썸네일"

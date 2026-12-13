@@ -6,7 +6,7 @@ tags: ["손흥민 톨루카", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 9일 리그스컵 톨루카전에 선발 출전한 손흥민의 집중 견제 속 침묵과 LAFC의 1-0 극장 승리 원인을 상세히 분석합니다."
-draft: false
+draft: true
 cover:
   image: "lafc-son-heung-min-toluca-leagues-cup-2026-thumb.webp"
   alt: "손흥민 톨루카전 슈팅0개 침묵에도 웃은 진짜 이유 썸네일"

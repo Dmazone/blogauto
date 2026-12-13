@@ -6,7 +6,7 @@ tags: ["AI 노트북 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "온디바이스 AI 기능과 압도적인 배터리 효율을 갖춘 2026 최신 AI 노트북 추천 TOP3를 비교 분석하고, 예산별 최적의 구매 가이드를 제공합니다."
-draft: false
+draft: true
 cover:
   image: "2026-best-ai-laptops-top3-thumb.webp"
   alt: "2026 AI 노트북 추천 TOP3 실사용 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["스마트 머그워머", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "겨울철 사무실과 홈오피스에서 식지 않는 따뜻한 음료를 위한 스마트 머그워머 TOP3! 온도 조절, 자동 전원 차단, 가격대별 추천 모델을 한눈에 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "smart-mug-warmer-coaster-top3-2026-thumb.webp"
   alt: "스마트 머그워머 추천 TOP3 — 사무실 보온컵 비교 썸네일"

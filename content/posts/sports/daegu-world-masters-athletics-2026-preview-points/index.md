@@ -6,7 +6,7 @@ tags: ["대구세계마스터즈육상경기대회", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 대구세계마스터즈육상경기대회가 D-1 개막을 앞두고 있습니다. 일정, 주요 관전 포인트, 현장 관람 팁까지 핵심 정보를 한눈에 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "daegu-world-masters-athletics-2026-preview-points-thumb.webp"
   alt: "대구세계마스터즈육상 개막 핵심 5가지 썸네일"

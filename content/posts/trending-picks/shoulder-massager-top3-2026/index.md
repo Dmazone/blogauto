@@ -6,7 +6,7 @@ tags: ["목어깨 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "풀리오, 스파알, 클럭 등 2026년 대세 무선 목어깨 마사지기 TOP3 스펙 및 가격 비교! 승모근 피로 해소를 위한 맞춤형 구매 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "shoulder-massager-top3-2026-thumb.webp"
   alt: "2026 목어깨 마사지기 TOP3 비교 추천 썸네일"

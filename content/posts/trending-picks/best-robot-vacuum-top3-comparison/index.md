@@ -6,7 +6,7 @@ tags: ["로봇청소기 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "실제 성능과 가성비를 기준으로 엄선한 로봇청소기 TOP3 스펙 비교와 예산대별 맞춤 추천 가이드입니다. 후회 없는 선택을 위한 필수 체크포인트를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "best-robot-vacuum-top3-comparison-thumb.webp"
   alt: "로봇청소기 추천 TOP3 가성비 비교 썸네일"

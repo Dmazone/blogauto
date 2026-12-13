@@ -6,7 +6,7 @@ tags: ["오타니 30홈런", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 19일 오타니 쇼헤이가 MLB 6년 연속 30홈런 및 다저스 25년 만의 대기록을 달성했습니다. 기록 달성 순간과 핵심 비결을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ohtani-shohei-6-consecutive-30-home-runs-2026-thumb.webp"
   alt: "오타니 6년연속 30홈런 대기록 숨은비결 썸네일"

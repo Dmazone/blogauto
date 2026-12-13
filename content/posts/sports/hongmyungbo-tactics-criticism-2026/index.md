@@ -6,7 +6,7 @@ tags: ["홍명보 전술 부재", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 월드컵 대한민국 대표팀의 홍명보 감독 전술 부재 논란과 안정환, 이천수 등 2002 멤버들의 강도 높은 비판 내용을 인포그래픽과 함께 완전 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "hongmyungbo-tactics-criticism-2026-thumb.webp"
   alt: "홍명보 전술 부재 2026 진짜 바뀔까 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 아시안게임 야구", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 아이치·나고야 아시안게임 6연패에 도전하는 한국 야구 대표팀의 대만전 일정, 대표팀 전력 비교 및 실시간 생중계 시청 방법을 핵심 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "asian-games-2026-baseball-korea-vs-taiwan-preview-thumb.webp"
   alt: "2026 아시안게임 야구 6연패 분수령 대만전 핵심 정리 썸네일"

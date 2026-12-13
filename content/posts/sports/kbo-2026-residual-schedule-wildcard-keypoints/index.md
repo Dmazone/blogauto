@@ -6,7 +6,7 @@ tags: ["2026 KBO 잔여경기 일정", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 리그 정규시즌 잔여 105경기 일정이 확정되었습니다. 10월 7일 최종전까지 이어질 더블헤더 편성 기준과 5강 와일드카드 진출의 숨은 3가지 변수를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-residual-schedule-wildcard-keypoints-thumb.webp"
   alt: "2026 KBO 잔여경기 일정과 숨은 변수 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 월드컵 메날두", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵에서 펼쳐지는 리오넬 메시와 크리스티아누 호날두의 진짜 마지막 라스트 댄스 활약상, 대기록 분석 및 최종 승자 예측 핵심 정리."
-draft: false
+draft: true
 cover:
   image: "messi-ronaldo-lastdance-2026-worldcup-thumb.webp"
   alt: "2026 월드컵 메날두 진짜 마지막 춤, 누가 웃을까 썸네일"

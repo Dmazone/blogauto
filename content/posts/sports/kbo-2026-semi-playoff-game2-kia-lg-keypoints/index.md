@@ -6,7 +6,7 @@ tags: ["KIA LG 준PO 2차전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 준플레이오프 1차전을 잡은 KIA 타이거즈와 반격에 나서는 LG 트윈스의 2차전 선발 맞대결 및 70.6% 확률을 가를 핵심 승부처 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-semi-playoff-game2-kia-lg-keypoints-thumb.webp"
   alt: "KIA LG 준PO 2차전 진짜 승부처 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["미니 김치냉장고", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "추석 명절과 1인 가구 필수템 미니 김치냉장고 추천 TOP3 비교! 딤채, 미닉스, 쿠잉 모델의 정온 유지 성능, 소음, 전기요금 및 가성비 완벽 분석."
-draft: false
+draft: true
 cover:
   image: "mini-kimchi-refrigerator-top3-2026-thumb.webp"
   alt: "미니 김치냉장고 TOP3 추천 비교 썸네일"

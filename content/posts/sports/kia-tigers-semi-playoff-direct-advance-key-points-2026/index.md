@@ -6,7 +6,7 @@ tags: ["KIA 준플레이오프 직행", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 정규시즌 최종전 극적 승리로 준플레이오프 직행을 확정한 KIA 타이거즈! 판도를 뒤흔든 결정적 승부처 3가지와 포스트시즌 전망을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kia-tigers-semi-playoff-direct-advance-key-points-2026-thumb.webp"
   alt: "KIA 준플레이오프 직행 승부처 3가지 썸네일"

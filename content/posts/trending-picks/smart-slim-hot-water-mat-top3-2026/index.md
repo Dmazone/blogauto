@@ -6,7 +6,7 @@ tags: ["스마트 온수매트 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 가을 환절기 필수 숙면 아이템! 전자파 걱정 없는 1mm 초슬림 스마트 온수매트 TOP3를 비교 분석하고, AI 수면케어 기능부터 자동 물빼기까지 예산대별 최적의 선택 가이드를 제공합니다."
-draft: false
+draft: true
 cover:
   image: "smart-slim-hot-water-mat-top3-2026-thumb.webp"
   alt: "초슬림 스마트 온수매트 추천 TOP3 비교 썸네일"

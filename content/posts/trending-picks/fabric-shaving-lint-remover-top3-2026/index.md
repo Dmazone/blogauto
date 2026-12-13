@@ -6,7 +6,7 @@ tags: ["보풀제거기 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "가을 환절기 니트·코트 관리를 위한 2026 보풀제거기 추천 TOP3 비교 가이드입니다. 세탁소급 절삭력과 옷감 보호 기능, 가격대별 핵심 체크포인트를 정리해 실패 없는 선택을 도와드립니다."
-draft: false
+draft: true
 cover:
   image: "fabric-shaving-lint-remover-top3-2026-thumb.webp"
   alt: "2026 보풀제거기 추천 TOP3 가성비 비교 썸네일"

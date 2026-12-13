@@ -6,7 +6,7 @@ tags: ["경추 온열 스트레칭 베개", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 추석 효도 선물 및 직장인 거북목 완화를 위한 에어 경추 온열 스트레칭 베개 추천 TOP3 비교 가이드입니다. 공기압 견인력과 온열 기능 스펙을 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "air-cervical-stretching-pillow-top3-2026-thumb.webp"
   alt: "경추 온열 스트레칭 베개 추천 TOP3 비교 썸네일"

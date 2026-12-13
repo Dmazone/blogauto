@@ -6,7 +6,7 @@ tags: ["최민정 월드투어 금메달", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "서울 목동에서 열린 2026-2027 ISU 쇼트트랙 월드투어 3차 대회에서 최민정이 1000m 3연속 금메달을 달성하며 건재함을 과시한 배경과 향후 전망을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "choi-min-jeong-world-tour-gold-comeback-2026-thumb.webp"
   alt: "최민정 월드투어 3연속 금메달, 은퇴 번복 진짜 이유 썸네일"

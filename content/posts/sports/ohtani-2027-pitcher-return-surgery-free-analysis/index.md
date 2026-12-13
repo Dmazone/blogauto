@@ -6,7 +6,7 @@ tags: ["오타니 2027 복귀", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "수술 없이 2027년 마운드 복귀를 선언한 오타니 쇼헤이의 재활 전략과 다저스 로테이션 영향, 이도류 성공 가능성을 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ohtani-2027-pitcher-return-surgery-free-analysis-thumb.webp"
   alt: "오타니 2027 복귀 진짜 가능할까? 썸네일"

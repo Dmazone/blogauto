@@ -6,7 +6,7 @@ tags: ["월드컵 결승 하프타임쇼", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 결승전 최초 도입되는 25분 하프타임 쇼 라인업과 변경되는 규칙의 장단점을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "worldcup-2026-final-halftime-show-changes-thumb.webp"
   alt: "월드컵 결승 하프타임쇼 라인업 및 시간 변경 진짜 이유 썸네일"

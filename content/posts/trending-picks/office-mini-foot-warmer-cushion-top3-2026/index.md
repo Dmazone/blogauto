@@ -6,7 +6,7 @@ tags: ["사무실 발난로", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "사무실 발난로 추천 TOP3 제품을 스펙과 가격대별로 비교합니다. 저전력 무소음 복사열 모델부터 워셔블 전기방석까지 직장인 월동 필수템 선택 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "office-mini-foot-warmer-cushion-top3-2026-thumb.webp"
   alt: "사무실 발난로 추천 TOP3 — 2만원대 가성비 비교 썸네일"

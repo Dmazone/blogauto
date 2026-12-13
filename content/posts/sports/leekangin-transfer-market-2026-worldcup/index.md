@@ -6,7 +6,7 @@ tags: ["이강인 이적설", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 월드컵 직전 터진 이강인 이적설의 진짜 행선지와 몸값 분석을 확인하고, 축구 팬들이 꼭 알아야 할 PSG의 숨은 방출 조건을 분석해 드립니다."
-draft: false
+draft: true
 cover:
   image: "leekangin-transfer-market-2026-worldcup-thumb.webp"
   alt: "이강인 2026 이적설 진짜 행선지는? 빅클럽 3곳 완전 정리 썸네일"

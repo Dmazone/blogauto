@@ -6,7 +6,7 @@ tags: ["모니터 조명 스크린바", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "눈 피로를 줄이고 데스크테리어를 완성하는 2026 모니터 조명 스크린바 추천 TOP3 비교 가이드입니다. 비대칭 광학 설계, 무선 컨트롤러 유무, 가격대별 최적 모델 스펙을 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "monitor-light-bar-screenbar-top3-2026-thumb.webp"
   alt: "모니터 조명 스크린바 TOP3 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["미니 온풍기 팬히터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "아침저녁 쌀쌀해진 환절기와 가을 캠핑 시즌을 대비해 전기요금 부담 없이 즉각적인 온기를 전하는 미니 온풍기·팬히터 TOP3 스펙 비교와 선택 가이드."
-draft: false
+draft: true
 cover:
   image: "portable-ptc-fan-heater-top3-2026-thumb.webp"
   alt: "2026 캠핑 가정용 팬히터 TOP3 추천 썸네일"

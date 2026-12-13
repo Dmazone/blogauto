@@ -6,7 +6,7 @@ tags: ["2026 US오픈 결승", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 US 오픈 테니스 남자 단식 결승전 결과와 얀니크 신네르의 우승 비결을 완벽 분석합니다. 결승전 명장면과 전술적 승부처를 지금 바로 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "us-open-2026-sinner-final-victory-analysis-thumb.webp"
   alt: "2026 US오픈 결승 신네르 완승 비결 3가지 썸네일"

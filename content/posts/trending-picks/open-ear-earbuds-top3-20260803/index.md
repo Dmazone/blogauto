@@ -6,7 +6,7 @@ tags: ["오픈형 무선 이어폰", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "여름철 귀 건강과 야외 러닝 트렌드로 급상승 중인 오픈형 무선 이어폰 TOP3 추천. QCY, 샥즈, 보스 가격대별 비교와 필수 체크포인트 안내."
-draft: false
+draft: true
 cover:
   image: "open-ear-earbuds-top3-20260803-thumb.webp"
   alt: "오픈형 무선 이어폰 TOP3 3만원대 가성비 비교 썸네일"

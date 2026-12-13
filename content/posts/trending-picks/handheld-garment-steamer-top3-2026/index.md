@@ -6,7 +6,7 @@ tags: ["핸디형 스팀다리미", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "가을 환절기 필수템 핸디형 스팀다리미 추천 TOP3 스펙 비교! 빠른 예열, 누수 방지, 연속 분사 기능을 갖춘 가성비 모델을 한눈에 확인하고 바쁜 아침 1분 만에 구김 없는 깔끔한 출근 룩을 완성하세요."
-draft: false
+draft: true
 cover:
   image: "handheld-garment-steamer-top3-2026-thumb.webp"
   alt: "핸디형 스팀다리미 TOP3 비교 추천 썸네일"

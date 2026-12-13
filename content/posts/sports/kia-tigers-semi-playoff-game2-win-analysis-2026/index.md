@@ -6,7 +6,7 @@ tags: ["KIA 준플레이오프 2차전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 준플레이오프 2차전에서 KIA 타이거즈가 LG를 6-3으로 꺾고 2연승을 질주했습니다. 역대 PO 진출 확률 100%를 잡은 3가지 결정적 승부처와 3차전 전망을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "kia-tigers-semi-playoff-game2-win-analysis-2026-thumb.webp"
   alt: "KIA 2연승 진짜 PO 갈까? 승부처 3가지 썸네일"

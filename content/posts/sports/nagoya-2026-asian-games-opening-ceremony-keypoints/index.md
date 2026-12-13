@@ -6,7 +6,7 @@ tags: ["2026 나고야 아시안게임 개막식", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "오늘(2026년 9월 19일) 막을 올린 2026 아이치·나고야 아시안게임 개막식 일정, 주요 관전 포인트, 중계 채널 및 한국 선수단 입장 순서를 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "nagoya-2026-asian-games-opening-ceremony-keypoints-thumb.webp"
   alt: "2026 나고야 아시안게임 개막식 핵심 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["이동식 스마트 모니터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 대세로 자리 잡은 이동식 스마트 모니터(삼탠바이미) 추천 TOP3 스펙 비교! 32인치부터 43인치 4K 모델까지 원룸·침실 필수 OTT 스크린을 예산대별로 확인하고 실패 없이 선택하세요."
-draft: false
+draft: true
 cover:
   image: "movable-smart-monitor-top3-2026-thumb.webp"
   alt: "2026 이동식 스마트 모니터 TOP3 추천 썸네일"

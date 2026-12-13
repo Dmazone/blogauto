@@ -6,7 +6,7 @@ tags: ["2026 월드컵", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 월드컵부터 48개국으로 확대되며 완전히 바뀌는 32강 진출 조건과 탈락 규칙 핵심만 요약! 복잡한 조별리그 방식을 쉽게 이해하고 경기 일정을 200% 즐기세요."
-draft: false
+draft: true
 cover:
   image: "worldcup-2026-format-32games-change-thumb.webp"
   alt: "2026 월드컵 바뀌는 32강 방식 완벽 정리 썸네일"

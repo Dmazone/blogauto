@@ -6,7 +6,7 @@ tags: ["맥세이프 보조배터리", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 최신 Qi2 표준 지원 맥세이프 보조배터리 TOP3 스펙 비교 및 발열·충전속도별 추천 가이드"
-draft: false
+draft: true
 cover:
   image: "magsafe-powerbank-top3-20260807-thumb.webp"
   alt: "2026 맥세이프 보조배터리 TOP3 비교 추천 썸네일"

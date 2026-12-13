@@ -6,7 +6,7 @@ tags: ["온열 데스크패드", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "10월 환절기 손 시림을 해결해 줄 온열 데스크패드 추천 TOP3 스펙 비교! 자동 전원 차단 안전장치, 전자파 차단, 방수 가죽 마감 기준 예산대별 최적의 모델과 필수 체크포인트를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "heated-desk-pad-top3-2026-thumb.webp"
   alt: "2026 온열 데스크패드 TOP3 비교 추천 썸네일"

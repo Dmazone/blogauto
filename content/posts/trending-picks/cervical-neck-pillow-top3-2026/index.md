@@ -119,10 +119,4 @@ hiddenInHomeList: false
 
 ## 구매 링크
 
-- [코멧 홈 3D 메모리폼 경추베개 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%BD%94%EB%A9%A7%20%ED%99%88%203D%20%EB%A9%94%EB%AA%A8%EB%A6%AC%ED%8F%BC%20%EA%B2%BD%EC%B6%94%EB%B2%A0%EA%B0%9C&sourceType=affiliate&trackingCode=AF8691300)
-- [무로 쿨쿨넨네 3D 고밀도 메모리폼 경추 베개 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EB%AC%B4%EB%A1%9C%20%EC%BF%A8%EC%BF%A8%EB%84%A8%EB%84%A4%203D%20%EA%B3%A0%EB%B0%80%EB%8F%84%20%EB%A9%94%EB%AA%A8%EB%A6%AC%ED%8F%BC%20%EA%B2%BD%EC%B6%94%20%EB%B2%A0%EA%B0%9C&sourceType=affiliate&trackingCode=AF8691300)
-- [넥닥터 높이조절 경추 베개 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EB%84%A5%EB%8B%A5%ED%84%B0%20%EB%86%92%EC%9D%B4%EC%A1%B0%EC%A0%88%20%EA%B2%BD%EC%B6%94%20%EB%B2%A0%EA%B0%9C&sourceType=affiliate&trackingCode=AF8691300)
-
-> 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-
 #트렌드상품 #기능성경추베개 #경추베개추천 #메모리폼베개 #거북목베개 #수면템 #겨울침구추천

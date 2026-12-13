@@ -6,7 +6,7 @@ tags: ["김민재 훈련불참", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "김민재 축구대표팀 훈련 불참과 작심 발언 논란의 배경, 부상 여부 및 우즈벡전 출전 가능성 등 가을 A매치 핵심 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kim-min-jae-training-absence-controversy-2026-thumb.webp"
   alt: "김민재 훈련불참 진짜 갈등일까? 3가지 쟁점 썸네일"

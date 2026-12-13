@@ -6,7 +6,7 @@ tags: ["썬더볼트4 도킹스테이션", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "맥북 및 최신 노트북 멀티 디스플레이와 100W 초고속 충전을 케이블 하나로 끝내는 썬더볼트4 도킹스테이션 TOP3 추천! 발열 제어와 4K 144Hz 듀얼 모니터 지원 스펙을 완벽 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "thunderbolt4-usb4-docking-station-top3-2026-thumb.webp"
   alt: "썬더볼트4 도킹스테이션 TOP3 비교 썸네일"

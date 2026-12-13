@@ -6,7 +6,7 @@ tags: ["다저스 NLCS 오타니", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 MLB 다저스 NLCS 진출 확정 속 침묵한 오타니 쇼헤이의 타격 부진 원인과 밀워키전 반등 시나리오를 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "dodgers-nlcs-2026-ohtani-slump-analysis-thumb.webp"
   alt: "다저스 NLCS 진출, 오타니 부진 진짜 이유는? 썸네일"

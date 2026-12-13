@@ -6,7 +6,7 @@ tags: ["스마트 플러그", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "실시간 전력 측정부터 원격 제어까지 지원하는 스마트 플러그 인기 TOP3 스펙을 비교합니다. 전기세 절감과 Matter 스마트홈 연동에 최적화된 예산대별 추천 모델을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "smart-plug-energy-monitor-top3-2026-thumb.webp"
   alt: "2026 스마트 플러그 추천 TOP3 비교 썸네일"

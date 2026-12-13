@@ -6,7 +6,7 @@ tags: ["한국 월드컵 최종 명단, 2026 월드컵 한국, 국가대표 26�
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 월드컵 한국 최종 명단, 과연 누가 뽑힐까? 고지대 적응, 세대교체, 팀워크 등 도전 과제와 역대급 조 편성 기회 속, 홍명보호 26인 예측과 원정 8강 가능성을 심층 분석합니다."
-draft: false
+draft: true
 cover:
   image: "korea-worldcup-squad-2026-thumb.webp"
   alt: "한국 월드컵 26인 최종 명단: 진짜 누가 뽑힐까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["KBO 순위", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "역대 최단기간 500만 관중을 돌파한 2026 KBO 순위 싸움 핵심 분석! LG, KT, 삼성의 선두 경쟁 관전 포인트와 직관 티켓팅 성공 팁까지 독자분들을 위해 진짜 핵심만 모아 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-5million-attendance-top3-race-thumb.webp"
   alt: "KBO 500만 관중 돌파, 2026 순위 싸움 완전 정리 썸네일"

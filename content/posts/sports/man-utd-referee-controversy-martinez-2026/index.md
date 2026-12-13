@@ -6,7 +6,7 @@ tags: ["맨유 오심 논란", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "맨유 리산드로 마르티네스가 판정에 격분한 진짜 이유와 논란의 판정 장면, 텐 하흐 감독의 반응 및 향후 리그 판도 영향을 핵심만 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "man-utd-referee-controversy-martinez-2026-thumb.webp"
   alt: "맨유 오심 논란, 진짜 편파 판정일까? 썸네일"

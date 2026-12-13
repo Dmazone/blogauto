@@ -6,7 +6,7 @@ tags: ["풀알루미늄 기계식 키보드", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "5~10만 원대로 종결하는 가성비 풀알루미늄 기계식 키보드 TOP3 비교. 조약돌 도각거리는 타건감과 저소음 옵션, 3모드 무선 연결 스펙을 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "custom-aluminum-mechanical-keyboard-top3-2026-thumb.webp"
   alt: "가성비 풀알루미늄 키보드 TOP3 썸네일"

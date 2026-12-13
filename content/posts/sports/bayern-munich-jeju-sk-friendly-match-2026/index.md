@@ -6,7 +6,7 @@ tags: ["바이에른 뮌헨 제주 방한", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 2일 김민재와 바이에른 뮌헨 선수단이 사상 첫 제주 입성을 완료했습니다. 8월 4일 제주SK전 맞대결 일정과 관전 포인트 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "bayern-munich-jeju-sk-friendly-match-2026-thumb.webp"
   alt: "바이에른 뮌헨 제주 방한! 친선전 핵심 관전포인트 3가지 썸네일"

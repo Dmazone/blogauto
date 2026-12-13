@@ -6,7 +6,7 @@ tags: ["스마트링 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "24시간 수면 및 건강 관리가 가능한 2026 스마트링 추천 TOP3를 공개합니다. 삼성 갤럭시 링부터 어메이즈핏, 링케 등 대표 모델의 가격, 배터리 라이프, 주요 측정 스펙을 한눈에 비교하고 최적의 웨어러블 링을 선택해 보세요."
-draft: false
+draft: true
 cover:
   image: "smart-ring-health-tracker-top3-2026-thumb.webp"
   alt: "2026 스마트링 추천 TOP3 성능 비교 썸네일"

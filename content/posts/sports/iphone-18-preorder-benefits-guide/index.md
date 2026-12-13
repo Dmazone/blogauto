@@ -6,7 +6,7 @@ tags: ["아이폰18 사전예약", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 9월 공개된 아이폰18 사전예약 일정과 통신 3사 및 자급제 혜택을 비교 정리합니다. 가장 저렴하게 구매하는 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "iphone-18-preorder-benefits-guide-thumb.webp"
   alt: "아이폰18 사전예약 혜택 3가지 썸네일"

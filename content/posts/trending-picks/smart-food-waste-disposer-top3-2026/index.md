@@ -6,7 +6,7 @@ tags: ["음식물처리기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 가장 많이 팔리는 스마트 음식물쓰레기 처리기 TOP3를 가격·용량·소음·냄새 기준으로 비교합니다. 가성비부터 프리미엄까지 한 번에 정리."
-draft: false
+draft: true
 cover:
   image: "smart-food-waste-disposer-top3-2026-thumb.webp"
   alt: "2026 스마트 음식물쓰레기 처리기 TOP3"

@@ -6,7 +6,7 @@ tags: ["AI 보이스레코더", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "통화 녹음부터 실시간 회의록 요약까지 지원하는 AI 보이스레코더 추천 TOP3 스펙 비교와 예산별 선택 가이드입니다. 정확한 STT와 휴대성을 갖춘 최신 인기 모델을 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "ai-voice-recorder-top3-2026-thumb.webp"
   alt: "AI 보이스레코더 추천 TOP3 회의요약 썸네일"

@@ -6,7 +6,7 @@ tags: ["손흥민 LAFC 출전시간", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 7월 23일 LAFC 도스 산토스 감독이 공개한 손흥민 출전시간 조절 및 체력 관리 방침과 8월 강행군 속 기용 전략 분석."
-draft: false
+draft: true
 cover:
   image: "lafc-son-heung-min-playing-time-management-2026-thumb.webp"
   alt: "손흥민 LAFC 출전시간 제한 조치 감독이 밝힌 3가지 이유 썸네일"

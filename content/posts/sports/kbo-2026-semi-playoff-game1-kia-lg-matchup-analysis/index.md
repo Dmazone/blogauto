@@ -6,7 +6,7 @@ tags: ["KIA LG 준플레이오프 1차전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 10월 17일 개막하는 KBO 준플레이오프 1차전 KIA 타이거즈와 LG 트윈스 맞대결의 선발 매치업, 핵심 관전 포인트 및 승부 예측을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-semi-playoff-game1-kia-lg-matchup-analysis-thumb.webp"
   alt: "KIA LG 준플레이오프 1차전 진짜 승자는? 썸네일"

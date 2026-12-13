@@ -6,7 +6,7 @@ tags: ["2026 월드컵 16강 경우의 수", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 16강 진출을 위한 대한민국 대표팀의 조별리그 잔여 경기 경우의 수를 완전 정리해 드립니다. 멕시코전 패배 이후 최종전 스코어별 시나리오와 실시간 조 순위 분석을 통해 16강 진출 가능성을 팩트 기반으로 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "korea-worldcup-2026-scenarios-round16-thumb.webp"
   alt: "2026 월드컵 16강 경우의 수 완전 정리: 한국 진짜 올라갈까 썸네일"

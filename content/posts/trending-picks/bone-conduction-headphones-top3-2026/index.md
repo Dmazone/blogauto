@@ -6,7 +6,7 @@ tags: ["골전도 블루투스 이어폰", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "귀를 막지 않아 야외 러닝과 운동 시 안전한 골전도 블루투스 이어폰 추천 가이드입니다. 음질, 방수 등급, 가성비 스펙을 비교해 최적의 모델을 찾아보세요."
-draft: false
+draft: true
 cover:
   image: "bone-conduction-headphones-top3-2026-thumb.webp"
   alt: "골전도 블루투스 이어폰 TOP3 비교 추천 썸네일"

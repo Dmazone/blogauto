@@ -6,7 +6,7 @@ tags: ["해외축구 이적시장 마감", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 31일 유럽 주요 리그 여름 이적시장 마감 시한과 막판 성사될 핵심 빅딜 및 리그별 마감 시간을 한눈에 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "europe-football-transfer-deadline-2026-last-deals-thumb.webp"
   alt: "해외축구 이적시장 마감 진짜 놓치면 안 될 3가지 썸네일"

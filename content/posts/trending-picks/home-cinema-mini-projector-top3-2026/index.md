@@ -6,7 +6,7 @@ tags: ["홈시네마 미니 프로젝터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "12월 겨울 집콕과 연말 홈파티를 위한 홈시네마 미니 프로젝터 추천 TOP3! 투사 밝기, 해상도, 자동 화면 보정, 가격대와 구매 체크포인트를 한눈에 비교합니다."
-draft: false
+draft: true
 cover:
   image: "home-cinema-mini-projector-top3-2026-thumb.webp"
   alt: "홈시네마 미니 프로젝터 추천 TOP3 비교 썸네일"

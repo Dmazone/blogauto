@@ -6,7 +6,7 @@ tags: ["전동 모션데스크 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "전동 모션데스크 추천 TOP3 스펙 비교! 흔들림 없는 듀얼모터부터 가성비 모델까지 예산대별 완벽 가이드."
-draft: false
+draft: true
 cover:
   image: "standing-motion-desk-top3-2026-thumb.webp"
   alt: "전동 모션데스크 추천 TOP3 비교 썸네일"

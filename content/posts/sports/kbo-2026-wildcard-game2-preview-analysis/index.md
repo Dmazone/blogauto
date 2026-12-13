@@ -6,7 +6,7 @@ tags: ["2026 와일드카드 2차전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 포스트시즌 와일드카드 2차전 끝장 승부! 1차전 업셋 이후 벼랑 끝에 선 양 팀의 선발 투수 매치업, 불펜 총력전 및 준플레이오프 진출 시나리오를 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-wildcard-game2-preview-analysis-thumb.webp"
   alt: "2026 와일드카드 2차전 진짜 승자는? 썸네일"

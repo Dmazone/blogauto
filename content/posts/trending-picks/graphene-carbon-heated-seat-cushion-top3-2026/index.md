@@ -6,7 +6,7 @@ tags: ["탄소 온열 방석", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "사무실 오피스와 재택근무 의자에서 전자파·화재 걱정 없이 엉덩이를 따뜻하게 덥혀주는 2026년 최신 탄소 온열 방석 추천 TOP3 스펙과 가성비 모델을 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "graphene-carbon-heated-seat-cushion-top3-2026-thumb.webp"
   alt: "탄소 온열 방석 추천 TOP3 비교 썸네일"

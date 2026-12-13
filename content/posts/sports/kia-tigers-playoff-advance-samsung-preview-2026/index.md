@@ -6,7 +6,7 @@ tags: ["KIA 플레이오프 진출", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 10월 20일 준PO 3연승 스윕으로 플레이오프 진출을 확정한 KIA 타이거즈와 삼성 라이온즈의 PO 1차전 전력 비교 및 시리즈 관전 포인트를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kia-tigers-playoff-advance-samsung-preview-2026-thumb.webp"
   alt: "KIA 플레이오프 진출, KS 티켓 잡을까? 썸네일"

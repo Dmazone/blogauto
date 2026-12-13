@@ -6,7 +6,7 @@ tags: ["8극 스마트 체중계", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "여름철 홈트와 정밀 다이어트를 위해 손잡이형 8전극으로 상·하체 체지방과 근육량을 세밀하게 측정하는 2026 인기 8극 스마트 체중계 TOP3 추천 및 핵심 스펙 비교 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "smart-body-fat-scale-top3-2026-thumb.webp"
   alt: "8극 스마트 체중계 TOP3 가성비 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["월드컵 득점왕", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 16강 돌입! 메시와 음바페의 역대급 골든부트 레이스 현황과 경기 데이터 기반 득점왕 예측 분석."
-draft: false
+draft: true
 cover:
   image: "worldcup-2026-golden-boot-race-messi-mbappe-thumb.webp"
   alt: "메시 음바페 월드컵 득점왕 경쟁, 2026 골든부트는 누구? 썸네일"

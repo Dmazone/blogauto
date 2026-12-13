@@ -1,7 +1,7 @@
 ---
 title: "2026 FIFA 월드컵 한국 대표팀, 16강 넘을 수 있을까"
 date: 2026-05-21T08:55:00+09:00
-draft: false
+draft: true
 slug: "worldcup-2026-korea-preview"
 description: "2026 FIFA 월드컵이 미국·캐나다·멕시코에서 열린다. 48개국으로 확대된 사상 최대 규모 대회에서 한국 대표팀의 전력, 조편성, 8강 가능성을 분석한다."
 categories: ["스포츠"]

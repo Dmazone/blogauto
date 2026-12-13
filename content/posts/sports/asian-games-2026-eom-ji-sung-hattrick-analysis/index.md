@@ -6,7 +6,7 @@ tags: ["엄지성 해트트릭", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 나고야 아시안게임 축구 카타르전에서 터진 엄지성의 해트트릭 분석과 한국 대표팀의 대회 4연패 도전 전망, 전술 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "asian-games-2026-eom-ji-sung-hattrick-analysis-thumb.webp"
   alt: "엄지성 해트트릭 진짜 4연패 갈까? 썸네일"

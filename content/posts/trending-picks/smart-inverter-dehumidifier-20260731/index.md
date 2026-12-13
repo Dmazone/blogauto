@@ -6,7 +6,7 @@ tags: ["스마트 인버터 제습기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 7월 폭염과 고습도 시즌을 이겨낼 스마트 인버터 제습기 TOP3 추천! LG, 위닉스, 샤오미 대표 모델 스펙 비교와 예산대별 최적의 선택 포인트를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "smart-inverter-dehumidifier-20260731-thumb.webp"
   alt: "2026 인버터 제습기 TOP3 추천 비교 썸네일"

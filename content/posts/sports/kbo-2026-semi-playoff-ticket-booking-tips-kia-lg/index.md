@@ -6,7 +6,7 @@ tags: ["2026 준플레이오프 예매", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 준플레이오프 KIA 대 LG 티켓 예매 일정과 좌석 배치도, 취소표 공략법을 정리했습니다. NOL 티켓 성공 확률을 높이는 3가지 핵심 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-semi-playoff-ticket-booking-tips-kia-lg-thumb.webp"
   alt: "2026 준플레이오프 예매 성공 3가지 숨은 팁 썸네일"

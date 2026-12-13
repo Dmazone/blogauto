@@ -6,7 +6,7 @@ tags: ["Qi2 폴더블 무선 충전기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 최신 Qi2 인증 폴더블 3in1 무선 충전기 TOP3 스펙 비교와 발열 제어 팁. 스마트폰·워치·이어폰을 한 번에 끝내는 휴대용 종결템 가이드."
-draft: false
+draft: true
 cover:
   image: "qi2-foldable-wireless-charger-top3-2026-thumb.webp"
   alt: "Qi2 폴더블 충전기 TOP3 추천 비교 썸네일"

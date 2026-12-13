@@ -6,7 +6,7 @@ tags: ["FC서울 김진수 K리그1 MVP", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "10년 만에 K리그1 우승을 이끈 FC서울 주장 김진수의 시즌 MVP 도전 배경, 경쟁 구도, 대관식 이후 핵심 관전 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "fc-seoul-kim-jin-soo-kleague1-mvp-2026-thumb.webp"
   alt: "FC서울 김진수 K리그1 MVP, 10년 만의 우승 뒤 진짜 변수? 썸네일"

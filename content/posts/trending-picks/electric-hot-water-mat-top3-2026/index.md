@@ -118,10 +118,4 @@ hiddenInHomeList: false
 
 ## 구매 링크
 
-- [한일전기 포근 온수 매트 PWM-2000DB 쿠팡에서 보기](https://www.coupang.com/np/search?q=%ED%95%9C%EC%9D%BC%EC%A0%84%EA%B8%B0%20%ED%8F%AC%EA%B7%BC%20%EC%98%A8%EC%88%98%20%EB%A7%A4%ED%8A%B8%20PWM-2000DB&sourceType=affiliate&trackingCode=AF8691300)
-- [일월 숲속애 온수 매트 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EC%9D%BC%EC%9B%94%20%EC%88%B2%EC%86%8D%EC%95%A0%20%EC%98%A8%EC%88%98%20%EB%A7%A4%ED%8A%B8&sourceType=affiliate&trackingCode=AF8691300)
-- [경동나비엔 나비엔메이트 슬림 숙면매트 온수 EMW520 쿠팡에서 보기](https://www.coupang.com/np/search?q=%EA%B2%BD%EB%8F%99%EB%82%98%EB%B9%84%EC%97%94%20%EB%82%98%EB%B9%84%EC%97%94%EB%A9%94%EC%9D%B4%ED%8A%B8%20%EC%8A%AC%EB%A6%BC%20%EC%88%99%EB%A9%B4%EB%A7%A4%ED%8A%B8%20%EC%98%A8%EC%88%98%20EMW520&sourceType=affiliate&trackingCode=AF8691300)
-
-> 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-
 #트렌드상품 #전기온수매트 #온수매트추천 #분리난방온수매트 #겨울난방가전 #숙면템 #한파대비

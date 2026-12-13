@@ -6,7 +6,7 @@ tags: ["독일 월드컵 탈락", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵에서 파라과이에 패해 32강 탈락한 독일 축구 대표팀의 진짜 패인과 감독 경질론 찬반 양론을 완벽하게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "germany-worldcup-2026-shock-elimination-sack-thumb.webp"
   alt: "독일 월드컵 탈락 진짜 이유! 2026 경질론 완전 정리 썸네일"

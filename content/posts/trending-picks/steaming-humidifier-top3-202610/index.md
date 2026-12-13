@@ -6,7 +6,7 @@ tags: ["가열식 가습기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "10월 환절기 건조함과 위생 걱정을 한 번에 해결하는 가열식 가습기 추천 TOP3 스펙 비교 및 예산별 구매 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "steaming-humidifier-top3-202610-thumb.webp"
   alt: "가열식 가습기 TOP3 추천 비교 썸네일"

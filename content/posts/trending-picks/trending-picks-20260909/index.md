@@ -6,7 +6,7 @@ tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "지금 가장 인기 있는 트렌드 상품 TOP3를 비교·추천합니다."
-draft: false
+draft: true
 cover:
   image: "trending-picks-20260909-thumb.webp"
   alt: "트렌드 상품 추천 TOP3 썸네일"

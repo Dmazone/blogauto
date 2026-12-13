@@ -6,7 +6,7 @@ tags: ["가정용 혈압계 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "겨울철 혈압 관리를 위한 가정용 혈압계 추천 TOP3! 오므론, 인바디, 위딩스 블루투스 모델의 정확도, 커프 착용감, 가격대별 스펙을 한눈에 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "bluetooth-blood-pressure-monitor-top3-2026-thumb.webp"
   alt: "2026 가정용 혈압계 추천 TOP3 스펙 비교 썸네일"

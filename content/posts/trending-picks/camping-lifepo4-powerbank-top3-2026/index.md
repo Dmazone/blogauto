@@ -6,7 +6,7 @@ tags: ["캠핑 리튬인산철 파워뱅크", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "10월 가을 단풍·차박 시즌 전기요 가동 필수템! 화재 걱정 없는 리튬인산철 파워뱅크 TOP3 스펙 비교와 용량별 가성비 추천 가이드."
-draft: false
+draft: true
 cover:
   image: "camping-lifepo4-powerbank-top3-2026-thumb.webp"
   alt: "캠핑 파워뱅크 추천 TOP3 비교 썸네일"

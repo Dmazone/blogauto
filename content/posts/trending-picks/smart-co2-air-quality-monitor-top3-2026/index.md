@@ -6,7 +6,7 @@ tags: ["가정용 이산화탄소 측정기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "겨울철 실내 환기 필수템 가정용 이산화탄소 측정기 추천 TOP3를 비교했습니다. NDIR 센서 정확도, 가격대, 스마트홈 연동까지 한눈에 확인하고 현명하게 선택하세요."
-draft: false
+draft: true
 cover:
   image: "smart-co2-air-quality-monitor-top3-2026-thumb.webp"
   alt: "2026 가정용 CO2 측정기 추천 TOP3 비교 썸네일"

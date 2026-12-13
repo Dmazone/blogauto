@@ -6,7 +6,7 @@ tags: ["프로야구 폭염 취소", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 KBO 사상 초유의 '폭염 브레이크' 발령! 주말 15경기 전면 취소 이유, 11일 리그 재개 일정 및 야구팬 예매 환불 정보 완벽 정리."
-draft: false
+draft: true
 cover:
   image: "kbo-heatwave-cancellation-2026-schedule-change-thumb.webp"
   alt: "프로야구 폭염 취소 사태! KBO 주말 경기 취소 3가지 파장 썸네일"

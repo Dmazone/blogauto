@@ -6,7 +6,7 @@ tags: ["스마트 홈캠 펫캠", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "반려동물 모니터링과 여름철 빈집 보안을 위한 2026 스마트 AI 홈캠·펫캠 TOP3 완벽 비교 가이드. 화질, 프라이버시 셔터, 가성비별 추천 제품과 구매 체크포인트를 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "smart-ai-home-cam-top3-2026-thumb.webp"
   alt: "2026 홈캠 펫캠 TOP3 추천 비교 썸네일"

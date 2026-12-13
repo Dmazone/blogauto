@@ -6,7 +6,7 @@ tags: ["UCL 대진 확정", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026-27 UEFA 챔피언스리그 대진 추첨 결과 확정! 아틀레티코 마드리드 이강인과 바이에른 뮌헨 김민재의 별들의 전쟁 맞대결 관전 포인트와 전체 대진표를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ucl-2026-draw-lee-kang-in-kim-min-jae-derby-thumb.webp"
   alt: "UCL 대진 확정, 韓 더비 승자는? 썸네일"

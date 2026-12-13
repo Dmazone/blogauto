@@ -6,7 +6,7 @@ tags: ["포터블 모니터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "노트북 듀얼 스크린부터 덱스, 콘솔 게임까지 케이블 하나로 끝내는 2026 가성비·고화질 포터블 모니터 TOP3 스펙 비교 및 예산별 추천 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "portable-monitor-top3-20260824-thumb.webp"
   alt: "2026 포터블 모니터 TOP3 추천 비교 썸네일"

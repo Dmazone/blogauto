@@ -6,7 +6,7 @@ tags: ["마그네틱 듀얼 손난로 보조배터리", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 쌀쌀해진 환절기 필수템! 자석으로 붙였다 떼어 양손에 쓰는 마그네틱 듀얼 분리형 손난로 보조배터리 추천 TOP3 스펙 비교, 예산별 선택 가이드와 구매 전 체크포인트를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "magnetic-dual-hand-warmer-top3-2026-thumb.webp"
   alt: "마그네틱 듀얼 손난로 추천 TOP3 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["한화 9점차 대역전승", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 21일 0-9 열세를 뒤집고 15-11 기적의 대역전승을 거둔 한화 이글스! 타선 폭발과 불펜 반전의 숨은 결정적 비결 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hanwha-eagles-comeback-miracle-analysis-2026-thumb.webp"
   alt: "한화 9점차 대역전승, 진짜 반전 비결 3가지 썸네일"

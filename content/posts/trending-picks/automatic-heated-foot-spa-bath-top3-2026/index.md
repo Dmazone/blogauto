@@ -6,7 +6,7 @@ tags: ["온열 족욕기 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "11월 추위와 수족냉증 해결을 위한 건식·습식 온열 족욕기 추천 TOP3! 제스파, 에버조이, 휴플러스 인기 모델의 스펙, 가격대, 관리 편의성을 한눈에 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "automatic-heated-foot-spa-bath-top3-2026-thumb.webp"
   alt: "2026 온열 족욕기 추천 TOP3 건식 습식 비교 썸네일"

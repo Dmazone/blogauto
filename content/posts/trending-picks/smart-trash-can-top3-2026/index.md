@@ -6,7 +6,7 @@ tags: ["스마트 쓰레기통", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "여름철 악취와 초파리 고민을 한 번에 해결해 줄 스마트 쓰레기통 TOP3 추천! 모션센서 자동개폐부터 봉투 자동 묶음·밀봉 기능까지 스펙, 가격, 핵심 포인트를 비교하고 가성비 최적의 모델을 찾아드립니다."
-draft: false
+draft: true
 cover:
   image: "smart-trash-can-top3-2026-thumb.webp"
   alt: "2026 스마트 쓰레기통 TOP3 추천 비교 썸네일"

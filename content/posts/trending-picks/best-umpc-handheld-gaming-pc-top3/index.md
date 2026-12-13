@@ -6,7 +6,7 @@ tags: ["UMPC 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "최신 고성능 휴대용 게이밍 PC UMPC 추천 TOP3 스펙 비교와 예산별 맞춤 선택 가이드입니다. 휴대성과 그래픽 성능, 배터리 효율까지 꼼꼼히 따져보고 내게 딱 맞는 기기를 찾아보세요."
-draft: false
+draft: true
 cover:
   image: "best-umpc-handheld-gaming-pc-top3-thumb.webp"
   alt: "UMPC 추천 TOP3 성능 가성비 완벽 비교 썸네일"

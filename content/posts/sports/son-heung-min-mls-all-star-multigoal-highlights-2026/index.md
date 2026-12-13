@@ -6,7 +6,7 @@ tags: ["손흥민 MLS 올스타전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 7월 30일 열린 MLS 올스타전에서 손흥민이 멕시코 리가 MX를 상대로 멀티골을 터뜨리며 팀의 승리를 이끌었습니다. 경기 주요 하이라이트와 외신 평점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "son-heung-min-mls-all-star-multigoal-highlights-2026-thumb.webp"
   alt: "손흥민 MLS 올스타전 2골 폭발! 진짜 대박인 이유 썸네일"

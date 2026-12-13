@@ -6,7 +6,7 @@ tags: ["노르웨이 브라질", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 최대 이변! 노르웨이가 브라질을 꺾고 8강에 진출한 전술적 비결과 홀란드의 가성비 축구를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "norway-brazil-shock-haaland-quarterfinals-2026-thumb.webp"
   alt: "노르웨이 브라진 격파 8강 진출, 진짜 비결 완전 정리 썸네일"

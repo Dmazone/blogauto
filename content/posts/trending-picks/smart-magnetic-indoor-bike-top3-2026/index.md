@@ -6,7 +6,7 @@ tags: ["실내자전거 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "11월 초겨울 홈트 필수템 실내자전거 추천 TOP3 비교. 아파트 층간소음 걱정 없는 마그네틱 무소음 설계와 즈위프트·야핏 앱연동 모델별 스펙, 가격대별 최적의 선택 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "smart-magnetic-indoor-bike-top3-2026-thumb.webp"
   alt: "실내자전거 추천 TOP3 — 무소음 앱연동 비교 썸네일"

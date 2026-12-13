@@ -6,7 +6,7 @@ tags: ["2026 FIFA 월드컵 한국", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 FIFA 월드컵을 향한 한국 축구의 여정과 전망을 정리했습니다. 아시아 예선 성적부터 본선 대진, 주목할 선수들의 활약까지 한눈에 알아보세요."
-draft: false
+draft: true
 cover:
   image: "korea-world-cup-2026-challenge-thumb.webp"
   alt: "2026 FIFA 월드컵 한국의 도전, 결국 어떻게 됐나? 썸네일"

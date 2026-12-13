@@ -6,7 +6,7 @@ tags: ["무선 온열 눈 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "장시간 화면 시청으로 지친 눈을 위한 2026 무선 온열 눈 마사지기 추천 TOP3. 공기압 지압 강도와 온열 기능, 안구 보호 설계 및 예산대별 가성비 모델을 한눈에 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "heated-eye-massager-top3-2026-thumb.webp"
   alt: "눈 마사지기 추천 TOP3 온열 비교 썸네일"

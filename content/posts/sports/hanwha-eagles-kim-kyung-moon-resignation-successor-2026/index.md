@@ -6,7 +6,7 @@ tags: ["한화 김경문 사퇴", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "한화 이글스 김경문 감독과 손혁 단장이 2026 정규시즌 최종전 패배와 함께 전격 동반 사퇴했습니다. 퇴진 배경과 차기 사령탑 유력 후보군 핵심 분석."
-draft: false
+draft: true
 cover:
   image: "hanwha-eagles-kim-kyung-moon-resignation-successor-2026-thumb.webp"
   alt: "한화 김경문 사퇴, 진짜 후임 감독은? 썸네일"

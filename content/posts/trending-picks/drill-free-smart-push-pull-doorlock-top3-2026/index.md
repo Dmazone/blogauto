@@ -6,7 +6,7 @@ tags: ["무타공 지문인식 도어락", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "가을 이사철 필수템 무타공 지문인식 푸시풀 도어락 TOP3 스펙 비교와 10만원대 자가설치 팁을 확인하고 문 손상 없는 편리한 스마트홈 보안을 완성하세요."
-draft: false
+draft: true
 cover:
   image: "drill-free-smart-push-pull-doorlock-top3-2026-thumb.webp"
   alt: "무타공 지문인식 도어락 TOP3 추천 썸네일"

@@ -6,7 +6,7 @@ tags: ["3in1 무선충전기 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "스마트폰, 스마트워치, 무선 이어폰을 동시에 충전하는 2026년 인기 3in1 맥세이프 무선고속충전기 TOP3를 비교 분석합니다. 데스크 깔끔함과 고속 충전 속도를 한 번에 잡는 완벽 구매 가이드!"
-draft: false
+draft: true
 cover:
   image: "3in1-magsafe-wireless-charger-top3-2026-thumb.webp"
   alt: "3in1 맥세이프 무선충전기 TOP3 비교 썸네일"

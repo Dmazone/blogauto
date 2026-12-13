@@ -6,7 +6,7 @@ tags: ["GaN 접지 멀티 충전기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "노트북과 스마트폰을 동시에 빠르게 충전하는 2026 GaN 접지 멀티 충전기 TOP3 스펙 비교 및 예산별 추천 가이드입니다. 정전기 차단 접지 팁과 발열 제어 체크포인트까지 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "gan-multi-fast-charger-top3-2026-thumb.webp"
   alt: "GaN 초고속 멀티 충전기 TOP3 비교 썸네일"

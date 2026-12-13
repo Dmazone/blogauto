@@ -6,7 +6,7 @@ tags: ["캠핑용 파워뱅크", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "가을·겨울 차박과 노지 캠핑 필수템 캠핑용 파워뱅크 추천 TOP3 비교! 예산대별 최적 모델과 배터리 안전 스펙, 구매 전 필수 체크포인트를 한눈에 확인하고 합리적으로 선택하세요."
-draft: false
+draft: true
 cover:
   image: "best-portable-power-station-top3-2026-thumb.webp"
   alt: "2026 캠핑용 파워뱅크 TOP3 추천 썸네일"

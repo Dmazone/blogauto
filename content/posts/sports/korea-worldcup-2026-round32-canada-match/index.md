@@ -6,7 +6,7 @@ tags: ["캐나다 축구 전력", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 32강 토너먼트 유력 상대인 캐나다 축구 전력을 완벽 분석합니다. 핵심 선수와 전술, 홍명보호의 승리 공략법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "korea-worldcup-2026-round32-canada-match-thumb.webp"
   alt: "캐나다 축구 전력 완전 정리: 32강 맞대결 진짜 승자는? 썸네일"

@@ -6,7 +6,7 @@ tags: ["KT위즈 1위", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 KBO 리그 단독 선두로 뛰어오른 KT 위즈! 76일 만의 1위 탈환 배경과 고영표의 20이닝 연속 무실점 대기록 핵심 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kt-wiz-kbo-rank-1st-go-young-pyo-2026-thumb.webp"
   alt: "KT위즈 1위 탈환! 고영표 20이닝 무실점 대기록 썸네일"

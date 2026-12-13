@@ -6,7 +6,7 @@ tags: ["2026 MLB 포스트시즌", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 MLB 가을야구 와일드카드 시리즈가 개막했습니다. 양키스 대 레드삭스 라이벌전 등 주요 대진표와 경기 일정, 관전 포인트를 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "mlb-2026-wild-card-postseason-matchups-thumb.webp"
   alt: "2026 MLB 포스트시즌 와일드카드 대진 완전 정리 썸네일"

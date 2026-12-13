@@ -6,7 +6,7 @@ tags: ["2026 KBO 5위 싸움", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 KBO 정규시즌 막판 가을야구 막차 티켓을 둘러싼 5위 싸움이 초박빙입니다. 9월 잔여 일정 속 순위를 뒤흔들 3가지 핵심 변수와 포스트시즌 진출 시나리오를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kbo-2026-wildcard-race-key-variables-thumb.webp"
   alt: "2026 KBO 5위 싸움 숨은 변수 3가지 썸네일"

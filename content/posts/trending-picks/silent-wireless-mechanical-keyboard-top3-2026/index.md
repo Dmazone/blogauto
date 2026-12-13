@@ -6,7 +6,7 @@ tags: ["저소음 무선 기계식 키보드", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "사무실과 데스크테리어족 사이에서 대세로 떠오른 2026년 인기 저소음 무선 기계식 키보드 TOP3! 도각도각 쫀득한 타건감과 최신 가스켓 방음 스펙, 예산대별 가성비 모델을 한눈에 비교해보세요."
-draft: false
+draft: true
 cover:
   image: "silent-wireless-mechanical-keyboard-top3-2026-thumb.webp"
   alt: "2026 저소음 무선키보드 TOP3 추천 썸네일"

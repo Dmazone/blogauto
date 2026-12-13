@@ -6,7 +6,7 @@ tags: ["전동 독서대", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "버튼 하나로 목 통증과 거북목을 해결하는 전동 독서대 추천 TOP3를 비교합니다. 9월 수험생과 직장인을 위한 하중 지지력, 무소음 모터, 예산대별 가성비 모델을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "electric-book-stand-top3-2026-thumb.webp"
   alt: "전동 독서대 추천 TOP3 높낮이 조절 썸네일"

@@ -6,7 +6,7 @@ tags: ["김민재 헤더골", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 8일 바이에른 뮌헨 김민재의 애스턴 빌라전 프리시즌 선제 헤더골 활약상과 최근 불거진 맨유 이적설 속 주전 입지 전망을 완벽하게 분석합니다."
-draft: false
+draft: true
 cover:
   image: "kim-min-jae-bayern-munich-aston-villa-goal-2026-thumb.webp"
   alt: "김민재 뮌헨 헤더골 진짜 반등일까? 썸네일"

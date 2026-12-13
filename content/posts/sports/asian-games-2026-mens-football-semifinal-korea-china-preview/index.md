@@ -6,7 +6,7 @@ tags: ["아시안게임 축구 한중전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 나고야 아시안게임 남자 축구 4강 한국 대 중국 준결승 경기 시간, 전력 분석 및 4연속 금메달 도전을 좌우할 3가지 핵심 관전 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "asian-games-2026-mens-football-semifinal-korea-china-preview-thumb.webp"
   alt: "아시안게임 축구 한중전 3가지 변수 썸네일"

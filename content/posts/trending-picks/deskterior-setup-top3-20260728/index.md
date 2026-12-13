@@ -6,7 +6,7 @@ tags: ["데스크테리어", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 7월 SNS와 유튜브를 달군 인기 데스크테리어 추천 TOP3! 모니터 조명부터 무선 충전 매트까지 한눈에 스펙을 비교하고 내 책상 환경에 최적화된 가성비 데스크셋업 아이템을 찾아보세요."
-draft: false
+draft: true
 cover:
   image: "deskterior-setup-top3-20260728-thumb.webp"
   alt: "2026 데스크테리어 추천 TOP3 무선 셋업 썸네일"

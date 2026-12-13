@@ -6,7 +6,7 @@ tags: ["스마트 체중계", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "12월 연말 체중·체성분 관리 시즌에 주목받는 스마트 체중계 TOP3의 스펙 비교와 예산대별 추천, 구매 전 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "smart-body-fat-scale-top3-202612-thumb.webp"
   alt: "스마트 체중계 추천 TOP3, 1만~20만원대 진짜 비교 썸네일"

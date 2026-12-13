@@ -6,7 +6,7 @@ tags: ["이강인 아틀레티코 데뷔전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 9일 쿠팡플레이 시리즈 아틀레티코 마드리드 대 맨시티 경기 이강인 선발 라인업, 등번호 7번 출전 여부 및 중계 시청 방법을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "lee-kang-in-atletico-madrid-debut-vs-man-city-2026-thumb.webp"
   alt: "이강인 아틀레티코 7번 데뷔전! 맨시티전 중계 선발 라인업 총정리 썸네일"

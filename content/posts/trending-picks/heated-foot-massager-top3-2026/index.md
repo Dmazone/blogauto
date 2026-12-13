@@ -6,7 +6,7 @@ tags: ["온열 발마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "찬 바람 부는 환절기 수족냉증과 하루 피로를 녹여줄 2026 온열 발마사지기 TOP3 추천! 롤링 지압부터 공기압 마사지, 세탁 편의성까지 예산대별 완벽 비교 가이드로 인생 힐링템을 찾아보세요."
-draft: false
+draft: true
 cover:
   image: "heated-foot-massager-top3-2026-thumb.webp"
   alt: "2026 온열 발마사지기 TOP3 비교 썸네일"

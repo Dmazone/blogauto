@@ -6,7 +6,7 @@ tags: ["창문 로봇청소기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "아파트 창문 청소 고민 완벽 해결! 2026년 최신 인기의 스마트 창문 로봇청소기 TOP3 모델의 스펙, 흡입력, 자동 물분사 기능을 비교하고 예산별 추천 모델을 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "smart-window-cleaner-robot-top3-2026-thumb.webp"
   alt: "창문 로봇청소기 TOP3 추천 가성비 비교 썸네일"

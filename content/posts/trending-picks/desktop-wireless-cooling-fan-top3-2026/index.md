@@ -6,7 +6,7 @@ tags: ["탁상용 무선 냉풍기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "8월 한서에 꼭 필요한 탁상용 무선 냉풍기 TOP3 스펙 비교와 예산별 추천, 저소음·쿨링성능 선택 가이드까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "desktop-wireless-cooling-fan-top3-2026-thumb.webp"
   alt: "탁상용 무선 냉풍기 TOP3 추천 썸네일"

@@ -6,7 +6,7 @@ tags: ["신발건조기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "축축한 신발과 발냄새를 단번에 해결하는 2026 휴대용·스탠드형 신발살균건조기 TOP3 스펙 비교와 예산대별 가성비 추천 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "compact-shoe-dryer-sterilizer-top3-2026-thumb.webp"
   alt: "2026 신발건조기 추천 TOP3 비교 썸네일"

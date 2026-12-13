@@ -6,7 +6,7 @@ tags: ["복합식 가습기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "환절기 건조함과 세균 번식을 한 번에 잡는 2026 최신 복합식 가습기 TOP3를 비교합니다. 저소음·살균·대용량 핵심 스펙과 예산별 맞춤 추천을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "hybrid-humidifier-top3-2026-thumb.webp"
   alt: "2026 복합식 가습기 TOP3 추천 비교 썸네일"

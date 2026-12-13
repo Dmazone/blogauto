@@ -6,7 +6,7 @@ tags: ["류현진 9승", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "88일 침묵을 깨고 9승을 따낸 류현진의 부활 투구와 강백호의 30홈런! 4연승을 달린 한화 이글스의 극적인 가을야구 진출 시나리오를 핵심만 짚어드립니다."
-draft: false
+draft: true
 cover:
   image: "ryu-hyun-jin-9th-win-hanwha-fall-baseball-2026-thumb.webp"
   alt: "류현진 9승 반전, 한화 5강 갈까? 썸네일"

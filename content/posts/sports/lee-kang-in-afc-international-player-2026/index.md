@@ -6,7 +6,7 @@ tags: ["이강인 AFC 국제선수상", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "이강인이 AFC 어워즈 2026에서 사상 최초 2년 연속 올해의 국제선수상을 수상했습니다. 손흥민·김민재의 계보를 잇는 대기록과 아틀레티코 마드리드 활약상을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "lee-kang-in-afc-international-player-2026-thumb.webp"
   alt: "이강인 AFC 올해의 국제선수상 사상 첫 2연패 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 UEFA 슈퍼컵 PSG", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 UEFA 슈퍼컵 결승에서 PSG가 애스턴 빌라를 꺾고 2연패를 달성했습니다. 크바라츠켈리아와 두에의 활약, 승부를 가른 전술 포인트 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "psg-uefa-super-cup-2026-aston-villa-champions-thumb.webp"
   alt: "2026 UEFA 슈퍼컵 PSG 우승 비결 3가지 썸네일"

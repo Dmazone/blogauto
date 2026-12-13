@@ -6,7 +6,7 @@ tags: ["김민재 아스널전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 10월 22일 UCL 아스널전에서 김민재가 전반 45분 만에 교체된 진짜 이유 3가지를 전술 변화, 평점 및 현지 언론 반응, 향후 주전 경쟁 전망과 함께 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kim-min-jae-arsenal-sub-tactical-analysis-2026-thumb.webp"
   alt: "김민재 아스널전 45분 교체 진짜 이유 3가지 썸네일"

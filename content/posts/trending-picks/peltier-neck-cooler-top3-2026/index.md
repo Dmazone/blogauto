@@ -6,7 +6,7 @@ tags: ["넥에어컨 넥쿨러 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "한여름 폭염 필수템! 펠티어 반도체 냉각판이 탑재된 넥에어컨 및 넥쿨러 추천 TOP3 모델의 냉각 성능, 배터리 지속 시간, 착용감 스펙을 한눈에 비교하고 내게 맞는 제품을 찾아보세요."
-draft: false
+draft: true
 cover:
   image: "peltier-neck-cooler-top3-2026-thumb.webp"
   alt: "2026 넥에어컨 추천 TOP3 성능 비교 썸네일"

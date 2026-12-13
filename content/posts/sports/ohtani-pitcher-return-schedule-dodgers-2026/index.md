@@ -6,7 +6,7 @@ tags: ["오타니 투수 복귀", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 24일 LA 다저스 오타니 쇼헤이의 라이브 피칭 소화와 선발 등판 복귀 일정, 구속 회복 상태 및 포스트시즌 투타겸업 전략을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ohtani-pitcher-return-schedule-dodgers-2026-thumb.webp"
   alt: "오타니 투수 복귀 진짜 9월일까 썸네일"

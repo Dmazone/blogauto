@@ -6,7 +6,7 @@ tags: ["2026 월드컵 스페인 우승", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 북중미 월드컵 결승에서 스페인이 아르헨티나를 꺾고 우승했습니다. 페란 토레스의 극적 골과 메시의 라스트 댄스 결말을 완벽 분석합니다."
-draft: false
+draft: true
 cover:
   image: "spain-worldcup-2026-winner-ferran-torres-thumb.webp"
   alt: "2026 월드컵 스페인 우승의 3가지 이유 썸네일"

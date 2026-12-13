@@ -6,7 +6,7 @@ tags: ["접이식 파티션 히터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "10월 사무실 발 시림을 해결하는 접이식 파티션 히터 추천 TOP3! 무소음·탄소발열 스펙 비교와 화재 안심 구매 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "folding-partition-heater-top3-2026-thumb.webp"
   alt: "사무실 파티션 히터 발난로 TOP3 추천 비교 썸네일"

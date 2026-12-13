@@ -6,7 +6,7 @@ tags: ["이강인 AT마드리드", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "이강인의 아틀레티코 마드리드 이적 공식 발표가 임박했습니다. 700억 원 규모의 이적료와 계약 조건, 시메오네 감독 전술에서의 핵심 역할까지 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "lee-kang-in-atletico-madrid-transfer-2026-thumb.webp"
   alt: "이강인 AT마드리드 700억 이적 진짜 확정인가 썸네일"

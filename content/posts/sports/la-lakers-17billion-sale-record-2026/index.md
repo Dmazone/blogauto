@@ -6,7 +6,7 @@ tags: ["LA 레이커스 매각", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 8월 LA 레이커스가 역대 최고가인 120억 달러에 매각되었습니다. 밥 아이거 인수 배경과 NBA 구단 가치 변화를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "la-lakers-17billion-sale-record-2026-thumb.webp"
   alt: "LA 레이커스 17조원 매각, 스포츠 역사상 최고가 뒤 숨은 배경 썸네일"

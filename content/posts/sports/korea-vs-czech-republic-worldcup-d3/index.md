@@ -6,7 +6,7 @@ tags: ["2026 월드컵 체코전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 월드컵 체코전 전력 분석과 진짜 선발 라인업 예측! 대한민국 대표팀의 첫 승리 공식과 경기 시청 시 놓치면 안 될 핵심 관전 포인트를 콕 짚어 드립니다."
-draft: false
+draft: true
 cover:
   image: "korea-vs-czech-republic-worldcup-d3-thumb.webp"
   alt: "2026 월드컵 체코전 진짜 라인업과 이기는 시간대 완전 정리 썸네일"

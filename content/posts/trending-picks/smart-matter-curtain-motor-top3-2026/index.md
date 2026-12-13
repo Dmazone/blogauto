@@ -6,7 +6,7 @@ tags: ["무타공 전동커튼 모터", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "벽 뚫지 않고 기존 레일에 거는 무타공 스마트 전동 커튼 모터 추천 TOP3 비교 가이드입니다. Matter 스마트홈 연동, 저소음 주행, 견인력을 분석해 최적의 모델을 찾아드립니다."
-draft: false
+draft: true
 cover:
   image: "smart-matter-curtain-motor-top3-2026-thumb.webp"
   alt: "무타공 스마트 전동커튼 추천 TOP3 비교 썸네일"

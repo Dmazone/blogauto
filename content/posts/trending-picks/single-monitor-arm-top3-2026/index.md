@@ -6,7 +6,7 @@ tags: ["싱글 모니터암", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "블랙프라이데이·데스크셋업 시즌에 주목받는 싱글 모니터암 추천 TOP3의 하중·VESA 스펙과 가격대, 구매 체크포인트를 비교해 보세요."
-draft: false
+draft: true
 cover:
   image: "single-monitor-arm-top3-2026-thumb.webp"
   alt: "싱글 모니터암 추천 TOP3 — 가성비·규격 비교 썸네일"

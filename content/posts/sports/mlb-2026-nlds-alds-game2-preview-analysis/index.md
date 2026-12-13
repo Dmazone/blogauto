@@ -6,7 +6,7 @@ tags: ["2026 MLB 디비전시리즈", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026 MLB 디비전시리즈 2차전 판도 완전 분석! 다저스, 양키스 등 주요 매치업 결과와 챔피언십 진출 시나리오를 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "mlb-2026-nlds-alds-game2-preview-analysis-thumb.webp"
   alt: "2026 MLB 디비전시리즈 진짜 승자는? 썸네일"

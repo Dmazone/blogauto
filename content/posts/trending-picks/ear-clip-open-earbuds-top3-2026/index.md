@@ -6,7 +6,7 @@ tags: ["이어클립형 오픈 이어폰", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "이어클립형 오픈 이어폰을 처음 사는 분을 위해 착용감, 안경·마스크와의 간섭, 연말 선물로 고를 때의 체크포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ear-clip-open-earbuds-top3-2026-thumb.webp"
   alt: "이어클립형 오픈 이어폰 추천 TOP3 비교 썸네일"

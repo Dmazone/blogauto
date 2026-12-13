@@ -6,7 +6,7 @@ tags: ["스트레칭 안마매트", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "부모님 선물 및 굽은 등·허리 이완에 좋은 2026 스트레칭 안마매트 TOP3 추천! 에어셀 강도와 온열 기능, 보관 편의성까지 꼼꼼히 비교하고 예산에 맞는 최적의 모델을 선택해보세요."
-draft: false
+draft: true
 cover:
   image: "stretching-massage-mat-top3-2026-thumb.webp"
   alt: "2026 스트레칭 안마매트 TOP3 비교 썸네일"

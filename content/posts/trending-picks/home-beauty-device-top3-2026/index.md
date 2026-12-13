@@ -6,7 +6,7 @@ tags: ["홈케어 뷰티디바이스", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "피부과 시술 대신 집에서 관리하는 2026 홈케어 뷰티디바이스 TOP3! 에이피알·동국제약·마미케어 스펙 비교 및 예산별 추천 가이드."
-draft: false
+draft: true
 cover:
   image: "home-beauty-device-top3-2026-thumb.webp"
   alt: "2026 뷰티디바이스 추천 TOP3 갈바닉 비교 썸네일"

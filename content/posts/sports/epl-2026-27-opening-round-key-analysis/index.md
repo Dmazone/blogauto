@@ -6,7 +6,7 @@ tags: ["2026 EPL 개막전", "스포츠"]
 categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026-27 프리미어리그(EPL) 개막 1라운드 주요 경기 결과와 이적생 활약, 올 시즌 우승 및 4강 판도를 바꿀 3가지 핵심 관전 포인트를 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "epl-2026-27-opening-round-key-analysis-thumb.webp"
   alt: "2026 EPL 개막전 진짜 핵심 3가지 썸네일"

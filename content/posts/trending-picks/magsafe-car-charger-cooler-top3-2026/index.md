@@ -6,7 +6,7 @@ tags: ["맥세이프 차량용 무선충전기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "스마트폰 발열과 내비 배터리 방전을 완벽 차단하는 2026 펠티어 냉각 맥세이프 차량용 무선충전기 TOP3 비교 가이드입니다. 자력 강도와 냉각 성능을 분석해 내 차에 딱 맞는 최적의 가성비 모델을 추천합니다."
-draft: false
+draft: true
 cover:
   image: "magsafe-car-charger-cooler-top3-2026-thumb.webp"
   alt: "맥세이프 차량용 충전기 TOP3 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["올인원 로봇청소기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 가장 주목받는 올인원 스팀·직배수 로봇청소기 TOP3 스펙 비교와 예산대별 추천 모델, 실패 없는 핵심 구매 체크포인트를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-all-in-one-robot-vacuum-top3-thumb.webp"
   alt: "2026 올인원 로봇청소기 TOP3 비교 썸네일"
