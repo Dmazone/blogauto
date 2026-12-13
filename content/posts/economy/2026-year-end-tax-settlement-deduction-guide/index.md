@@ -1,5 +1,5 @@
 ---
-title: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리"
+title: "2026 연말정산 카드·연금계좌 절세 전략: 공제 한도 채우는 법"
 date: 2026-11-16T05:30:00+09:00
 slug: 2026-year-end-tax-settlement-deduction-guide
 tags: ["2026 연말정산", "경제"]

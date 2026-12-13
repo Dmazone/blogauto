@@ -78,8 +78,6 @@ A. 쿠팡에서 도서, 문화상품권을 로켓배송으로 편리하게 구�
 ### 고려 말 화```markdown
 # 요청 안내
 
-작성할 주제나 세부 내용을 입력해 주시면, 요청하신 형식에 맞춰 완성된 마크다운 본문을 제공해 드립니다. 다루고자 하는 핵심 키워드, 문서 유형(예: 블로그 포스팅, 기획서, 가이드 등), 희망하는 구성을 알려주세요.
-
 **함께 읽으면 좋은 글**
 - [청년문화예술패스 도서 확대! 바뀐 3가지](/posts/humanities/youth-culture-pass-book-expansion-2026/)
 - [국립고궁박물관 만국박람회 특별전, 숨은 이야기 3가지](/posts/humanities/national-palace-museum-world-expo-exhibition-2026/)

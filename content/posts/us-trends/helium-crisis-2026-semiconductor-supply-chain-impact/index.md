@@ -185,7 +185,3 @@ To maintain steady manufacturing capacity through the volatile year ahead, clean
 
 #GlobalTrends #Semiconductors #HeliumCrisis #SupplyChain #SamsungElectronics #SKHynix #EUVLithography #CriticalMaterials #ChipManufacturing
 
-### 수정 및 점검 요약
-
-- AI 상투적 표현 및 톤 검증: "various", "it's important to note", "in conclusion" 등의 전형적인 AI 표현을 일체 배제하고 엔지니어링·산업 분석 전문지 수준의 자연스러운 네이티브 비즈니스 영어로 정제했습니다.
-- 필수 SEO/수익화 요소 완벽 반영: 지정된 웹P 이미지 2개(01, 02)의 배치, 순수 ##/### 마크다운 구조, 내부 링크 2개, 9개의 글로벌 영문 해시태그, 쿠팡 트래킹 링크(trackingCode=AF8691300)를 지침대로 유지·확정했습니다.

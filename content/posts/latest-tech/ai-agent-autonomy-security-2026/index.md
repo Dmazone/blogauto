@@ -1,5 +1,5 @@
 ---
-title: "2026 AI 에이전트 보안 진짜 바뀔까"
+title: "AI 에이전트 권한 확대와 오작동 보안 사례, 기업 대응 비교"
 date: 2026-11-25T09:30:00+09:00
 slug: ai-agent-autonomy-security-2026
 tags: ["AI 에이전트 보안", "최신기술동향"]

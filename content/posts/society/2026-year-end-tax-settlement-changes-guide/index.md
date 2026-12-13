@@ -1,5 +1,5 @@
 ---
-title: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리"
+title: "2026 연말정산 미리보기 서비스 일정과 바뀐 공제 기준"
 date: 2026-11-24T06:00:00+09:00
 slug: 2026-year-end-tax-settlement-changes-guide
 tags: ["2026 연말정산", "사회"]

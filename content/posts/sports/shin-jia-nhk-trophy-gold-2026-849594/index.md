@@ -1,5 +1,5 @@
 ---
-title: "신지아 NHK 트로피 우승, 진짜 대박일까?"
+title: "신지아 NHK 트로피 역전 금메달 경기 흐름 정리"
 date: 2026-11-29T07:00:00+09:00
 slug: shin-jia-nhk-trophy-gold-2026-849594
 tags: ["신지아 NHK 트로피", "스포츠"]
@@ -7,6 +7,7 @@ categories: ["스포츠"]
 series: ["스포츠"]
 description: "2026년 11월 28일 피겨 시니어 그랑프리 NHK 트로피에서 역전 금메달을 차지한 신지아와 동메달 유영의 활약, 관전 포인트를 정리합니다."
 draft: false
+robotsNoIndex: true
 cover:
   image: "shin-jia-nhk-trophy-gold-2026-849594-thumb.webp"
   alt: "신지아 NHK 트로피 우승, 진짜 대박일까? 썸네일"

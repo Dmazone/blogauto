@@ -1,5 +1,5 @@
 ---
-title: "2026 AI 에이전트 보안 진짜 바뀔까"
+title: "자율형 AI 에이전트 공격 시나리오와 차세대 방어 전략"
 date: 2026-11-26T05:00:00+09:00
 slug: ai-agent-security-shift-2026
 tags: ["AI 에이전트 보안", "최신기술동향"]

@@ -1,5 +1,5 @@
 ---
-title: "2026 연말정산 바뀌는 공제 혜택 핵심만 정리"
+title: "2026 연말정산 공제 항목 체크리스트: 숨은 공제와 환급 전략"
 date: 2026-11-15T10:27:00+09:00
 slug: 2026-year-end-tax-settlement-changes-guide
 tags: ["2026 연말정산", "경제"]

@@ -1,5 +1,5 @@
 ---
-title: "신지아 NHK 트로피 우승, 진짜 대박일까?"
+title: "신지아 시니어 그랑프리 첫 금메달, 강점과 남은 과제"
 date: 2026-11-29T07:00:00+09:00
 slug: shin-jia-nhk-trophy-gold-2026
 tags: ["신지아 NHK 트로피", "스포츠"]

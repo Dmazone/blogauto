@@ -1,10 +1,10 @@
 ---
-title: "2027 수능 개편 핵심 3가지 총정리"
+title: "2027 수능 문이과 통합과 내신 5등급제, 과목별 대비법"
 date: 2026-11-08T09:30:00+09:00
 slug: 2027-csat-key-changes-guide
 tags: ["2027 수능 개편", "건강"]
-categories: ["건강"]
-series: ["건강"]
+categories: ["사회"]
+series: ["사회"]
 description: "최근 발표된 2027학년도 대입 수능 개편안의 핵심 변경 사항 3가지와 수험생 대응 전략을 완벽하게 정리해 드립니다."
 draft: false
 cover:

@@ -1,5 +1,5 @@
 ---
-title: "아이폰18 사전예약 혜택 비교"
+title: "아이폰18 자급제 vs 통신사 개통, 실질 지출액 비교"
 date: 2026-09-29T05:30:00+09:00
 slug: iphone-18-preorder-benefits-comparison-2026
 tags: ["아이폰18 사전예약", "IT기기"]

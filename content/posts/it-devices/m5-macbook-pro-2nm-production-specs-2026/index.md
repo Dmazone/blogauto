@@ -76,8 +76,6 @@ A. 쿠팡 로켓직구·로켓배송으로 최신 전자기기를 빠르게 받�
 
 ## 지금 M4 구매할까 M5 존버할까? 사용자 유형별 가이드
 
-###작성할 주제나 키워드, 필수 포함 내용 등을 알려주시면 지정해주신 형식에 맞춰 바로 완성된 마크다운 본문을 출력해 드리겠습니다.
-
 **함께 읽으면 좋은 글**
 - [iPhone 18 Pro vs Duo 카메라 스펙 완전 비교: 어떤 게 맞을까?](/posts/it-devices/iphone18-pro-vs-duo-camera-specs-2026/)
 - [갤럭시 S26 원UI 9.5 베타, 진짜 바뀌는 핵심 4가지](/posts/it-devices/galaxy-s26-one-ui-9-5-beta-features-2026/)

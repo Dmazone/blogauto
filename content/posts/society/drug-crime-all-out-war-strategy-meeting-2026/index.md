@@ -1,5 +1,5 @@
 ---
-title: "마약범죄 전면전, 바뀌는 단속·재활 3가지"
+title: "마약범죄 전면전 범정부 전략회의: 청년 확산 대응과 재활 확대"
 date: 2026-11-29T12:13:00+09:00
 slug: drug-crime-all-out-war-strategy-meeting-2026
 tags: ["마약범죄 전면전", "사회"]

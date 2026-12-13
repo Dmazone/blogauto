@@ -1,10 +1,10 @@
 ---
-title: "아이폰18 출시일 스펙 총정리"
+title: "아이폰18 공개 일정과 아이폰17 대비 AI·배터리 변화"
 date: 2026-09-05T06:30:00+09:00
 slug: iphone-18-launch-specs-features-2026
 tags: ["아이폰18 출시일", "인문"]
-categories: ["인문"]
-series: ["인문"]
+categories: ["IT기기"]
+series: ["IT기기"]
 description: "2026년 9월 공개되는 아이폰18 출시일과 핵심 변화 요약. 역대급 AI 성능, 배터리 혁신, 가격 변동 및 사전예약 꿀팁까지 한눈에 확인하세요."
 draft: false
 cover:

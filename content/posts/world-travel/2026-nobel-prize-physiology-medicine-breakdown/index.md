@@ -1,10 +1,10 @@
 ---
-title: "2026 노벨생리의학상 발표 진짜 핵심"
+title: "2026 노벨생리의학상 신약 기술의 임상 적용 가능성"
 date: 2026-10-06T12:00:00+09:00
 slug: 2026-nobel-prize-physiology-medicine-breakdown
 tags: ["2026 노벨생리의학상", "세계여행지"]
-categories: ["세계여행지"]
-series: ["세계여행지"]
+categories: ["건강"]
+series: ["건강"]
 description: "2026년 10월 첫째 주 발표된 노벨생리의학상 수상 연구의 핵심 성과와 실생활 치료제 적용 가능성을 알기 쉽게 정리해 드립니다."
 draft: false
 cover:

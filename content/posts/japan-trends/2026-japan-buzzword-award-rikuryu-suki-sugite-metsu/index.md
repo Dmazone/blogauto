@@ -1,5 +1,5 @@
 ---
-title: "2026年最新流行語大賞はなぜりくりゅうに？"
+title: "2026年新語・流行語大賞トップ10と「りくりゅう」年間大賞"
 date: 2026-12-02T07:30:00+09:00
 slug: 2026-japan-buzzword-award-rikuryu-suki-sugite-metsu
 tags: ["流行語大賞 2026 りくりゅう", "日本トレンド"]

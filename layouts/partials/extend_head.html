@@ -132,6 +132,8 @@
 <link rel="alternate" hreflang="en" href="{{ .Permalink }}" />
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
 {{- end }}
+{{- /* 카테고리 공통 템플릿 FAQ는 구조화 데이터로 내보내지 않는다. 주제별로 다듬은 글만 FAQPage 스키마 유지. */ -}}
+{{- if strings.Contains .RawContent "편집자 체크포인트" -}}
 {{- with .Params.faq -}}
 <script type="application/ld+json">
 {
@@ -146,6 +148,7 @@
   ]
 }
 </script>
+{{- end -}}
 {{- end -}}
 {{- end -}}
 {{- /* robotsNoIndex(cascade 포함)는 사이트맵 제외만으로는 색인이 막히지 않으므로 meta로도 출력 */ -}}
