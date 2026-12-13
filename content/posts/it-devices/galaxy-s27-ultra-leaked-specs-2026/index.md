@@ -6,7 +6,7 @@ tags: ["갤럭시 S27 울트라", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 최신 유출된 갤럭시 S27 울트라의 핵심 스펙 변화 3가지를 정리했습니다. 엑시노스 탑재 여부, 카메라 업그레이드, 출시일 전망까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "galaxy-s27-ultra-leaked-specs-2026-thumb.webp"
   alt: "갤럭시 S27 울트라 2026 유출, 진짜 바뀌는 스펙 3가지 썸네일"

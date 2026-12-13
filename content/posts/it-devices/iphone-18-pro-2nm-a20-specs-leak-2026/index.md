@@ -6,7 +6,7 @@ tags: ["아이폰 18 프로", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 공개를 앞두고 긴급 유출된 아이폰 18 프로의 TSMC 2나노 A20 Pro 칩셋, 12GB RAM 탑재, 폴더블 울트라 루머 핵심 총정리."
-draft: false
+draft: true
 cover:
   image: "iphone-18-pro-2nm-a20-specs-leak-2026-thumb.webp"
   alt: "아이폰18 프로 2나노 핵심3가지 썸네일"

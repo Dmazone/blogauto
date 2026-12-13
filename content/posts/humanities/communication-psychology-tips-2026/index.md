@@ -6,7 +6,7 @@ tags: ["소통 심리학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 대세 트렌드인 소통 심리학을 통해 복잡한 인간관계의 스트레스를 줄이고 상대의 진짜 마음을 얻는 대화법을 핵심만 정리했습니다. 하루 10분 투자로 당신의 일상을 긍정적으로 변화시킬 실용 인문학 지식을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "communication-psychology-tips-2026-thumb.webp"
   alt: "소통 심리학 핵심만! 진짜 인생 바뀌는 대화법 썸네일"

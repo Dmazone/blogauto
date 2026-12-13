@@ -6,7 +6,7 @@ tags: ["모던 아트의 탄생", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 27일 개막한 모던 아트의 탄생 전시와 쿤스트하우스 취리히 소장품, 시간과 함께 바뀌는 예술 평가 기준의 인문학적 의미를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "modern-art-birth-exhibition-museum-role-2026-thumb.webp"
   alt: "모던 아트의 탄생, 숨은 명작 진짜 바뀔까? 썸네일"

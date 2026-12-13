@@ -6,7 +6,7 @@ tags: ["iOS20", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 정식 배포된 iOS 20의 혁신적인 온디바이스 AI 기능과 실제 체감 변화, 업데이트 전 필수 체크리스트를 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ios-20-key-features-guide-thumb.webp"
   alt: "iOS20 핵심 기능 3가지 총정리 썸네일"

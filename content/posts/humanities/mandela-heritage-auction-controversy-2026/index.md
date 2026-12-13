@@ -6,7 +6,7 @@ tags: ["만델라 유품 경매", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "넬슨 만델라 전 남아공 대통령의 유품 경매를 둘러싼 유족의 사적 재산권과 국가 문화유산 지정 논쟁의 전말을 짚고, 역사적 기억의 공공성과 보존 철학을 인문학적 시각으로 분석합니다."
-draft: false
+draft: true
 cover:
   image: "mandela-heritage-auction-controversy-2026-thumb.webp"
   alt: "만델라 유품 경매 진짜 주인은 누구일까 썸네일"

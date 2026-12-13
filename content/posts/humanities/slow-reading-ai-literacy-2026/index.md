@@ -6,7 +6,7 @@ tags: ["문해력 느린 독서법", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "생성형 AI 시대에 뇌의 집중력을 되살리는 문해력 느린 독서법의 핵심을 완전 정리합니다. 숏폼에 오염된 뇌를 깨우고 깊은 사유 능력을 회복하는 실천 가이드를 만나보세요."
-draft: false
+draft: true
 cover:
   image: "slow-reading-ai-literacy-2026-thumb.webp"
   alt: "진짜 문해력 키우는 느린 독서법 핵심 정리 썸네일"

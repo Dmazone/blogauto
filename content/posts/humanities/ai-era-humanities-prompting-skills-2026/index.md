@@ -6,7 +6,7 @@ tags: ["질문의 인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "AI 시대에 대체 불가능한 무기가 되는 '질문의 인문학' 핵심을 완전 정리합니다. 뻔한 프롬프트를 넘어 철학적 사유로 AI를 지휘하는 진짜 커리어 생존법과 차별화된 기획 인사이트를 만나보세요."
-draft: false
+draft: true
 cover:
   image: "ai-era-humanities-prompting-skills-2026-thumb.webp"
   alt: "AI 시대 진짜 살아남는 '질문의 인문학' 핵심만 썸네일"

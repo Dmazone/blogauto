@@ -6,7 +6,7 @@ tags: ["앤 카슨 책 추천", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026 노벨문학상 수상자 앤 카슨의 품절 대란 속, 입문자를 위해 고전문헌학과 현대 시문학의 매력을 담은 진짜 필독서 3권과 독서 순서를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "anne-carson-books-recommendation-guide-2026-thumb.webp"
   alt: "앤 카슨 책 추천, 진짜 필독서 3가지 썸네일"

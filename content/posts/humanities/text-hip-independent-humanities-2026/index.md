@@ -6,7 +6,7 @@ tags: ["텍스트힙", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 가장 힙한 문화로 자리 잡은 텍스트힙 트렌드의 진짜 이유와 독립출판형 인문학 콘텐츠의 매력, 독자들이 열광하는 배경을 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "text-hip-independent-humanities-2026-thumb.webp"
   alt: "텍스트힙 진짜 트렌드인가? 완전 정리 썸네일"

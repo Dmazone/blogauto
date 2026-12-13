@@ -6,7 +6,7 @@ tags: ["AI윤리 불교철학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 21일 AI 윤리 및 미래 통제 가이드라인의 핵심 대안으로 급부상한 불교 철학의 연기·무아 사상과 기술 철학적 시사점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-ethics-buddhism-philosophy-2026-thumb.webp"
   alt: "AI윤리 해답, 진짜 불교 철학인가 썸네일"

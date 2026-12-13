@@ -6,7 +6,7 @@ tags: ["블랙프라이데이 IT기기 할인", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 블랙프라이데이 시즌, 실제 체감 할인율이 높은 IT기기 5가지와 가격 부풀리기 판별법을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "black-friday-it-device-real-discount-2026-thumb.webp"
   alt: "블랙프라이데이 IT기기 진짜 할인율 비교 5가지 썸네일"

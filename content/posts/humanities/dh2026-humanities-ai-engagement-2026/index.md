@@ -6,7 +6,7 @@ tags: ["DH2026 디지털인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 31일 막을 내린 세계 최대 디지털인문학 학술대회 DH2026의 핵심 성과와 AI 시대 인문학이 맞이한 3가지 변화 및 인사이트를 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "dh2026-humanities-ai-engagement-2026-thumb.webp"
   alt: "DH2026 디지털인문학 핵심 정리: AI 시대 바뀌는 3가지 썸네일"

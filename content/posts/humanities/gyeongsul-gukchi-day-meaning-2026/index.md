@@ -6,7 +6,7 @@ tags: ["경술국치일 조기게양", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "8월 29일 경술국치일을 맞아 조기를 게양하는 진짜 이유와 한일병합 대신 국권피탈로 바로잡아야 하는 올바른 역사 용어의 차이를 명확히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gyeongsul-gukchi-day-meaning-2026-thumb.webp"
   alt: "경술국치일 조기게양 진짜 이유와 역사 용어 3가지 썸네일"

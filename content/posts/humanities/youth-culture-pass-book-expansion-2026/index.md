@@ -6,7 +6,7 @@ tags: ["청년문화예술패스 도서", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 8월부터 청년문화예술패스로 도서 구매가 가능해졌습니다. 지원 금액, 예스24 등 지정 구매처, 추천 인문 도서까지 핵심 정보를 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "youth-culture-pass-book-expansion-2026-thumb.webp"
   alt: "청년문화예술패스 도서 확대! 바뀐 3가지 썸네일"

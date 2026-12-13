@@ -6,7 +6,7 @@ tags: ["갤럭시Z폴드8 사전개통", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 8월 4일부터 시작된 갤럭시 Z 폴드8 사전개통 및 144만 대 대기록 달성 소식! 사전예약자라면 8월 7일 정식 출시 전 반드시 챙겨야 할 3가지 필수 혜택과 통신사별 체크 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-z-fold8-pre-opening-benefits-2026-thumb.webp"
   alt: "갤럭시Z폴드8 사전개통 혜택 3가지 진짜 놓치면 손해인 이유 썸네일"

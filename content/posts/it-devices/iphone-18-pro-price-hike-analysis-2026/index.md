@@ -6,7 +6,7 @@ tags: ["아이폰18 프로 가격", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 8월 최근 유출된 아이폰 18 프로 가격 최대 300달러 인상 원인과 핵심 스펙 변화, 구매 타이밍 전략을 상세히 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-pro-price-hike-analysis-2026-thumb.webp"
   alt: "아이폰18 프로 가격 폭등? 진짜 지금 사야할 이유 썸네일"

@@ -6,7 +6,7 @@ tags: ["아이폰18 통신칩", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 애플의 독자 5G 모뎀 칩셋 탑재 소식과 출시 일정, 퀄컴 칩 대비 전력 효율 및 통신 속도 변화 핵심을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-custom-5g-modem-c1-analysis-2026-thumb.webp"
   alt: "아이폰18 통신칩 진짜 바뀔까 썸네일"

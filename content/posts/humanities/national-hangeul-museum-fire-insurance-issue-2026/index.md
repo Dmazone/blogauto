@@ -6,7 +6,7 @@ tags: ["국립한글박물관 화재", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "국립한글박물관 화재 1년 8개월 후 드러난 109억 피해와 보험금 0원, 혈세 218억 투입의 충격적인 국감 전말과 안전 관리 실태를 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "national-hangeul-museum-fire-insurance-issue-2026-thumb.webp"
   alt: "국립한글박물관 109억 화재 전말 썸네일"

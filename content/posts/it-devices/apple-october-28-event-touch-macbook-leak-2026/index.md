@@ -6,7 +6,7 @@ tags: ["애플 10월 28일 이벤트", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "애플이 10월 28일 깜짝 이벤트 'Pro and Tell' 공식 초대장을 발송했습니다. 역사상 첫 터치스크린 OLED 맥북 프로와 신형 아이패드 공개 루머, 주요 스펙 변화를 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-october-28-event-touch-macbook-leak-2026-thumb.webp"
   alt: "애플 10월 28일 이벤트 터치 맥북 진짜 나올까? 썸네일"

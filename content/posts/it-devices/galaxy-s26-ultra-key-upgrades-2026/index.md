@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 울트라", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 최신 유출 및 부품 인증 정보를 바탕으로 갤럭시 S26 울트라의 핵심 변화 3가지와 구매 전 반드시 확인해야 할 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-ultra-key-upgrades-2026-thumb.webp"
   alt: "갤럭시 S26 울트라 진짜 바뀌는 핵심 3가지 썸네일"

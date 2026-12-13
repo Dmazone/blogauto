@@ -6,7 +6,7 @@ tags: ["하모니OS", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 26일 화웨이 하모니OS 탑재 기기 1억 대 돌파 소식과 탈안드로이드 생태계 경쟁력을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "huawei-harmonyos-100-million-devices-2026-thumb.webp"
   alt: "하모니OS 기기 1억 대 돌파, 진짜 독립할까? 썸네일"

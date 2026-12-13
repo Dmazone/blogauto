@@ -6,7 +6,7 @@ tags: ["에어팟프로","AirPodsPro3세대","애플이어폰"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 최신 AirPods Pro 3세대의 노이즈캔슬링, 음질, 배터리 성능을 솔직하게 리뷰합니다."
-draft: false
+draft: true
 cover:
   image: airpods-pro-latest-review-2026-thumb.webp
   alt: "AirPods Pro 3세대 솔직 후기: 노이즈캔슬링·음질·배터리 비교"

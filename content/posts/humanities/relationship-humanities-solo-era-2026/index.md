@@ -6,7 +6,7 @@ tags: ["외로움 극복", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "초개인화 시대에 외로움을 극복하고 건강한 인간관계를 맺는 법을 철학적, 심리학적 시선으로 풀어낸 관계인문학 가이드입니다."
-draft: false
+draft: true
 cover:
   image: "relationship-humanities-solo-era-2026-thumb.webp"
   alt: "외로움 극복하는 관계인문학 핵심 정리 썸네일"

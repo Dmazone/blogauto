@@ -6,7 +6,7 @@ tags: ["경량문명 인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "경량문명 시대, 인문학은 왜 필수일까? AI가 대체할 수 없는 인간의 본질을 통해 미래 생존 전략과 커리어 성장을 위한 실용적인 인문학 활용법을 핵심만 요약해 드립니다."
-draft: false
+draft: true
 cover:
   image: "lightweight-civilization-humanities-2026-thumb.webp"
   alt: "경량문명 인문학, AI 시대 생존을 위한 진짜 무기는? 썸네일"

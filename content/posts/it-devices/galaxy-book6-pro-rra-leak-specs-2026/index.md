@@ -6,7 +6,7 @@ tags: ["갤럭시 북6 프로", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 전파인증으로 포착된 삼성 갤럭시 북6 프로의 핵심 유출 스펙 3가지와 차세대 칩셋 성능, 블랙프라이데이 북5 구매 vs 존버 전략을 완벽 비교합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-book6-pro-rra-leak-specs-2026-thumb.webp"
   alt: "갤럭시 북6 프로 인증 포착, 진짜 바뀌는 스펙 3가지 썸네일"

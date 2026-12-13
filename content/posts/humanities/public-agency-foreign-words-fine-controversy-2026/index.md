@@ -6,7 +6,7 @@ tags: ["공공기관 외국어 과태료", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "한글날을 앞두고 발의된 공공기관 외국어 남용 과태료 신설안의 핵심 쟁점과 찬반 양론, 시민 실생활에 미칠 영향을 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "public-agency-foreign-words-fine-controversy-2026-thumb.webp"
   alt: "공공기관 외국어 과태료 논란 진짜 바뀔까? 썸네일"

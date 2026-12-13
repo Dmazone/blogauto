@@ -6,7 +6,7 @@ tags: ["경주 미디어월 한복 논란", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "경주 보문단지 15억 미디어월에서 중국 복식이 한복으로 표기되며 전면 가동 중단된 사건의 전말과 역사 왜곡 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "gyeongju-mediawall-hanbok-controversy-2026-thumb.webp"
   alt: "경주 미디어월 한복 논란, 왜 문제일까? 썸네일"

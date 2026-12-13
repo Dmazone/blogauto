@@ -6,7 +6,7 @@ tags: ["아이폰18 사전예약", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 애플 9월 이벤트 직후 시작되는 아이폰18 사전예약 일정, 통신사별 숨은 공시지원금 비교 및 자급제 카드 할인 혜택을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-preorder-benefits-guide-thumb.webp"
   alt: "아이폰18 사전예약 혜택 총정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["애플워치 혈압 측정", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "애플워치 혈압 측정 기능의 FDA 2등급 의료기기 승인 임박 소식과 함께 실제 수치 측정 방식 및 실사용 전 반드시 알아야 할 3가지 한계를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-watch-blood-pressure-fda-approval-limits-2026-thumb.webp"
   alt: "애플워치 혈압 측정 진짜 될까? 숨은 3가지 한계 썸네일"

@@ -1,7 +1,7 @@
 ---
 title: "2026년 AI PC 시대, 노트북 고를 때 반드시 확인해야 할 것들"
 date: 2026-05-21T09:30:00+09:00
-draft: false
+draft: true
 slug: "ai-pc-laptop-guide-2026"
 description: "NPU 탑재 AI PC가 대세가 된 2026년, 노트북 구매 기준이 완전히 바뀌었다. 코어 울트라·스냅드래곤 X·애플 M4의 차이와 실사용 기준 구매 가이드를 정리했다."
 categories: ["IT기기"]

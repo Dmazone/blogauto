@@ -6,7 +6,7 @@ tags: ["2027 수능 개편", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최근 발표된 2027학년도 대입 수능 개편안의 핵심 변화 3가지와 수험생 대응 전략을 완벽하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2027-college-entrance-exam-key-changes-thumb.webp"
   alt: "2027 수능 개편 핵심 3가지 썸네일"

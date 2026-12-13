@@ -6,7 +6,7 @@ tags: ["중국 로봇청소기 FCC 규제", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 7월 미 FCC의 자율 로봇 수입 제재로 파장을 일으킨 중국산 로봇청소기 규제 이슈와 실사용 보안 우려, 향후 영향까지 완벽하게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "fcc-chinese-robot-vacuum-ban-impact-2026-thumb.webp"
   alt: "FCC 규제 폭풍 중국 로봇청소기 진짜 사도 될까 썸네일"

@@ -6,7 +6,7 @@ tags: ["유홍준 자택 담장 문화유산", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "유홍준 전 문화재청장 재임 시절 부여 반교마을 옛 담장 국가등록문화유산 지정에 자택 담장이 포함되어 논란이 일고 있습니다. 특혜 의혹과 국가유산청 해명까지 핵심 쟁점을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "yoohongjun-buyeo-wall-heritage-controversy-2026-thumb.webp"
   alt: "유홍준 부여 자택 담장 문화유산 등록 논란 진짜 쟁점 썸네일"

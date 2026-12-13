@@ -6,7 +6,7 @@ tags: ["아마존 비 이클립스", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "아마존이 공개한 스마트폰 부착형 AI 웨어러블 '비 이클립스'와 '비 프론티어'의 주요 스펙, 21일 배터리, 월 구독료 요금제 구조 및 구매 가치를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "amazon-bee-eclipse-ai-wearable-specs-review-2026-thumb.webp"
   alt: "아마존 비 이클립스 공개 살만한가? 썸네일"

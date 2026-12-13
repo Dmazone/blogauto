@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 FE", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 8월 27일 공개 확정된 삼성 갤럭시 S26 FE의 엑시노스 2500 탑재, 디스플레이 및 출고가 변화 등 핵심 유출 스펙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-fe-unpacked-specs-price-2026-thumb.webp"
   alt: "갤럭시 S26 FE 공개 확정! 바뀐 스펙 3가지 썸네일"

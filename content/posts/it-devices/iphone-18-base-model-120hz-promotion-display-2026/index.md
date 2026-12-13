@@ -6,7 +6,7 @@ tags: ["아이폰 18 기본형 120Hz", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 공개를 앞두고 유출된 아이폰 18 일반 라인업의 120Hz ProMotion 탑재 확정 소식과 LTPO 패널 적용에 따른 배터리, 체감 성능 차이를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-base-model-120hz-promotion-display-2026-thumb.webp"
   alt: "아이폰 18 기본형 120Hz 썸네일"

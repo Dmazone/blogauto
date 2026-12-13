@@ -6,7 +6,7 @@ tags: ["메트로폴리탄 미술관 한국사 왜곡", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 27일 반크가 밝혀낸 뉴욕 메트로폴리탄 미술관의 한국사·문화 서술 오류와 오리엔탈리즘적 프레임 3가지, 그리고 문화 해석학적 의미를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "metropolitan-museum-korean-history-distortion-2026-thumb.webp"
   alt: "메트로폴리탄 미술관 한국사 왜곡, 진짜 문제 3가지 썸네일"

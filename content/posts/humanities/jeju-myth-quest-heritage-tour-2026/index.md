@@ -6,7 +6,7 @@ tags: ["제주 신화 퀘스트", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026 제주 국가유산 주간을 맞아 열리는 제주 신화 기반 게이미피케이션 미션투어의 핵심 포인트 3가지와 역사·인문학적 관람 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jeju-myth-quest-heritage-tour-2026-thumb.webp"
   alt: "제주 신화 퀘스트 투어 핵심 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["블랙프라이데이 IT기기 할인", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 블랙프라이데이 시즌, 역대급 할인율이 적용된 노트북·태블릿·웨어러블 등 지금 사야 할 IT기기 핵심 추천 리스트와 직구·국내 정발 가격 비교 가이드를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "black-friday-2026-tech-deals-top-5-guide-thumb.webp"
   alt: "블랙프라이데이 IT기기 할인 진짜 살만한 Top 5 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 청년도약계좌", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 하반기 청년도약계좌 개편안 총정리. 기여금 인상 및 육아휴직자 신청 기준 완화 등 핵심 변경 사항과 최대 수령액 수령 전략을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-youth-leap-account-changes-thumb.webp"
   alt: "2026 청년도약계좌 조건 바뀐 3가지 썸네일"

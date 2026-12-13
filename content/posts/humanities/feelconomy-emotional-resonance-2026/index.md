@@ -6,7 +6,7 @@ tags: ["필코노미", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 인문학 핵심 트렌드인 필코노미의 뜻과 감정 소비가 확산되는 이유를 알아보고, AI 시대에 정서적 공존을 이뤄내는 꿀팁을 제시합니다."
-draft: false
+draft: true
 cover:
   image: "feelconomy-emotional-resonance-2026-thumb.webp"
   alt: "필코노미 진짜 뜻, 2026 트렌드 완전 정리 썸네일"

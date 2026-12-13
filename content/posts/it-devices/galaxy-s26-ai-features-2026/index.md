@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 AI 기능", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "갤럭시 S26 시리즈에서 가장 주목받는 AI 기능들을 실사용 관점으로 분석했습니다. 써클 투 서치부터 라이브 번역까지, 실제로 유용한 기능과 아쉬운 점을 솔직히 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-ai-features-2026-thumb.webp"
   alt: "갤럭시 S26 AI 기능, 실제로 얼마나 쓸 만한가? 썸네일"

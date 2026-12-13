@@ -6,7 +6,7 @@ tags: ["AI 승정원일기 번역", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 AI 승정원일기 초벌 번역 완료로 불거진 한문학계의 위기와 새로운 인문학적 해석의 기회를 3가지 쟁점으로 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ai-seungjeongwon-ilgi-translation-debate-2026-thumb.webp"
   alt: "AI 승정원일기 완역, 진짜 한학의 위기일까? 썸네일"

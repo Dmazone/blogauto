@@ -6,7 +6,7 @@ tags: ["근본이즘", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "AI 시대에 왜 다시 근본이즘일까요? 알고리즘 홍수 속에서 살아남는 고전과 역사 연구의 가치를 배우고, 나만의 차별화된 인문학적 인사이트를 얻는 방법을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ai-era-humanities-originalism-2026-thumb.webp"
   alt: "AI 시대 진짜 인간의 무기, 근본이즘 완전 정리 썸네일"

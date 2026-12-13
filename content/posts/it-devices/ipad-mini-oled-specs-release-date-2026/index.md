@@ -6,7 +6,7 @@ tags: ["OLED 아이패드 미니", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 애플 이벤트에서 공개 유력한 OLED 아이패드 미니의 핵심 스펙 변화와 가격 인상 폭, 기존 LCD 모델 대비 실사용 차이점을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ipad-mini-oled-specs-release-date-2026-thumb.webp"
   alt: "OLED 아이패드 미니 진짜 살 만할까? 썸네일"

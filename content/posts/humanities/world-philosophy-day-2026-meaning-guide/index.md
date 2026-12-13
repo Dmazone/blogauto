@@ -6,7 +6,7 @@ tags: ["세계 철학의 날", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 19일 세계 철학의 날을 맞아 유네스코 제정 배경부터 AI 시대 현대인에게 꼭 필요한 철학적 질문 3가지까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "world-philosophy-day-2026-meaning-guide-thumb.webp"
   alt: "세계 철학의 날, 진짜 의미 3가지 썸네일"

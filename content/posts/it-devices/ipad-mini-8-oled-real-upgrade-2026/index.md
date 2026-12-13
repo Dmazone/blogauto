@@ -6,7 +6,7 @@ tags: ["아이패드 미니 8 OLED", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 공개된 아이패드 미니 8 OLED의 핵심 변경점 3가지를 정리했습니다. 기존 LCD 모델과의 디스플레이 차이, A19 Pro 칩 성능, 구매 가치를 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ipad-mini-8-oled-real-upgrade-2026-thumb.webp"
   alt: "아이패드 미니 8 OLED 진짜 바뀐 3가지 썸네일"

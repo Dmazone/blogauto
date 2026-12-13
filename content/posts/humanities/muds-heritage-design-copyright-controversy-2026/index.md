@@ -6,7 +6,7 @@ tags: ["뮷즈 디자인권 논란", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "연 400억 시장으로 급성장한 국립박물관 뮷즈(MU:DS) 신라 금관 디자인권 소송전과 공공 문화유산의 2차 창작 범위를 인문·법 철학 관점에서 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "muds-heritage-design-copyright-controversy-2026-thumb.webp"
   alt: "뮷즈 디자인권 논란, 진짜 사유재산일까? 썸네일"

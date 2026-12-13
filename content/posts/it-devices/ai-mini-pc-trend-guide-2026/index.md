@@ -6,7 +6,7 @@ tags: ["미니 PC 추천", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 최신 미니 PC 추천 가이드! 공간은 줄이고 온디바이스 AI 성능은 극대화한 가성비 탑5 모델을 비교분석하여 내게 꼭 맞는 최적의 작업용 PC를 고르는 핵심 팁을 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "ai-mini-pc-trend-guide-2026-thumb.webp"
   alt: "미니 PC 추천, 2026 진짜 바뀌는 AI 가성비 종결자 썸네일"

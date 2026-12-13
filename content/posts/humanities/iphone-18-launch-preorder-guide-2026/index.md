@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 공개된 아이폰18 사전예약 일정, 주요 스펙 변화 및 통신사별 구매 혜택을 한눈에 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-preorder-guide-2026-thumb.webp"
   alt: "아이폰18 출시일 사전예약 핵심정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["국가유산 AI 복원 논란", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 10월 국정감사에서 불거진 국가유산청의 AI 문화유산 디지털 복원 왜곡 논란과 고증 오류, 인문학적·역사적 쟁점을 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "national-heritage-ai-restoration-controversy-2026-thumb.webp"
   alt: "국가유산청 AI 복원 논란 왜? 썸네일"

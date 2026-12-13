@@ -6,7 +6,7 @@ tags: ["제로 클릭 2026", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 제로 클릭 기술이 가져온 편리함 뒤에 숨겨진 인간의 주체성 상실과 인문학적 대안인 '선택 감시 능력' 키우는 법을 알아봅니다."
-draft: false
+draft: true
 cover:
   image: "zero-click-era-autonomy-2026-thumb.webp"
   alt: "제로 클릭 2026, 내 자유의지는 진짜 살아있을까? 썸네일"

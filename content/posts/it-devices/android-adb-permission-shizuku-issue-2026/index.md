@@ -6,7 +6,7 @@ tags: ["안드로이드 ADB 권한", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 8월 구글 안드로이드 무선 ADB 접근 권한 강화 이슈! Shizuku 및 시스템 커스텀 앱 영향과 대응 방법을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "android-adb-permission-shizuku-issue-2026-thumb.webp"
   alt: "안드로이드 ADB 권한 강화? Shizuku 막히나 썸네일"

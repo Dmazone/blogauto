@@ -6,7 +6,7 @@ tags: ["AI 챗봇 오류", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "생성형 AI 모델 사용 중 정보 부족이나 기능 제한 답변이 발생하는 원인과 효율적인 프롬프트 작성 해결 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ai-chatbot-response-limit-error-guide-thumb.webp"
   alt: "AI 챗봇 오류 원인과 해결법 가이드 썸네일"

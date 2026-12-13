@@ -6,7 +6,7 @@ tags: ["고유섭 예술철학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 26일 열린 우현 고유섭 학술예술제와 예술철학 출판을 계기로 한국 미학사의 뿌리와 오늘날 창작·감상 태도를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "go-yuseop-art-philosophy-festival-2026-thumb.webp"
   alt: "고유섭 예술철학, 숨은 한국 미학 진짜 바뀔까? 썸네일"

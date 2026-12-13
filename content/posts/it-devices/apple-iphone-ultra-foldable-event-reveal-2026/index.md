@@ -6,7 +6,7 @@ tags: ["애플 폴더블폰", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 9일 애플 스페셜 이벤트에서 베일을 벗는 첫 폴더블 스마트폰 아이폰 울트라의 유출 스펙, 가격 인상 요인 및 핵심 변화 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-iphone-ultra-foldable-event-reveal-2026-thumb.webp"
   alt: "애플 폴더블폰 진짜 살까? 3가지 변화 썸네일"

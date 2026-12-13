@@ -6,7 +6,7 @@ tags: ["갤럭시Z폴드8", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 7월 22일 갤럭시 언팩 2026을 앞두고 갤럭시Z폴드8 와이드 라인업 및 스마트글라스 최초 공개 관련 최신 유출 정보 총정리."
-draft: false
+draft: true
 cover:
   image: "galaxy-z-fold8-unpacked-rumors-2026-thumb.webp"
   alt: "갤럭시Z폴드8 3가지변화 진짜바뀌나 썸네일"

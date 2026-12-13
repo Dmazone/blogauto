@@ -6,7 +6,7 @@ tags: ["생성형 AI", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최신 생성형 AI 검색 엔진의 핵심 변화와 기술 트렌드를 살펴보고 사용자가 알아야 할 주요 검색 패러다임 전환과 활용 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "generative-ai-search-trends-thumb.webp"
   alt: "생성형 AI 검색 트렌드 총정리 썸네일"

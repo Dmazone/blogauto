@@ -6,7 +6,7 @@ tags: ["애플 홈뷰", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 13일 전격 공개된 애플 최초의 스마트 디스플레이 '홈뷰(HomeView)'의 주요 스펙, Siri AI 연동 기능 및 출시 가격을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-homeview-smart-display-specs-release-2026-thumb.webp"
   alt: "애플 홈뷰 출시, 진짜 살만할까? 썸네일"

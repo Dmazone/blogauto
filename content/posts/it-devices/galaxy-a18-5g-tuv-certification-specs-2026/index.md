@@ -6,7 +6,7 @@ tags: ["갤럭시 A18 5G", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "갤럭시 A18 5G의 TÜV 라인란드 인증 포착과 25W 유선 충전 지원, 출시 예상 시기 및 실구매 체크포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-a18-5g-tuv-certification-specs-2026-thumb.webp"
   alt: "갤럭시 A18 5G 인증 통과, 진짜 살 만할까? 썸네일"

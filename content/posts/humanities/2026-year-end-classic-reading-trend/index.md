@@ -6,7 +6,7 @@ tags: ["2026 연말 독서", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 말 2030 세대를 중심으로 다시 불붙은 고전 독서와 문학 필사 트렌드의 배경, 인기 도서 특징, 실전 독서 루틴을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-classic-reading-trend-thumb.webp"
   alt: "2026 연말 고전 독서 열풍, 진짜 이유는? 썸네일"

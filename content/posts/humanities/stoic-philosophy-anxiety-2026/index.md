@@ -6,7 +6,7 @@ tags: ["스토아 철학 실천", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 불확실한 세상에서 스토아 철학이 다시 주목받는 이유와 실천법을 알아봅니다. 마르쿠스 아우렐리우스의 지혜를 현대 일상에 적용하는 구체적인 방법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "stoic-philosophy-anxiety-2026-thumb.webp"
   alt: "스토아 철학 2026, 불안한 시대를 사는 법 썸네일"

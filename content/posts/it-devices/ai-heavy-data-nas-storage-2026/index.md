@@ -6,7 +6,7 @@ tags: ["AI 데이터 스토리지", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "온디바이스 AI 시대에 폭증하는 AI 데이터 스토리지를 똑똑하게 고르는 방법! 썬더볼트 5 외장 SSD와 AI 전용 NAS의 속도, 보안, 용량별 장단점을 비교하고 내 작업 환경에 딱 맞는 최적의 초고속 저장 장치 선택 가이드를 제공합니다."
-draft: false
+draft: true
 cover:
   image: "ai-heavy-data-nas-storage-2026-thumb.webp"
   alt: "진짜 속 터지는 AI 데이터, 2026 필수 스토리지 핵심만 썸네일"

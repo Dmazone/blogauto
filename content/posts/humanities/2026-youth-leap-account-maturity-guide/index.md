@@ -6,7 +6,7 @@ tags: ["청년도약계좌", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 하반기 청년도약계좌 중도해지 방지 지원책과 만기 수령액 극대화 전략을 핵심만 정리했습니다. 정부 기여금 매칭과 비과세 혜택 요건을 지금 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-youth-leap-account-maturity-guide-thumb.webp"
   alt: "2026 청년도약계좌 만기 혜택 핵심만 썸네일"

@@ -6,7 +6,7 @@ tags: ["인간증명", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "생성형 AI의 홍수 속에서 내 콘텐츠의 가치를 증명하는 방법인 인간증명의 철학적 개념과 진짜 인간 고유의 창작성을 지키는 실천 전략을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "ai-era-human-proof-creativity-2026-thumb.webp"
   alt: "AI 시대 인간증명, 진짜 창작의 조건 3가지 썸네일"

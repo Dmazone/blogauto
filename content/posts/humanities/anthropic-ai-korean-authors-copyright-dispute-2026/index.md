@@ -6,7 +6,7 @@ tags: ["앤트로픽 AI 저작권 배상", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "앤트로픽 AI 불법 학습 저작권 소송 배상 대상에 한강 등 한국 대표 작가 명단이 포함되며 파장이 커지고 있습니다. 사건 전말과 국내 저작권 영향, 대응 쟁점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "anthropic-ai-korean-authors-copyright-dispute-2026-thumb.webp"
   alt: "앤트로픽 AI 저작권 배상, 韓 작가 진짜 포함됐나? 썸네일"

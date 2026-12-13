@@ -6,7 +6,7 @@ tags: ["생성형 AI 검색", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "생성형 AI 검색 도입에 따른 검색 엔진의 변화와 웹사이트 트래픽 확보를 위한 핵심 SEO 최적화 대응 전략을 상세히 살펴봅니다."
-draft: false
+draft: true
 cover:
   image: "generative-ai-search-seo-impact-thumb.webp"
   alt: "생성형 AI 검색 도입과 SEO 변화 썸네일"

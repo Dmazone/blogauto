@@ -6,7 +6,7 @@ tags: ["갤럭시 워치 울트라2", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026 언팩에서 공개된 갤럭시 워치 울트라2의 800mAh 대용량 배터리, 5000니트 디스플레이, 착용감 개선 등 핵심 변화 3가지를 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-watch-ultra-2-specs-2026-thumb.webp"
   alt: "갤럭시 워치 울트라2 진짜 달라진 3가지 썸네일"

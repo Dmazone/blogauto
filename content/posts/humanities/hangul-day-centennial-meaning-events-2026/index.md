@@ -6,7 +6,7 @@ tags: ["한글날 100주년", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 한글날 제정 100주년을 맞아 광화문과 세종시에서 열리는 핵심 문화행사 일정과 1926년 가갸날부터 이어져 온 인문학적 가치를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hangul-day-centennial-meaning-events-2026-thumb.webp"
   alt: "한글날 100주년 진짜 의미와 주요 행사 3가지 썸네일"

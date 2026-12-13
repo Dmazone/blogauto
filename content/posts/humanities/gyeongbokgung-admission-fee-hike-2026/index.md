@@ -6,7 +6,7 @@ tags: ["경복궁 관람료 인상", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "22년 만에 추진되는 경복궁과 조선왕릉 관람료 인상 이슈의 배경과 문화유산 공공성 논쟁, 주요 변동 사항을 핵심만 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gyeongbokgung-admission-fee-hike-2026-thumb.webp"
   alt: "경복궁 관람료 인상 진짜 바뀌는 3가지 썸네일"

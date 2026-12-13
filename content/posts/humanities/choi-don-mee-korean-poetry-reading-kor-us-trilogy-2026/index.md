@@ -6,7 +6,7 @@ tags: ["최돈미 시인", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "전미도서상 수상 시인이자 번역가 최돈미 시인의 2026년 12월 방한 시 낭독회 일정과 대표작 한-미 3부작의 문학적 의미를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "choi-don-mee-korean-poetry-reading-kor-us-trilogy-2026-thumb.webp"
   alt: "최돈미 시인 방한 낭독회, 한미 3부작 핵심은? 썸네일"

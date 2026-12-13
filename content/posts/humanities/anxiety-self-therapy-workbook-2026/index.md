@@ -6,7 +6,7 @@ tags: ["불안 장애 셀프 워크북", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "불안 장애 셀프 워크북 3가지 활용법을 핵심만 정리합니다. 인지행동치료 기반 감정 기록지 작성법과 멘탈 관리 튜토리얼을 만나보세요."
-draft: false
+draft: true
 cover:
   image: "anxiety-self-therapy-workbook-2026-thumb.webp"
   alt: "불안 장애 셀프 워크북 3가지 핵심만 정리 썸네일"

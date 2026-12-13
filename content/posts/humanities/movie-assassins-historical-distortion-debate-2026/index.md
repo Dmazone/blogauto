@@ -6,7 +6,7 @@ tags: ["영화 암살자들", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "국정감사 도마 위에 오른 현대사 모티브 영화 암살자들의 역사 왜곡 공방과 12세 관람가 판정 논란, 모태펀드 지원 기준 등 3가지 핵심 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "movie-assassins-historical-distortion-debate-2026-thumb.webp"
   alt: "영화 암살자들 논란 3가지 핵심 썸네일"

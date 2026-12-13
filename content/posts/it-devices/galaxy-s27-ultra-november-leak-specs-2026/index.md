@@ -6,7 +6,7 @@ tags: ["갤럭시 S27 울트라", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 최신 유출된 갤럭시 S27 울트라의 디자인, 카메라, 차세대 AP 사양 변화와 전작 대비 핵심 업그레이드 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s27-ultra-november-leak-specs-2026-thumb.webp"
   alt: "갤럭시 S27 울트라 2026 유출 바뀌는 핵심 3가지 썸네일"

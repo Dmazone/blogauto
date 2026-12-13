@@ -6,7 +6,7 @@ tags: ["독도의 날", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "10월 25일 독도의 날을 맞아 법정기념일 미지정 이유와 대한제국 칙령 제41호의 역사적 쟁점, 최근 대두된 영토주권 이슈를 알기 쉽게 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "dokdo-day-legal-holiday-history-controversy-2026-thumb.webp"
   alt: "독도의 날 법정기념일 진짜 안 될까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["현대문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "11월 말 《현대문학》 2026년 12월호가 공개되며 제72회 현대문학상 수상작과 시·소설·비평 담론이 문학 독자들의 관심을 모으고 있습니다. 연말 문학상 시즌과 맞물려 사적인 기억과 일상 언어의 결, 동시대 한국"
-draft: false
+draft: true
 cover:
   image: "humanities-issue-20261201-thumb.webp"
   alt: "《현대문학》 2026년 12월호 발간 및 제72회  썸네일"

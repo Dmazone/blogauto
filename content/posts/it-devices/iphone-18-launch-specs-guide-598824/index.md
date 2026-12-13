@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 애플 가을 이벤트 직후 공개된 아이폰18 출시일, 출고가, 사전예약 혜택 및 주요 스펙 변화 핵심을 한눈에 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-specs-guide-598824-thumb.webp"
   alt: "아이폰18 출시일 스펙 총정리 썸네일"

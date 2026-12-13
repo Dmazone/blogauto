@@ -6,7 +6,7 @@ tags: ["광복절 태극기 거꾸로", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 제81주년 광복절 기념 현수막 속 태극기 구도 논란의 원인과 인천시 해명, 시각 기호학적 해석을 인문학적 관점에서 철저히 분석합니다."
-draft: false
+draft: true
 cover:
   image: "gwangbokjeol-taegeukgi-upside-down-controversy-2026-thumb.webp"
   alt: "광복절 태극기 거꾸로 진짜 논란인 이유 3가지 썸네일"

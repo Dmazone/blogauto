@@ -6,7 +6,7 @@ tags: ["최형길 개인전", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 12월 4일 개막한 더샵갤러리 최형길 작가 20번째 개인전 《Dream of a Life》에서 소시민 미스터 김을 통해 현대인의 일상과 삶의 의미를 되짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "choi-hyung-gil-dream-of-a-life-2026-thumb.webp"
   alt: "최형길 개인전 미스터 김, 진짜 삶의 답은? 썸네일"

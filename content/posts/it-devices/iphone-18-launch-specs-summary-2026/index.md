@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "아이폰18 출시일 및 핵심 스펙, 가격 변화 요소를 한눈에 비교 분석하여 구매 전 필수 정보를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-specs-summary-2026-thumb.webp"
   alt: "아이폰18 출시일 스펙 총정리 썸네일"

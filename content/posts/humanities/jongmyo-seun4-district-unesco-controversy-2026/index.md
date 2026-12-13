@@ -6,7 +6,7 @@ tags: ["종묘 세운4구역", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 10월 15일 국감 현장검증으로 재점화된 종묘 앞 세운4구역 초고층 재개발과 유네스코 세계유산 경관 훼손 충돌 논란의 핵심 쟁점과 파장을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "jongmyo-seun4-district-unesco-controversy-2026-thumb.webp"
   alt: "종묘 세운4구역 논란 핵심 3가지 썸네일"

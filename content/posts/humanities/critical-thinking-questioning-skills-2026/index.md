@@ -6,7 +6,7 @@ tags: ["문해력 위기", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "생성형 AI 시대에 급격히 무너지는 문해력 위기를 극복하고, 뇌를 깨우는 인문학적 질문법과 비판적 사고력을 기르는 3가지 실천 가이드를 소개합니다."
-draft: false
+draft: true
 cover:
   image: "critical-thinking-questioning-skills-2026-thumb.webp"
   alt: "문해력 위기 탈출법, 2026년 진짜 살아남는 질문의 기술 썸네일"

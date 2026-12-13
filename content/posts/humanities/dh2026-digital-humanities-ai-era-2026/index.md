@@ -6,7 +6,7 @@ tags: ["DH2026 디지털인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 27일 대전에서 개최되는 세계 최대 디지털인문학 학술대회 DH2026과 AI 시대 인문학의 새로운 변화 흐름을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "dh2026-digital-humanities-ai-era-2026-thumb.webp"
   alt: "AI시대 바뀌는 DH2026 디지털인문학 핵심 썸네일"

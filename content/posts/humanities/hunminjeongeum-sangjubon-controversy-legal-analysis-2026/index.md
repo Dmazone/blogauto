@@ -6,7 +6,7 @@ tags: ["훈민정음 상주본", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "한글날을 앞두고 1000억 보상금 요구로 재점화된 훈민정음 해례본 상주본 소유권 분쟁과 국가 귀속 논란의 핵심 쟁점 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "hunminjeongeum-sangjubon-controversy-legal-analysis-2026-thumb.webp"
   alt: "훈민정음 상주본 논란 핵심 3가지 썸네일"

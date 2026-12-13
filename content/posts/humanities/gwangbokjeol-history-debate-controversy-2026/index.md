@@ -6,7 +6,7 @@ tags: ["광복절 역사 논쟁", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 광복절을 맞아 재조명된 역사적 쟁점과 기념사 논란의 배경을 인문학적 관점에서 3가지 핵심 축으로 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gwangbokjeol-history-debate-controversy-2026-thumb.webp"
   alt: "815 광복절 숨은 역사 논쟁 3가지 썸네일"

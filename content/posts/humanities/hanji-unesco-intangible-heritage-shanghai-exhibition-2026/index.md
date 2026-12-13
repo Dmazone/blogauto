@@ -6,7 +6,7 @@ tags: ["한지 유네스코", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 12월 1일 제21차 유네스코 무형유산위원회 등재 논의와 상하이 한지 기획전 공개를 계기로 천 년을 이어온 한지의 인문학적 가치를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "hanji-unesco-intangible-heritage-shanghai-exhibition-2026-thumb.webp"
   alt: "한지 유네스코 등재, 천 년 기록의 힘은 무엇인가? 썸네일"

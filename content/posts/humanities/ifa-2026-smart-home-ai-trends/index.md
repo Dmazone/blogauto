@@ -6,7 +6,7 @@ tags: ["IFA 2026", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 4일 개막한 IFA 2026의 핵심 관전 포인트를 짚어봅니다. 삼성·LG의 피지컬 AI 홈 허브 경쟁부터 유럽 친환경 가전 트렌드까지 독자가 지금 찾아볼 알짜 정보를 한눈에 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ifa-2026-smart-home-ai-trends-thumb.webp"
   alt: "IFA 2026 AI가전 진짜 바뀔까? 썸네일"

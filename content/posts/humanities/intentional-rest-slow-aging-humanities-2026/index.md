@@ -6,7 +6,7 @@ tags: ["저속노화 라이프", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 가장 주목받는 저속노화 라이프와 의도적 쉼의 인문학적 실천법을 핵심만 정리했습니다. 디지털 피로를 해소하고 뇌 건강을 지키는 진짜 휴식의 혜택을 누려보세요."
-draft: false
+draft: true
 cover:
   image: "intentional-rest-slow-aging-humanities-2026-thumb.webp"
   alt: "저속노화 라이프 2026 핵심만 정리 썸네일"

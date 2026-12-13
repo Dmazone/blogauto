@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 미리보기 개통으로 꼭 확인해야 할 연말정산 변경사항 총정리! 자녀공제, 헬스장 소득공제, 신용카드 한도 등 환급액을 극대화하는 실전 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-changes-guide-thumb.webp"
   alt: "2026 연말정산 바뀌는 핵심 4가지 썸네일"

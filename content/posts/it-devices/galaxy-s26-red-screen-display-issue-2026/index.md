@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 붉은 화면", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최근 불거진 갤럭시 S26 및 울트라 모델의 디스플레이 붉은 한지 현상 원인과 삼성의 공식 대응 현황, 사용자가 직접 확인할 수 있는 자가 진단 및 해결책을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-red-screen-display-issue-2026-thumb.webp"
   alt: "2026 갤럭시 S26 붉은 화면 불량? 해결책 완전 정리 썸네일"

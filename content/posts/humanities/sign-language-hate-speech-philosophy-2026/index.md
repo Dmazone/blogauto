@@ -6,7 +6,7 @@ tags: ["혐오수어 개정", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 31일 국립국어원 혐오수어 개정 요구 연서명 달성을 계기로 언어가 인간의 인권과 사고를 규정하는 언어철학적 가치와 미래 변화를 완벽하게 분석합니다."
-draft: false
+draft: true
 cover:
   image: "sign-language-hate-speech-philosophy-2026-thumb.webp"
   alt: "혐오수어 개정, 진짜 바뀌는 언어의 힘은? 썸네일"

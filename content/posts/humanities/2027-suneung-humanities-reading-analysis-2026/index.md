@@ -6,7 +6,7 @@ tags: ["2026 수능 인문 지문", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 치러진 대학수학능력시험 국어 인문학 독서 지문의 핵심 출제 경향과 고난도 문항의 숨은 변별력 포인트를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2027-suneung-humanities-reading-analysis-2026-thumb.webp"
   alt: "2026 수능 인문 지문, 진짜 변별력 핵심 3가지 썸네일"

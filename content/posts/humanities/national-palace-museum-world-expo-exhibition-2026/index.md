@@ -6,7 +6,7 @@ tags: ["국립고궁박물관 만국박람회 특별전", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 12월 5일 개막한 국립고궁박물관 《만국박람회, 세계 앞에 선 조선과 대한제국》 특별전의 핵심 유물과 관람 정보를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "national-palace-museum-world-expo-exhibition-2026-thumb.webp"
   alt: "국립고궁박물관 만국박람회 특별전, 숨은 이야기 3가지 썸네일"

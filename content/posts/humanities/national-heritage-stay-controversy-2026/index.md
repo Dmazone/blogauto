@@ -6,7 +6,7 @@ tags: ["국가유산 스테이", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 발표된 국가유산청의 '국가유산 스테이' 전통 고택 숙박화 사업의 핵심 논란과 문화재 보존 및 관광 활성화 쟁점 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "national-heritage-stay-controversy-2026-thumb.webp"
   alt: "국가유산 스테이 진짜 혁신인가 3가지 쟁점 썸네일"

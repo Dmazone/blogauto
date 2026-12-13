@@ -6,7 +6,7 @@ tags: ["인문학", "AI시대생존", "비판적사고", "철학공부", "커리
 categories: ["인문"]
 series: ["인문"]
 description: "생성형 AI가 대체할 수 없는 인간 고유의 철학적 사고력과 공감 능력을 키우는 인문학 공부 3단계와 실전 커리어 적용법을 알려드립니다."
-draft: false
+draft: true
 cover:
   image: "humanities-1779888866386-thumb.webp"
   alt: "AI 시대 인문학 생존 전략 썸네일"

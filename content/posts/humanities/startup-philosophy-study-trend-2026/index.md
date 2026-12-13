@@ -6,7 +6,7 @@ tags: ["스타트업 철학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 생성형 AI 시대에 스타트업 생태계에서 불고 있는 인문학 및 철학 스터디 열풍의 원인과 AI 대체 불가능한 인간 고유의 통찰력 확보 방법을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "startup-philosophy-study-trend-2026-thumb.webp"
   alt: "스타트업 철학 붐, 진짜 생존 무기일까? 썸네일"

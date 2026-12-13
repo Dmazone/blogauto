@@ -6,7 +6,7 @@ tags: ["미니 태블릿", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 가성비와 성능을 모두 잡은 8인치대 고성능 미니 태블릿 트렌드와 리전탭 등 대표 모델 장단점을 완벽 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "compact-premium-mini-tablet-trend-2026-thumb.webp"
   alt: "2026 미니 태블릿 진짜 추천하는 이유 썸네일"

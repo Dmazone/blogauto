@@ -6,7 +6,7 @@ tags: ["유홍준 사의", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "유홍준 국립중앙박물관장이 친일파 박중양의 유묵을 독립운동가 글씨로 셀프 출품한 논란 끝에 전격 사의를 표명했습니다. 5만 원 낙찰 경위와 국감 쟁점 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "yoohongjun-resignation-pro-japanese-calligraphy-controversy-2026-thumb.webp"
   alt: "유홍준 사의, 친일파 유묵 전말과 숨은 논란 3가지 썸네일"

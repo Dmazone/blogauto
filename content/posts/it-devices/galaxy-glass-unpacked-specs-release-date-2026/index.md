@@ -6,7 +6,7 @@ tags: ["갤럭시 글라스", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 7월 22일 갤럭시 언팩에서 마침내 베일을 벗은 삼성·구글 연합의 온디바이스 AI 스마트글래스 '갤럭시 글라스' 핵심 스펙과 가격, 예상 출시일을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-glass-unpacked-specs-release-date-2026-thumb.webp"
   alt: "갤럭시 글라스 출시일과 가격 스펙 총정리 썸네일"

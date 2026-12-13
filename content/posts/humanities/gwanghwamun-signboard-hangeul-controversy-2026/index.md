@@ -6,7 +6,7 @@ tags: ["광화문 현판 한글 논란", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "한글날 100주년을 맞아 다시 불붙은 광화문 한자 현판 논란을 다룹니다. 고종 중건 당시 원형 복원 원칙과 민족 문화 상징성 사이의 역사철학적 쟁점 3가지를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gwanghwamun-signboard-hangeul-controversy-2026-thumb.webp"
   alt: "광화문 한자 현판 왜 진짜 문제일까 썸네일"

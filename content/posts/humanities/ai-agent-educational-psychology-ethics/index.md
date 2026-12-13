@@ -6,7 +6,7 @@ tags: ["AI 에이전트 심리 분석", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "교육심리학 학술대회에서 화제가 된 AI 에이전트 연구 도입 논란과 인간 심리 분석의 미래에 대한 완벽 정리 가이드."
-draft: false
+draft: true
 cover:
   image: "ai-agent-educational-psychology-ethics-thumb.webp"
   alt: "AI 에이전트 심리 분석, 인간을 대체할까? 썸네일"

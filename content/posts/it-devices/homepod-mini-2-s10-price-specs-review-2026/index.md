@@ -6,7 +6,7 @@ tags: ["홈팟 미니 2", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "6년 만에 공개된 애플 홈팟 미니 2의 S10 칩 탑재, 가격 인상 배경, 음질 및 사운드 글로우 기능, 전작과의 실질적 차이점을 완벽 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "homepod-mini-2-s10-price-specs-review-2026-thumb.webp"
   alt: "홈팟 미니 2, 50달러 인상값 할까? 썸네일"

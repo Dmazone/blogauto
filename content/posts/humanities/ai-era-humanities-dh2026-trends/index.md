@@ -6,7 +6,7 @@ tags: ["AI 시대 인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 7월 세계 디지털인문학 학술대회(DH2026) 개최를 앞두고 주목받는 생성형 AI 시대의 인문학적 패러다임 변화와 진짜 바뀌는 핵심 3가지를 집중 조명합니다."
-draft: false
+draft: true
 cover:
   image: "ai-era-humanities-dh2026-trends-thumb.webp"
   alt: "AI 시대 인문학 진짜 바뀌는 3가지 썸네일"

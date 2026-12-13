@@ -6,7 +6,7 @@ tags: ["구글 픽셀 11 프로", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "8월 12일 공개를 앞두고 유출된 구글 픽셀 11 프로의 픽셀 글로우, 120배 줌, Tensor G6 칩셋 등 핵심 스펙과 실구매 전 필수 체크 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "google-pixel-11-pro-leak-specs-release-date-2026-thumb.webp"
   alt: "구글 픽셀 11 프로 유출 스펙 썸네일"

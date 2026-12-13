@@ -6,7 +6,7 @@ tags: ["상하이 신라 특별전", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 개막한 상하이박물관 신라 특별전의 핵심 유물과 중국 본토에서 재조명받는 독창적인 황금 문화의 인문학적 의미를 3가지로 분석합니다."
-draft: false
+draft: true
 cover:
   image: "shanghai-museum-silla-exhibition-secrets-2026-thumb.webp"
   alt: "상하이 신라 특별전 숨은 3가지 썸네일"

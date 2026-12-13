@@ -6,7 +6,7 @@ tags: ["황자화통", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 최초 공개된 현존 최고 화약 무기 황자화통! 고려 최무선의 화통도감 유물인지 세종 시기 유물인지 역사적 쟁점과 전시 정보를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "oldest-hwangja-hwatong-discovery-2026-thumb.webp"
   alt: "가장 오래된 황자화통 발견 핵심만 썸네일"

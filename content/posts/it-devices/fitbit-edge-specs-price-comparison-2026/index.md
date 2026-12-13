@@ -6,7 +6,7 @@ tags: ["핏빗 엣지", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 공개된 구글 핏빗 엣지(Fitbit Edge)의 핵심 스펙, 7일 배터리, 180달러대 출고가 및 애플워치 대비 장단점을 완벽 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "fitbit-edge-specs-price-comparison-2026-thumb.webp"
   alt: "핏빗 엣지 스펙 가격, 애플워치 대신 충분할까? 썸네일"

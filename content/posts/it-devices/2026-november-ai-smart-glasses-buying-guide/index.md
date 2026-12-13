@@ -6,7 +6,7 @@ tags: ["AI 스마트 글래스", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 최신 출시된 차세대 AI 스마트 글래스의 핵심 기능과 실사용 장단점을 비교하고, 지금 구매할 가치가 있는지 완벽하게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-november-ai-smart-glasses-buying-guide-thumb.webp"
   alt: "2026년 11월 최신 AI 스마트 글래스 진짜 살만할까 썸네일"

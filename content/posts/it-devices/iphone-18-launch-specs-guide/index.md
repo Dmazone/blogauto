@@ -6,7 +6,7 @@ tags: ["아이폰18 출시일", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 공개를 앞둔 아이폰18 출시일과 달라진 핵심 스펙을 정리했습니다. 언팩 일정, 가격 변동 및 전작 대비 달라진 주요 기능을 빠르게 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "iphone-18-launch-specs-guide-thumb.webp"
   alt: "아이폰18 출시일 진짜 바뀔까? 썸네일"

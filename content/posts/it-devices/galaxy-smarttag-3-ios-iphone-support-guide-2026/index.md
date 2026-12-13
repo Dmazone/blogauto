@@ -6,7 +6,7 @@ tags: ["스마트태그3 아이폰", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 6일 발표된 삼성 갤럭시 스마트태그3의 아이폰(iOS) 연동 지원 여부와 에어태그 대비 달라진 핵심 스펙 및 사용 팁을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-smarttag-3-ios-iphone-support-guide-2026-thumb.webp"
   alt: "스마트태그3 아이폰 연동될까? 핵심정리 썸네일"

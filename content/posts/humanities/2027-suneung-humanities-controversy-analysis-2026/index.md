@@ -6,7 +6,7 @@ tags: ["수능 인문 지문 논란", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 치러진 2027학년도 수능 국어 인문 영역 지문 난이도와 출제 오류 쟁점, 독해 핵심 원리를 3가지로 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2027-suneung-humanities-controversy-analysis-2026-thumb.webp"
   alt: "수능 인문 지문 논란, 진짜 쟁점 3가지 썸네일"

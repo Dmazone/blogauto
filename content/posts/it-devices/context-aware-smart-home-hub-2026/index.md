@@ -6,7 +6,7 @@ tags: ["스마트홈 가전 허브", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 대세로 떠오른 스마트홈 가전 허브 핵심 트렌드와 상황 인지 기술의 진짜 유용성을 비교 분석합니다. 내 라이프스타일에 딱 맞는 자동화 기기 선택법과 전기세 절약 혜택까지 핵심만 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "context-aware-smart-home-hub-2026-thumb.webp"
   alt: "바뀌는 스마트홈 가전, 2026 상황인지 허브 추천 썸네일"

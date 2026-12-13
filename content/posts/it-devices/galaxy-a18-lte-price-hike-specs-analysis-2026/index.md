@@ -6,7 +6,7 @@ tags: ["갤럭시 A18 LTE", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 30일 출시된 삼성 갤럭시 A18 LTE의 40만 원대 가격 인상 배경과 스펙, 자급제 알뜰폰 조합 가성비 및 보스턴·효도폰 관점에서의 구매 가치를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-a18-lte-price-hike-specs-analysis-2026-thumb.webp"
   alt: "갤럭시 A18 LTE 가격 인상, 살만할까? 썸네일"

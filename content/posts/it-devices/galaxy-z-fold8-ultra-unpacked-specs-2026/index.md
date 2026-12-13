@@ -6,7 +6,7 @@ tags: ["갤럭시 Z 폴드8 울트라", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 7월 언팩에서 최초 공개된 갤럭시 Z 폴드8 울트라의 진짜 바뀐 핵심 스펙 3가지와 사전예약 전 반드시 알아야 할 구매 판단 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-z-fold8-ultra-unpacked-specs-2026-thumb.webp"
   alt: "Z폴드8 울트라 진짜 바뀐 3가지! 사야 할까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["8월 14일 위안부 기림의 날", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "8월 14일 일본군 위안부 피해자 기림의 날을 맞아 故 김학순 할머니의 역사적 증언과 오늘날 미래세대가 이어가야 할 인문·역사적 과제 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "august-14th-comfort-women-memorial-day-2026-thumb.webp"
   alt: "8월 14일 위안부 기림의 날, 꼭 알아야 할 핵심 3가지 썸네일"

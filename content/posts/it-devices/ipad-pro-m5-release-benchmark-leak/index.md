@@ -6,7 +6,7 @@ tags: ["아이패드 프로 M5", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최근 유출된 벤치마크 로그와 함께 10월 깜짝 공개설이 제기된 M5 탑재 아이패드 프로의 주요 루머와 성능 전망을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ipad-pro-m5-release-benchmark-leak-thumb.webp"
   alt: "아이패드 프로 M5 깜짝 공개될까? 썸네일"

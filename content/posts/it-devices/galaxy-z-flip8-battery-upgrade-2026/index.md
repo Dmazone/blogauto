@@ -6,7 +6,7 @@ tags: ["갤럭시 Z 플립8", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 7월 22일 뉴욕 언팩에서 공개되는 갤럭시 Z 플립8! 4.1인치 대화면 커버 디스플레이와 4,300mAh로 늘어난 배터리 용량의 실제 체감 성능을 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-z-flip8-battery-upgrade-2026-thumb.webp"
   alt: "진짜 가벼워진 갤럭시 Z 플립8 배터리 4300mAh 체감 성능은? 썸네일"

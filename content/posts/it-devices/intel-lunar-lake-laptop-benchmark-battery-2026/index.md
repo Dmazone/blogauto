@@ -6,7 +6,7 @@ tags: ["루나레이크 노트북", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 9월 엠바고 해제 직후 공개된 인텔 루나레이크 노트북의 실측 배터리 타임과 벤치마크 분석입니다. 스냅드래곤 X 엘리트 대비 호환성과 전성비 차이를 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "intel-lunar-lake-laptop-benchmark-battery-2026-thumb.webp"
   alt: "루나레이크 노트북 진짜 살만할까? 핵심 3가지 썸네일"

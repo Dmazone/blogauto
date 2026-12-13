@@ -6,7 +6,7 @@ tags: ["AI 지휘력", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 대체 불가능한 인재의 무기, AI 지휘력을 키우는 핵심 전략을 공개합니다. 인문학적 통찰을 더해 AI를 완벽히 통제하고 커리어 몸값을 높이는 실천 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "human-in-the-loop-ai-leadership-2026-thumb.webp"
   alt: "AI 지휘력 키우는 3가지 방법 썸네일"

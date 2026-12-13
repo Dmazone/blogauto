@@ -6,7 +6,7 @@ tags: ["터치스크린 맥북", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "애플의 10월 27일 이벤트에서 공개될 사상 첫 터치스크린 OLED 맥북 핵심 유출 스펙과 잡스의 철학을 깬 진짜 이유, 가격 및 사전예약 전망을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-touchscreen-oled-macbook-leak-2026-thumb.webp"
   alt: "터치스크린 맥북 유출의 진실은? 썸네일"

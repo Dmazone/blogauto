@@ -6,7 +6,7 @@ tags: ["수능 국어 비문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2027학년도 대학수학능력시험 시즌을 맞아 인문·철학·과학 융합 비문학 지문의 출제 경향과 AI 시대 문해력·독해력 핵심 전략을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-suneung-korean-reading-humanities-2026-thumb.webp"
   alt: "2027 수능 국어 비문학 독서법, AI 시대 진짜 바뀔까? 썸네일"

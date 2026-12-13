@@ -6,7 +6,7 @@ tags: ["경복궁 창호지 훼손", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "경복궁 강녕전 창호지 훼손 사건으로 드러난 문화유산법의 맹점과 처벌 불가 사유, 해외 궁궐 보존 사례를 통해 본 공공 문화유산 에티켓을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gyeongbokgung-window-paper-damage-law-2026-thumb.webp"
   alt: "경복궁 창호지 훼손 처벌 왜 불가할까? 썸네일"

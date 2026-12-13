@@ -6,7 +6,7 @@ tags: ["갤럭시 S26 원UI 9.5 베타", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 11월 16일 주간 공개가 유력한 갤럭시 S26 원UI 9.5 베타 업데이트! 새 AI 메모리 앱, 개편된 빅스비, UI 변화와 베타 신청 방법까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-s26-one-ui-9-5-beta-features-2026-thumb.webp"
   alt: "갤럭시 S26 원UI 9.5 베타, 진짜 바뀌는 핵심 4가지 썸네일"

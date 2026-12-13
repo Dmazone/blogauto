@@ -6,7 +6,7 @@ tags: ["2026 수능 인문 지문", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 치러진 대학수학능력시험 국어 영역의 최고난도 인문·철학 지문 출제 배경과 핵심 논리 구조를 알기 쉽게 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-philosophy-text-analysis-2026-thumb.webp"
   alt: "2026 대학수학능력시험 인문 지문 논란, 진짜 핵심은? 썸네일"

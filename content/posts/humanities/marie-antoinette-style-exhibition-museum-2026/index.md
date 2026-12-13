@@ -6,7 +6,7 @@ tags: ["마리 앙투아네트 스타일", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 12월 3일 예매 소식이 전해진 국립중앙박물관 특별전 마리 앙투아네트 스타일과 모던 아트의 탄생 통합권, 패션·이미지의 인문학적 의미를 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "marie-antoinette-style-exhibition-museum-2026-thumb.webp"
   alt: "마리 앙투아네트 스타일, 숨은 매력 진짜 바뀔까? 썸네일"

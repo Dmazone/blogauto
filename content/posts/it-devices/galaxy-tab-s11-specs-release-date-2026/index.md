@@ -6,7 +6,7 @@ tags: ["갤럭시 탭 S11", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "최근 벤치마크 유출로 화제가 된 갤럭시 탭 S11의 탑재 칩셋 스펙과 출시일, 전작 대비 핵심 변화점을 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-tab-s11-specs-release-date-2026-thumb.webp"
   alt: "갤럭시 탭 S11 진짜 바뀔까? 썸네일"

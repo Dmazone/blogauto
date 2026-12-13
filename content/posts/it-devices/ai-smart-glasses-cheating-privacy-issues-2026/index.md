@@ -6,7 +6,7 @@ tags: ["AI 안경 부정행위", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "수능과 대학 시험장 부정행위부터 길거리 불법 촬영 논란까지, 2026년 급부상한 AI 스마트 안경의 쟁점과 판별·대응 핵심을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ai-smart-glasses-cheating-privacy-issues-2026-thumb.webp"
   alt: "AI 안경 부정행위 적발? 진짜 위험한 이유 3가지 썸네일"

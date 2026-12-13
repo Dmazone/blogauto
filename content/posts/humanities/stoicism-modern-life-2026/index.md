@@ -1,7 +1,7 @@
 ---
 title: "MZ가 스토아 철학에 빠진 이유, 2000년 전 지혜가 2026년에 통하는 법"
 date: 2026-05-21T09:15:00+09:00
-draft: false
+draft: true
 slug: "stoicism-modern-life-2026"
 description: "마르쿠스 아우렐리우스의 명상록이 글로벌 베스트셀러로 귀환했다. 불확실성과 과잉 자극의 시대에 스토아 철학이 현대인에게 주는 실질적 메시지를 탐구한다."
 categories: ["인문"]

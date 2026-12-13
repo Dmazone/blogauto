@@ -6,7 +6,7 @@ tags: ["아이폰18 프로 패닉풀", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "아이폰 18 프로 수령 직후 겪는 갑작스러운 멈춤과 패닉풀 무한 재부팅 결함의 원인, 애플의 공식 대응 방침 및 임시 해결책을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "iphone-18-pro-panic-full-reboot-issue-2026-thumb.webp"
   alt: "아이폰18 프로 패닉풀 결함 원인은? 썸네일"

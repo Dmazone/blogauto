@@ -6,7 +6,7 @@ tags: ["조선왕조실록 보존", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "조선왕조실록이 500년 넘게 훼손 없이 보존된 진짜 비결은 무엇일까요? 오대산사고의 과학적 입지, 천연 방충 포쇄 기술, 오침안정법 제본 철학까지 3가지 핵심 아카이빙 과학을 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "joseon-dynasty-annals-preservation-secrets-2026-thumb.webp"
   alt: "조선왕조실록 보존 3가지 비밀, 진짜 원리는? 썸네일"

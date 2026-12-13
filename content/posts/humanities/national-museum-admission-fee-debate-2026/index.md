@@ -6,7 +6,7 @@ tags: ["국립박물관 유료화", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "국립박물관 유료화 논란의 3가지 핵심 쟁점을 비교 분석합니다. 문화 향유권, 외국인 차등 요금제, 전시 품질 개선 효과까지 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "national-museum-admission-fee-debate-2026-thumb.webp"
   alt: "국립박물관 유료화 논란과 3가지 쟁점 썸네일"

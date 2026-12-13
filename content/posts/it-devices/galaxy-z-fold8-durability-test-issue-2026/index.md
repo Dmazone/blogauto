@@ -6,7 +6,7 @@ tags: ["갤럭시Z폴드8 내구성", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 8월 정식 출시된 갤럭시 Z 폴드8의 최신 내구성 테스트 논란과 진짜 스스크래치·힌지 강도 검증 결과를 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-z-fold8-durability-test-issue-2026-thumb.webp"
   alt: "갤럭시Z폴드8 내구성 테스트 진짜 결과 3가지 썸네일"

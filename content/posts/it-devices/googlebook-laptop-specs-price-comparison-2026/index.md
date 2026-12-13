@@ -6,7 +6,7 @@ tags: ["구글북", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 4일 정식 출시를 앞둔 구글의 독자 랩톱 '구글북(Googlebook)'의 핵심 스펙, 파트너사별 가격 및 안드로이드 데스크톱 OS의 실사용 장단점을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "googlebook-laptop-specs-price-comparison-2026-thumb.webp"
   alt: "구글북 3가지 차이점 완전 정리 썸네일"

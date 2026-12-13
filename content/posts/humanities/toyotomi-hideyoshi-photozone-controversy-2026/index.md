@@ -6,7 +6,7 @@ tags: ["도요토미 히데요시 포토존", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026 아이치·나고야 아시안게임에서 불거진 도요토미 히데요시 포토존 설치 논란의 배경과 침략자 미화 논쟁 등 숨겨진 3가지 역사적 쟁점을 분석합니다."
-draft: false
+draft: true
 cover:
   image: "toyotomi-hideyoshi-photozone-controversy-2026-thumb.webp"
   alt: "도요토미 포토존 논란, 진짜 숨은 문제 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["묵독 클럽", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 9월 독서의 달을 맞아 급부상한 묵독 클럽(사일런트 리딩) 트렌드와 도파민 디톡스 효과, 참여 팁을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "silent-reading-club-trend-2026-thumb.webp"
   alt: "묵독 클럽, 진짜 힐링일까? 썸네일"

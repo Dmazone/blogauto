@@ -6,7 +6,7 @@ tags: ["에어팟 5 노이즈캔슬링", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "에어팟 5세대에 처음 들어간 오픈형 노이즈 캔슬링의 실제 차음력과 실시간 번역 기능, 에어팟 프로와의 핵심 차이점을 명쾌하게 짚어드립니다."
-draft: false
+draft: true
 cover:
   image: "airpods-5-open-anc-real-review-2026-thumb.webp"
   alt: "에어팟 5 노이즈캔슬링 진짜 쓸만할까? 썸네일"

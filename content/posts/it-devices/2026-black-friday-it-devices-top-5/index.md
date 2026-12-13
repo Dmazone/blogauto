@@ -6,7 +6,7 @@ tags: ["2026 블프 IT기기", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 블랙프라이데이 사전 세일이 시작됐습니다. 관부가세와 AS 조건까지 따져보고 지금 사야 진짜 이득인 IT기기 5가지와 직구 주의사항을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-black-friday-it-devices-top-5-thumb.webp"
   alt: "2026 블프 IT기기 진짜 살만한 5가지 썸네일"

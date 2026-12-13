@@ -6,7 +6,7 @@ tags: ["빈 박물관 보석 도난", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "오스트리아 빈 응용미술관(MAK)에서 발생한 200캐럿 이집트 왕실 보석 대낮 도난 사건의 전말과 유럽 주요 박물관 문화유산 보안 시스템의 취약점을 심층 분석합니다."
-draft: false
+draft: true
 cover:
   image: "vienna-museum-jewel-heist-security-2026-thumb.webp"
   alt: "빈 박물관 보석 도난, 진짜 보안 뚫린 이유 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["갤럭시 탭 S12", "IT기기"]
 categories: ["IT기기"]
 series: ["IT기기"]
 description: "2026년 10월 기습 발표된 갤럭시 탭 S12 시리즈! 약 30만 원 오른 출고가 이유와 어도비 포토샵 정식 지원, 슬림 디자인 등 핵심 스펙 변화 3가지를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "galaxy-tab-s12-price-specs-review-2026-thumb.webp"
   alt: "갤럭시 탭 S12 살까? 가격 인상 3가지 진실 썸네일"
