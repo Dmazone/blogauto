@@ -6,7 +6,7 @@ tags: ["Meta Connect 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Meta Connect 2026 revealed Ray-Ban Gen 3, camera-free Audio glasses, and Muse AI. Here are the 4 key shifts defining the future of smart wearables."
-draft: false
+draft: true
 cover:
   image: "meta-connect-2026-ray-ban-smart-glasses-ai-hardware-thumb.webp"
   alt: "Meta Connect 2026: 4 Smart Glasses Changes thumbnail"

@@ -6,7 +6,7 @@ tags: ["Sub-1nm Chips", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why sub-1nm chips and Nanostack technology are dominating the 2026 semiconductor war, reshaping AI hardware, and driving US-Korea alliances."
-draft: false
+draft: true
 cover:
   image: "2026-global-trend-next-gen-semiconductors-sub-1nm-nanostack-chips-thumb.webp"
   alt: "Sub-1nm Chips: Why Nanostack Tech Wins 2026 thumbnail"

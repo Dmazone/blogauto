@@ -6,7 +6,7 @@ tags: ["2026 연말 해외여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 기준 인천공항 및 주요 해외 공항 출국 수속 변경점과 연말 성수기 대기 시간 단축 핵심 팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-airport-security-departure-guide-thumb.webp"
   alt: "2026 연말 해외여행 출국 수속 바뀌는 3가지 썸네일"

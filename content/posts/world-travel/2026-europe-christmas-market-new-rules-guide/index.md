@@ -6,7 +6,7 @@ tags: ["유럽 크리스마스 마켓 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 개막하는 유럽 주요 도시 크리스마스 마켓의 사전 예약제, 현금 없는 결제, 안전 검색 등 달라진 현지 이용 규정을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-europe-christmas-market-new-rules-guide-thumb.webp"
   alt: "2026 유럽 크리스마스 마켓 바뀌는 3가지 규정 썸네일"

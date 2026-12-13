@@ -6,7 +6,7 @@ tags: ["슬로우 여행지", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 휴가 트렌드를 이끄는 최고의 슬로우 여행지 3곳을 선정했습니다. 현지 문화와 미식에 몰입하는 진짜 힐링 여행을 만나보세요."
-draft: false
+draft: true
 cover:
   image: "2026-slow-travel-culinary-hidden-gems-thumb.webp"
   alt: "2026 진짜 뜨는 슬로우 여행지 Best 3 썸네일"

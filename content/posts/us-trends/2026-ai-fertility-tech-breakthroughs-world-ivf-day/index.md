@@ -6,7 +6,7 @@ tags: ["AI Fertility Tech 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore 3 game-changing AI and genetic breakthroughs in IVF for World IVF Day 2026, boosting success rates and transforming reproductive care."
-draft: false
+draft: true
 cover:
   image: "2026-ai-fertility-tech-breakthroughs-world-ivf-day-thumb.webp"
   alt: "AI Fertility Tech 2026: 3 Breakthroughs in Embryo Screening thumbnail"

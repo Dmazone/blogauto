@@ -6,7 +6,7 @@ tags: ["침구 살균 청소기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "겨울철 집먼지진드기와 미세먼지를 한 번에 잡는 UV 온풍 침구 살균 청소기 TOP3 핵심 스펙과 가격대별 가성비 추천 모델을 비교 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "uv-heated-bed-mattress-vacuum-top3-2026-thumb.webp"
   alt: "2026 침구 살균 청소기 TOP3 추천 비교 썸네일"

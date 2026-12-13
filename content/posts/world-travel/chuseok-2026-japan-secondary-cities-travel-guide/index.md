@@ -6,7 +6,7 @@ tags: ["추석 일본 소도시 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 추석 연휴를 앞두고 동남아 대신 예약이 급증한 일본 2·3선 소도시 TOP 3(다카마쓰, 마쓰야마, 와카야마) 매력과 직항 항공권, 료칸 실시간 예약 꿀팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "chuseok-2026-japan-secondary-cities-travel-guide-thumb.webp"
   alt: "추석 일본 소도시 여행 숨은 3곳 총정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["Ratepayer Protection Act 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why the 2026 Ratepayer Protection Act forces AI data centers to pay their own power bills and what it means for global cloud giants and energy markets."
-draft: false
+draft: true
 cover:
   image: "ratepayer-protection-act-2026-ai-data-center-power-crisis-thumb.webp"
   alt: "Ratepayer Protection Act 2026: Why AI Power Faces Backlash thumbnail"

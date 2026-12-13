@@ -6,7 +6,7 @@ tags: ["2026 Nobel Prize in Physics", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Francis Halzen wins the 2026 Nobel Prize in Physics for IceCube and ghost particles. Discover how Antarctic neutrino astronomy reshapes modern astrophysics."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-physics-francis-halzen-icecube-guide-thumb.webp"
   alt: "2026 Nobel Prize in Physics: Why IceCube Matters thumbnail"

@@ -6,7 +6,7 @@ tags: ["Canada Q3 GDP 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Canada Q3 GDP rose 2.2% on December 1, 2026 despite a September slowdown, fueling Bank of Canada rate hike bets and global market watch."
-draft: false
+draft: true
 cover:
   image: "canada-q3-gdp-2026-bank-of-canada-rate-hike-thumb.webp"
   alt: "Canada Q3 GDP 2026: 3 Rate Hike Clues to Watch thumbnail"

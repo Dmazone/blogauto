@@ -6,7 +6,7 @@ tags: ["소도시 여행 트렌드", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 오버투어리즘을 피해 떠나는 글로벌 소도시 여행 트렌드와 숨겨진 세컨더리 시티 명소 및 가성비 로컬 여행 팁을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "anti-tourism-secondary-cities-hidden-gems-2026-thumb.webp"
   alt: "2026 숨은 소도시 여행 트렌드 완전 정리 썸네일"

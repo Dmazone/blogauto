@@ -6,7 +6,7 @@ tags: ["Helium Crisis 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 2026 Helium Crisis as the US DOE lists helium as a critical material, exposing severe risks for global foundries like Samsung and SK Hynix."
-draft: false
+draft: true
 cover:
   image: "helium-crisis-2026-semiconductor-supply-chain-impact-thumb.webp"
   alt: "Helium Crisis 2026: Why Chip Giants Face Halts thumbnail"

@@ -6,7 +6,7 @@ tags: ["Tesla flying Roadster", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Tesla unveiled the flying Roadster with SpaceX thrusters hitting 0-60 in 0.81s. Explore specs, legality, reserve pricing, and production hurdles."
-draft: false
+draft: true
 cover:
   image: "tesla-flying-roadster-spacex-thrusters-2026-guide-thumb.webp"
   alt: "Tesla Flying Roadster 2026: Why You Won't Drive It by 2028 thumbnail"

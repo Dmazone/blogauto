@@ -6,7 +6,7 @@ tags: ["유럽 크리스마스 마켓 2026", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 개장한 유럽 크리스마스 마켓 중 인파를 피해 즐기기 좋은 숨은 명소 5곳과 개장 일정, 현지 먹거리, 겨울 여행 팁을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "europe-christmas-market-2026-hidden-gems-guide-thumb.webp"
   alt: "유럽 크리스마스 마켓 2026 숨은 명소 5곳 썸네일"

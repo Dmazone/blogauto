@@ -6,7 +6,7 @@ tags: ["Norse Atlantic bankruptcy", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Norse Atlantic Airways halted flights and filed for bankruptcy in November 2026. Learn how to claim ticket refunds, file chargebacks, and rebook fast."
-draft: false
+draft: true
 cover:
   image: "norse-atlantic-bankruptcy-flight-refund-guide-2026-thumb.webp"
   alt: "Norse Atlantic Bankruptcy 2026: Complete Refund Guide thumbnail"

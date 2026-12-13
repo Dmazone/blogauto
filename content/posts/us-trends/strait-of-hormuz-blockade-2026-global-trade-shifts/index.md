@@ -6,7 +6,7 @@ tags: ["Strait of Hormuz blockade 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how the Strait of Hormuz blockade 2026 is reshaping shipping routes, oil costs, and global supply chains across Asia and the West."
-draft: false
+draft: true
 cover:
   image: "strait-of-hormuz-blockade-2026-global-trade-shifts-thumb.webp"
   alt: "Strait of Hormuz Blockade 2026: 4 Global Trade Shifts thumbnail"

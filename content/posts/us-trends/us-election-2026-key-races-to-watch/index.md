@@ -6,7 +6,7 @@ tags: ["US Election 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the critical Senate and House races in the 2026 US midterm elections today, including key battlegrounds, voter turnout trends, and early projections."
-draft: false
+draft: true
 cover:
   image: "us-election-2026-key-races-to-watch-thumb.webp"
   alt: "US Election 2026: 5 Key Races to Watch Today thumbnail"

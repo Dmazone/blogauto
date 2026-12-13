@@ -6,7 +6,7 @@ tags: ["2026 AI Agents Guide", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover how autonomous AI agents are redefining enterprise orchestration in 2026 and how global markets like South Korea are pioneering the shift."
-draft: false
+draft: true
 cover:
   image: "2026-global-trend-autonomous-ai-agents-enterprise-thumb.webp"
   alt: "2026 AI Agents Guide: Why Your Business Must Adapt Now thumbnail"

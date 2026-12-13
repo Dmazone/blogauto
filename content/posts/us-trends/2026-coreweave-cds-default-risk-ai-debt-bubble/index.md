@@ -6,7 +6,7 @@ tags: ["CoreWeave CDS default risk", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "CoreWeave's CDS spread spiked past 1,100 bps in October 2026, raising default risks and exposing cracks in debt-funded AI infrastructure. Here is what happened."
-draft: false
+draft: true
 cover:
   image: "2026-coreweave-cds-default-risk-ai-debt-bubble-thumb.webp"
   alt: "CoreWeave CDS Default Risk: Is AI Debt Unraveling? thumbnail"

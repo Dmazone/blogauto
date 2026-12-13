@@ -6,7 +6,7 @@ tags: ["iPhone Duo", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why the October 2026 iPhone Duo launch disrupts Samsung's foldable dominance and what it means for the next generation of mobile tech."
-draft: false
+draft: true
 cover:
   image: "2026-apple-iphone-duo-october-foldable-shift-thumb.webp"
   alt: "iPhone Duo: Why October Launch Shakes Foldables thumbnail"

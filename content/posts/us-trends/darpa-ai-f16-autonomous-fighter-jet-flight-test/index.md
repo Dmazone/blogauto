@@ -6,7 +6,7 @@ tags: ["DARPA AI F-16", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "DARPA's autonomous AI F-16 flight test success and what it means for the future of military aviation and human pilot roles."
-draft: false
+draft: true
 cover:
   image: "darpa-ai-f16-autonomous-fighter-jet-flight-test-thumb.webp"
   alt: "DARPA AI F-16 autonomous fighter jet flight test thumbnail"

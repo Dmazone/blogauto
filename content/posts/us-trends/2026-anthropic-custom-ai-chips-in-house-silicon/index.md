@@ -6,7 +6,7 @@ tags: ["Anthropic Custom AI Chips", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Anthropic confirmed it is designing custom AI chips for Claude with salaries up to $485K. Here is why the AI giant is building its own silicon in 2026."
-draft: false
+draft: true
 cover:
   image: "2026-anthropic-custom-ai-chips-in-house-silicon-thumb.webp"
   alt: "Why Anthropic Is Building Custom AI Chips in 2026 thumbnail"

@@ -6,7 +6,7 @@ tags: ["US secondary tariffs 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how the US Senate's August 2026 secondary tariff bill reshapes global tech supply chains, international trade, and East Asian electronics exports."
-draft: false
+draft: true
 cover:
   image: "us-secondary-tariffs-2026-tech-supply-chain-impacts-thumb.webp"
   alt: "US Secondary Tariffs 2026 Tech Supply Chain Impacts"

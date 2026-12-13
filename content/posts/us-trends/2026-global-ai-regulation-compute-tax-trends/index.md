@@ -6,7 +6,7 @@ tags: ["글로벌 AI 규제", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "2026년 11월 주요국을 중심으로 논의되고 있는 글로벌 AI 컴퓨트 세금과 인공지능 규제 표준화 흐름 및 산업 파급 효과를 분석합니다."
-draft: false
+draft: true
 cover:
   image: "2026-global-ai-regulation-compute-tax-trends-thumb.webp"
   alt: "2026 글로벌 AI 규제 및 컴퓨트 세금 동향 thumbnail"

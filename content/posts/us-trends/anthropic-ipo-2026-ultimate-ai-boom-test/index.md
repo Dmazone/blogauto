@@ -6,7 +6,7 @@ tags: ["Anthropic IPO 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Anthropic's 2026 IPO is testing the global AI investment boom. Explore its valuation, market impact, key risks, and what it means for global investors."
-draft: false
+draft: true
 cover:
   image: "anthropic-ipo-2026-ultimate-ai-boom-test-thumb.webp"
   alt: "Anthropic IPO 2026: Why It's the Ultimate AI Boom Test thumbnail"

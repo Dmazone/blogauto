@@ -6,7 +6,7 @@ tags: ["Personal Cooling Tech", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the 5 best personal cooling tech gadgets to survive the extreme 2026 heatwave, from smart wearables to Seoul's urban cooling secrets."
-draft: false
+draft: true
 cover:
   image: "2026-climate-crisis-extreme-heat-personal-cooling-tech-thumb.webp"
   alt: "2026 Heatwave: 5 Best Personal Cooling Tech Gadgets thumbnail"

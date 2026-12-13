@@ -6,7 +6,7 @@ tags: ["AI 여행 플래너", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 휴가를 위한 AI 여행 플래너 활용 가이드. 최적의 항공권 딜 찾기부터 맞춤형 가성비 일정까지 똑똑하게 짜는 핵심 노하우를 공개합니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-travel-planner-budget-itinerary-guide-thumb.webp"
   alt: "2026 AI 여행 플래너로 꿀 빠는 가성비 일정 완전 정리 썸네일"

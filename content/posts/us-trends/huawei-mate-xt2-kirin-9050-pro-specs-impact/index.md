@@ -6,7 +6,7 @@ tags: ["Huawei Mate XT2", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Huawei Mate XT2 debuts with the Kirin 9050 Pro chip and inward tri-fold design. Here is what the specs mean for global rivals and US export curbs."
-draft: false
+draft: true
 cover:
   image: "huawei-mate-xt2-kirin-9050-pro-specs-impact-thumb.webp"
   alt: "Huawei Mate XT2: Can Kirin 9050 Pro Beat Sanctions? thumbnail"

@@ -6,7 +6,7 @@ tags: ["G7 diesel release", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Analysis of the G7 100M barrel emergency diesel release, soaring global fuel costs, refinery bottlenecks, and the direct impact on South Korea's energy sector."
-draft: false
+draft: true
 cover:
   image: "g7-100m-barrel-emergency-diesel-release-global-energy-crisis-2026-thumb.webp"
   alt: "Why the G7 100M Barrel Diesel Release Won't Stop 2026 Crisis thumbnail"

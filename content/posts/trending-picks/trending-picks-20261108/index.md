@@ -6,7 +6,7 @@ tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "디지털 퍼포먼스 마케팅 핵심 성과 지표 체계화 가이드. 가격대별 핵심 스펙과 선택 기준을 비교했습니다."
-draft: false
+draft: true
 cover:
   image: "trending-picks-20261108-thumb.webp"
   alt: "디지털 퍼포먼스 마케팅 핵심 성과 지표 체계화 가이드 대표 이미지"

@@ -6,7 +6,7 @@ tags: ["유럽 EES 입국심사", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 가을 본격 가동되는 유럽 출입국 EES 생체인식 시스템의 공항 대기시간 지연 위험과 환승 시 필수 대처 꿀팁을 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "europe-ees-airport-delay-survival-guide-2026-thumb.webp"
   alt: "유럽 EES 입국심사 3시간 걸릴까? 핵심만 썸네일"

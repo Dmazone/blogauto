@@ -6,7 +6,7 @@ tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "데스크 헬스케어 기기 TOP3 — 키보드·마사지·공기 관리. 가격대별 핵심 스펙과 선택 기준을 비교했습니다."
-draft: false
+draft: true
 cover:
   image: "trending-picks-20260930-thumb.webp"
   alt: "데스크 헬스케어 기기 TOP3 — 키보드·마사지·공기 관리 대표 이미지"

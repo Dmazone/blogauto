@@ -6,7 +6,7 @@ tags: ["무선 버티컬 마우스 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "손목 터널증후군 통증을 줄여주는 2026 무선 버티컬 마우스 추천 TOP3 스펙 비교와 손 크기·예산별 최적의 모델을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "wireless-vertical-mouse-top3-2026-thumb.webp"
   alt: "2026 무선 버티컬 마우스 추천 TOP3 썸네일"

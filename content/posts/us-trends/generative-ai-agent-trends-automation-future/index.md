@@ -6,7 +6,7 @@ tags: ["생성형 AI 에이전트", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "최신 생성형 AI 에이전트의 발전 방향과 업무 자동화 혁신 트렌드를 살펴보고 산업 전반에 미칠 미래 전망을 핵심 요약해 드립니다."
-draft: false
+draft: true
 cover:
   image: "generative-ai-agent-trends-automation-future-thumb.webp"
   alt: "2026 생성형 AI 에이전트 트렌드와 자동화 기술의 미래 thumbnail"

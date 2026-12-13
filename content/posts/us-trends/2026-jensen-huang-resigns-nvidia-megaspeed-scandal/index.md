@@ -6,7 +6,7 @@ tags: ["Jensen Huang Resigns", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Nvidia CEO Jensen Huang steps down after 33 years amid the Alice Huang spy scandal and $7.5B Megaspeed chip diversion probe. Here is what happens next."
-draft: false
+draft: true
 cover:
   image: "2026-jensen-huang-resigns-nvidia-megaspeed-scandal-thumb.webp"
   alt: "Jensen Huang Resigns: 5 Facts on Nvidia Megaspeed Scandal thumbnail"

@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "2026년 기업 자동화의 핵심으로 부상한 자율형 AI 에이전트 기술 동향과 실무 도입 시 반드시 고려해야 할 핵심 전략 및 활용 방안을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-automation-trends-and-enterprise-strategies-thumb.webp"
   alt: "2026 AI 에이전트 자동화 트렌드와 기업 도입 핵심 전략 thumbnail"

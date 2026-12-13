@@ -6,7 +6,7 @@ tags: ["HBM4 Architecture", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how the 2026 shift to customized HBM4 memory architecture is reshaping global AI hardware efficiency and supply chains."
-draft: false
+draft: true
 cover:
   image: "2026-hbm4-architecture-ai-memory-shift-thumb.webp"
   alt: "HBM4 Architecture: Why 2026 Reshapes AI Hardware thumbnail"

@@ -6,7 +6,7 @@ tags: ["Physical AI", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why Physical AI and Cloud 3.0 are transforming global enterprises in 2026, with key insights into robotics and Korean tech."
-draft: false
+draft: true
 cover:
   image: "2026-physical-ai-guide-cloud-3-0-tech-trends-thumb.webp"
   alt: "2026 Physical AI Guide: Why Cloud 3.0 Changes Tech thumbnail"

@@ -6,7 +6,7 @@ tags: ["on-device smart home AI", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore why IFA 2026 in Berlin marked the end of cloud-only appliances, spotlighting privacy-first, on-device smart home AI innovations from Samsung and LG."
-draft: false
+draft: true
 cover:
   image: "why-ifa-2026-shifted-on-device-smart-home-ai-thumb.webp"
   alt: "Why IFA 2026 Shifted to On-Device AI: 3 Key Takeaways thumbnail"

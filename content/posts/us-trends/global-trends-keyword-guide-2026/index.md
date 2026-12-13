@@ -6,7 +6,7 @@ tags: ["글로벌 트렌드", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "2026-12-01 기준 실시간 검색 결과가 반환되지 않아 키워드 지정 또는 직접 주제 선택을 안내하는 주제입니다."
-draft: false
+draft: true
 cover:
   image: "global-trends-keyword-guide-2026-thumb.webp"
   alt: "글로벌 트렌드 키워드 지정 안내 thumbnail"

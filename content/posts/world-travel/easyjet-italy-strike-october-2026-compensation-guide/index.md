@@ -6,7 +6,7 @@ tags: ["이지젯 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 16일 이탈리아 전역 이지젯 승무원 24시간 총파업 돌입! 비행기 결항 및 지연 시 EU261 최대 600유로 현금 보상 기준과 환불 절차를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "easyjet-italy-strike-october-2026-compensation-guide-thumb.webp"
   alt: "이지젯 파업 결항, 보상 진짜 받을까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["Arctic shipping 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how 2026 Arctic shipping routes cut transit times, reshape global logistics, and unlock massive opportunities for East Asian maritime hubs."
-draft: false
+draft: true
 cover:
   image: "2026-arctic-shipping-routes-global-trade-shifts-thumb.webp"
   alt: "Arctic Shipping 2026: 3 Key Global Trade Shifts thumbnail"

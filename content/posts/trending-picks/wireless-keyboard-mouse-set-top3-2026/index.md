@@ -6,7 +6,7 @@ tags: ["무선 키보드 마우스 세트", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "12월 데스크셋업 수요로 주목받는 무선 키보드 마우스 세트 추천 TOP3의 가격대, 스펙, 예산별 선택 기준과 구매 포인트를 비교합니다."
-draft: false
+draft: true
 cover:
   image: "wireless-keyboard-mouse-set-top3-2026-thumb.webp"
   alt: "무선 키보드 마우스 추천 TOP3 비교 썸네일"

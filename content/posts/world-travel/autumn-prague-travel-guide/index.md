@@ -6,7 +6,7 @@ tags: ["체코 프라하 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "9월 가을 시즌에 떠나기 좋은 낭만적인 체코 프라하 명소와 핵심 여행 코스를 소개합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-prague-travel-guide-thumb.webp"
   alt: "가을 낭만 가득한 체코 프라하 여행 썸네일"

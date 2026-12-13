@@ -6,7 +6,7 @@ tags: ["에어타히티 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 22일 시작된 에어타히티 무기한 파업으로 보라보라 등 섬 이동 항공편이 결항 위기입니다. 대체 페리 예약 방법과 비운항 보상 기준, 일정 대응 핵심 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "air-tahiti-strike-bora-bora-flight-cancellation-guide-2026-thumb.webp"
   alt: "에어타히티 파업 결항? 3가지 대처법 썸네일"

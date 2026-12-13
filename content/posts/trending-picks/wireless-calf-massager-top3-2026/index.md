@@ -6,7 +6,7 @@ tags: ["무선 종아리 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "여름철 야외활동과 휴가 후 다리 붓기를 싹 풀어주는 무선 종아리 마사지기 TOP3 추천! 풀리오 V3부터 제스파까지 주요 스펙과 가격대별 특징을 한눈에 확인하세요."
-draft: false
+draft: true
 cover:
   image: "wireless-calf-massager-top3-2026-thumb.webp"
   alt: "무선 종아리 마사지기 TOP3 가성비 비교 썸네일"

@@ -6,7 +6,7 @@ tags: ["Thanksgiving 2026 travel", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Navigating Thanksgiving 2026 airport delays and weather disruptions? Discover 5 essential strategies and global aviation shifts to keep your trip on track."
-draft: false
+draft: true
 cover:
   image: "thanksgiving-2026-travel-disruptions-essential-tips-thumb.webp"
   alt: "Thanksgiving 2026 Travel Disruptions: 5 Essential Tips thumbnail"

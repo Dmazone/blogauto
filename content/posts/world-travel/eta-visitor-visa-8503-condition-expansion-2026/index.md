@@ -6,7 +6,7 @@ tags: ["ETA 방문비자", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 28일 시행된 방문 비자·ETA·eVisitor 8503 조건 확대의 핵심 내용과 여행·체류 계획 시 점검할 사항을 정리한 SEO 아웃라인입니다."
-draft: false
+draft: true
 cover:
   image: "eta-visitor-visa-8503-condition-expansion-2026-thumb.webp"
   alt: "ETA 방문비자 8503, 바뀌는 진짜 기준은? 썸네일"

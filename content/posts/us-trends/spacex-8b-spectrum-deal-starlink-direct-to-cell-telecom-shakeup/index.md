@@ -6,7 +6,7 @@ tags: ["SpaceX Spectrum Deal", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "How SpaceX's $8B 800 MHz spectrum acquisition for direct-to-cell Starlink disrupted telecom giants Verizon, AT&T, and Korea's satellite connectivity race."
-draft: false
+draft: true
 cover:
   image: "spacex-8b-spectrum-deal-starlink-direct-to-cell-telecom-shakeup-thumb.webp"
   alt: "Why SpaceX $8B Spectrum Deal Shakes Telecom in 2026 thumbnail"

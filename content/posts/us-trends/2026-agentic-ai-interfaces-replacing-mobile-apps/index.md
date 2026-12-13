@@ -6,7 +6,7 @@ tags: ["Agentic AI Interfaces", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how Agentic AI Interfaces are eliminating app-switching in 2026, combining LLMs and automated workflows into a single intent-driven ecosystem."
-draft: false
+draft: true
 cover:
   image: "2026-agentic-ai-interfaces-replacing-mobile-apps-thumb.webp"
   alt: "Why Agentic AI Interfaces Are Replacing Traditional Mobile Apps in 2026 thumbnail"

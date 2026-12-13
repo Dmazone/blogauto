@@ -6,7 +6,7 @@ tags: ["Nvidia Blackwell chips", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Reports of Nvidia Blackwell racks in a Shanghai data center spark fresh AI export control scrutiny and chip market debate in late November 2026."
-draft: false
+draft: true
 cover:
   image: "nvidia-blackwell-shanghai-data-center-2026-thumb.webp"
   alt: "Nvidia Blackwell Chips in China: 2026 Export Crackdown Guide thumbnail"

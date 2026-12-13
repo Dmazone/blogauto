@@ -6,7 +6,7 @@ tags: ["COP31 Climate Summit 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 5 major global energy, carbon market, and climate finance shifts emerging from the November 2026 COP31 summit and their impact on Asian tech hubs."
-draft: false
+draft: true
 cover:
   image: "cop31-climate-summit-2026-global-energy-shifts-thumb.webp"
   alt: "COP31 Climate Summit 2026: 5 Essential Global Shifts thumbnail"

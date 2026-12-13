@@ -6,7 +6,7 @@ tags: ["2026 여권 순위", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 최신 헨리 여권 지수 발표! 세계 공동 2위를 차지한 한국 여권 파워와 무비자로 즉흥 해외여행 가능한 최신 국가 리스트를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-global-passport-ranking-korea-visa-free-travel-guide-thumb.webp"
   alt: "2026 여권 순위 발표! 한국 2위로 바뀐 무비자 국가는? 썸네일"

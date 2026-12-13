@@ -6,7 +6,7 @@ tags: ["유럽 공항 액체류 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 유럽 주요 공항의 100ml 액체류 반입 제한 규정 긴급 재적용 내용과 공항별 지퍼백 검사 기준, 면세품 기내 반입 팁을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "europe-airport-liquid-100ml-rule-2026-thumb.webp"
   alt: "유럽 공항 액체류 100ml 부활? 바뀌는 3가지 썸네일"

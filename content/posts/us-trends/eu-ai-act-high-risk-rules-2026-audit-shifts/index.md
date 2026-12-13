@@ -6,7 +6,7 @@ tags: ["EU AI Act High-Risk Rules", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the 3 critical EU AI Act compliance shifts hitting global tech in September 2026, from biometric curbs to cross-border supply chain penalties."
-draft: false
+draft: true
 cover:
   image: "eu-ai-act-high-risk-rules-2026-audit-shifts-thumb.webp"
   alt: "EU AI Act High-Risk Rules: 3 Crucial Audit Shifts in 2026 thumbnail"

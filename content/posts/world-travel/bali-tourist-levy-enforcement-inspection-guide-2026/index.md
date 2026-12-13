@@ -6,7 +6,7 @@ tags: ["발리 관광세 단속", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 9월부터 발리 공항과 주요 관광지에서 관광세 현장 단속이 대폭 강화되었습니다. 미납 시 불이익과 사전 납부 QR 발급 팁을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "bali-tourist-levy-enforcement-inspection-guide-2026-thumb.webp"
   alt: "발리 관광세 단속 강화 3가지 주의점 썸네일"

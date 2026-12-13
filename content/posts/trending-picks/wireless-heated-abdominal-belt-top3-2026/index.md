@@ -6,7 +6,7 @@ tags: ["무선 온열 복부 찜질기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "11월 한파 대비 무선 온열 복부 찜질기 추천 TOP3! 오아, 제스파, 풀리오 인기 모델의 발열 속도, 무게, 배터리를 한눈에 비교하고 나에게 딱 맞는 제품을 골라보세요."
-draft: false
+draft: true
 cover:
   image: "wireless-heated-abdominal-belt-top3-2026-thumb.webp"
   alt: "무선 온열 복부 찜질기 추천 TOP3 3~7만원대 비교 썸네일"

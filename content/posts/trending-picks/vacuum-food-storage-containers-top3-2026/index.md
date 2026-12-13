@@ -6,7 +6,7 @@ tags: ["진공 밀폐용기 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "김장철과 식재료 장기 보관을 위한 원터치 진공 밀폐용기 TOP3를 비교했습니다. 진공 유지력, 소재, 가격대별 추천 모델을 한눈에 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "vacuum-food-storage-containers-top3-2026-thumb.webp"
   alt: "진공 밀폐용기 추천 TOP3 김장철 보관 비교 썸네일"

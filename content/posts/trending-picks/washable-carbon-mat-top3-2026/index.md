@@ -6,7 +6,7 @@ tags: ["카본매트", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "환절기 쌀쌀한 날씨에 전자파 걱정 없이 숙면을 돕는 저전압 워셔블 카본매트 TOP3 스펙 비교와 예산별 추천 가이드입니다. 세탁 편의성과 안전성까지 꼼꼼히 확인하세요."
-draft: false
+draft: true
 cover:
   image: "washable-carbon-mat-top3-2026-thumb.webp"
   alt: "2026 카본매트 TOP3 비교 추천 썸네일"

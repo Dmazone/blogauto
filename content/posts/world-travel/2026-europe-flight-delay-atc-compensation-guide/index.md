@@ -6,7 +6,7 @@ tags: ["유럽 항공 지연", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 유럽 하늘길을 덮친 관제탑 인력 난과 항공 지연 대란! EU261 보상 규정 실제 적용 기준과 공항 현장에서 진짜 현금 보상 및 대처받는 3가지 핵심 노하우를 공개합니다."
-draft: false
+draft: true
 cover:
   image: "2026-europe-flight-delay-atc-compensation-guide-thumb.webp"
   alt: "2026 유럽 항공 지연, 진짜 보상받는 3가지 썸네일"

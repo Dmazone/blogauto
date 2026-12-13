@@ -6,7 +6,7 @@ tags: ["야간 여행 코스", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 폭염을 피해 밤에 즐기는 야간 여행 코스 핵심 트렌드와 숨은 명소를 소개합니다. 낮보다 시원하고 알찬 여름 휴가 계획 법을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "dusking-summer-night-travel-trends-2026-thumb.webp"
   alt: "2026 폭염 피하는 야간 여행 코스 완전 정리 썸네일"

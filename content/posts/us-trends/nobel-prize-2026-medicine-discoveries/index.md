@@ -6,7 +6,7 @@ tags: ["Nobel Prize 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the breakthrough discoveries honored in the 2026 Nobel Prize announcements and what they mean for the future of modern science."
-draft: false
+draft: true
 cover:
   image: "nobel-prize-2026-medicine-discoveries-thumb.webp"
   alt: "Nobel Prize 2026: Top 5 Medicine Discoveries thumbnail"

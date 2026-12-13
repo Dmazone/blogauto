@@ -6,7 +6,7 @@ tags: ["Google DeepMind restructuring 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Google DeepMind restructures leadership as Demis Hassabis shifts focus to AGI. Discover what this 2026 leadership move means for Gemini 3.5 Pro and enterprise A"
-draft: false
+draft: true
 cover:
   image: "2026-google-deepmind-restructuring-demis-hassabis-agi-thumb.webp"
   alt: "Why Google DeepMind’s 2026 Shift Is an All-In Bet on AGI thumbnail"

@@ -6,7 +6,7 @@ tags: ["일본 소도시 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 해외여행 트렌드로 급상승한 일본 소도시 여행지 추천 3곳! 마쓰야마, 미야코지마 등 주요 추천 코스와 최신 여행 팁을 총정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-japan-small-city-travel-trends-thumb.webp"
   alt: "2026 일본 소도시 여행 추천 3곳 진짜 공개 썸네일"

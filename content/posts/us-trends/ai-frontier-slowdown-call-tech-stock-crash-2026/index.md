@@ -6,7 +6,7 @@ tags: ["AI frontier slowdown", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore why AI leaders' sudden call to slow frontier models triggered a global tech sell-off, hitting Nvidia, ASML, and Korean chipmakers."
-draft: false
+draft: true
 cover:
   image: "ai-frontier-slowdown-call-tech-stock-crash-2026-thumb.webp"
   alt: "Why AI Frontier Slowdown Calls Sparked a Tech Stock Crash thumbnail"

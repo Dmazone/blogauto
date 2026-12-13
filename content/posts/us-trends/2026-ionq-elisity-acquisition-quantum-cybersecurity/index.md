@@ -6,7 +6,7 @@ tags: ["IonQ Elisity acquisition", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "IonQ acquires Elisity for $1.3B to tackle quantum cybersecurity. Discover why this bold M&A impacts enterprise security and global tech investors in 2026."
-draft: false
+draft: true
 cover:
   image: "2026-ionq-elisity-acquisition-quantum-cybersecurity-thumb.webp"
   alt: "IonQ Elisity Deal: 3 Big Shocks for Quantum Tech thumbnail"

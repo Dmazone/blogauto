@@ -6,7 +6,7 @@ tags: ["SpaceX Moon Impact 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why the SpaceX rocket impact on the Moon on August 5, 2026 is capturing global attention and what it reveals about orbital debris."
-draft: false
+draft: true
 cover:
   image: "2026-spacex-rocket-moon-impact-astronomy-guide-thumb.webp"
   alt: "Why SpaceX Moon Impact 2026 Matters: Essential Guide thumbnail"

@@ -6,7 +6,7 @@ tags: ["AI Behind-the-Meter Power", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover why AI data centers are cutting ties with public grids in 2026. Explore behind-the-meter power, SMR microgrids, and the global energy supply chain."
-draft: false
+draft: true
 cover:
   image: "2026-ai-behind-the-meter-power-grid-independence-thumb.webp"
   alt: "AI Behind-the-Meter Power: 3 Reasons Grids Fail in 2026 thumbnail"

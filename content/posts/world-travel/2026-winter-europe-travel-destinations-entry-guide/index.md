@@ -6,7 +6,7 @@ tags: ["2026 겨울 유럽 여행지", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 기준 겨울 유럽 여행을 준비하는 한국인을 위해 새롭게 적용되는 입국 심사 변화와 크리스마스 마켓 추천 도시 5곳의 핵심 정보를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-winter-europe-travel-destinations-entry-guide-thumb.webp"
   alt: "2026 겨울 유럽 여행지 5곳, 진짜 바뀐 입국 규정 썸네일"

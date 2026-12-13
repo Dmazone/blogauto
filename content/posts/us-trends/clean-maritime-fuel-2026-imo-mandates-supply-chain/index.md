@@ -6,7 +6,7 @@ tags: ["clean maritime fuel 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 2026 IMO clean maritime fuel mandates, ammonia bunkering penalties, and how Korean shipbuilders are dominating dual-fuel carrier backlogs."
-draft: false
+draft: true
 cover:
   image: "clean-maritime-fuel-2026-imo-mandates-supply-chain-thumb.webp"
   alt: "Clean Maritime Fuel 2026: 3 Major Supply Chain Shifts thumbnail"

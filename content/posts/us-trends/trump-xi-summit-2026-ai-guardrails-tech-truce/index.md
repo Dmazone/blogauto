@@ -6,7 +6,7 @@ tags: ["Trump-Xi Summit 2026 AI", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore what the September 2026 Trump-Xi summit means for AI safety guardrails, semiconductor export controls, and global tech supply chains."
-draft: false
+draft: true
 cover:
   image: "trump-xi-summit-2026-ai-guardrails-tech-truce-thumb.webp"
   alt: "Trump-Xi Summit 2026: Why AI Guardrails Matter thumbnail"

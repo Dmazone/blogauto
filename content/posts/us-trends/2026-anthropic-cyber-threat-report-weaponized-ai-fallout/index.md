@@ -6,7 +6,7 @@ tags: ["Anthropic Cyber Threat Report 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Unpack the September 2026 Anthropic cyber threat report detailing weaponized Claude exploits, nation-state cyber warfare, and vital enterprise defenses."
-draft: false
+draft: true
 cover:
   image: "2026-anthropic-cyber-threat-report-weaponized-ai-fallout-thumb.webp"
   alt: "Anthropic Cyber Threat Report 2026: 3 Critical Warnings thumbnail"

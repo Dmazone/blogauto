@@ -6,7 +6,7 @@ tags: ["손마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "손목 통증과 수족냉증을 한 번에 잡는 무선 온열 손마사지기 추천 TOP3 비교! 공기압 강도, 지압 돌기, 예산대별 가성비 모델을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "wireless-heated-hand-massager-top3-2026-thumb.webp"
   alt: "손마사지기 추천 TOP3 온열 비교 썸네일"

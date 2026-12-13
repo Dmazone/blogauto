@@ -6,7 +6,7 @@ tags: ["Alphabet bond sale AI capex", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Alphabet launches a massive $25B bond sale to fund AI data centers and TPU production. Explore how this moves the global tech market and impacts Korea."
-draft: false
+draft: true
 cover:
   image: "2026-alphabet-25b-bond-sale-ai-capex-surge-thumb.webp"
   alt: "Alphabet's $25B Bond Sale: Why AI Capex Is Exploding in 2026 thumbnail"

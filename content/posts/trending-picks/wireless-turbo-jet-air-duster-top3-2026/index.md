@@ -6,7 +6,7 @@ tags: ["무선 에어건 제트팬", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "2026년 가을 데스크 먼지 청소부터 세차·캠핑까지 책임지는 무선 에어건 제트팬 추천 TOP3를 모터 RPM, 풍속, 배터리 지속력 기준으로 완벽 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "wireless-turbo-jet-air-duster-top3-2026-thumb.webp"
   alt: "무선 에어건 제트팬 추천 TOP3 비교 썸네일"

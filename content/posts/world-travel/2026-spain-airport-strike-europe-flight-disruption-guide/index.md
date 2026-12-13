@@ -6,7 +6,7 @@ tags: ["스페인 공항 파업", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 4일부터 시작된 스페인 바르셀로나와 팔마 공항의 무기한 파업으로 인한 유럽 항공 대혼란 현황과 항공권 취소·지연 시 필수 비상 대처법 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-spain-airport-strike-europe-flight-disruption-guide-thumb.webp"
   alt: "2026 스페인 공항 파업 유럽 항공 가이드 썸네일"

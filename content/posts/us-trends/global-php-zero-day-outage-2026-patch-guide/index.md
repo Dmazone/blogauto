@@ -6,7 +6,7 @@ tags: ["PHP zero day outage 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Critical PHP zero-day vulnerability takes down global websites on October 21-22, 2026. Explore key causes, emergency patches, and Korean cloud impacts."
-draft: false
+draft: true
 cover:
   image: "global-php-zero-day-outage-2026-patch-guide-thumb.webp"
   alt: "Global PHP Zero-Day Outage 2026: 4 Fixes thumbnail"

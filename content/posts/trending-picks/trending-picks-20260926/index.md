@@ -6,7 +6,7 @@ tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "북타워·조절식 독서대 TOP3 — 책상 공간 활용 비교. 가격대별 핵심 스펙과 선택 기준을 비교했습니다."
-draft: false
+draft: true
 cover:
   image: "trending-picks-20260926-thumb.webp"
   alt: "북타워·조절식 독서대 TOP3 — 책상 공간 활용 비교 대표 이미지"

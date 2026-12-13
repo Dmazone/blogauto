@@ -6,7 +6,7 @@ tags: ["Nvidia AI server price hike", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Nvidia AI server prices jump 15% amid advanced memory shortages. Explore the 2026 cost shock, Korean HBM impact, and enterprise strategies."
-draft: false
+draft: true
 cover:
   image: "2026-nvidia-ai-server-price-hike-memory-supply-shock-thumb.webp"
   alt: "Nvidia AI Server 15% Price Hike: 2026 Memory Shock thumbnail"

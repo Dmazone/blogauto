@@ -6,7 +6,7 @@ tags: ["on-device AI phones", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the top 5 on-device AI phone upgrades in August 2026, comparing local LLM speeds, battery optimization, privacy perks, and flagship models."
-draft: false
+draft: true
 cover:
   image: "on-device-ai-phones-top-breakthroughs-2026-thumb.webp"
   alt: "On-Device AI Phones: Top 5 Breakthroughs in 2026 thumbnail"

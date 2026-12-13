@@ -6,7 +6,7 @@ tags: ["글로벌 트렌드", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "2026년 최신 글로벌 테크 트렌드와 산업 변화를 종합적으로 분석하고 핵심 인사이트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "global-tech-trends-2026-thumb.webp"
   alt: "2026 글로벌 테크 트렌드 분석 thumbnail"

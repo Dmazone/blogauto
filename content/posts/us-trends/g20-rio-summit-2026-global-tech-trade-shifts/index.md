@@ -6,7 +6,7 @@ tags: ["G20 Rio Summit 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the 5 essential global tech, AI governance, and supply chain shifts emerging from the G20 Rio Summit in November 2026."
-draft: false
+draft: true
 cover:
   image: "g20-rio-summit-2026-global-tech-trade-shifts-thumb.webp"
   alt: "G20 Rio Summit 2026: 5 Essential Global Tech & Trade Shifts thumbnail"

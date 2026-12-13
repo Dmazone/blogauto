@@ -6,7 +6,7 @@ tags: ["플레이케이션", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 여름 트렌드로 떠오른 플레이케이션의 핵심 정보와 나에게 딱 맞는 서핑·아웃도어 액티비티 숙소 추천 리스트를 확인하고 알찬 여름 휴가를 계획해 보세요."
-draft: false
+draft: true
 cover:
   image: "adult-playcations-active-summer-travel-2026-thumb.webp"
   alt: "2026 진짜 핫한 플레이케이션 숙소 추천 완전 정리 썸네일"

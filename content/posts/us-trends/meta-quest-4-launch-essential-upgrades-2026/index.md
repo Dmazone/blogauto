@@ -6,7 +6,7 @@ tags: ["Meta Quest 4 launch", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the official Meta Quest 4 launch details, key hardware upgrades, spatial computing features, and pricing breakdown announced this week."
-draft: false
+draft: true
 cover:
   image: "meta-quest-4-launch-essential-upgrades-2026-thumb.webp"
   alt: "Meta Quest 4 Launch: 5 Essential Upgrades in 2026 thumbnail"

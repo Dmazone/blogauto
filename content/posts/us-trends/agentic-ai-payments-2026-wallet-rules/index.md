@@ -6,7 +6,7 @@ tags: ["Agentic AI Payments", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 2026 agentic AI payment standards clash, autonomous wallet security risks, and why Korea's escrow model leads the global fintech response."
-draft: false
+draft: true
 cover:
   image: "agentic-ai-payments-2026-wallet-rules-thumb.webp"
   alt: "Agentic AI Payments 2026: 3 Critical Wallet Rules thumbnail"

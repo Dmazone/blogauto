@@ -6,7 +6,7 @@ tags: ["무선 무릎 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "환절기 관절 시림과 피로를 덜어줄 2026 무선 무릎 온열 마사지기 TOP3 스펙 비교 및 예산별 추천 가이드입니다. 실패 없는 구매 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "wireless-knee-massager-top3-2026-thumb.webp"
   alt: "무선 무릎 마사지기 TOP3 비교 추천 썸네일"

@@ -6,7 +6,7 @@ tags: ["V2G Grid Technology", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover how V2G grid technology turns EVs into revenue assets, tackles the AI energy crunch, and impacts South Korea's battery powerhouse sector in 2026."
-draft: false
+draft: true
 cover:
   image: "2026-v2g-grid-technology-complete-guide-energy-income-thumb.webp"
   alt: "V2G Grid Technology: 2026 Complete Guide to Energy Income thumbnail"

@@ -6,7 +6,7 @@ tags: ["미니 마사지건", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "손목 부담 없는 400g 이하 초경량 미니 마사지건 TOP3 스펙 비교와 예산대별 추천 모델 및 진폭·스트로크 구매 체크포인트를 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ultralight-mini-massage-gun-top3-2026-thumb.webp"
   alt: "초경량 마사지건 추천 TOP3 비교 썸네일"

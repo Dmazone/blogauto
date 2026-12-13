@@ -6,7 +6,7 @@ tags: ["iPhone Ultra 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Complete breakdown of the iPhone Ultra foldable debut at Apple's September 9, 2026 keynote, featuring TSMC 2nm silicon, pricing, and display innovations."
-draft: false
+draft: true
 cover:
   image: "2026-apple-iphone-ultra-foldable-keynote-specs-thumb.webp"
   alt: "iPhone Ultra 2026: Why Apple's First Foldable Changes Tech thumbnail"

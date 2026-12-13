@@ -6,7 +6,7 @@ tags: ["Microsoft 2026 AI CapEx", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Analysis of Microsoft's Q4 2026 earnings, record $175B+ AI CapEx spending, and Azure reaching $100B revenue amidst Big Tech margin debates."
-draft: false
+draft: true
 cover:
   image: "2026-microsoft-ai-capex-azure-100b-milestone-thumb.webp"
   alt: "Microsoft 2026 AI CapEx: Why Azure Hit $100B Milestone thumbnail"

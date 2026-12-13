@@ -6,7 +6,7 @@ tags: ["브뤼셀 공항 결항", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 9일 벨기에 브뤼셀 공항 지상조업사 파업으로 140여 편이 결항되었습니다. 유럽 환승객 대체편 확보 방법과 EU261 보상 청구 기준을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "brussels-airport-strike-flight-cancellation-refund-guide-2026-thumb.webp"
   alt: "브뤼셀 공항 결항 140편 진짜 보상받을까? 썸네일"

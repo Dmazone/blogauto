@@ -6,7 +6,7 @@ tags: ["클로드 컴퓨터 유즈", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "앤트로픽 클로드 3.5 소넷의 컴퓨터 유즈 API 도입에 따른 프롬프트 인젝션 취약점과 기업 보안 대책을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "claude-computer-use-security-enterprise-risks-thumb.webp"
   alt: "클로드 컴퓨터 유즈 보안 이슈 분석 thumbnail"

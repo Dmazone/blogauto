@@ -6,7 +6,7 @@ tags: ["2026 청약제도", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 개편된 청약제도 핵심 요약! 신혼부부 및 다자녀 가점 기준 변경사항과 실전 당첨 전략, 필수 주의사항을 한눈에 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-housing-subscription-reform-guide-thumb.webp"
   alt: "2026 청약제도 개편 핵심만 썸네일"

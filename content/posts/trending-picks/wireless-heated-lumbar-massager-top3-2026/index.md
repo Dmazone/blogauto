@@ -6,7 +6,7 @@ tags: ["무선 허리 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "찬 바람 부는 초겨울, 뻐근한 허리와 굳은 복부를 따뜻하게 풀어주는 무선 허리 온열 마사지기 TOP3를 비교합니다. 밀착 공기압, 그래핀 발열 스펙과 예산대별 추천 모델을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "wireless-heated-lumbar-massager-top3-2026-thumb.webp"
   alt: "무선 허리 온열 마사지기 TOP3 추천 썸네일"

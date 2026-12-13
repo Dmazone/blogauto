@@ -6,7 +6,7 @@ tags: ["맥세이프 카드지갑 보조배터리", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "맥세이프 카드지갑 보조배터리 추천 TOP3 스펙과 가격을 비교합니다. 8mm대 초슬림 두께와 카드 수납, 강력한 자력으로 가볍게 외출하는 최적 모델을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ultra-slim-magsafe-wallet-powerbank-top3-2026-thumb.webp"
   alt: "맥세이프 카드 보조배터리 TOP3 추천 썸네일"

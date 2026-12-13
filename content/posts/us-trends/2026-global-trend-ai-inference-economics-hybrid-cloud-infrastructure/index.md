@@ -6,7 +6,7 @@ tags: ["AI Inference Cost", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "How the 2026 AI inference cost crisis forces global enterprises and Korean tech giants into a strategic hybrid cloud infrastructure shift."
-draft: false
+draft: true
 cover:
   image: "2026-global-trend-ai-inference-economics-hybrid-cloud-infrastructure-thumb.webp"
   alt: "AI Inference Cost Crisis: 2026 Hybrid Cloud Strategy thumbnail"

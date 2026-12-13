@@ -6,7 +6,7 @@ tags: ["트렌드 상품 추천", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "고하중 모니터암 TOP3 — 싱글·듀얼 데스크테리어 비교. 가격대별 핵심 스펙과 선택 기준을 비교했습니다."
-draft: false
+draft: true
 cover:
   image: "trending-picks-20261024-thumb.webp"
   alt: "고하중 모니터암 TOP3 — 싱글·듀얼 데스크테리어 비교 대표 이미지"

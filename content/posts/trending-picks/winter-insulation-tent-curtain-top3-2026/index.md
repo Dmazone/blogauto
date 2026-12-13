@@ -6,7 +6,7 @@ tags: ["난방텐트 방한커튼", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "12월 한파와 난방비 절감 수요로 주목받는 방한 난방텐트·커튼 추천 TOP3의 가격대, 스펙, 구매 포인트를 비교해 드립니다."
-draft: false
+draft: true
 cover:
   image: "winter-insulation-tent-curtain-top3-2026-thumb.webp"
   alt: "방한 난방텐트 커튼 추천 TOP3 비교 썸네일"

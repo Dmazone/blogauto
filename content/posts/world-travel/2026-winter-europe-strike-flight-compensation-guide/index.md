@@ -6,7 +6,7 @@ tags: ["유럽 항공 지연 보상", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 중순 유럽 주요 공항과 철도 연쇄 파업으로 인한 항공편 결항 및 지연 시 EU261 규정 현금 보상 청구 방법과 대체 교통편 예약 전략을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-winter-europe-strike-flight-compensation-guide-thumb.webp"
   alt: "2026 유럽 연말 파업 대비 항공 지연 보상 핵심만 썸네일"

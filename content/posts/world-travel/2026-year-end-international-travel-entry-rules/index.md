@@ -6,7 +6,7 @@ tags: ["2026 연말 해외여행 입국 규정", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 11월 말 기준 연말 해외여행 출국 전 반드시 확인해야 할 주요 국가별 입국 심사 및 전자여행허가 변경 사항 3가지를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-international-travel-entry-rules-thumb.webp"
   alt: "2026 연말 해외여행 입국 규정 바뀌는 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["발리 SATUSEHAT 건강신고서", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 10월 발리 입국 필수 서류 SATUSEHAT 건강신고서 작성법과 QR 발급 오류 해결 팁을 정리했습니다. 관광세와 함께 공항 입국 병목을 피하는 꿀팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "bali-satusehat-health-pass-entry-guide-2026-thumb.webp"
   alt: "발리 SATUSEHAT 건강신고서 바뀐 작성법 썸네일"

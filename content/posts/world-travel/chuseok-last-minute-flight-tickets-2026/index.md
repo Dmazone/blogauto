@@ -6,7 +6,7 @@ tags: ["추석 해외여행 취소표", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 추석 황금연휴 직전 쏟아지는 막판 해외 항공권 취소표 잡는 3가지 팁과 실시간 예약 공략법을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "chuseok-last-minute-flight-tickets-2026-thumb.webp"
   alt: "추석 해외여행 취소표 잡는 3가지 팁 썸네일"

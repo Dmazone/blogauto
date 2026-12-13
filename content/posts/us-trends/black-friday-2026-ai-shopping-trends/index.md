@@ -6,7 +6,7 @@ tags: ["2026 블랙프라이데이", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "2026년 블랙프라이데이를 앞두고 글로벌 유통업계를 변화시키는 AI 쇼핑 에이전트와 해외 직구 소비 트렌드를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "black-friday-2026-ai-shopping-trends-thumb.webp"
   alt: "2026 블랙프라이데이 AI 쇼핑 트렌드 총정리 thumbnail"

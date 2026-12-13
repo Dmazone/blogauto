@@ -6,7 +6,7 @@ tags: ["가을 유럽 여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "확정된 항공 및 열차 노선 정보를 기반으로 가을 시즌에 떠나기 좋은 유럽 주요 여행지와 효율적인 이동 코스를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-europe-travel-guide-thumb.webp"
   alt: "가을 유럽 자유여행 추천 코스 썸네일"

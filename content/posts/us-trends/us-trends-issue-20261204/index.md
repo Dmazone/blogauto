@@ -6,7 +6,7 @@ tags: ["Jensen", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "12월 3일 미 상원 은행위원회 청문회에서 엔비디아 CEO 젠슨 황이 첨단 AI 칩 대중국 우회 유출 의혹과 수출 통제 준수, 과거 개인적 논란 및 사내 증언 불일치 문제를 두고 여야 의원들의 거센 추궁을 받았습니다"
-draft: false
+draft: true
 cover:
   image: "us-trends-issue-20261204-thumb.webp"
   alt: "Jensen Huang’s Tense Senate  thumbnail"

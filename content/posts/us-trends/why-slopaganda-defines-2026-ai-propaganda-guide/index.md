@@ -6,7 +6,7 @@ tags: ["slopaganda", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore why Oxford named slopaganda the 2026 Word of the Year, how AI propaganda spreads globally, and what it means for media trust and South Korea."
-draft: false
+draft: true
 cover:
   image: "why-slopaganda-defines-2026-ai-propaganda-guide-thumb.webp"
   alt: "Why Slopaganda Defines 2026: Complete Guide to AI Propaganda thumbnail"

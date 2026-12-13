@@ -6,7 +6,7 @@ tags: ["2026 Nobel Chemistry Prize", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 2026 Nobel Prize in Chemistry awarded to Kagan and Soai, uncovering molecular chirality and its vital impact on global and Korean pharma."
-draft: false
+draft: true
 cover:
   image: "nobel-chemistry-prize-2026-chirality-pharma-impact-thumb.webp"
   alt: "2026 Nobel Chemistry Prize: Why Chirality Matters thumbnail"

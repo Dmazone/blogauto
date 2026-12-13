@@ -6,7 +6,7 @@ tags: ["2026 US Midterm Fallout", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the 5 essential global tech, semiconductor, and trade shifts following the November 2026 US midterm elections, including key impacts on South Korea."
-draft: false
+draft: true
 cover:
   image: "2026-us-midterm-fallout-global-tech-trade-shifts-thumb.webp"
   alt: "2026 US Midterm Fallout: 5 Essential Global Tech & Trade Shifts thumbnail"

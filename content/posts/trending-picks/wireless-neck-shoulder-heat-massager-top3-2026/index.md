@@ -6,7 +6,7 @@ tags: ["무선 목어깨 마사지기", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "10월 환절기 뻐근한 목과 어깨를 풀어주는 2026 무선 목어깨 온열마사지기 TOP3를 비교합니다. 손주무름 4D 롤러 기술과 온열 기능, 밀착력과 무게까지 예산별 최적의 선택 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "wireless-neck-shoulder-heat-massager-top3-2026-thumb.webp"
   alt: "2026 무선 목어깨 온열마사지기 TOP3 비교 썸네일"

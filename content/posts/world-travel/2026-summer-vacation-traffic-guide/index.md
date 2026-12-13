@@ -6,7 +6,7 @@ tags: ["여름휴가", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 하계 특별교통대책기간(7.25~8.10) 극성수기 도로 정체를 피하는 실시간 우회도로 정보와 갓길차로 활용 꿀팁 3가지를 소개합니다."
-draft: false
+draft: true
 cover:
   image: "2026-summer-vacation-traffic-guide-thumb.webp"
   alt: "여름휴가 정체 진짜 피하는 3가지 썸네일"

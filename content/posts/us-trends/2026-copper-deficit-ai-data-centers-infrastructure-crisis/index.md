@@ -6,7 +6,7 @@ tags: ["Copper Deficit 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore how the 2026 copper deficit threatens global AI data center expansions, driving commodity price spikes and energy infrastructure bottlenecks."
-draft: false
+draft: true
 cover:
   image: "2026-copper-deficit-ai-data-centers-infrastructure-crisis-thumb.webp"
   alt: "Copper Deficit 2026: Why AI Data Centers Face a Crisis thumbnail"

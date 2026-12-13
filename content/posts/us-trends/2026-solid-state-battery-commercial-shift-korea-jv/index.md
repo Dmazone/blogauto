@@ -6,7 +6,7 @@ tags: ["solid-state battery commercialization 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the 2026 pivot in solid-state battery tech as developers shift to commercial electrolyte supply and key joint ventures with SK On and Samsung SDI."
-draft: false
+draft: true
 cover:
   image: "2026-solid-state-battery-commercial-shift-korea-jv-thumb.webp"
   alt: "Solid-State Battery Shift 2026: 3 Major Market Moves thumbnail"

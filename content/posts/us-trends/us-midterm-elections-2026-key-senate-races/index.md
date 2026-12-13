@@ -6,7 +6,7 @@ tags: ["US Midterm Elections 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Explore the top 5 battleground Senate races shaping the US Midterm Elections 2026, key voting trends, and what the balance of power means for future policy."
-draft: false
+draft: true
 cover:
   image: "us-midterm-elections-2026-key-senate-races-thumb.webp"
   alt: "US Midterm Elections 2026: 5 Key Senate Races to Watch thumbnail"

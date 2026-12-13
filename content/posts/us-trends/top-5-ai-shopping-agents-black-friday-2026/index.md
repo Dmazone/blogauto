@@ -6,7 +6,7 @@ tags: ["AI shopping agents Black Friday 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the top 5 autonomous AI shopping agents dominating Black Friday 2026, how they negotiate real-time deals, and what Korean fintechs are building next."
-draft: false
+draft: true
 cover:
   image: "top-5-ai-shopping-agents-black-friday-2026-thumb.webp"
   alt: "Top 5 AI Shopping Agents Reshaping Black Friday 2026 thumbnail"

@@ -6,7 +6,7 @@ tags: ["China AI export ban 2026", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "China's new AI export curbs shook global tech on October 16, 2026. Discover 3 massive supply chain impacts for Western giants and Korean chipmakers."
-draft: false
+draft: true
 cover:
   image: "china-ai-export-ban-2026-global-tech-impact-thumb.webp"
   alt: "China AI Export Ban 2026: 3 Huge Global Tech Shifts thumbnail"

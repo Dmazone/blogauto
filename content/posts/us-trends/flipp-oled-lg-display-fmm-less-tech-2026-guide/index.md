@@ -6,7 +6,7 @@ tags: ["FLiPP OLED", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover LG Display's FLiPP OLED technology launched at IMID 2026. Explore how FMM-less pixel patterning boosts brightness, lifespan, and display scaling."
-draft: false
+draft: true
 cover:
   image: "flipp-oled-lg-display-fmm-less-tech-2026-guide-thumb.webp"
   alt: "FLiPP OLED: Why LG Display's New Tech Changes 2026 Displays thumbnail"

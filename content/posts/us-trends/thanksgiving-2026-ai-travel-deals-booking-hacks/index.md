@@ -6,7 +6,7 @@ tags: ["Thanksgiving 2026 AI travel deals", "Global Trends"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Discover the 5 best AI travel tools and last-minute booking hacks for Thanksgiving 2026 to cut holiday flight and hotel costs today."
-draft: false
+draft: true
 cover:
   image: "thanksgiving-2026-ai-travel-deals-booking-hacks-thumb.webp"
   alt: "Thanksgiving 2026 AI Travel Deals: 5 Best Booking Hacks thumbnail"

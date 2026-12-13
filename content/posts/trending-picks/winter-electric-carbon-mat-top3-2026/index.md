@@ -6,7 +6,7 @@ tags: ["전기매트 탄소매트", "트렌드상품"]
 categories: ["트렌드상품"]
 series: ["트렌드상품"]
 description: "한파와 난방비 부담 속 쿠팡·네이버에서 주목받는 전기매트·탄소매트 추천 TOP3의 스펙, 가격대, 구매 체크포인트를 한눈에 비교 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "winter-electric-carbon-mat-top3-2026-thumb.webp"
   alt: "전기매트 탄소매트 추천 TOP3 비교 썸네일"

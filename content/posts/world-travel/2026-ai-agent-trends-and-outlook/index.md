@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 생성형 AI 생태계의 중심축으로 떠오른 자율형 AI 에이전트의 기술적 진화와 주요 산업별 실무 적용 사례, 최신 시장 트렌드를 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-trends-and-outlook-thumb.webp"
   alt: "2026 AI 에이전트 트렌드와 전망 썸네일"

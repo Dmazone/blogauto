@@ -6,7 +6,7 @@ tags: ["USIran", "Strait of Hormuz", "Global Trends", "El Nino 2026"]
 categories: ["Global Trends"]
 series: ["Global Trends"]
 description: "Trump paused Iran strikes, WMO issued a Super El Niño alert, and oil markets braced for volatility — the three biggest global trends shaping August 2026."
-draft: false
+draft: true
 cover:
   image: "us-trends-issue-20260802-thumb.webp"
   alt: "U.S.–Iran Standoff & The Strait of Hormuz: August 2026 Global Flashpoints thumbnail"

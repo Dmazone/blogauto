@@ -6,7 +6,7 @@ tags: ["가을 유럽여행", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 9월 성수기를 뒤집은 가을 유럽여행 숄더시즌 트렌드와 시티맥싱(City-maxxing) 다구간 이동 전략, 실패 없는 필수 팁 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "europe-autumn-shoulder-season-city-maxxing-trends-2026-thumb.webp"
   alt: "가을 유럽여행 숄더시즌 3가지 반전 썸네일"

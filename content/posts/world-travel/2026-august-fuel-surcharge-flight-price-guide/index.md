@@ -6,7 +6,7 @@ tags: ["8월 항공 유류할증료 인하", "세계여행지"]
 categories: ["세계여행지"]
 series: ["세계여행지"]
 description: "2026년 8월 발권 기준 국제선 항공 유류할증료가 3개월 연속 하락하며 최대 25% 인하되었습니다. 성수기 해외여행 경비 절감 노하우와 폭염 기후 변수 대응 전략을 핵심 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-august-fuel-surcharge-flight-price-guide-thumb.webp"
   alt: "8월 항공 유류할증료 25% 인하, 진짜 이득일까? 썸네일"
