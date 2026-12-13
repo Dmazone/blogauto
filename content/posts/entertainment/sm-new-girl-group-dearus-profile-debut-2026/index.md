@@ -6,7 +6,7 @@ tags: ["SM 신인 걸그룹 디어스", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "SM엔터테인먼트가 6년 만에 선보이는 차세대 걸그룹 디어스(DEARUS)의 데뷔 일정과 공개된 멤버별 프로필, 콘셉트 세계관의 핵심 관전 포인트를 신속하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "sm-new-girl-group-dearus-profile-debut-2026-thumb.webp"
   alt: "SM 신인 디어스 멤버 프로필 3가지 썸네일"

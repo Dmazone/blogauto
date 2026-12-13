@@ -6,7 +6,7 @@ tags: ["비만치료제GLP", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "위고비, 마운자로 등 이른바 '기적의 비만약'이 고도비만 환자가 아닌 일반인들 사이에서 미용 다이어트 목적으로 무분별하게 소비되는 가운데, 10월 4일 일본 비만학회가 이를 강력히 규탄하는 공식 경고 성명을 냈습니다"
-draft: false
+draft: true
 cover:
   image: "health-issue-20261008-thumb.webp"
   alt: "비만치료제GLP-1 미용 다이어트 오남용 경고 사태 썸네일"

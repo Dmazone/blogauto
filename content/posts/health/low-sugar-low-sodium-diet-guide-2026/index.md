@@ -6,7 +6,7 @@ tags: ["저당 저염 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 식약처 삼삼한 밥상 레시피 발표와 함께 주목받는 저당 저염 식단 구성법과 혈당·혈압을 잡는 조리 원칙을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "low-sugar-low-sodium-diet-guide-2026-thumb.webp"
   alt: "저당 저염 식단 진짜 바뀔까? 썸네일"

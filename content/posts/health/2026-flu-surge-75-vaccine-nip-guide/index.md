@@ -6,7 +6,7 @@ tags: ["독감 입원 급증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 독감 입원환자 44.9% 급증과 7~12세 확산 현황, 75세 이상 독감 백신 국가예방접종 전환 논의 핵심을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-flu-surge-75-vaccine-nip-guide-thumb.webp"
   alt: "독감 입원 급증, 바뀌는 75세 백신 핵심 정리 썸네일"

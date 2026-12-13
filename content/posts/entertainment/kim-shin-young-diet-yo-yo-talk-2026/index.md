@@ -6,7 +6,7 @@ tags: ["김신영 다이어트", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "13년간 44kg을 유지한 김신영 다이어트 비결과 최근 겪은 요요 극복법을 완전 정리했습니다. 건강한 체중 감량 노하우를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "kim-shin-young-diet-yo-yo-talk-2026-thumb.webp"
   alt: "김신영 다이어트 요요, 13년 유지 비결 진짜 바뀔까 썸네일"

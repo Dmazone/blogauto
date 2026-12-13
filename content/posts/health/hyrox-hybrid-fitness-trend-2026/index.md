@@ -6,7 +6,7 @@ tags: ["하이록스 대회 준비", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 가장 핫한 하이록스 대회 준비의 핵심인 하이브리드 피트니스 훈련법과 실전 꿀팁을 공개합니다. 달리기를 결합한 고효율 루틴으로 진짜 체력을 완성하고 부상 없이 완주하는 혜택을 누려보세요."
-draft: false
+draft: true
 cover:
   image: "hyrox-hybrid-fitness-trend-2026-thumb.webp"
   alt: "하이록스 대회 준비, 2026 트렌드 운동 완전 정리 썸네일"

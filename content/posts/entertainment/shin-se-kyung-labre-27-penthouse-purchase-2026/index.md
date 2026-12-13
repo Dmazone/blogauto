@@ -6,7 +6,7 @@ tags: ["신세경 라브르27", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 신세경의 삼성동 400억대 초고가 하이엔드 빌라 라브르27 매입 보도 전말과 실제 분양가, 타입별 특징 및 입주 정보를 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "shin-se-kyung-labre-27-penthouse-purchase-2026-thumb.webp"
   alt: "신세경 400억 라브르27 매입 진실일까? 썸네일"

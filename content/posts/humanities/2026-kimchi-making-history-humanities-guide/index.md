@@ -6,7 +6,7 @@ tags: ["김장철 김치 유래", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 본격적인 김장철을 맞아 알아보는 김치와 김장 문화의 진짜 역사적 유래, 그리고 고춧가루 전래 이전 백김치에서 빨간 김치로 바뀐 인문학적 배경 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-kimchi-making-history-humanities-guide-thumb.webp"
   alt: "2026 김장철 배추값과 김치 인문학, 진짜 유래 3가지 썸네일"

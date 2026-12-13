@@ -6,7 +6,7 @@ tags: ["돈선태 김선태", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "충주맨 김선태가 KBS 웹예능 '돈선태 성공시대' 선공개 논란 후 단 1회 만에 자진 하차 및 폐지된 진짜 배경과 사건 경위를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "kim-seon-tae-don-seon-tae-kbs-departure-2026-thumb.webp"
   alt: "돈선태 김선태 KBS 자진하차 진짜 이유는? 썸네일"

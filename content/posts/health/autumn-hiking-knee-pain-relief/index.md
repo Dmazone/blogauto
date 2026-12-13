@@ -6,7 +6,7 @@ tags: ["가을 등산 하산 무릎 통증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "체중의 7배 충격이 집중되는 가을 단풍철 하산길 무릎 통증 원인과 등산 스틱 활용 관절 보호법을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "autumn-hiking-knee-pain-relief-thumb.webp"
   alt: "가을 단풍 산행 하산길 무릎 통증 예방법 썸네일"

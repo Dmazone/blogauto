@@ -6,7 +6,7 @@ tags: ["2026 연말정산", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 홈택스 연말정산 미리보기 오픈에 맞춰 달라진 자녀 카드 소득공제 한도 확대, 주말부부 월세 공제 등 13월의 월급을 극대화하는 실전 절세 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-year-end-tax-changes-guide-thumb.webp"
   alt: "2026 연말정산 바뀌는 핵심 3가지 썸네일"

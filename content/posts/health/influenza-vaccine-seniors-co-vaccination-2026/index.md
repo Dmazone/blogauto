@@ -6,7 +6,7 @@ tags: ["독감 백신 75세 이상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 6일 시작된 만 75세 이상 독감 무료 접종! 오늘 바로 맞아야 할지, 10월 12일 코로나19 백신과 동시 접종할지 핵심 기준과 주의사항을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "influenza-vaccine-seniors-co-vaccination-2026-thumb.webp"
   alt: "독감 백신 75세 이상 오늘 맞을까? 썸네일"

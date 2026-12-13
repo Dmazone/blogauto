@@ -6,7 +6,7 @@ tags: ["노벨문학상 2026", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 10월 노벨문학상 발표 직전 글로벌 배당률 순위와 진짜 유력한 후보 3인의 작품 세계 및 관전 포인트를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-literature-prize-odds-top-candidates-thumb.webp"
   alt: "노벨문학상 2026 진짜 유력 후보 3인 썸네일"

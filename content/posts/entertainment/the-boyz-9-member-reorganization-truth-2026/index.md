@@ -6,7 +6,7 @@ tags: ["더보이즈", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 9월 세븐에잇레코즈 이적과 함께 9인 체제로 공식 재편한 더보이즈의 전속계약 비하인드와 향후 완전체 활동 전망을 핵심만 분석합니다."
-draft: false
+draft: true
 cover:
   image: "the-boyz-9-member-reorganization-truth-2026-thumb.webp"
   alt: "더보이즈 9인 재편 진짜 이유 3가지 썸네일"

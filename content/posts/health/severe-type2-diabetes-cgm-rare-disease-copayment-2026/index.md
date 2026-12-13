@@ -6,7 +6,7 @@ tags: ["중증 2형 당뇨", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 12월 1일부터 시행된 중증 2형 당뇨 관리기기 급여 확대와 희귀·중증난치질환 본인부담률 7% 인하 핵심 내용을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "severe-type2-diabetes-cgm-rare-disease-copayment-2026-thumb.webp"
   alt: "중증 2형 당뇨 지원, 바뀌는 핵심만 썸네일"

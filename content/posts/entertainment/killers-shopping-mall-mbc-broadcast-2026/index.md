@@ -6,7 +6,7 @@ tags: ["킬러들의 쇼핑몰 MBC", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "디즈니+ 대작 킬러들의 쇼핑몰 MBC 여름 특선 편성 진짜 이유와 인물관계도, 원작 결말, 몇부작 정보까지 핵심만 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "killers-shopping-mall-mbc-broadcast-2026-thumb.webp"
   alt: "킬러들의 쇼핑몰 MBC 편성 진짜 이유 완전 정리 썸네일"

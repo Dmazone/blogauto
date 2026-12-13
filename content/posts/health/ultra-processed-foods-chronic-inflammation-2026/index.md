@@ -6,7 +6,7 @@ tags: ["초가공식품 만성 염증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "초가공식품이 만성 염증을 유발하는 원인과 장내 미생물 생태계를 살리는 3단계 해독 식단 및 예방법을 핵심만 명확하게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "ultra-processed-foods-chronic-inflammation-2026-thumb.webp"
   alt: "초가공식품 만성 염증 유발하는 진짜 이유와 3단계 해독법 썸네일"

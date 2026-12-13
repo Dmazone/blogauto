@@ -6,7 +6,7 @@ tags: ["CU 저당 간편식", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 7월 출시된 CU x 서울시 'SEOUL MY SOUL' 저당·고단백 건강 간편식 정보와 혈당 관리에 좋은 편의점 다이어트 식단 조합을 소개합니다."
-draft: false
+draft: true
 cover:
   image: "cu-seoul-low-sugar-high-protein-diet-2026-thumb.webp"
   alt: "CU 저당 간편식 출시! 편의점 꿀조합 다이어트 3가지 썸네일"

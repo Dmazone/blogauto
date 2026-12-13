@@ -6,7 +6,7 @@ tags: ["GLP-1 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최신 비만 치료제 유저를 위한 GLP-1 식단 가이드! 부작용인 근손실과 메스꺼움을 방지하고 감량 효과를 진짜 높여주는 핵심 영양소와 실전 식단 팁을 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "glp1-companion-diet-nutrition-2026-thumb.webp"
   alt: "GLP-1 식단 3가지 핵심만 정리 썸네일"

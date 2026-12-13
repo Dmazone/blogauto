@@ -6,7 +6,7 @@ tags: ["2026 운동 트렌드", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026 운동 트렌드의 중심, 회복 중심 피트니스(Active Recovery)의 모든 것! 무리한 고강도 운동 대신 부상 없이 체형을 교정하고 스트레스를 해소하는 나만의 지속 가능한 운동 루틴 가이드를 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "recovery-focused-fitness-trend-2026-thumb.webp"
   alt: "2026 운동 트렌드 바뀐 이유, 3가지 핵심만 썸네일"

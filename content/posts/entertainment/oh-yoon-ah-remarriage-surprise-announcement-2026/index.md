@@ -6,7 +6,7 @@ tags: ["오윤아 재혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 오윤아가 이혼 11년 만에 전한 깜짝 재혼 및 혼인신고 소식의 전말과 아들을 향한 애틋한 스토리까지 핵심만 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "oh-yoon-ah-remarriage-surprise-announcement-2026-thumb.webp"
   alt: "오윤아 재혼 11년만의 진짜 이유 썸네일"

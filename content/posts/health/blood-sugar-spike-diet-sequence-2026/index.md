@@ -6,7 +6,7 @@ tags: ["혈당 스파이크", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "식사 순서만 바꿔도 혈당 스파이크를 예방할 수 있습니다. 일상에서 바로 실천 가능한 거꾸로 식사법의 구체적인 순서와 건강한 식단 관리 팁을 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "blood-sugar-spike-diet-sequence-2026-thumb.webp"
   alt: "혈당 스파이크 막는 식사 순서 완전 정리 썸네일"

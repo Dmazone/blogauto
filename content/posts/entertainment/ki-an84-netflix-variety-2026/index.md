@@ -6,7 +6,7 @@ tags: ["기안84 기안장", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "기안84 기안장의 넷플릭스 예능 성공 요인을 날카롭게 분석했습니다. 글로벌 플랫폼으로 무대를 옮긴 K-웹 예능의 흥행 공식과 독자가 얻을 트렌드 인사이트를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "ki-an84-netflix-variety-2026-thumb.webp"
   alt: "기안84 기안장 넷플릭스 3가지 성공 요인 썸네일"

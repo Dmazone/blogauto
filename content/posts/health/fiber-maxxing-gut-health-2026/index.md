@@ -6,7 +6,7 @@ tags: ["장 건강 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최신 트렌드인 파이버맥싱을 접목한 장 건강 식단 가이드입니다. 혈당 스파이크 없는 고식이섬유 음식 고르는 법과 일상 레시피를 통해 속 편한 다이어트와 면역력 강화 혜택을 누려보세요."
-draft: false
+draft: true
 cover:
   image: "fiber-maxxing-gut-health-2026-thumb.webp"
   alt: "장 건강 식단 2026년 완전 정리 썸네일"

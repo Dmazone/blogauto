@@ -6,7 +6,7 @@ tags: ["청년도약계좌", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 9월 청년도약계좌 가입 신청 및 기여금 매칭 개편안을 핵심만 정리했습니다. 변경된 가구 소득 기준, 만기 혜택, 신청 전 주의사항을 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "youth-leap-account-september-2026-guide-thumb.webp"
   alt: "청년도약계좌 9월 신청 핵심 정리 썸네일"

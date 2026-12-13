@@ -6,7 +6,7 @@ tags: ["콜레스테롤 유전자 치료", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "단 1회 투여로 고지혈증을 해결하는 콜레스테롤 유전자 치료의 최신 임상 결과, 장단점 및 2026년 상용화 가능성을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "gene-editing-ldl-cholesterol-therapy-2026-thumb.webp"
   alt: "콜레스테롤 유전자 치료, 2026년 진짜 바뀔까? 썸네일"

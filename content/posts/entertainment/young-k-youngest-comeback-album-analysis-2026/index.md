@@ -6,7 +6,7 @@ tags: ["영케이 YOUNGEST", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 7월 27일 솔로 정규 2집 YOUNGEST로 돌아온 DAY6 영케이의 신보 음악적 특징과 타이틀곡 감상 포인트를 상세히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "young-k-youngest-comeback-album-analysis-2026-thumb.webp"
   alt: "영케이 YOUNGEST 컴백! 진짜 주목할 핵심 3가지 썸네일"

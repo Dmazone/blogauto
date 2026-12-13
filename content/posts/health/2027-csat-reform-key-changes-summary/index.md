@@ -6,7 +6,7 @@ tags: ["2027 수능", "건강"]
 categories: ["사회"]
 series: ["사회"]
 description: "2027학년도 대입 수능 개편안과 달라지는 필수 과목 체계, 주요 변경 사항 3가지를 수험생과 학부모 관점에서 알기 쉽게 총정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2027-csat-reform-key-changes-summary-thumb.webp"
   alt: "2027 수능 개편 핵심 3가지 총정리 썸네일"

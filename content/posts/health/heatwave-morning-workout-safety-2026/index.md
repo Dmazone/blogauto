@@ -6,7 +6,7 @@ tags: ["폭염 아침 운동", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "더위를 피해 선택한 아침 운동이 오히려 온열질환 위험을 높일 수 있습니다. 폭염 속 아침 야외 운동의 위험성과 안전한 수칙을 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "heatwave-morning-workout-safety-2026-thumb.webp"
   alt: "폭염 아침 운동 진짜 괜찮을까? 위험성 3가지 썸네일"

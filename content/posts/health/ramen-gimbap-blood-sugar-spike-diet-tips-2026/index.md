@@ -6,7 +6,7 @@ tags: ["라면 김밥 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "직장인 단골 메뉴인 라면과 김밥 조합의 정제 탄수화물 폭탄 위험을 피하는 법! 식후 혈당 스파이크를 확실히 낮추는 대체 식단과 실전 섭취 꿀팁 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ramen-gimbap-blood-sugar-spike-diet-tips-2026-thumb.webp"
   alt: "라면 김밥 식단, 혈당 스파이크 막는 진짜 꿀팁 3가지 썸네일"

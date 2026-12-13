@@ -6,7 +6,7 @@ tags: ["당뇨 전단계 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "청년 5명 중 1명이 겪는 당뇨 전단계 초기 증상과 공복혈당을 낮추는 핵심 식단 가이드 3가지를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "young-prediabetes-diet-prevention-2026-thumb.webp"
   alt: "당뇨 전단계 식단 핵심 가이드 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["겨울 실내운동 추천", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "기온이 영하권으로 떨어지는 11월 말, 한파와 미세먼지 걱정 없이 집과 헬스장에서 체지방을 태우는 겨울 실내운동 추천 루틴 4가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "winter-indoor-cardio-workout-routine-2026-thumb.webp"
   alt: "겨울 실내운동 추천 4가지, 진짜 살 빠질까 썸네일"

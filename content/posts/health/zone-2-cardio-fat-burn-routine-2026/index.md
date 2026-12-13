@@ -6,7 +6,7 @@ tags: ["존2 유산소", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "체지방 연소와 심폐 기능 강화에 효과적인 존2 유산소 운동의 정확한 심박수 계산법과 초보자도 쉽게 따라 하는 실천 루틴을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "zone-2-cardio-fat-burn-routine-2026-thumb.webp"
   alt: "존2 유산소 운동법, 진짜 살 빠질까? 썸네일"

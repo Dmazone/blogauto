@@ -6,7 +6,7 @@ tags: ["2026 서울달리기", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "내일 개최되는 2026 서울달리기 참가자를 위한 가을철 아침 저체온·오버페이스 예방책, 구간별 실전 레이스 페이싱 전략, 결승선 부상 방지 쿨다운 팁을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "seoul-race-2026-pacing-injury-prevention-thumb.webp"
   alt: "2026 서울달리기 완주 필수 3가지 썸네일"

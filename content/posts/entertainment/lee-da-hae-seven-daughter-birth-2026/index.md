@@ -6,7 +6,7 @@ tags: ["이다해 세븐 출산", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "결혼 3년 만에 첫 딸을 품에 안은 이다해·세븐 부부의 출산 소식과 근황, 온라인 반응 및 주요 관전 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "lee-da-hae-seven-daughter-birth-2026-thumb.webp"
   alt: "이다해 세븐 출산, 진짜 득녀일까? 썸네일"

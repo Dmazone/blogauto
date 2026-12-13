@@ -6,7 +6,7 @@ tags: ["젊은 당뇨 초기증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2030 세대를 위협하는 젊은 당뇨 초기증상과 식후 혈당 스파이크의 위험성을 알아보고, 일상에서 쉽게 실천할 수 있는 거꾸로 식사법과 혈당 관리 꿀팁을 제공합니다."
-draft: false
+draft: true
 cover:
   image: "early-onset-diabetes-sugar-spike-2026-thumb.webp"
   alt: "젊은 당뇨 초기증상 3가지, 진짜 숨은 혈당 스파이크 완전정리 썸네일"

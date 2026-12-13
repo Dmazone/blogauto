@@ -6,7 +6,7 @@ tags: ["독감 입원환자 급증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 질병관리청 발표 기준 독감 입원환자가 전년 대비 91% 급증했습니다. 백신 항체 형성 전 유행 역전 현상과 고령층·수험생 필수 대응법을 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-flu-hospitalization-surge-warning-signs-thumb.webp"
   alt: "독감 입원환자 2배 급증, 진짜 위험 신호 3가지 썸네일"

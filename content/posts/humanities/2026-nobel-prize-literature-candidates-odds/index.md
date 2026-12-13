@@ -6,7 +6,7 @@ tags: ["2026 노벨문학상 후보", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 노벨문학상 발표를 앞두고 글로벌 배당률 순위와 유력 후보 작가들의 핵심 문학 세계 및 전망을 한눈에 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-literature-candidates-odds-thumb.webp"
   alt: "2026 노벨문학상 유력 후보는 누구일까 썸네일"

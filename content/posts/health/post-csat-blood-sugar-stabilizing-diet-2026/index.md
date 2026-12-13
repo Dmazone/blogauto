@@ -6,7 +6,7 @@ tags: ["수능 후 혈당 관리 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "수능 이후 보상 심리로 인한 탄수화물 폭식과 혈당 스파이크를 막아주는 현실적인 식단 구성법과 영양 균형 가이드를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "post-csat-blood-sugar-stabilizing-diet-2026-thumb.webp"
   alt: "수능 끝난 수험생 폭식 막는 혈당 안정 식단 3가지 썸네일"

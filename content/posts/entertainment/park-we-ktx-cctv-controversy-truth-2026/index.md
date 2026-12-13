@@ -6,7 +6,7 @@ tags: ["박위 KTX 논란", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "유튜버 박위의 KTX 리프트 낙상 CCTV 공개 후 번진 역풍 논란과 사과문 발표 배경, 쟁점 3가지를 핵심만 알기 쉽게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "park-we-ktx-cctv-controversy-truth-2026-thumb.webp"
   alt: "박위 KTX 논란 전말 3가지 핵심 정리 썸네일"

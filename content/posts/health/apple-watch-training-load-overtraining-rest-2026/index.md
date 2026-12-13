@@ -6,7 +6,7 @@ tags: ["애플워치 훈련부하", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "애플워치 훈련 부하 지표가 급증했을 때 실제로 운동을 쉬어야 할지, 강도를 낮춰야 할지 28일 기준선과 활력 징후 데이터를 기반으로 판단하는 3가지 실전 회복 가이드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "apple-watch-training-load-overtraining-rest-2026-thumb.webp"
   alt: "애플워치 훈련부하 진짜 쉴까? 3가지 판단법 썸네일"

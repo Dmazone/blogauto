@@ -6,7 +6,7 @@ tags: ["온열질환 예방법", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "체감온도 38도 폭염 속 급증하는 온열질환! 열사병과 열탈진 증상 차이부터 골든타임 응급처치 수칙 및 실생활 예방법 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "heat-stroke-exhaustion-prevention-symptoms-2026-thumb.webp"
   alt: "폭염 속 온열질환 예방법 진짜 핵심 3가지 썸네일"

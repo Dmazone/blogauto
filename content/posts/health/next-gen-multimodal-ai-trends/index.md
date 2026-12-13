@@ -6,7 +6,7 @@ tags: ["멀티모달 AI", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "텍스트, 음성, 비전을 통합 처리하는 차세대 멀티모달 AI의 최신 기술 동향과 실무 적용 사례를 핵심 위주로 명확히 분석합니다."
-draft: false
+draft: true
 cover:
   image: "next-gen-multimodal-ai-trends-thumb.webp"
   alt: "차세대 멀티모달 AI 핵심 트렌드 썸네일"

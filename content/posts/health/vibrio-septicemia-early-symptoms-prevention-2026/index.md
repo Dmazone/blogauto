@@ -6,7 +6,7 @@ tags: ["비브리오패혈증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "8월 폭염 속 치명률 50%에 달하는 비브리오패혈증 초기증상과 수포 변화, 간 질환 등 고위험군이 반드시 지켜야 할 해산물 섭취·조리 안전 수칙을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "vibrio-septicemia-early-symptoms-prevention-2026-thumb.webp"
   alt: "비브리오패혈증 초기증상 3가지 완전 정리 썸네일"

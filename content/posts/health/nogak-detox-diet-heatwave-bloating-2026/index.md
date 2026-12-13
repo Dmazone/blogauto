@@ -6,7 +6,7 @@ tags: ["노각 해독 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "8월 폭염과 짠 음식으로 지친 몸의 나트륨을 배출하고 수분을 채워주는 노각 해독 식단 가이드. 부기 제거와 체중 감량에 효과적인 늙은 오이 활용법과 효능을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "nogak-detox-diet-heatwave-bloating-2026-thumb.webp"
   alt: "노각 해독 식단, 폭염 속 부기 싹 빼는 진짜 비밀 썸네일"

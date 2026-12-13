@@ -6,7 +6,7 @@ tags: ["백일해 초기증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최근 폭증하는 백일해 초기증상과 단순 감기 구별법 3가지를 정리했습니다. 기침 양상 차이부터 성인 Tdap 예방접종 주기까지 핵심 정보를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "whooping-cough-symptoms-cold-difference-2026-thumb.webp"
   alt: "백일해 초기증상 감기 차이 3가지 썸네일"

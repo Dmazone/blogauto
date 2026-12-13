@@ -6,7 +6,7 @@ tags: ["수족구병 초기증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 8월 최신 질병관리청 발표 기준 수족구병 초기증상, 격리 기간, 완치 후 등원 재개 시점과 수포 관리법을 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "hand-foot-mouth-disease-isolation-guidelines-2026-thumb.webp"
   alt: "2026 수족구병 초기증상과 완치 후 등원 기준 핵심 정리 썸네일"

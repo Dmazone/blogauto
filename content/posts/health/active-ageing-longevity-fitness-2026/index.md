@@ -6,7 +6,7 @@ tags: ["웰에이징 운동", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 가장 주목받는 웰에이징 운동의 핵심 비결을 공개합니다. 신체 기능을 유지하고 노화를 늦추는 부상 없는 코어 및 균형 운동법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "active-ageing-longevity-fitness-2026-thumb.webp"
   alt: "2026 웰에이징 운동, 안 늙는 몸 만드는 숨은 비결 썸네일"

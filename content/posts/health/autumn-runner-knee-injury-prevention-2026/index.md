@@ -6,7 +6,7 @@ tags: ["가을 러닝 부상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "가을철 급증하는 러너스 니와 무릎 관절 부상을 예방하는 10% 증량 규칙과 싱글 레그 보강 운동 루틴을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-runner-knee-injury-prevention-2026-thumb.webp"
   alt: "가을 러닝 부상 막는 핵심 3가지 썸네일"

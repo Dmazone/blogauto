@@ -6,7 +6,7 @@ tags: ["과일 음료수 섭취 변화", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "질병관리청 최신 발표: 10년 새 과일 섭취는 줄고 음료수 섭취는 폭증했습니다. 3050 만성질환을 부르는 식단 불균형의 숨은 위험과 대체 식습관을 알아봅니다."
-draft: false
+draft: true
 cover:
   image: "fruit-drop-beverage-spike-diet-risk-2026-thumb.webp"
   alt: "과일 끊고 음료수? 진짜 위험한 이유 썸네일"

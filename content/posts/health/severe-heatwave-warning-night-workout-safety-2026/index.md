@@ -6,7 +6,7 @@ tags: ["폭염중대경보 야간운동", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 최상위 특보 폭염중대경보 발효! 40도 극한 더위 속 야간 운동 시 발생하는 심뇌혈관 위험성과 안전하게 운동하는 4가지 원칙을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "severe-heatwave-warning-night-workout-safety-2026-thumb.webp"
   alt: "猛暑警告！夜間ワークアウト安全ガイド サムネイル"

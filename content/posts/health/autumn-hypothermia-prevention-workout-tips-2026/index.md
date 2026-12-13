@@ -6,7 +6,7 @@ tags: ["환절기 저체온증 운동법", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "10월 초 급격한 일교차 속 안전하게 체온을 유지하며 부상을 예방하는 환절기 야외 운동 가이드와 필수 수칙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-hypothermia-prevention-workout-tips-2026-thumb.webp"
   alt: "환절기 저체온증 막는 운동법 3가지 썸네일"

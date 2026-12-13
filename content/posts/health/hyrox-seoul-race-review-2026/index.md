@@ -6,7 +6,7 @@ tags: ["하이록스 서울", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026 하이록스 서울 대회 직후 쏟아지는 후기와 1km 러닝 및 8가지 기능성 워크아웃 기록 단축 훈련법을 완벽하게 정리해드립니다."
-draft: false
+draft: true
 cover:
   image: "hyrox-seoul-race-review-2026-thumb.webp"
   alt: "하이록스 서울 후기, 진짜 완주할 수 있을까? 썸네일"

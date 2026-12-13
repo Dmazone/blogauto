@@ -6,7 +6,7 @@ tags: ["운동수명", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최근 피트스톱 팝업으로 주목받은 운동수명의 개념과 집에서 1분 만에 측정하는 민첩성·하체근력 4대 자가진단법, 운동수명 늘리는 훈련 루틴을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "exercise-lifespan-fitstop-self-test-2026-thumb.webp"
   alt: "운동수명 자가진단 4가지 핵심만 썸네일"

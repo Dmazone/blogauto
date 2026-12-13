@@ -6,7 +6,7 @@ tags: ["필라테스 거북목", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 7월 최신 트렌드로 떠오른 필라테스의 거북목 및 라운드숄더 교정 효과와 신체 기능 회복 운동법을 핵심만 완벽 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "pilates-turtle-neck-posture-correction-2026-thumb.webp"
   alt: "2026 필라테스 거북목 교정 효과 진짜 있을까 썸네일"

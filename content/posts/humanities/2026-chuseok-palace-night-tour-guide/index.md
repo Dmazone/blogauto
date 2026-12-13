@@ -6,7 +6,7 @@ tags: ["추석 고궁 야간관람", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 추석 연휴를 앞두고 오픈된 경복궁·창경궁 야간관람 예매 성공 팁과 주요 관람 포인트, 무료 개방 혜택을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "2026-chuseok-palace-night-tour-guide-thumb.webp"
   alt: "추석 고궁 야간관람 예매 3가지 팁 썸네일"

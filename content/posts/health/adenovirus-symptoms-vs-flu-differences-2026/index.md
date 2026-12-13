@@ -6,7 +6,7 @@ tags: ["아데노바이러스 증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "초겨울 급증하는 아데노바이러스 증상과 일반 독감의 결정적 차이를 비교하고, 고열 및 눈곱 동반 시 가정 내 격리 및 대처법을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "adenovirus-symptoms-vs-flu-differences-2026-thumb.webp"
   alt: "아데노바이러스 증상, 독감과 다른 진짜 차이 3가지 썸네일"

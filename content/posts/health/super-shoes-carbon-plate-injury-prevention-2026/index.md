@@ -6,7 +6,7 @@ tags: ["카본화 부상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "가을 마라톤 시즌 카본 플레이트 러닝화(슈퍼슈즈) 착용 후 급증하는 족저근막염과 발목 인대 부상 원인을 분석하고, 일반 러너를 위한 필수 보강 운동과 착용 가이드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "super-shoes-carbon-plate-injury-prevention-2026-thumb.webp"
   alt: "카본화 부상 3가지 예방법 썸네일"

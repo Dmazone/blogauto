@@ -6,7 +6,7 @@ tags: ["청년도약계좌", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 청년도약계좌 3년 유지 시 혜택 개편안 총정리. 중도해지 비과세 요건 완화와 정부기여금 매칭 비율 변경점, 실수령액 비교까지 핵심만 빠르게 확인하세요."
-draft: false
+draft: true
 cover:
   image: "youth-leap-account-3year-rules-thumb.webp"
   alt: "청년도약계좌 3년 변경 핵심만 썸네일"

@@ -6,7 +6,7 @@ tags: ["월드컵 충격패", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026 월드컵 남아공전 충격패 이후 안정환 등 연예계 리액션과 홍명보호의 진짜 전술 문제점 3가지를 날카롭게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "world-cup-ahn-jung-hwan-furious-reaction-2026-thumb.webp"
   alt: "월드컵 충격패 안정환 분노 폭발 진짜 이유 3가지 썸네일"

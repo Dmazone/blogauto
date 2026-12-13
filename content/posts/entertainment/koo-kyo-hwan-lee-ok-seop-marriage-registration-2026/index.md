@@ -6,7 +6,7 @@ tags: ["구교환 이옥섭 결혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "구교환·이옥섭 커플이 4년 전 이미 혼인신고를 마쳤다는 깜짝 소식이 전해졌습니다. 13년 열애 끝에 밝혀진 법적 부부 비하인드 스토리와 활동 계획을 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "koo-kyo-hwan-lee-ok-seop-marriage-registration-2026-thumb.webp"
   alt: "구교환 이옥섭 결혼, 진짜 이유 3가지 썸네일"

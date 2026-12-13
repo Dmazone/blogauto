@@ -6,7 +6,7 @@ tags: ["솔비 이규한 결혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "솔비와 이규한이 열애설 없이 2027년 4월 깜짝 결혼을 전격 발표했습니다. 두 사람의 인연 시작부터 4살 나이 차이, 럽스타그램 비하인드까지 핵심만 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "solbi-lee-kyu-han-marriage-announcement-2026-thumb.webp"
   alt: "솔비 이규한 결혼 발표 진짜 이유 3가지 썸네일"

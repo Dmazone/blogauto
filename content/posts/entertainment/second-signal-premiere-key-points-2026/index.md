@@ -6,7 +6,7 @@ tags: ["두번째 시그널 첫방", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "10년 만에 돌아오는 tvN 드라마 두번째 시그널 첫 방송 일정과 시청 전 체크할 핵심 관전 포인트를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "second-signal-premiere-key-points-2026-thumb.webp"
   alt: "두번째 시그널 첫방, 숨은 관전 포인트 3가지 썸네일"

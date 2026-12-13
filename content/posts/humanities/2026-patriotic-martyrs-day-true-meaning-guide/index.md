@@ -6,7 +6,7 @@ tags: ["순국선열의 날", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 17일 제87회 순국선열의 날을 맞아 제정 유래부터 을사늑약과의 관계, 오늘날 기억해야 할 숨은 역사와 기념식 핵심 내용을 명쾌하게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-patriotic-martyrs-day-true-meaning-guide-thumb.webp"
   alt: "2026 순국선열의 날 진짜 의미, 3가지 핵심 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["임지연 이도현 결별", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "공개 연애 3년 만에 결별을 공식 인정한 배우 임지연과 이도현의 공식 입장, 연애 타임라인, 결별 배경과 향후 활동 계획을 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "lim-ji-yeon-lee-do-hyun-breakup-reason-2026-thumb.webp"
   alt: "임지연 이도현 결별 진짜 이유와 향후 행보 3가지 썸네일"

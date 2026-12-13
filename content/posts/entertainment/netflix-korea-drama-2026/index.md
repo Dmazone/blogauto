@@ -6,7 +6,7 @@ tags: ["넷플릭스 한국 드라마 2026", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 넷플릭스에서 화제가 된 한국 오리지널 드라마를 총정리했습니다. 장르별 추천작과 시청 포인트를 콕 집어 알려드립니다."
-draft: false
+draft: true
 cover:
   image: "netflix-korea-drama-2026-thumb.webp"
   alt: "넷플릭스 한국 드라마 2026, 지금 봐야 할 작품은? 썸네일"

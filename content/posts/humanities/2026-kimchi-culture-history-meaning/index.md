@@ -6,7 +6,7 @@ tags: ["김치 인문학", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 김장철을 맞아 한국인의 밥상을 지탱해 온 김치의 기원과 공동체 문화, 세계화 과정에 담긴 숨은 인문학적 의미를 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "2026-kimchi-culture-history-meaning-thumb.webp"
   alt: "2026 김장철 김치 인문학, 숨은 역사와 의미 완전 정리 썸네일"

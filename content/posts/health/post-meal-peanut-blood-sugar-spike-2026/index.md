@@ -6,7 +6,7 @@ tags: ["식후 땅콩 혈당", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 화제가 된 식후 땅콩 섭취법이 혈당 스파이크와 인슐린 저항성에 미치는 실제 영향을 분석하고, 하루 적정 섭취량과 주의해야 할 부작용까지 핵심만 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "post-meal-peanut-blood-sugar-spike-2026-thumb.webp"
   alt: "식후 10분 땅콩 섭취, 혈당 스파이크 진짜 막을까 썸네일"

@@ -6,7 +6,7 @@ tags: ["임신당뇨", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 질병관리청 코호트 연구 발표에 따른 임신당뇨병 산모 자녀의 소아·청소년 당뇨 발병 위험 4.3배 급증 원인과 인슐린 치료 관리법, 2세 대사 질환 예방 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "gestational-diabetes-child-diabetes-risk-2026-thumb.webp"
   alt: "임신당뇨 자녀 위험 4배? 숨은 진실 썸네일"

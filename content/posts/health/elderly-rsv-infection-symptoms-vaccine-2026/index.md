@@ -6,7 +6,7 @@ tags: ["RSV 감염증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최근 5년 새 고령층 입원 환자가 급증한 RSV 감염증의 초기 증상과 감기와의 차이점, 고위험군 백신 접종 기준 및 예방 수칙을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "elderly-rsv-infection-symptoms-vaccine-2026-thumb.webp"
   alt: "RSV 감염증 급증, 진짜 위험한 증상 3가지 썸네일"

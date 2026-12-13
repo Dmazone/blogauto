@@ -6,7 +6,7 @@ tags: ["마라톤 심정지 전조증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최근 가을 마라톤 대회 실신 사고로 주목받는 마라톤 심정지 전조증상 3가지와 응급 대처법을 정리했습니다. 완주 전 몸이 보내는 위험 신호를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "marathon-cardiac-arrest-warning-signs-2026-thumb.webp"
   alt: "마라톤 심정지 전조증상 3가지 썸네일"

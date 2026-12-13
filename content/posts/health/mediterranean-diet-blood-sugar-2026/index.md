@@ -6,7 +6,7 @@ tags: ["지중해 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "급격한 혈당 스파이크를 막고 체중 감량과 대사 건강을 돕는 지중해 식단의 핵심 수칙과 일상 실천 가이드 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "mediterranean-diet-blood-sugar-2026-thumb.webp"
   alt: "혈당 잡는 지중해 식단 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["한랭 두드러기", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "갑작스러운 한파에 피부가 붉게 부어오른다면 한랭 두드러기를 의심하세요. 단순 알레르기와 다른 진짜 원인, 자가진단법, 아나필락시스 예방 대처법 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "cold-urticaria-symptoms-treatment-2026-thumb.webp"
   alt: "한랭 두드러기 진짜 원인과 대처법 3가지 썸네일"

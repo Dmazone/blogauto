@@ -6,7 +6,7 @@ tags: ["수능 후 다이어트", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 수능 직후 급격한 식단 변화와 폭식으로 인한 요요·혈당 스파이크를 막고 건강하게 체중을 감량하는 3가지 핵심 식단 루틴을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "post-csat-diet-habits-2026-thumb.webp"
   alt: "수능 후 다이어트, 진짜 뺄 3가지 습관 썸네일"

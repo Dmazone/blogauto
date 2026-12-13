@@ -6,7 +6,7 @@ tags: ["가을 러닝 무릎보호대", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "가을 마라톤 시즌 급격한 기온 저하로 인한 무릎 관절 부상을 막아주는 무릎보호대 선택 기준과 올바른 착용법 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-running-knee-brace-guide-2026-thumb.webp"
   alt: "가을 러닝 무릎보호대 진짜 효과 3가지 썸네일"

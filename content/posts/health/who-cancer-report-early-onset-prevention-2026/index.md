@@ -6,7 +6,7 @@ tags: ["젊은 암 원인", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 WHO 발표 기준 젊은 층의 암 발병률 급증 원인을 분석하고, 일상에서 실천 가능한 항암 식단 및 예방 가이드를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "who-cancer-report-early-onset-prevention-2026-thumb.webp"
   alt: "2026 젊은 암 급증, 진짜 원인과 생존 식단 완전 정리 썸네일"

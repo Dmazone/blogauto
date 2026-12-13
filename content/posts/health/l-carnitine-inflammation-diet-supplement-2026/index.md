@@ -6,7 +6,7 @@ tags: ["L카르니틴 염증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "예일대 연구로 주목받은 L카르니틴과 붉은 고기 섭취 시 염증 반응 가능성을 짚어보고, 보충제·식단 조절 기준을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "l-carnitine-inflammation-diet-supplement-2026-thumb.webp"
   alt: "L카르니틴 염증, 진짜 위험할까? 썸네일"

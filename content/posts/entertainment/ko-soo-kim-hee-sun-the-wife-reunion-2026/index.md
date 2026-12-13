@@ -6,7 +6,7 @@ tags: ["고수 김희선", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "고수와 김희선이 드라마 '요조숙녀' 이후 23년 만에 신작 '더 와이프'로 재회합니다. 캐스팅 확정 배경과 줄거리, 주목할 핵심 관전 포인트 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "ko-soo-kim-hee-sun-the-wife-reunion-2026-thumb.webp"
   alt: "고수 김희선 23년만 재회 신작 핵심 3가지 썸네일"

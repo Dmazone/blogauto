@@ -6,7 +6,7 @@ tags: ["간헐적 단식 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "간헐적 단식의 원리부터 2026년 주목받는 최신 프로토콜까지 총정리했습니다. 체중 감량과 건강 개선을 동시에 노리는 식단 설계법을 알아보세요."
-draft: false
+draft: true
 cover:
   image: "intermittent-fasting-diet-2026-thumb.webp"
   alt: "간헐적 단식 식단, 2026년 최신 방법 총정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 노벨문학상 앤 카슨", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 노벨문학상 수상자로 전격 발표된 캐나다 시인 앤 카슨의 선정 배경과 독창적인 작품 세계, 서점가 품절 대란을 빚은 대표작을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-literature-prize-anne-carson-analysis-thumb.webp"
   alt: "2026 노벨문학상 앤 카슨 진짜 이유 썸네일"

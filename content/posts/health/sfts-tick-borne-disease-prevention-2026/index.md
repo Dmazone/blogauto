@@ -6,7 +6,7 @@ tags: ["SFTS 진드기 증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "치사율 30%에 달하는 여름철 SFTS 진드기 감염 증상과 진짜 효과 있는 예방법 및 물렸을 때 응급 대처 가이드를 핵심만 완벽히 정리합니다."
-draft: false
+draft: true
 cover:
   image: "sfts-tick-borne-disease-prevention-2026-thumb.webp"
   alt: "SFTS 진드기 증상 2026 완전정리 썸네일"

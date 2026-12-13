@@ -6,7 +6,7 @@ tags: ["세븐틴 디노 피철인", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 8월 3일 정식 발매된 세븐틴 디노의 부캐 피철인 솔로 미니 1집 '길보드' 발매 소식과 이문세 피처링 및 단독 공연 정보 핵심 정리."
-draft: false
+draft: true
 cover:
   image: "seventeen-dino-pi-cheol-in-solo-album-2026-thumb.webp"
   alt: "세븐틴 디노 피철인 앨범 핵심 정리 썸네일"

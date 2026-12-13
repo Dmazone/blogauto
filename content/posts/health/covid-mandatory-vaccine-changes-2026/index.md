@@ -6,7 +6,7 @@ tags: ["코로나 필수접종", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 12일부터 달라진 코로나19 필수예방접종 전환 핵심 요약. 무료 대상자 기준, 일반인 접종 의무화 여부, 독감 동시접종 안전 수칙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "covid-mandatory-vaccine-changes-2026-thumb.webp"
   alt: "코로나 필수접종 전환, 바뀐3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["미우새 김정은", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 7월 19일 미우새에 출연한 배우 김정은이 22년 만에 드라마 파리의 연인 황당 결말을 공식 사과한 진짜 이유와 박신양 통화 비하인드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "miwoosae-kim-jung-eun-lovers-in-paris-ending-apology-2026-thumb.webp"
   alt: "미우새 김정은 파리의연인 엔딩 사과 진짜 이유 3가지 썸네일"

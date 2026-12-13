@@ -6,7 +6,7 @@ tags: ["연예계 핵심 이슈", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "최근 7일간 대중의 관심이 집중된 연예계 핵심 이슈의 전개 과정과 향후 파장을 3가지 포인트로 정리해 상세히 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "k-entertainment-breaking-issue-analysis-2026-thumb.webp"
   alt: "2026 연예계 뒤흔든 3가지 핵심 쟁점 썸네일"

@@ -6,7 +6,7 @@ tags: ["런닝머신 뒤로 걷기 효과", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "무릎 관절 부담을 줄이고 허벅지 앞뒤 밸런스를 잡아주는 런닝머신 뒤로 걷기 효과 3가지와 올바른 운동 세팅법을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "backward-walking-treadmill-knee-health-2026-thumb.webp"
   alt: "런닝머신 뒤로 걷기 효과 3가지와 숨은 비밀 썸네일"

@@ -6,7 +6,7 @@ tags: ["수능 후 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 수능 직후 보상 심리로 인한 폭식과 급격한 체중 증가를 막고, 망가진 생체 리듬과 위장 건강을 되돌리는 핵심 식단 관리법 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "post-exam-binge-eating-recovery-diet-2026-thumb.webp"
   alt: "수능 끝난 수험생 폭식 막는 진짜 식단 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["전기요금 절약", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 8월 중순 이어지는 폭염 속 냉방비 폭탄을 막는 에어컨 설정법과 한전 캐시백 등 실질적인 전기요금 절약 팁 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-late-summer-electricity-bill-saving-tips-thumb.webp"
   alt: "2026 늦더위 전기요금 절약 3가지 썸네일"

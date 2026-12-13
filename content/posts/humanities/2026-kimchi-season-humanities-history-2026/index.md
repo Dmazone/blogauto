@@ -6,7 +6,7 @@ tags: ["김장철 김치유산균", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 본격적인 김장철을 맞아 인문학적 관점에서 바라본 김치의 발효 역사와 유산균의 진짜 건강 효능 3가지를 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-kimchi-season-humanities-history-2026-thumb.webp"
   alt: "2026 김장철 김치유산균, 진짜 효능 3가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["나나 자택 침입범", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 나나의 자택에 침입했던 강도범이 1심 징역 7년 판결에 불복해 항소했습니다. 사건의 전말부터 범인의 황당한 주장, 그리고 향후 법적 전망까지 핵심만 골라 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "nana-home-intruder-appeal-2026-thumb.webp"
   alt: "나나 자택 침입범, 징역 7년 불복? 진짜 속사정 완전 정리 썸네일"

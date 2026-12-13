@@ -6,7 +6,7 @@ tags: ["뇌동맥류 전조증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "일교차가 15도 이상 벌어지는 환절기, 머릿속 시한폭탄이라 불리는 뇌동맥류 파열 위험이 급증합니다. 일반 두통과 다른 3가지 전조증상과 뇌혈관 MRA 검사 골든타임을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "brain-aneurysm-warning-signs-headache-2026-thumb.webp"
   alt: "뇌동맥류 전조증상 3가지, 진짜 두통일까? 썸네일"

@@ -6,7 +6,7 @@ tags: ["옥주현 한남더힐", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "옥주현의 190억 한남더힐 용산구청 압류가 전격 해제되며 새로운 국면을 맞았습니다. 임의경매 개시 배경부터 최근 압류 해제까지의 핵심 쟁점을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ok-joo-hyun-hannam-the-hill-seizure-lifted-2026-thumb.webp"
   alt: "옥주현 한남더힐 압류 해제, 190억 경매 진짜 끝날까 썸네일"

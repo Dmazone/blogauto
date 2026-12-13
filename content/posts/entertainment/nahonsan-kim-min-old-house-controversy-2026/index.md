@@ -6,7 +6,7 @@ tags: ["나혼산 김민 구옥", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "MBC 나 혼자 산다 배우 김민의 동두천 90년 구옥 생활을 둘러싼 로드뷰 조작 의혹과 현장 목격담, 논란의 핵심 쟁점 3가지를 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "nahonsan-kim-min-old-house-controversy-2026-thumb.webp"
   alt: "나혼산 김민 구옥 논란 진짜일까? 핵심 3가지 썸네일"

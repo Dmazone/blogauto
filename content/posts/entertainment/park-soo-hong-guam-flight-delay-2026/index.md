@@ -6,7 +6,7 @@ tags: ["박수홍 괌 비행기 지연", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "박수홍 가족의 괌행 여객기 하기 번복으로 인한 출발 지연 논란과 공식 사과 전말, 항공 보안 수속 및 승객 쟁점 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "park-soo-hong-guam-flight-delay-2026-thumb.webp"
   alt: "박수홍 괌 비행기 지연 진짜 이유 3가지 썸네일"

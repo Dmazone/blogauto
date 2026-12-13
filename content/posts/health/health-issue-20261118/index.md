@@ -6,7 +6,7 @@ tags: ["2026", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "태국 파타야에서 11월 13일부터 16일까지 열린 '2026 IFBB 세계피트니스 & 보디빌딩연맹(IFBB) 아시아선수권대회'에서 대한민국 선수단이 금메달 8개, 은메달 9개, 동메달 7개 등 총 24개의 메달을 획"
-draft: false
+draft: true
 cover:
   image: "health-issue-20261118-thumb.webp"
   alt: "2026 IFBB 아시아선수권대회 한국 선수단 역대 썸네일"

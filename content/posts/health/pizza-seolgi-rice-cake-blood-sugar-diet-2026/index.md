@@ -6,7 +6,7 @@ tags: ["피자설기 혈당 관리", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 12월 화제인 피자설기 등 쌀떡 간식을 먹을 때 혈당 스파이크를 줄이는 섭취 순서, 분량 조절, 단백질·채소 조합 핵심을 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "pizza-seolgi-rice-cake-blood-sugar-diet-2026-thumb.webp"
   alt: "피자설기 혈당 관리, 진짜 안전하게 먹는 법 썸네일"

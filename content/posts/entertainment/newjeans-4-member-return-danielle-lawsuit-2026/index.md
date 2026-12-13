@@ -6,7 +6,7 @@ tags: ["뉴진스 다니엘 4인 복귀", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "어도어와 330억 원대 소송 중 뉴진스가 다니엘을 제외한 4인 체제로 기습 복귀했습니다. 다니엘의 심경 고백과 향후 전말을 핵심만 빠르게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "newjeans-4-member-return-danielle-lawsuit-2026-thumb.webp"
   alt: "뉴진스 다니엘 4인 복귀, 330억 소송 진짜 전말 썸네일"

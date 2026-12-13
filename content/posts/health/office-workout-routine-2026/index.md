@@ -1,7 +1,7 @@
 ---
 title: "하루 15분으로 충분하다, 직장인을 위한 틈새 운동 루틴 2026"
 date: 2026-05-21T09:25:00+09:00
-draft: false
+draft: true
 slug: "office-workout-routine-2026"
 description: "운동할 시간이 없다는 말은 핑계다. 2026년 가장 효과적인 직장인 틈새 운동 루틴을 시간대별로 정리했다. 점심시간 10분, 퇴근 후 15분으로 체력이 달라진다."
 categories: ["건강"]

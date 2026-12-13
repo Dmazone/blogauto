@@ -6,7 +6,7 @@ tags: ["저속 노화 밥상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 대세인 저속 노화 밥상의 핵심 원리와 식단 구성법을 완전 정리했습니다. 세포 재생을 돕고 노화 속도를 늦추는 과학적 식사법을 통해 젊고 활력 넘치는 신체와 피부를 유지하는 진짜 혜택을 누려보세요."
-draft: false
+draft: true
 cover:
   image: "cellular-longevity-anti-aging-2026-thumb.webp"
   alt: "저속 노화 밥상, 2026년 진짜 바뀌는 노화 속도 썸네일"

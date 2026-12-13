@@ -6,7 +6,7 @@ tags: ["2026 김장철 배추값", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 11월 하순 본격적인 김장철을 맞아 급등한 배추와 김장 재료 가격의 진짜 원인을 짚어보고, 알뜰한 김장 준비와 유네스코 무형문화유산 김장 문화의 현대적 의미를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-kimjang-cabbage-price-surge-causes-thumb.webp"
   alt: "2026 김장철 배추값 폭등, 진짜 원인은 무엇인가 썸네일"

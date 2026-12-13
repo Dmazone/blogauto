@@ -6,7 +6,7 @@ tags: ["면역력 높이는 방법", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "기온 변화가 심한 가을 환절기에 실천하기 좋은 면역력 강화 식습관과 수면 루틴을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "boost-immune-system-habits-thumb.webp"
   alt: "환절기 면역력 높이는 생활 습관 5가지 썸네일"

@@ -6,7 +6,7 @@ tags: ["2026 추석 황금연휴", "인문"]
 categories: ["인문"]
 series: ["인문"]
 description: "2026년 10월 개천절과 이어진 7일간의 추석 황금연휴 기간 꼭 챙겨야 할 고속도로 통행료 면제, 대체공휴일 진료 병원, 지자체 무료 개방 혜택을 한눈에 정리합니다."
-draft: false
+draft: true
 cover:
   image: "2026-chuseok-holiday-benefits-guide-thumb.webp"
   alt: "2026 추석 황금연휴 숨은 혜택 총정리 썸네일"

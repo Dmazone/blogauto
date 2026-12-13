@@ -6,7 +6,7 @@ tags: ["통곡물 48g 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "하루 딱 48g의 통곡물 추가로 허리둘레와 혈압, 콜레스테롤이 달라집니다. 대규모 임상 분석으로 입증된 통곡물 대사 개선 효과와 부담 없는 실전 식단 구성법을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "whole-grains-48g-metabolic-diet-2026-thumb.webp"
   alt: "통곡물 48g 식단 진짜 바뀌는 3가지 썸네일"

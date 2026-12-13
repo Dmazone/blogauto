@@ -6,7 +6,7 @@ tags: ["AI 에이전트", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최신 자율형 AI 에이전트 기술 동향과 실무 도입 전략을 정리했습니다. 업무 자동화와 생산성 혁신을 위한 핵심 실행 방안을 확인해 보세요."
-draft: false
+draft: true
 cover:
   image: "2026-ai-agent-implementation-guide-thumb.webp"
   alt: "2026 AI 에이전트 도입 가이드 썸네일"

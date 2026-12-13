@@ -6,7 +6,7 @@ tags: ["박서진 11kg 증량", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "가수 박서진 11kg 증량으로 찾아온 비주얼 위기와 충격적인 성형 전 댓글 반응, 살림남에서 공개되는 마라톤 영웅 황영조의 특단 다이어트 꿀팁을 전해드립니다."
-draft: false
+draft: true
 cover:
   image: "park-seo-jin-weight-gain-2026-thumb.webp"
   alt: "박서진 11kg 증량 진짜 성형 전 얼굴 보일까? 완전 정리 썸네일"

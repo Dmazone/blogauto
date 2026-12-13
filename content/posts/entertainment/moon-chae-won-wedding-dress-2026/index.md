@@ -6,7 +6,7 @@ tags: ["문채원 결혼", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "6월의 신부 문채원 결혼 웨딩화보 속 화제의 드레스 브랜드와 체형별 핏을 완벽 정리했습니다. 나에게 맞는 드레스 팁을 확인해보세요."
-draft: false
+draft: true
 cover:
   image: "moon-chae-won-wedding-dress-2026-thumb.webp"
   alt: "문채원 결혼 웨딩화보 속 3가지 드레스 브랜드 완전 정리 썸네일"

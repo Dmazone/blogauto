@@ -6,7 +6,7 @@ tags: ["위고비 식단", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "국내 출시 직후 논란이 된 위고비 투약 시 식단 관리법과 근손실·소화기 부작용을 막는 필수 단백질 영양 섭취 가이드를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "wegovy-diet-side-effects-muscle-loss-2026-thumb.webp"
   alt: "위고비 식단 부작용, 진짜 근손실 올까? 썸네일"

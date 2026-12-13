@@ -6,7 +6,7 @@ tags: ["가을 러닝 부상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "9월 가을 마라톤 및 야외 러닝 시즌에 급증하는 정강이·발목 부상 원인과 이를 완벽히 예방하는 단계별 실천 루틴을 소개합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-running-injury-prevention-tips-2026-thumb.webp"
   alt: "가을 러닝 부상 막는 3가지 비결 썸네일"

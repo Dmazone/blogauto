@@ -6,7 +6,7 @@ tags: ["폭염 야간 러닝", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "폭염과 열대야 속 야간 러닝이 심혈관에 미치는 위험성과 이를 예방하며 안전하게 운동하는 3가지 필수 수칙을 완벽히 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "heatwave-night-running-cardiac-safety-2026-thumb.webp"
   alt: "폭염 야간 러닝 독일까? 심장 지키는 3가지 법칙 썸네일"

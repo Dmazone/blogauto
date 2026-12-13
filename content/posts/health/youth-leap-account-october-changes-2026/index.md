@@ -6,7 +6,7 @@ tags: ["청년도약계좌", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 4분기 진입을 앞두고 발표된 청년도약계좌의 10월 신청 조건 변경 사항과 기여금 확대 혜택, 가입 유지 전략을 핵심만 명확하게 비교 분석합니다."
-draft: false
+draft: true
 cover:
   image: "youth-leap-account-october-changes-2026-thumb.webp"
   alt: "청년도약계좌 10월 바뀌는 핵심 썸네일"

@@ -6,7 +6,7 @@ tags: ["건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "건강에 대한 2026년 최신 정보와 트렌드를 알아보세요."
-draft: false
+draft: true
 cover:
   image: "health-1781791012878-thumb.webp"
   alt: "건강 최신 트렌드 썸네일"

@@ -6,7 +6,7 @@ tags: ["걷기 운동 효과", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최신 연구를 바탕으로 매일 꾸준히 걷는 습관이 심혈관 건강과 수명에 미치는 긍정적인 영향을 살펴봅니다."
-draft: false
+draft: true
 cover:
   image: "health-benefits-of-walking-10000-steps-thumb.webp"
   alt: "하루 만보 걷기의 놀라운 건강 효과 썸네일"

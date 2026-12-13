@@ -6,7 +6,7 @@ tags: ["독감 유행주의보", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "질병관리청이 9월 11일 발령한 2026~2027절기 인플루엔자 유행주의보! 예년보다 한 달 빨라진 원인과 초기 증상 구분법, 백신 접종 가이드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "early-influenza-warning-advisory-symptoms-prevention-2026-thumb.webp"
   alt: "독감 유행주의보 발령 진짜 위험할까? 썸네일"

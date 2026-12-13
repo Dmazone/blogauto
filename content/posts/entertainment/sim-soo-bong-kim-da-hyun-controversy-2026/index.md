@@ -6,7 +6,7 @@ tags: ["심수봉 김다현", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "가수 심수봉이 축제 무대에서 후배 김다현을 공개 비판한 발언 논란의 배경과 공식 사과 전말을 핵심만 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "sim-soo-bong-kim-da-hyun-controversy-2026-thumb.webp"
   alt: "심수봉 김다현 저격 논란 진짜이유 썸네일"

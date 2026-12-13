@@ -6,7 +6,7 @@ tags: ["초가공식품 뇌 중독", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 24일 발표된 초가공식품과 뇌 보상회로 연구 결과를 바탕으로 식탐 중독의 실체와 일상 식단 탈출법 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ultra-processed-food-brain-reward-addiction-2026-thumb.webp"
   alt: "초가공식품 뇌 중독 진짜일까? 3가지 썸네일"

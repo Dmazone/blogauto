@@ -6,7 +6,7 @@ tags: ["성한빈 솔로 데뷔", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "제로베이스원 성한빈의 10월 첫 솔로 데뷔 확정 소식과 콘셉트 방향성, 음원 차트 및 글로벌 시장 파급력을 객관적으로 짚어봅니다."
-draft: false
+draft: true
 cover:
   image: "sung-han-bin-solo-debut-analysis-2026-thumb.webp"
   alt: "성한빈 솔로 데뷔, 진짜 통할까? 썸네일"

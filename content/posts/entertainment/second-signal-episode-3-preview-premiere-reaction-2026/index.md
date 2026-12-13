@@ -6,7 +6,7 @@ tags: ["두번째 시그널", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "2026년 12월 7일 1·2회 연속 첫 방송을 마친 tvN 드라마 두번째 시그널의 시청자 반응과 12월 8일 3회 방송 관전 포인트를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "second-signal-episode-3-preview-premiere-reaction-2026-thumb.webp"
   alt: "두번째 시그널 3회 관전, 진짜 반전은? 썸네일"

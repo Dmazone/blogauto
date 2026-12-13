@@ -6,7 +6,7 @@ tags: ["워커스하이", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "만보 걷기로 관절 통증만 생겼다면? 관절 부담 없이 체지방을 태우고 도파민 분비를 촉진하는 2026 최신 워커스하이 인터벌 보행법과 핵심 루틴을 정리합니다."
-draft: false
+draft: true
 cover:
   image: "walkers-high-interval-walking-routine-2026-thumb.webp"
   alt: "워커스하이 걷기 운동법 3가지 썸네일"

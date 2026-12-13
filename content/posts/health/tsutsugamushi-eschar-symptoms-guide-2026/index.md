@@ -6,7 +6,7 @@ tags: ["쯔쯔가무시 증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 10월 털진드기 조기 출현으로 급증하는 쯔쯔가무시 증상과 검은딱지(가피) 구별법, 감기와 다른 초기 신호 및 대처법을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "tsutsugamushi-eschar-symptoms-guide-2026-thumb.webp"
   alt: "쯔쯔가무시 증상, 검은딱지 진짜 원인일까? 썸네일"

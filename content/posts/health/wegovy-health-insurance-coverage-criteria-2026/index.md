@@ -6,7 +6,7 @@ tags: ["위고비 건보 적용", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "위고비 등 GLP-1 비만치료제 건강보험 급여화 논쟁과 비급여 오남용 규제 속에서 당뇨·고혈압 동반 중증 비만 환자의 건보 적용 가능성 및 실부담 기준을 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "wegovy-health-insurance-coverage-criteria-2026-thumb.webp"
   alt: "위고비 건보 적용될까? 숨은 기준 정리 썸네일"

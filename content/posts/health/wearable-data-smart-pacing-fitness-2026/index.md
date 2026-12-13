@@ -6,7 +6,7 @@ tags: ["스마트워치 운동", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 대세인 스마트워치 운동 데이터 분석법! HRV와 수면 점수를 활용해 부상 없이 운동 효율을 극대화하는 스마트 부하 관리 꿀팁을 완전 정리합니다."
-draft: false
+draft: true
 cover:
   image: "wearable-data-smart-pacing-fitness-2026-thumb.webp"
   alt: "2026 스마트워치 운동 진짜 효과 보는 법 썸네일"

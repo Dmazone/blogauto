@@ -6,7 +6,7 @@ tags: ["임윤아 언내추럴", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "일본 레전드 드라마 언내추럴의 한국 리메이크 주인공으로 임윤아가 낙점됐습니다. 원작과의 싱크로율, 한국판 각색 포인트와 주요 관전 요소를 총정리합니다."
-draft: false
+draft: true
 cover:
   image: "yoona-unnatural-korean-remake-casting-2026-thumb.webp"
   alt: "임윤아 언내추럴 확정 원작 넘을까 썸네일"

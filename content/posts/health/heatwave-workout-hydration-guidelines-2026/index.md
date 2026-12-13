@@ -6,7 +6,7 @@ tags: ["폭염 운동 수분 섭취", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 8월 기록적 폭염 속 안전하게 운동하는 방법! 온열질환을 막고 신체 능력을 유지하는 15분 간격 수분 섭취법과 체온 관리 팁을 확인하세요."
-draft: false
+draft: true
 cover:
   image: "heatwave-workout-hydration-guidelines-2026-thumb.webp"
   alt: "폭염 속 운동, 15분마다 물 마셔야 하는 진짜 이유 썸네일"

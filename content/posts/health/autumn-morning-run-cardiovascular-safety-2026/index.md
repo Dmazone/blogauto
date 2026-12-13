@@ -6,7 +6,7 @@ tags: ["새벽 러닝 혈압", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "9월 환절기 급격한 일교차 속 새벽 러닝 시 발생하는 혈압 급상승과 심혈관 쇼크 위험성을 알아보고, 기상 직후 혈관 부담을 줄이는 안전한 러닝 수칙 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "autumn-morning-run-cardiovascular-safety-2026-thumb.webp"
   alt: "새벽 러닝 혈압 쇼크, 진짜 안전한 3가지 썸네일"

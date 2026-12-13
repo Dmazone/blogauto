@@ -6,7 +6,7 @@ tags: ["신경계 웰니스", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 최신 트렌드인 신경계 웰니스와 소마틱 운동법을 소개합니다. 스트레스와 만성 피로를 해소하는 호흡법 및 긴장 완화 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "nervous-system-wellness-somatic-exercise-2026-thumb.webp"
   alt: "신경계 웰니스 스트레스 완화 운동법 썸네일"

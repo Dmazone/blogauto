@@ -6,7 +6,7 @@ tags: ["저당 소스", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "최근 식약처 대체당 과다 섭취 주의보와 관련해 저당 소스 속 숨은 말티톨과 당알코올이 혈당 및 장 건강에 미치는 영향, 안전한 섭취 가이드를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "low-sugar-sauce-maltitol-blood-sugar-spike-2026-thumb.webp"
   alt: "저당 소스 진짜 안전할까? 3대 함정 썸네일"

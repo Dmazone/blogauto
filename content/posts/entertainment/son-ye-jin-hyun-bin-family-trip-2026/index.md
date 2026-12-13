@@ -6,7 +6,7 @@ tags: ["손예진 현빈 가족 여행", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "최근 화제가 된 손예진 현빈 가족 여행 속 폭풍 성장한 아들 근황과 SNS에서 난리 난 손예진의 나들이 패션 아이템 정보를 단독으로 완전 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "son-ye-jin-hyun-bin-family-trip-2026-thumb.webp"
   alt: "손예진 현빈 가족 여행, 진짜 소름 돋는 패션 정보 완전 정리 썸네일"

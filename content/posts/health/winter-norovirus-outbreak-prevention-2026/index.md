@@ -6,7 +6,7 @@ tags: ["노로바이러스 겨울 대유행", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 11월 영하권 추위와 함께 급증하는 겨울철 노로바이러스 감염증의 주요 전파 경로와 굴 등 어패류 섭취 시 필수 예방법 3가지를 정리했습니다."
-draft: false
+draft: true
 cover:
   image: "winter-norovirus-outbreak-prevention-2026-thumb.webp"
   alt: "노로바이러스 겨울 대유행, 진짜 원인과 3가지 예방법 썸네일"

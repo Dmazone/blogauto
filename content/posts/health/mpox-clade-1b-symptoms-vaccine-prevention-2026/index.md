@@ -6,7 +6,7 @@ tags: ["엠폭스 변종 증상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 WHO 국제공중보건비상사태가 재선포된 신종 엠폭스 하위계통 Clade 1b 변종의 초기 증상, 기존 바이러스 대비 전파력 차이, 백신 접종 대상과 예방 수칙을 알기 쉽게 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "mpox-clade-1b-symptoms-vaccine-prevention-2026-thumb.webp"
   alt: "엠폭스 변종 1b 증상과 진짜 바뀐 3가지 썸네일"

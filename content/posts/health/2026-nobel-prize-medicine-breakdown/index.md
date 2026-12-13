@@ -6,7 +6,7 @@ tags: ["2026 노벨생리의학상", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026 노벨 생리의학상 수상자와 핵심 연구 성과를 가장 빠르게 정리했습니다. 수상 배경과 향후 바이오·의학계에 미칠 영향까지 핵심만 확인하세요."
-draft: false
+draft: true
 cover:
   image: "2026-nobel-prize-medicine-breakdown-thumb.webp"
   alt: "2026 노벨생리의학상 발표 핵심 썸네일"

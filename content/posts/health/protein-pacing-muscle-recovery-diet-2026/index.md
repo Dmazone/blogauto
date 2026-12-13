@@ -6,7 +6,7 @@ tags: ["프로틴 페이싱", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "근손실 예방과 빠른 회복을 위한 2026년 대세 식단법, 프로틴 페이싱의 과학적 원리와 시간대별 구체적인 단백질 분배 섭취 가이드를 확인하세요."
-draft: false
+draft: true
 cover:
   image: "protein-pacing-muscle-recovery-diet-2026-thumb.webp"
   alt: "2026 프로틴 페이싱 분배법 진짜 핵심만 정리 썸네일"

@@ -6,7 +6,7 @@ tags: ["80세 이상 근감소증", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 질병관리청 발표! 80세 이상 4명 중 1명이 겪는 근감소증과 손아귀 힘(악력) 저하 신호, 조기 진단법부터 예방법까지 핵심만 정리합니다."
-draft: false
+draft: true
 cover:
   image: "elderly-sarcopenia-grip-strength-warning-2026-thumb.webp"
   alt: "80세 이상 근감소증 경고! 손아귀 힘 줄면 위험한 이유 썸네일"

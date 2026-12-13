@@ -6,7 +6,7 @@ tags: ["지방간 없애는 운동법", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "질병관리청 발표 대사이상 지방간(MASLD) 위험 분석 및 간 수치를 빠르게 개선하는 유산소와 근력 복합 운동 루틴 3가지를 정리합니다."
-draft: false
+draft: true
 cover:
   image: "metabolic-fatty-liver-aerobic-resistance-workout-2026-thumb.webp"
   alt: "지방간 없애는 운동법 3가지 썸네일"

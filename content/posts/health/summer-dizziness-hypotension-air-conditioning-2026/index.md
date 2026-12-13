@@ -6,7 +6,7 @@ tags: ["여름 저혈압 원인", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "여름철 단순 냉방병인 줄 알았던 어지럼증의 진짜 원인, 기립성·식후 저혈압 증상과 즉각적인 예방법 3가지를 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "summer-dizziness-hypotension-air-conditioning-2026-thumb.webp"
   alt: "여름 어지럼증 냉방병 아닐 수도? 저혈압 원인 3가지 썸네일"

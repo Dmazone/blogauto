@@ -6,7 +6,7 @@ tags: ["초가공식품 하루 100g", "건강"]
 categories: ["건강"]
 series: ["건강"]
 description: "2026년 9월 882만 명 메타분석으로 밝혀진 초가공식품 하루 100g 증량 시 만성질환 위험도와 일상 속 실천 가능한 클린 대체 식단 3단계를 완벽 정리합니다."
-draft: false
+draft: true
 cover:
   image: "ultra-processed-food-100g-health-risk-diet-2026-thumb.webp"
   alt: "초가공식품 하루 100g 위험할까? 진짜 줄이는 3단계 썸네일"

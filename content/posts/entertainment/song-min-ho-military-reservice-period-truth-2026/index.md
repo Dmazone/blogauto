@@ -6,7 +6,7 @@ tags: ["송민호 재복무 기간", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "송민호 102일 무단결근 1심 형 확정에 따른 병무청 재복무 절차와 실제 추가 복무 기간, 복무 기관 재배치 및 처벌 규정을 핵심만 정리해 드립니다."
-draft: false
+draft: true
 cover:
   image: "song-min-ho-military-reservice-period-truth-2026-thumb.webp"
   alt: "송민호 재복무 기간 진짜 얼마일까? 썸네일"

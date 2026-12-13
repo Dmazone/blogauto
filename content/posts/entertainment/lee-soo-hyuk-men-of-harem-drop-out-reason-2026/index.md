@@ -6,7 +6,7 @@ tags: ["이수혁 하차", "연예이슈"]
 categories: ["연예이슈"]
 series: ["연예이슈"]
 description: "배우 이수혁이 드라마 '하렘의 남자들'에서 전격 하차하며 수지와의 만남이 불발됐습니다. 공식 스케줄 이슈 배경과 차기작 라인업, 대체 캐스팅 전망을 빠르게 정리합니다."
-draft: false
+draft: true
 cover:
   image: "lee-soo-hyuk-men-of-harem-drop-out-reason-2026-thumb.webp"
   alt: "이수혁 하차, 진짜 숨은 3가지 이유는? 썸네일"
