@@ -27,7 +27,7 @@
 | YouTube 계정 | `ekaledma@gmail.com` |
 | YouTube 채널 | **@dmalog** (DMAZON) — @DmALOQ와 다름, 절대 혼동 금지 |
 | YouTube 세션 | `~/.yt-ekaledma-session` |
-| 텔레그램 TOKEN | `8995151494:AAGUWIxj5PKma_2gr_HoJTHslXSCpNpqkNg` |
+| 텔레그램 TOKEN | `[토큰 삭제됨 — 공개 저장소 노출로 폐기 필요, 재발급 후 .env에 저장]` |
 | 텔레그램 CHAT_ID | `7724357585` |
 | 쿠팡파트너스 trackingCode | `AF8691300` |
 | Threads 계정 | `paydma.action` (보류 중) |

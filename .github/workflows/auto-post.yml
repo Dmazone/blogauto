@@ -1,9 +1,10 @@
 name: Daily Blog Auto Publisher
 
 on:
-  schedule:
-    # 매일 한국시간 새벽 1시 (UTC 16:00 전날)
-    - cron: "0 16 * * *"
+  # schedule 비활성화 (2026-12-16 CEO 지시)
+  # schedule:
+  #   # 매일 한국시간 새벽 1시 (UTC 16:00 전날)
+  #   - cron: "0 16 * * *"
   workflow_dispatch:
     inputs:
       sections:
