@@ -82,8 +82,8 @@ hiddenInHomeList: false
 - **보험·변경 조건 대조:** 여행자 보험의 기상 지연 보상 범위와 숙소·투어의 무료 취소·날짜 변경 기한을 출국 전에 맞춰 둔다.
 
 **함께 읽으면 좋은 글**
-- [2026 AI 에이전트 트렌드와 전망](/posts/world-travel/2026-ai-agent-trends-and-outlook/)
-- [신칸센 수하물 예약 진짜 필수일까?](/posts/world-travel/shinkansen-oversized-baggage-reservation-guide-2026/)
+- 2026 AI 에이전트 트렌드와 전망
+- 신칸센 수하물 예약 진짜 필수일까?
 
 ## 편집자 체크포인트
 

@@ -83,8 +83,8 @@ hiddenInHomeList: false
 현지 체류 중 갑작스러운 질병이나 항공편 결항으로 30일을 넘길 상황이 생기면 만료일 이전에 관할 공안국 출입경관리국을 찾아 사유서와 증빙 서류를 제출하고 체류 기간 연장을 신청해야 한다. 반대로 단순 관광으로 입국했다가 장기 체류나 취업·학업으로 목적이 바뀌었다면 무비자 상태에서 전환이 어려우므로 기한 내 출국한 뒤 정식 비자를 발급받아 재입국하는 절차를 밟아야 한다.
 
 **함께 읽으면 좋은 글**
-- [미국 항공편 결항 대란, 2026 FAA 통신장애 보상·대처법](/posts/world-travel/us-faa-outage-flight-cancellation-refund-guide-2026/)
-- [늦여름 해외여행지 Best 3 진짜 꿀팁](/posts/world-travel/late-summer-shoulder-season-travel-gems-2026/)
+- 미국 항공편 결항 대란, 2026 FAA 통신장애 보상·대처법
+- 늦여름 해외여행지 Best 3 진짜 꿀팁
 
 ## 편집자 체크포인트
 

@@ -118,8 +118,8 @@ featured: true
 ---
 
 **관련 글**
-- [2026 하반기 금리 인하 수혜주 3가지](/posts/economy/2026-h2-interest-rate-cut-beneficiary-stocks/)
-- [9월 개인투자용 국채 확정 금리 3가지](/posts/economy/september-2026-individual-government-bond-guide/)
+- 2026 하반기 금리 인하 수혜주 3가지
+- 9월 개인투자용 국채 확정 금리 3가지
 
 ## 편집자 체크포인트
 

@@ -100,8 +100,8 @@ hiddenInHomeList: false
 집에서 경기를 시청할 때는 화면 부드러움이 유지되는 디스플레이와 현장음을 선명하게 전달하는 오디오 환경을 갖추면 빠른 코너 추월 장면을 더 생생하게 즐길 수 있다.
 
 **함께 읽으면 좋은 글**
-- [2026 KBO PO 1차전 삼성 KIA 승부처는?](/posts/sports/2026-kbo-playoff-game1-samsung-vs-kia-analysis/)
-- [2026 APBC 한일전 한국 결승 진출 가능할까](/posts/sports/2026-apbc-korea-japan-final-scenarios/)
+- 2026 KBO PO 1차전 삼성 KIA 승부처는?
+- 2026 APBC 한일전 한국 결승 진출 가능할까
 
 ## 편집자 체크포인트
 

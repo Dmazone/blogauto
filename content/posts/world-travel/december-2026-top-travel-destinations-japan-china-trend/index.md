@@ -90,8 +90,8 @@ hiddenInHomeList: false
 항공권은 출발일을 하루 앞뒤로 조정해 운임 차이를 비교하고, 숙소는 무료 취소 조건을 활용해 가격 변동 시 재예약 여지를 남겨 두는 것이 좋다. 현지 결제 시에는 해외 결제 수수료 면제 카드와 소액 현지 통화를 병행해 환전 손실을 줄일 수 있다. 겨울철 기온 차와 장시간 이동에 대비해 수납·기내 편의 용품을 미리 준비하면 짐 부피와 이동 피로를 함께 덜 수 있다.
 
 **함께 읽으면 좋은 글**
-- [오키나와 태풍 결항 환불 3가지](/posts/world-travel/okinawa-typhoon-champi-flight-cancellation-refund-guide-2026/)
-- [2026 AI 에이전트 트렌드와 전망](/posts/world-travel/2026-ai-agent-trends-and-outlook/)
+- 오키나와 태풍 결항 환불 3가지
+- 2026 AI 에이전트 트렌드와 전망
 
 ## 편집자 체크포인트
 

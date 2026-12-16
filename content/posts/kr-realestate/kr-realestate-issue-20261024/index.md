@@ -116,7 +116,7 @@ featured: true
 
 
 **함께 읽으면 좋은 글**
-- [서울 청약 현금 7억? 진짜 바뀌는 대출 규제 핵심만](/posts/kr-realestate/seoul-apartment-subscription-cash-requirement-2026/)
+- 서울 청약 현금 7억? 진짜 바뀌는 대출 규제 핵심만
 - [8월 주택 공급대책 변경점 3가지](/posts/kr-realestate/august-housing-supply-finance-plan-2026/)
 
 ## 편집자 체크포인트

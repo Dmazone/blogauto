@@ -121,7 +121,7 @@ featured: true
 
 **관련 글**
 - [애플 이벤트 2026 핵심 3가지 정리](/posts/latest-tech/apple-event-2026-keynote-highlights/)
-- [2027 수능 원서접수 마감 핵심](/posts/latest-tech/2027-csat-application-deadline-guide/)
+- 2027 수능 원서접수 마감 핵심
 
 ## 편집자 체크포인트
 

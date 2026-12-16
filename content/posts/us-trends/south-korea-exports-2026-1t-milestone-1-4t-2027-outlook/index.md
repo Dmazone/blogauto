@@ -70,7 +70,7 @@ Reaching $1.4 trillion hinges on multi-year AI server and memory demand lifting 
 
 ### Trade Policy and Tariff Headwinds to Watch
 
-Border policy can shift trade math quickly. Changes in U.S. tariffs, export controls, or rules of origin can reshape sourcing decisions and freight routes. For related background on how trade duties affect tech hardware chains, see [US Secondary Tariffs 2026: 3 Tech Supply Chain Impacts](/posts/us-trends/us-secondary-tariffs-2026-tech-supply-chain-impacts/).
+Border policy can shift trade math quickly. Changes in U.S. tariffs, export controls, or rules of origin can reshape sourcing decisions and freight routes. For related background on how trade duties affect tech hardware chains, see US Secondary Tariffs 2026: 3 Tech Supply Chain Impacts.
 
 ## Next-Generation Growth Engines Beyond Traditional Trade
 
@@ -82,7 +82,7 @@ Unlike commodity memory cycles, automation systems, biopharmaceuticals, and aero
 
 ### Global Momentum Behind K-Consumer Goods
 
-**K-consumer goods**—from packaged foods and skincare to lifestyle and media-linked items—continue expanding shelf space and digital reach abroad. For Western and international buyers, consumer demand often moves alongside broader tech and lifestyle shifts, much like the hardware trends discussed in [Why IFA 2026 Shifted to On-Device AI: 3 Key Takeaways](/posts/us-trends/why-ifa-2026-shifted-on-device-smart-home-ai/).
+**K-consumer goods**—from packaged foods and skincare to lifestyle and media-linked items—continue expanding shelf space and digital reach abroad. For Western and international buyers, consumer demand often moves alongside broader tech and lifestyle shifts, much like the hardware trends discussed in Why IFA 2026 Shifted to On-Device AI: 3 Key Takeaways.
 
 Consumer categories respond differently to macro swings than heavy industrial goods, helping smooth trade cycles. Lasting global traction requires reliable distribution, localized compliance, and consistent quality beyond short-lived viral spikes.
 

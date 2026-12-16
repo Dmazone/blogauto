@@ -92,8 +92,8 @@ hiddenInHomeList: false
 메이저리그 소식이 잠시 멈춘 겨울 동안 개인 글러브 손질이나 가벼운 캐치볼·스윙 연습으로 새 시즌을 준비해 두는 것도 알찬 비시즌 보내기다. 시즌 개막 소식이 들려올 때 바로 그라운드로 나갈 수 있도록 야구 장비를 미리 챙겨 두자.
 
 **함께 읽으면 좋은 글**
-- [한화 김경문 사퇴, 진짜 후임 감독은?](/posts/sports/hanwha-eagles-kim-kyung-moon-resignation-successor-2026/)
-- [KIA 플레이오프 진출, KS 티켓 잡을까?](/posts/sports/kia-tigers-playoff-advance-samsung-preview-2026/)
+- 한화 김경문 사퇴, 진짜 후임 감독은?
+- KIA 플레이오프 진출, KS 티켓 잡을까?
 
 ## 편집자 체크포인트
 

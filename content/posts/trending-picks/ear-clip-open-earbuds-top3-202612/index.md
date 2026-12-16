@@ -83,7 +83,7 @@ hiddenInHomeList: false
 - 멀티포인트 및 정품·직구 조건: PC와 스마트폰을 번갈아 연결하는지, 국내 정발 A/S와 해외 직구 가격 차이는 얼마인지 결제 전에 반드시 대조하자.
 
 **함께 읽으면 좋은 글**
-- [가열식 가습기 TOP3 추천 비교](/posts/trending-picks/steaming-humidifier-top3-202610/)
+- 가열식 가습기 TOP3 추천 비교
 - [가정용 워킹패드 추천 TOP3 — 겨울 실내운동 비교](/posts/trending-picks/home-walking-pad-top3-winter-2026/)
 
 ## 스펙만 놓고 보면
@@ -95,7 +95,7 @@ hiddenInHomeList: false
 | 방수 등급 | 운동·우천 시 사용한다면 IPX4 이상인지 확인하세요 |
 | 멀티포인트 | 노트북과 휴대폰을 오가며 쓴다면 동시 연결 지원 여부가 중요합니다 |
 
-스펙표에서 후보를 좁힌 뒤, 착용감 위주의 선택 기준은 [이어클립형 오픈 이어폰 착용감·선물 가이드](/posts/trending-picks/ear-clip-open-earbuds-top3-2026/)에서 이어서 확인하세요.
+스펙표에서 후보를 좁힌 뒤, 착용감 위주의 선택 기준은 이어클립형 오픈 이어폰 착용감·선물 가이드에서 이어서 확인하세요.
 
 ## 편집자 체크포인트
 
