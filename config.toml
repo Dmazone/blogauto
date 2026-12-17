@@ -1,128 +1,24 @@
 baseURL = "https://bimil.site/"
 languageCode = "ko-KR"
-title = "트렌드줌 | 최신 트렌드 모음"
-theme = "PaperMod"
-defaultContentLanguage = "ko"
+title = "비밀링크 | 유용한 사이트 모음"
 hasCJKLanguage = true
 enableRobotsTXT = true
 buildDrafts = false
 buildFuture = false
-canonifyURLs = true
-enableGitInfo = true
 
-[pagination]
-  pagerSize = 10
-
-[sitemap]
-  changefreq = "daily"
-  filename = "sitemap.xml"
-  priority = 0.8
-
-[minify]
-  disableXML = true
+[params]
+  description = "아는 사람만 아는 유용한 사이트, 분야별로 한 번에."
 
 [services]
   [services.googleAnalytics]
     ID = "G-Y39GG6G0N2"
 
-[params]
-  env = "production"
-  author = "트렌드줌"
-  description = "최신기술·경제·사회·건강·IT기기·부동산 핵심 트렌드를 출처와 함께 정리합니다."
-  keywords = ["최신기술동향", "경제이슈", "사회이슈", "IT기기", "한국부동산", "건강정보"]
-  defaultTheme = "auto"
-  ShowReadingTime = false
-  ShowShareButtons = true
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowToc = true
-  TocOpen = true
-  ShowWordCount = false
-  firebaseDbUrl = "https://dmaru-7148b-default-rtdb.firebaseio.com"
-  comments = true
-  walineServerUrl = ""
-  aliexpressAffId = ""
-
-  [params.assets]
-    favicon          = "favicon.ico"
-    favicon16x16     = "favicon-16x16.png"
-    favicon32x32     = "favicon-32x32.png"
-    apple_touch_icon = "apple-touch-icon.png"
-    theme_color      = "#0B0F23"
-
-  [params.footer]
-    text = "[소개](/about/) · [문의](/contact/) · [개인정보처리방침](/privacy/) · [이용약관](/terms/)"
-
-  # homeInfoParams 비활성화 (메인 배너 텍스트 제거)
-
-
-  [params.fuseOpts]
-    isCaseSensitive = false
-    shouldSort = true
-    location = 0
-    distance = 1000
-    threshold = 0.4
-    minMatchCharLength = 0
-    limit = 20
-    keys = ["title", "permalink", "summary", "content"]
-
-[outputFormats]
-  [outputFormats.NewsSitemap]
-    mediaType = "application/xml"
-    baseName = "news-sitemap"
-    isPlainText = false
-    rel = "alternate"
-    isHTML = false
-    noUgly = true
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.8
 
 [outputs]
-  home = ["HTML", "RSS", "JSON", "NewsSitemap"]
-  section = ["HTML", "JSON"]
-
-[menu]
-  [[menu.main]]
-    identifier = "latest-tech"
-    name = "최신기술"
-    url = "/posts/latest-tech/"
-    weight = 10
-  [[menu.main]]
-    identifier = "economy"
-    name = "경제"
-    url = "/posts/economy/"
-    weight = 20
-  [[menu.main]]
-    identifier = "society"
-    name = "사회"
-    url = "/posts/society/"
-    weight = 30
-  [[menu.main]]
-    identifier = "health"
-    name = "건강"
-    url = "/posts/health/"
-    weight = 60
-  [[menu.main]]
-    identifier = "it-devices"
-    name = "IT기기"
-    url = "/posts/it-devices/"
-    weight = 70
-  [[menu.main]]
-    identifier = "kr-realestate"
-    name = "부동산"
-    url = "/posts/kr-realestate/"
-    weight = 80
-
-[taxonomies]
-  category = "categories"
-  tag = "tags"
-  series = "series"
-
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
-    [markup.goldmark.extensions]
-      strikethrough = false
-  [markup.highlight]
-    noClasses = false
-    style = "monokai"
+  home = ["HTML"]
+  section = ["HTML"]
+  page = ["HTML"]

@@ -1,0 +1,14 @@
+{{ define "main" }}<h1>사이트 검색</h1>
+<form class="searchbox" action="/search/" method="get"><input id="q" name="q" placeholder="주식, 핸드폰, PDF 변환"><button>검색</button></form>
+<div id="results" class="grid"></div><p id="empty" class="prose"></p>
+<script>
+const q=new URLSearchParams(location.search).get('q')||'';document.getElementById('q').value=q;
+fetch('/links.json').then(r=>r.json()).then(d=>{
+ const s=q.trim().toLowerCase();const box=document.getElementById('results');
+ const cats=d.categories.filter(c=>!s||c.name.toLowerCase().includes(s)||c.keywords.some(k=>k.toLowerCase().includes(s)||s.includes(k.toLowerCase())));
+ const links=d.links.filter(l=>!s||l.name.toLowerCase().includes(s)||l.description.toLowerCase().includes(s)||(l.tags||[]).some(t=>t.toLowerCase().includes(s)||s.includes(t.toLowerCase())));
+ let h=cats.map(c=>`<a class="card" href="/${c.slug}/"><div class="icon">${c.icon}</div><h3>${c.name} 사이트 모음</h3><p>${c.intro}</p></a>`).join('');
+ h+=links.map(l=>`<div class="card"><h3>${l.name}</h3><div class="domain">${l.url}</div><p>${l.description}</p><a class="go" href="${l.url}" target="_blank" rel="noopener">바로가기 →</a></div>`).join('');
+ box.innerHTML=h; if(!h)document.getElementById('empty').innerHTML='등록된 링크 중에는 없어요. <a href="/contact/">링크 제보</a>해주시면 검토할게요.';
+});
+</script>{{ end }}

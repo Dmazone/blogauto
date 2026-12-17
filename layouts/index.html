@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="hero"><h1>아는 사람만 아는<br>유용한 사이트 모음</h1>
+<p>검색 결과 수백 개 말고, 필요한 분야의 대표 사이트만 모았어요.</p>
+<form class="searchbox" action="/search/" method="get"><input name="q" placeholder="주식, 핸드폰, PDF 변환처럼 검색해 보세요" aria-label="사이트 검색"><button type="submit">검색</button></form>
+<div class="chips">{{ range .Site.Data.categories }}<a href="/{{ .slug }}/">{{ .icon }} {{ .name }}</a>{{ end }}</div></section>
+<div class="grid">{{ range .Site.Data.categories }}
+<a class="card" href="/{{ .slug }}/"><div class="icon">{{ .icon }}</div><h2>{{ .name }} 사이트 모음</h2><p>{{ .intro }}</p><span class="badge">링크 {{ .count }}개</span><div class="go">바로 보기 →</div></a>
+{{ end }}</div>
+<section class="prose"><h2>어떻게 고르나요?</h2><p>공식 주소를 우선 등록하고, 왜 가는지 한 줄로 설명해요. 죽은 링크와 바뀐 주소는 계속 점검합니다. 링크마다 추천 대상과 무료·회원가입 여부를 적어두니, 들어가기 전에 판단할 수 있어요.</p></section>
+{{ end }}

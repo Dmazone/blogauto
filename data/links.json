@@ -1,0 +1,2552 @@
+[
+ {
+  "category": "stock",
+  "name": "한국거래소 KRX",
+  "url": "https://www.krx.co.kr",
+  "description": "국내 주식·채권·파생상품 시장 정보와 상장 공시를 확인하는 공식 거래소",
+  "recommended_for": "국내 주식 투자자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "증권거래소",
+   "코스피",
+   "코스닥",
+   "상장"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "stock",
+  "name": "금융감독원 전자공시 DART",
+  "url": "https://dart.fss.or.kr",
+  "description": "기업 사업보고서와 주요 공시를 원문으로 조회하는 공식 전자공시 시스템",
+  "recommended_for": "기업 분석·공시 확인",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "공시",
+   "사업보고서",
+   "전자공시",
+   "재무제표"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "stock",
+  "name": "네이버페이 증권",
+  "url": "https://finance.naver.com",
+  "description": "국내외 주가, 지수, 종목 토론과 뉴스를 한눈에 보는 증권 정보",
+  "recommended_for": "초보 투자자·시세 확인",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "주식시세",
+   "주가조회",
+   "증권뉴스",
+   "종목검색"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "한국예탁결제원 SEIBro",
+  "url": "https://seibro.or.kr",
+  "description": "주식 배당, 권리, 증권 보유 정보를 조회하는 예탁결제 공식 서비스",
+  "recommended_for": "배당·권리 확인",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "배당조회",
+   "예탁결제",
+   "주식권리",
+   "증권정보"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "금융투자협회",
+  "url": "https://www.kofia.or.kr",
+  "description": "펀드, 채권, 증권사 통계와 투자자 교육을 제공하는 협회 공식 사이트",
+  "recommended_for": "펀드·채권 투자자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "펀드통계",
+   "채권",
+   "투자교육",
+   "증권협회"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "stock",
+  "name": "한국은행 경제통계 ECOS",
+  "url": "https://ecos.bok.or.kr",
+  "description": "금리, 환율, 물가 등 거시경제 통계를 조회하는 한국은행 공식 시스템",
+  "recommended_for": "경제지표 분석",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "경제통계",
+   "금리",
+   "환율",
+   "물가지수"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "KB증권",
+  "url": "https://www.kbsec.com",
+  "description": "국내외 주식 거래와 리서치, 연금 서비스를 제공하는 증권사",
+  "recommended_for": "KB 계좌 보유자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "증권사",
+   "주식거래",
+   "해외주식",
+   "연금"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "미래에셋증권",
+  "url": "https://securities.miraeasset.com",
+  "description": "해외주식과 ETF, 연금 중심의 거래·자산관리 서비스를 제공하는 증권사",
+  "recommended_for": "해외주식·ETF 투자자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "해외주식",
+   "ETF",
+   "증권계좌",
+   "연금저축"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "삼성증권",
+  "url": "https://www.samsungpop.com",
+  "description": "주식·펀드 거래와 투자 정보를 제공하는 삼성증권 공식 사이트",
+  "recommended_for": "삼성증권 고객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "주식거래",
+   "펀드",
+   "증권사",
+   "자산관리"
+  ],
+  "http_status": 410,
+  "check_note": "공식 주소 확인됨, curl 410 응답(봇 차단 추정)이라 유지"
+ },
+ {
+  "category": "stock",
+  "name": "키움증권",
+  "url": "https://www.kiwoom.com",
+  "description": "영웅문 HTS·MTS로 국내외 주식 거래를 지원하는 증권사",
+  "recommended_for": "단타·차트 투자자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "영웅문",
+   "HTS",
+   "주식거래",
+   "키움"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "토스증권",
+  "url": "https://www.tossinvest.com",
+  "description": "쉬운 화면으로 국내외 주식을 사고파는 모바일 증권 서비스",
+  "recommended_for": "초보·모바일 투자자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "토스주식",
+   "간편투자",
+   "해외주식",
+   "모바일증권"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "Investing.com",
+  "url": "https://kr.investing.com",
+  "description": "전 세계 지수, 환율, 원자재, 암호화폐 시세를 실시간으로 보는 금융 포털",
+  "recommended_for": "글로벌 시장 확인",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "해외지수",
+   "환율",
+   "원자재",
+   "실시간시세"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "stock",
+  "name": "Yahoo Finance",
+  "url": "https://finance.yahoo.com",
+  "description": "미국 주식 시세, 재무정보와 뉴스를 제공하는 글로벌 금융 서비스",
+  "recommended_for": "미국 주식 투자자",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "미국주식",
+   "나스닥",
+   "재무정보",
+   "주가"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "stock",
+  "name": "TradingView",
+  "url": "https://kr.tradingview.com",
+  "description": "고급 차트와 기술적 분석, 종목 스크리너를 제공하는 차트 플랫폼",
+  "recommended_for": "차트 분석 투자자",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "차트",
+   "기술적분석",
+   "스크리너",
+   "트레이딩뷰"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "stock",
+  "name": "증권정보포털 SEIBro 배당정보",
+  "url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/dividend/BIP_CNTS01041V.xml",
+  "description": "상장기업 배당 일정과 배당금을 조회하는 공식 배당 정보 페이지",
+  "recommended_for": "배당 투자자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "배당금",
+   "배당일정",
+   "배당조회",
+   "고배당"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "ChatGPT",
+  "url": "https://chatgpt.com",
+  "description": "글쓰기, 코딩, 분석을 돕는 OpenAI의 대표 대화형 AI",
+  "recommended_for": "글쓰기·업무 자동화",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "챗지피티",
+   "생성형AI",
+   "챗봇",
+   "AI글쓰기"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Claude",
+  "url": "https://claude.ai",
+  "description": "긴 문서 분석과 코딩에 강한 Anthropic의 대화형 AI",
+  "recommended_for": "문서분석·코딩",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "클로드",
+   "생성형AI",
+   "코딩AI",
+   "문서요약"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Google Gemini",
+  "url": "https://gemini.google.com",
+  "description": "구글 검색·문서와 연동되는 Google의 멀티모달 AI",
+  "recommended_for": "구글 사용자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "제미나이",
+   "구글AI",
+   "생성형AI",
+   "챗봇"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Perplexity",
+  "url": "https://www.perplexity.ai",
+  "description": "출처를 함께 제시하며 답하는 AI 검색 엔진",
+  "recommended_for": "리서치·자료조사",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "AI검색",
+   "퍼플렉시티",
+   "출처검색",
+   "리서치"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Midjourney",
+  "url": "https://www.midjourney.com",
+  "description": "텍스트 설명으로 고품질 이미지를 생성하는 AI 이미지 도구",
+  "recommended_for": "디자인·이미지 제작",
+  "official": true,
+  "free": "유료",
+  "signup": "필요",
+  "tags": [
+   "이미지생성",
+   "미드저니",
+   "AI그림",
+   "일러스트"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403(GET 재확인), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Runway",
+  "url": "https://runwayml.com",
+  "description": "텍스트와 이미지로 영상을 생성·편집하는 AI 영상 도구",
+  "recommended_for": "영상 제작자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "영상생성",
+   "AI비디오",
+   "런웨이",
+   "동영상편집"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "ElevenLabs",
+  "url": "https://elevenlabs.io",
+  "description": "자연스러운 음성 합성과 더빙을 제공하는 AI 음성 도구",
+  "recommended_for": "유튜버·더빙 제작",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "TTS",
+   "음성합성",
+   "AI목소리",
+   "더빙"
+  ],
+  "http_status": 200,
+  "check_note": "재확인 HEAD 200"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Canva",
+  "url": "https://www.canva.com",
+  "description": "AI 디자인 기능으로 카드뉴스와 썸네일을 쉽게 만드는 디자인 도구",
+  "recommended_for": "썸네일·카드뉴스 제작",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "디자인",
+   "썸네일",
+   "카드뉴스",
+   "캔바"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Notion AI",
+  "url": "https://www.notion.com/product/ai",
+  "description": "노션 문서 안에서 요약과 글쓰기를 돕는 AI 기능",
+  "recommended_for": "노션 사용자·기획자",
+  "official": true,
+  "free": "유료",
+  "signup": "필요",
+  "tags": [
+   "노션",
+   "문서AI",
+   "요약",
+   "업무관리"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "GitHub Copilot",
+  "url": "https://github.com/features/copilot",
+  "description": "코드 자동완성과 개발 보조를 제공하는 AI 코딩 도구",
+  "recommended_for": "개발자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "코딩AI",
+   "코드자동완성",
+   "개발도구",
+   "코파일럿"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Cursor",
+  "url": "https://cursor.com",
+  "description": "AI와 대화하며 코드를 작성·수정하는 AI 코드 에디터",
+  "recommended_for": "개발자·바이브코딩",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "AI에디터",
+   "코딩",
+   "커서",
+   "개발"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "DeepL 번역",
+  "url": "https://www.deepl.com/ko/translator",
+  "description": "자연스러운 문장 번역에 강한 AI 번역 서비스",
+  "recommended_for": "번역·해외 업무",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "번역기",
+   "딥엘",
+   "영어번역",
+   "문장번역"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Suno",
+  "url": "https://suno.com",
+  "description": "가사와 설명으로 노래를 생성하는 AI 음악 도구",
+  "recommended_for": "음악 제작·쇼츠 BGM",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "AI음악",
+   "노래생성",
+   "수노",
+   "BGM"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "ai-tools",
+  "name": "Gamma",
+  "url": "https://gamma.app",
+  "description": "주제만 입력하면 발표자료와 문서를 만들어 주는 AI 도구",
+  "recommended_for": "발표자료 제작",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "PPT",
+   "발표자료",
+   "프레젠테이션",
+   "감마"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "ai-tools",
+  "name": "뤼튼 Wrtn",
+  "url": "https://wrtn.ai",
+  "description": "한국어 글쓰기와 챗봇 기능을 제공하는 국내 AI 서비스",
+  "recommended_for": "한국어 글쓰기",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "한국AI",
+   "글쓰기",
+   "챗봇",
+   "뤼튼"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "쿠팡",
+  "url": "https://www.coupang.com",
+  "description": "로켓배송으로 빠른 배송이 강점인 국내 대표 온라인 쇼핑몰",
+  "recommended_for": "빠른 배송이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "로켓배송",
+   "온라인쇼핑",
+   "쿠팡와우",
+   "장보기"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "네이버쇼핑",
+  "url": "https://shopping.naver.com",
+  "description": "여러 쇼핑몰 가격을 비교하고 네이버페이로 결제하는 쇼핑 검색",
+  "recommended_for": "가격비교·네이버페이 사용자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "가격비교",
+   "네이버페이",
+   "쇼핑검색",
+   "최저가"
+  ],
+  "http_status": 405,
+  "check_note": "HEAD 405(Method Not Allowed), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "다나와",
+  "url": "https://www.danawa.com",
+  "description": "PC 부품과 가전 가격비교에 특화된 국내 가격비교 사이트",
+  "recommended_for": "PC·가전 구매자",
+  "official": false,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "가격비교",
+   "PC견적",
+   "최저가",
+   "가전"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "11번가",
+  "url": "https://www.11st.co.kr",
+  "description": "다양한 상품과 할인 쿠폰을 제공하는 오픈마켓 쇼핑몰",
+  "recommended_for": "쿠폰·할인 쇼핑",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "오픈마켓",
+   "쇼핑몰",
+   "할인쿠폰",
+   "11번가"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "G마켓",
+  "url": "https://www.gmarket.co.kr",
+  "description": "스마일클럽 혜택과 다양한 상품을 갖춘 오픈마켓",
+  "recommended_for": "스마일클럽 회원",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "지마켓",
+   "오픈마켓",
+   "스마일클럽",
+   "쇼핑"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "옥션",
+  "url": "https://www.auction.co.kr",
+  "description": "경매와 일반 판매를 함께 운영하는 국내 오픈마켓",
+  "recommended_for": "중고·경매 쇼핑",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "옥션",
+   "오픈마켓",
+   "경매",
+   "쇼핑몰"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "SSG닷컴",
+  "url": "https://www.ssg.com",
+  "description": "신세계·이마트 상품을 온라인으로 주문하는 통합 쇼핑몰",
+  "recommended_for": "마트 장보기·백화점 상품",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "이마트",
+   "신세계",
+   "장보기",
+   "쓱닷컴"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "롯데온",
+  "url": "https://www.lotteon.com",
+  "description": "롯데백화점·마트·하이마트 상품을 모은 통합 쇼핑몰",
+  "recommended_for": "롯데 상품 구매자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "롯데백화점",
+   "롯데마트",
+   "쇼핑몰",
+   "롯데온"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "무신사",
+  "url": "https://www.musinsa.com",
+  "description": "패션 브랜드와 스트릿 의류를 전문으로 판매하는 패션 플랫폼",
+  "recommended_for": "패션 쇼핑",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "패션",
+   "의류",
+   "신발",
+   "무신사스토어"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "오늘의집",
+  "url": "https://ohou.se",
+  "description": "가구와 인테리어 소품을 사고 집 꾸미기 정보를 보는 플랫폼",
+  "recommended_for": "인테리어·가구 구매",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "인테리어",
+   "가구",
+   "집꾸미기",
+   "생활용품"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "shopping",
+  "name": "알리익스프레스",
+  "url": "https://ko.aliexpress.com",
+  "description": "저렴한 해외 직구 상품을 구매하는 글로벌 쇼핑 플랫폼",
+  "recommended_for": "해외직구·저가 상품",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "알리",
+   "해외직구",
+   "직구",
+   "저렴한쇼핑"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "아마존",
+  "url": "https://www.amazon.com",
+  "description": "전 세계 상품을 직구할 수 있는 글로벌 최대 온라인 쇼핑몰",
+  "recommended_for": "미국 직구",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "아마존직구",
+   "해외직구",
+   "미국쇼핑",
+   "프라임"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "에누리 가격비교",
+  "url": "https://www.enuri.com",
+  "description": "가전·생활용품 가격을 비교하고 최저가를 찾는 가격비교 사이트",
+  "recommended_for": "최저가 탐색",
+  "official": false,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "가격비교",
+   "최저가",
+   "가전",
+   "에누리"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "당근",
+  "url": "https://www.daangn.com",
+  "description": "동네 기반 중고거래와 지역 생활 정보를 나누는 플랫폼",
+  "recommended_for": "중고거래·동네생활",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "중고거래",
+   "당근마켓",
+   "동네",
+   "중고"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "shopping",
+  "name": "번개장터",
+  "url": "https://bunjang.co.kr",
+  "description": "패션·전자기기 중고거래에 특화된 중고 플랫폼",
+  "recommended_for": "중고 패션·전자기기",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "중고거래",
+   "번장",
+   "중고패션",
+   "중고폰"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "스카이스캐너",
+  "url": "https://www.skyscanner.co.kr",
+  "description": "전 세계 항공권과 호텔 가격을 비교하는 여행 검색 서비스",
+  "recommended_for": "항공권 최저가 탐색",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "항공권",
+   "비행기표",
+   "가격비교",
+   "여행"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "네이버 항공권",
+  "url": "https://flight.naver.com",
+  "description": "국내외 항공권 가격과 일정을 비교·예약하는 네이버 서비스",
+  "recommended_for": "항공권 비교",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "항공권예약",
+   "비행기",
+   "네이버여행",
+   "항공"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "대한항공",
+  "url": "https://www.koreanair.com",
+  "description": "대한항공 항공권 예약과 마일리지 조회를 하는 공식 사이트",
+  "recommended_for": "대한항공 이용객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "항공권",
+   "마일리지",
+   "대한항공예약",
+   "비행기"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "travel",
+  "name": "아시아나항공",
+  "url": "https://flyasiana.com",
+  "description": "아시아나항공 항공권 예약과 마일리지 서비스를 제공하는 공식 사이트",
+  "recommended_for": "아시아나 이용객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "항공권",
+   "마일리지",
+   "아시아나예약",
+   "비행기"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "travel",
+  "name": "제주항공",
+  "url": "https://www.jejuair.net",
+  "description": "저비용항공사 제주항공 항공권을 예약하는 공식 사이트",
+  "recommended_for": "저가 항공 이용객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "LCC",
+   "저가항공",
+   "항공권",
+   "제주항공"
+  ],
+  "http_status": 200,
+  "check_note": "HEAD 503이었으나 GET 재확인 200"
+ },
+ {
+  "category": "travel",
+  "name": "부킹닷컴",
+  "url": "https://www.booking.com",
+  "description": "전 세계 호텔과 숙소를 예약하는 글로벌 숙박 플랫폼",
+  "recommended_for": "해외 숙소 예약",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "호텔예약",
+   "숙소",
+   "해외여행",
+   "부킹"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "아고다",
+  "url": "https://www.agoda.com/ko-kr",
+  "description": "아시아 숙소 특가가 많은 글로벌 호텔 예약 플랫폼",
+  "recommended_for": "아시아 여행 숙소",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "호텔",
+   "숙소예약",
+   "아고다",
+   "특가"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "야놀자",
+  "url": "https://www.yanolja.com",
+  "description": "국내 호텔, 펜션, 모텔을 예약하는 국내 여행 플랫폼",
+  "recommended_for": "국내 숙소 예약",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "호텔예약",
+   "펜션",
+   "국내여행",
+   "숙소"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "여기어때",
+  "url": "https://www.goodchoice.kr",
+  "description": "국내 숙박과 액티비티를 예약하는 여행 플랫폼",
+  "recommended_for": "국내 여행·숙박",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "숙소예약",
+   "호텔",
+   "펜션",
+   "국내여행"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "에어비앤비",
+  "url": "https://www.airbnb.co.kr",
+  "description": "현지 가정집과 독채 숙소를 예약하는 공유 숙박 플랫폼",
+  "recommended_for": "장기·현지 숙소",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "민박",
+   "독채숙소",
+   "해외숙소",
+   "에어비앤비"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "코레일 KTX",
+  "url": "https://www.letskorail.com",
+  "description": "KTX와 일반 열차 승차권을 예매하는 코레일 공식 사이트",
+  "recommended_for": "기차 여행객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "KTX예매",
+   "기차표",
+   "열차",
+   "코레일"
+  ],
+  "http_status": 200,
+  "check_note": "GET 재확인 200"
+ },
+ {
+  "category": "travel",
+  "name": "SRT",
+  "url": "https://etk.srail.kr",
+  "description": "수서발 고속철도 SRT 승차권을 예매하는 공식 사이트",
+  "recommended_for": "SRT 이용객",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "SRT예매",
+   "고속철도",
+   "기차표",
+   "수서"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "한국관광공사 VisitKorea",
+  "url": "https://korean.visitkorea.or.kr",
+  "description": "국내 여행지, 축제, 맛집 정보를 제공하는 공식 관광 포털",
+  "recommended_for": "국내 여행 계획",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "국내여행",
+   "관광지",
+   "축제",
+   "여행정보"
+  ],
+  "http_status": 403,
+  "check_note": "봇 차단 403, 공식 주소 확실해 유지"
+ },
+ {
+  "category": "travel",
+  "name": "외교부 해외안전여행",
+  "url": "https://www.0404.go.kr",
+  "description": "국가별 여행경보와 해외 안전 정보를 확인하는 외교부 공식 사이트",
+  "recommended_for": "해외여행 준비",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "여행경보",
+   "해외안전",
+   "외교부",
+   "여행주의"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "travel",
+  "name": "인천국제공항",
+  "url": "https://www.airport.kr",
+  "description": "항공편 운항 정보와 공항 이용 안내를 제공하는 공식 사이트",
+  "recommended_for": "인천공항 이용객",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "공항",
+   "운항정보",
+   "출국",
+   "인천공항"
+  ],
+  "http_status": 200,
+  "check_note": "재확인 302→200"
+ },
+ {
+  "category": "government",
+  "name": "정부24",
+  "url": "https://www.gov.kr",
+  "description": "주민등록등본 등 각종 민원 서류를 온라인으로 발급받는 정부 포털",
+  "recommended_for": "민원 서류 발급",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "민원",
+   "등본발급",
+   "정부민원",
+   "서류발급"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "government",
+  "name": "홈택스",
+  "url": "https://www.hometax.go.kr",
+  "description": "세금 신고와 납부, 연말정산을 처리하는 국세청 공식 사이트",
+  "recommended_for": "세금 신고·연말정산",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "세금",
+   "연말정산",
+   "부가세",
+   "국세청"
+  ],
+  "http_status": 200,
+  "check_note": "재확인 HEAD/GET 200"
+ },
+ {
+  "category": "government",
+  "name": "국민건강보험공단",
+  "url": "https://www.nhis.or.kr",
+  "description": "건강보험료 조회와 건강검진 정보를 확인하는 공단 공식 사이트",
+  "recommended_for": "건강보험 가입자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "건강보험",
+   "보험료조회",
+   "건강검진",
+   "건보"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "government",
+  "name": "국민연금공단",
+  "url": "https://www.nps.or.kr",
+  "description": "국민연금 가입 내역과 예상 연금액을 조회하는 공식 사이트",
+  "recommended_for": "연금 가입자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "국민연금",
+   "연금조회",
+   "노후",
+   "연금공단"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "government",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr",
+  "description": "실업급여, 구직, 직업훈련을 신청하는 고용노동부 통합 포털",
+  "recommended_for": "구직자·실업급여 신청",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "실업급여",
+   "구직",
+   "워크넷",
+   "고용보험"
+  ],
+  "http_status": 200,
+  "check_note": "GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr",
+  "description": "복지 서비스 신청과 자격 조회를 하는 보건복지부 공식 포털",
+  "recommended_for": "복지 혜택 신청",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "복지신청",
+   "기초연금",
+   "아동수당",
+   "복지혜택"
+  ],
+  "http_status": 200,
+  "check_note": "HEAD 405였으나 GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "대법원 전자소송",
+  "url": "https://ecfs.scourt.go.kr",
+  "description": "소송 서류를 온라인으로 제출·조회하는 대법원 전자소송 시스템",
+  "recommended_for": "소송 당사자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "전자소송",
+   "법원",
+   "소송",
+   "대법원"
+  ],
+  "http_status": 200,
+  "check_note": "GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "인터넷등기소",
+  "url": "https://www.iros.go.kr",
+  "description": "부동산 등기부등본을 열람·발급받는 대법원 공식 사이트",
+  "recommended_for": "부동산 거래·등기 확인",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "등기부등본",
+   "부동산등기",
+   "등기열람",
+   "법인등기"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "government",
+  "name": "위택스",
+  "url": "https://www.wetax.go.kr",
+  "description": "지방세 신고와 납부를 처리하는 행정안전부 공식 사이트",
+  "recommended_for": "지방세 납부",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "지방세",
+   "자동차세",
+   "재산세",
+   "세금납부"
+  ],
+  "http_status": 200,
+  "check_note": "HEAD 405였으나 GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr",
+  "description": "병역 판정과 입영 일정을 조회하는 병무청 공식 사이트",
+  "recommended_for": "병역 의무자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "병역",
+   "입영",
+   "군대",
+   "병무"
+  ],
+  "http_status": 200,
+  "check_note": "GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "경찰청 교통민원24 이파인",
+  "url": "https://www.efine.go.kr",
+  "description": "교통 범칙금과 과태료를 조회·납부하는 경찰청 공식 사이트",
+  "recommended_for": "운전자",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "과태료",
+   "범칙금",
+   "교통민원",
+   "이파인"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "government",
+  "name": "국토교통부 실거래가 공개시스템",
+  "url": "https://rt.molit.go.kr",
+  "description": "아파트 등 부동산 실거래 가격을 조회하는 국토부 공식 시스템",
+  "recommended_for": "부동산 시세 확인",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "실거래가",
+   "아파트가격",
+   "부동산시세",
+   "국토부"
+  ],
+  "http_status": 200,
+  "check_note": "curl -I 200 확인"
+ },
+ {
+  "category": "government",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr",
+  "description": "국가장학금과 학자금 대출을 신청하는 공식 사이트",
+  "recommended_for": "대학생·학부모",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "국가장학금",
+   "학자금대출",
+   "장학금",
+   "대학생"
+  ],
+  "http_status": 200,
+  "check_note": "GET 재확인 200"
+ },
+ {
+  "category": "government",
+  "name": "소상공인시장진흥공단",
+  "url": "https://www.semas.or.kr",
+  "description": "소상공인 정책자금과 지원사업을 안내하는 공단 공식 사이트",
+  "recommended_for": "소상공인·자영업자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "소상공인지원",
+   "정책자금",
+   "자영업",
+   "지원사업"
+  ],
+  "http_status": 0,
+  "check_note": "curl 타임아웃(000, 해외 IP·봇 차단 추정), 공식 주소 확실해 유지"
+ },
+ {
+  "category": "government",
+  "name": "K-Startup 창업지원포털",
+  "url": "https://www.k-startup.go.kr",
+  "description": "정부 창업 지원사업 공고와 신청을 모아 보는 공식 포털",
+  "recommended_for": "예비창업자·스타트업",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "창업지원",
+   "정부지원금",
+   "스타트업",
+   "창업공고"
+  ],
+  "http_status": 200,
+  "check_note": "HEAD 400이었으나 GET 재확인 200"
+ },
+ {
+  "category": "finance",
+  "name": "KB국민은행",
+  "url": "https://www.kbstar.com",
+  "description": "예금·대출·환율 조회와 인터넷뱅킹을 제공하는 KB국민은행 공식 홈페이지",
+  "recommended_for": "KB국민은행 고객, 환율·금리 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "국민은행",
+   "KB",
+   "인터넷뱅킹",
+   "환율"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "신한은행",
+  "url": "https://www.shinhan.com",
+  "description": "예금·대출·외환 서비스와 신한 SOL 뱅킹 안내를 제공하는 공식 홈페이지",
+  "recommended_for": "신한은행 고객, 금융상품 비교가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "신한",
+   "SOL뱅크",
+   "인터넷뱅킹",
+   "예금"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "하나은행",
+  "url": "https://www.kebhana.com",
+  "description": "예금·대출·외환·퇴직연금 서비스를 안내하는 하나은행 공식 홈페이지",
+  "recommended_for": "하나은행 고객, 외환·연금 상담이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "하나",
+   "KEB",
+   "인터넷뱅킹",
+   "외환"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "우리은행",
+  "url": "https://www.wooribank.com",
+  "description": "예금·대출·카드 연계 서비스와 인터넷뱅킹을 제공하는 우리은행 공식 홈페이지",
+  "recommended_for": "우리은행 고객, 대출·예금 조회가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "우리",
+   "인터넷뱅킹",
+   "예금",
+   "대출"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "NH농협은행",
+  "url": "https://banking.nonghyup.com",
+  "description": "예금·대출·공과금 납부와 인터넷뱅킹을 제공하는 NH농협은행 공식 홈페이지",
+  "recommended_for": "농협은행 고객, 공과금·계좌 조회가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "농협",
+   "NH",
+   "인터넷뱅킹",
+   "공과금"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "IBK기업은행",
+  "url": "https://www.ibk.co.kr",
+  "description": "개인·기업 금융, 대출과 정책자금 안내를 제공하는 IBK기업은행 공식 홈페이지",
+  "recommended_for": "소상공인·중소기업, 기업은행 고객",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "기업은행",
+   "IBK",
+   "정책자금",
+   "대출"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "카카오뱅크",
+  "url": "https://www.kakaobank.com",
+  "description": "모바일 계좌·예적금·대출 상품을 안내하는 카카오뱅크 공식 홈페이지",
+  "recommended_for": "모바일 뱅킹을 선호하는 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "카뱅",
+   "모바일뱅크",
+   "예적금",
+   "비상금대출"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "토스뱅크",
+  "url": "https://www.tossbank.com",
+  "description": "모바일 계좌·예적금·대출과 외화 서비스를 안내하는 토스뱅크 공식 홈페이지",
+  "recommended_for": "토스 앱 사용자, 외화·예적금 관심자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "토스",
+   "모바일뱅크",
+   "외화통장",
+   "예적금"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "케이뱅크",
+  "url": "https://www.kbanknow.com",
+  "description": "모바일 계좌·예적금·대출 상품을 안내하는 케이뱅크 공식 홈페이지",
+  "recommended_for": "모바일 뱅킹 이용자, 예적금 비교자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "케이뱅크",
+   "모바일뱅크",
+   "예적금",
+   "대출"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "금융결제원 계좌정보통합관리서비스",
+  "url": "https://www.payinfo.or.kr",
+  "description": "본인 명의 계좌와 자동이체를 한 번에 조회·정리할 수 있는 금융결제원 서비스",
+  "recommended_for": "휴면계좌·자동이체 정리가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "계좌통합조회",
+   "휴면계좌",
+   "자동이체",
+   "페이인포"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "금융감독원 금융소비자 정보포털 파인",
+  "url": "https://fine.fss.or.kr",
+  "description": "예금·대출·보험·연금 상품 비교와 금융 민원 안내를 제공하는 금융감독원 포털",
+  "recommended_for": "금융상품 비교, 민원·피해 구제가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "파인",
+   "금융감독원",
+   "상품비교",
+   "금융민원"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "국세청 홈택스",
+  "url": "https://www.hometax.go.kr",
+  "description": "세금 신고·납부, 연말정산과 현금영수증 조회를 처리하는 국세청 공식 서비스",
+  "recommended_for": "사업자·근로소득자, 세금 신고가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "홈택스",
+   "연말정산",
+   "세금신고",
+   "현금영수증"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "신한카드",
+  "url": "https://www.shinhancard.com",
+  "description": "카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 신한카드 공식 홈페이지",
+  "recommended_for": "신한카드 회원, 카드 혜택 비교자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "신한카드",
+   "카드혜택",
+   "결제일",
+   "포인트"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "삼성카드",
+  "url": "https://www.samsungcard.com",
+  "description": "카드 신청·혜택·이용내역 조회와 금융 서비스를 제공하는 삼성카드 공식 홈페이지",
+  "recommended_for": "삼성카드 회원, 카드 혜택 비교자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "삼성카드",
+   "카드혜택",
+   "할부",
+   "포인트"
+  ]
+ },
+ {
+  "category": "finance",
+  "name": "현대카드",
+  "url": "https://www.hyundaicard.com",
+  "description": "카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 현대카드 공식 홈페이지",
+  "recommended_for": "현대카드 회원, 카드 혜택 비교자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "현대카드",
+   "카드혜택",
+   "M포인트",
+   "할부"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "국토교통부 실거래가 공개시스템",
+  "url": "https://rt.molit.go.kr",
+  "description": "아파트·주택·토지 등 부동산 실거래 가격을 조회할 수 있는 국토교통부 공식 시스템",
+  "recommended_for": "매매·전월세 시세 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "실거래가",
+   "아파트시세",
+   "국토부",
+   "전월세"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "네이버 부동산",
+  "url": "https://land.naver.com",
+  "description": "매물 검색과 단지 시세, 학군·교통 정보를 확인할 수 있는 부동산 포털",
+  "recommended_for": "집 매매·전월세를 알아보는 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "네이버부동산",
+   "매물",
+   "아파트",
+   "전세"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "직방",
+  "url": "https://www.zigbang.com",
+  "description": "원룸·아파트·오피스텔 매물 검색과 시세 정보를 제공하는 부동산 플랫폼",
+  "recommended_for": "원룸·오피스텔을 찾는 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "직방",
+   "원룸",
+   "오피스텔",
+   "전월세"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "다방",
+  "url": "https://www.dabangapp.com",
+  "description": "원룸·투룸·오피스텔 매물 검색 서비스를 제공하는 부동산 플랫폼",
+  "recommended_for": "자취방·원룸을 찾는 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "다방",
+   "원룸",
+   "자취",
+   "월세"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "호갱노노",
+  "url": "https://hogangnono.com",
+  "description": "아파트 실거래가·시세 변동과 단지 정보를 지도에서 확인하는 서비스",
+  "recommended_for": "아파트 매매를 검토하는 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "호갱노노",
+   "아파트시세",
+   "실거래가",
+   "단지"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "KB부동산",
+  "url": "https://kbland.kr",
+  "description": "KB 시세, 매물, 청약과 부동산 통계 정보를 제공하는 KB국민은행 부동산 포털",
+  "recommended_for": "KB 시세·청약 정보가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "KB부동산",
+   "KB시세",
+   "청약",
+   "매물"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "한국부동산원",
+  "url": "https://www.reb.or.kr",
+  "description": "부동산 통계, 가격지수와 청약 관련 정보를 제공하는 한국부동산원 공식 홈페이지",
+  "recommended_for": "부동산 통계·지수 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "한국부동산원",
+   "부동산통계",
+   "가격지수",
+   "청약"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "청약홈",
+  "url": "https://www.applyhome.co.kr",
+  "description": "아파트 청약 신청·당첨 조회와 분양 정보를 제공하는 한국부동산원 청약 서비스",
+  "recommended_for": "아파트 청약을 준비하는 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "청약홈",
+   "아파트청약",
+   "분양",
+   "당첨조회"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr",
+  "description": "LH 공공주택·임대주택 청약 신청과 공고를 확인하는 공식 서비스",
+  "recommended_for": "공공임대·행복주택 신청자",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "LH청약",
+   "공공임대",
+   "행복주택",
+   "임대주택"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "인터넷등기소",
+  "url": "https://www.iros.go.kr",
+  "description": "부동산·법인 등기부등본 열람·발급을 처리하는 대법원 인터넷등기소",
+  "recommended_for": "등기부등본 확인이 필요한 사람",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "등기부등본",
+   "인터넷등기소",
+   "부동산등기",
+   "열람"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "온비드",
+  "url": "https://www.onbid.co.kr",
+  "description": "공매 물건 검색과 입찰을 처리하는 한국자산관리공사 온비드 공식 서비스",
+  "recommended_for": "공매·압류재산 입찰 관심자",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "온비드",
+   "공매",
+   "입찰",
+   "캠코"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "부동산114",
+  "url": "https://www.r114.com",
+  "description": "아파트 시세·매물·분양 정보와 부동산 뉴스를 제공하는 부동산 포털",
+  "recommended_for": "아파트 시세·분양 정보가 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "부동산114",
+   "아파트시세",
+   "분양",
+   "매물"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "아실",
+  "url": "https://asil.kr",
+  "description": "아파트 실거래가와 매물·가격 변동 분석 정보를 제공하는 부동산 분석 서비스",
+  "recommended_for": "아파트 가격 흐름을 분석하는 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "아실",
+   "실거래가",
+   "아파트분석",
+   "시세"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "서울부동산정보광장",
+  "url": "https://land.seoul.go.kr",
+  "description": "서울 부동산 실거래·공시가격·토지 정보를 조회하는 서울시 공식 포털",
+  "recommended_for": "서울 부동산 정보 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "서울부동산",
+   "공시가격",
+   "실거래",
+   "토지정보"
+  ]
+ },
+ {
+  "category": "real-estate",
+  "name": "정부24",
+  "url": "https://www.gov.kr",
+  "description": "주민등록등본·건축물대장 등 각종 민원 서류를 발급하는 정부 공식 포털",
+  "recommended_for": "건축물대장·등본 발급이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "정부24",
+   "건축물대장",
+   "주민등록등본",
+   "민원"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "삼성전자",
+  "url": "https://www.samsung.com/sec/",
+  "description": "갤럭시 스마트폰·가전 제품 정보와 서비스센터 안내를 제공하는 삼성전자 한국 공식 홈페이지",
+  "recommended_for": "갤럭시 사용자, 제품·AS 정보가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "삼성",
+   "갤럭시",
+   "스마트폰",
+   "서비스센터"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "Apple 대한민국",
+  "url": "https://www.apple.com/kr/",
+  "description": "아이폰·아이패드·맥 제품 정보와 지원 서비스를 제공하는 Apple 한국 공식 홈페이지",
+  "recommended_for": "아이폰 사용자, Apple 제품 구매·지원이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "애플",
+   "아이폰",
+   "아이패드",
+   "맥"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "SK텔레콤",
+  "url": "https://www.sktelecom.com",
+  "description": "요금제·휴대폰 구매와 고객 서비스를 안내하는 SK텔레콤 공식 홈페이지",
+  "recommended_for": "SKT 가입자, 요금제 변경이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "SKT",
+   "SK텔레콤",
+   "요금제",
+   "휴대폰"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "KT",
+  "url": "https://www.kt.com",
+  "description": "요금제·휴대폰·인터넷 결합 상품과 고객 서비스를 안내하는 KT 공식 홈페이지",
+  "recommended_for": "KT 가입자, 요금제·결합 상품 관심자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "KT",
+   "케이티",
+   "요금제",
+   "인터넷결합"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "LG유플러스",
+  "url": "https://www.lguplus.com",
+  "description": "요금제·휴대폰·인터넷 결합 상품과 고객 서비스를 안내하는 LG유플러스 공식 홈페이지",
+  "recommended_for": "LG U+ 가입자, 요금제 변경이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "LG유플러스",
+   "LGU+",
+   "요금제",
+   "휴대폰"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "알뜰폰허브",
+  "url": "https://www.mvnohub.kr",
+  "description": "알뜰폰 요금제를 비교하고 가입할 수 있는 한국정보통신진흥협회 운영 포털",
+  "recommended_for": "알뜰폰 요금제 비교·가입을 원하는 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "알뜰폰",
+   "MVNO",
+   "요금제비교",
+   "저렴한요금제"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "스마트초이스",
+  "url": "https://www.smartchoice.or.kr",
+  "description": "통신 요금제 비교와 단말기 지원금 정보를 제공하는 한국통신사업자연합회 서비스",
+  "recommended_for": "요금제·지원금 비교가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "스마트초이스",
+   "요금제비교",
+   "지원금",
+   "통신비"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "다나와",
+  "url": "https://www.danawa.com",
+  "description": "휴대폰·컴퓨터·가전 가격 비교와 제품 정보를 제공하는 가격비교 사이트",
+  "recommended_for": "전자기기 최저가 비교가 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "다나와",
+   "가격비교",
+   "노트북",
+   "휴대폰가격"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "에누리 가격비교",
+  "url": "https://www.enuri.com",
+  "description": "휴대폰·가전·생활용품 가격 비교와 구매 정보를 제공하는 사이트",
+  "recommended_for": "전자기기 가격 비교가 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "에누리",
+   "가격비교",
+   "최저가",
+   "가전"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "GSMArena",
+  "url": "https://www.gsmarena.com",
+  "description": "전 세계 스마트폰 스펙·출시 정보와 리뷰를 제공하는 영문 전문 사이트",
+  "recommended_for": "스마트폰 스펙 비교가 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "GSM아레나",
+   "스마트폰스펙",
+   "휴대폰스펙",
+   "리뷰"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "PhoneArena",
+  "url": "https://www.phonearena.com",
+  "description": "스마트폰 스펙 비교·리뷰와 최신 모바일 뉴스를 제공하는 영문 전문 사이트",
+  "recommended_for": "스마트폰 비교·리뷰가 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "폰아레나",
+   "스마트폰비교",
+   "스펙",
+   "리뷰"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "이동전화 단말기 자급제",
+  "url": "https://www.imei.kr",
+  "description": "단말기 IMEI 조회와 분실·도난 여부 확인을 제공하는 한국정보통신진흥협회 서비스",
+  "recommended_for": "중고폰 구매 전 IMEI 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "IMEI조회",
+   "자급제",
+   "중고폰",
+   "분실폰조회"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "핸드폰찾기콜센터",
+  "url": "https://www.handphone.or.kr",
+  "description": "분실한 휴대폰 습득 조회와 찾기 서비스를 제공하는 공식 콜센터 홈페이지",
+  "recommended_for": "휴대폰을 분실한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "분실폰",
+   "핸드폰찾기",
+   "휴대폰분실",
+   "습득조회"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "LG전자",
+  "url": "https://www.lge.co.kr",
+  "description": "가전·노트북 제품 정보와 서비스센터·소모품 구매를 안내하는 LG전자 공식 홈페이지",
+  "recommended_for": "LG 가전 사용자, AS·소모품이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "LG전자",
+   "그램노트북",
+   "가전",
+   "서비스센터"
+  ]
+ },
+ {
+  "category": "phone",
+  "name": "샤오미 코리아",
+  "url": "https://www.mi.com/kr/",
+  "description": "샤오미 스마트폰·스마트기기 제품 정보와 구매를 안내하는 한국 공식 스토어",
+  "recommended_for": "샤오미 제품 구매·정보가 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "샤오미",
+   "미스토어",
+   "스마트폰",
+   "스마트기기"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Smallpdf",
+  "url": "https://smallpdf.com/ko",
+  "description": "PDF 변환·압축·병합·편집 도구를 온라인으로 제공하는 서비스",
+  "recommended_for": "PDF 파일을 변환·압축해야 하는 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "PDF변환",
+   "PDF압축",
+   "스몰PDF",
+   "PDF편집"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "iLovePDF",
+  "url": "https://www.ilovepdf.com/ko",
+  "description": "PDF 병합·분할·변환·압축 도구를 무료로 제공하는 온라인 서비스",
+  "recommended_for": "PDF 병합·변환이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "아이러브PDF",
+   "PDF병합",
+   "PDF변환",
+   "PDF압축"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "PDF24 Tools",
+  "url": "https://tools.pdf24.org/ko/",
+  "description": "PDF 변환·병합·압축·편집 도구를 제공하는 온라인 서비스",
+  "recommended_for": "PDF 작업이 필요한 사람",
+  "official": false,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "PDF24",
+   "PDF도구",
+   "PDF변환",
+   "PDF병합"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Convertio",
+  "url": "https://convertio.co/kr/",
+  "description": "문서·이미지·오디오·동영상 파일을 다양한 형식으로 변환하는 온라인 서비스",
+  "recommended_for": "파일 형식 변환이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "컨버티오",
+   "파일변환",
+   "동영상변환",
+   "이미지변환"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "CloudConvert",
+  "url": "https://cloudconvert.com",
+  "description": "문서·이미지·오디오·동영상 등 200개 이상 형식을 변환하는 온라인 서비스",
+  "recommended_for": "다양한 파일 변환이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "클라우드컨버트",
+   "파일변환",
+   "문서변환",
+   "동영상변환"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "TinyPNG",
+  "url": "https://tinypng.com",
+  "description": "PNG·JPG·WebP 이미지를 화질 손실 없이 압축하는 온라인 도구",
+  "recommended_for": "이미지 용량을 줄여야 하는 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "불필요",
+  "tags": [
+   "이미지압축",
+   "타이니PNG",
+   "JPG압축",
+   "사진용량줄이기"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Remove.bg",
+  "url": "https://www.remove.bg/ko",
+  "description": "사진 배경을 자동으로 제거해 투명 배경 이미지를 만드는 온라인 도구",
+  "recommended_for": "누끼·배경 제거가 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "배경제거",
+   "누끼",
+   "리무브비지",
+   "투명배경"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Sejda PDF",
+  "url": "https://www.sejda.com",
+  "description": "PDF 편집·변환·병합·서명 도구를 제공하는 온라인 서비스",
+  "recommended_for": "PDF 편집·서명이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "세즈다",
+   "PDF편집",
+   "PDF서명",
+   "PDF변환"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Zamzar",
+  "url": "https://www.zamzar.com",
+  "description": "문서·이미지·동영상·오디오 파일을 변환하는 온라인 파일 변환 서비스",
+  "recommended_for": "파일 형식 변환이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "잠자르",
+   "파일변환",
+   "문서변환",
+   "동영상변환"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Online-Convert",
+  "url": "https://www.online-convert.com",
+  "description": "동영상·오디오·이미지·문서 파일을 변환하는 온라인 변환 도구 모음",
+  "recommended_for": "파일 변환이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "온라인컨버트",
+   "파일변환",
+   "동영상변환",
+   "오디오변환"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Google 문서",
+  "url": "https://docs.google.com",
+  "description": "브라우저에서 문서 작성·공유·협업을 할 수 있는 Google 공식 문서 도구",
+  "recommended_for": "온라인 문서 작성·협업이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "필요",
+  "tags": [
+   "구글문서",
+   "구글독스",
+   "문서작성",
+   "협업"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Google 드라이브",
+  "url": "https://drive.google.com",
+  "description": "파일 저장·공유와 문서·스프레드시트·프레젠테이션 작성을 지원하는 Google 공식 서비스",
+  "recommended_for": "파일 보관·공유가 필요한 사람",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "구글드라이브",
+   "파일공유",
+   "클라우드",
+   "문서"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Microsoft 365 온라인",
+  "url": "https://www.microsoft.com/ko-kr/microsoft-365/free-office-online-for-the-web",
+  "description": "웹에서 Word·Excel·PowerPoint 문서를 무료로 작성·편집하는 Microsoft 공식 서비스",
+  "recommended_for": "오피스 문서 편집이 필요한 사람",
+  "official": true,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "오피스온라인",
+   "워드온라인",
+   "엑셀온라인",
+   "마이크로소프트365"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "한컴오피스 웹",
+  "url": "https://www.hancom.com",
+  "description": "한글·한셀·한쇼 등 한컴오피스 제품과 웹 오피스 서비스를 안내하는 공식 홈페이지",
+  "recommended_for": "한글 문서 작업이 필요한 사람",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "한컴",
+   "한글",
+   "HWP",
+   "한컴오피스"
+  ]
+ },
+ {
+  "category": "file-tools",
+  "name": "Canva",
+  "url": "https://www.canva.com/ko_kr/",
+  "description": "포스터·썸네일·문서 디자인을 템플릿으로 쉽게 만드는 온라인 디자인 도구",
+  "recommended_for": "디자인·썸네일 제작이 필요한 사람",
+  "official": false,
+  "free": "일부유료",
+  "signup": "필요",
+  "tags": [
+   "캔바",
+   "디자인",
+   "썸네일",
+   "포스터"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "연합뉴스",
+  "url": "https://www.yna.co.kr",
+  "description": "국내외 속보와 정치·경제·사회 뉴스를 전하는 대한민국 대표 통신사",
+  "recommended_for": "빠른 속보 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "연합뉴스",
+   "속보",
+   "뉴스",
+   "통신사"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "KBS 뉴스",
+  "url": "https://news.kbs.co.kr",
+  "description": "KBS 방송 뉴스와 시사·경제·날씨 정보를 제공하는 공식 뉴스 사이트",
+  "recommended_for": "방송 뉴스 시청자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "KBS뉴스",
+   "방송뉴스",
+   "시사",
+   "날씨"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "MBC 뉴스",
+  "url": "https://imnews.imbc.com",
+  "description": "MBC 방송 뉴스와 시사 프로그램 정보를 제공하는 공식 뉴스 사이트",
+  "recommended_for": "방송 뉴스 시청자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "MBC뉴스",
+   "방송뉴스",
+   "시사",
+   "뉴스데스크"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "SBS 뉴스",
+  "url": "https://news.sbs.co.kr",
+  "description": "SBS 방송 뉴스와 경제·사회·연예 뉴스를 제공하는 공식 뉴스 사이트",
+  "recommended_for": "방송 뉴스 시청자",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "SBS뉴스",
+   "방송뉴스",
+   "경제뉴스",
+   "속보"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "YTN",
+  "url": "https://www.ytn.co.kr",
+  "description": "24시간 뉴스 채널 YTN의 속보·경제·날씨 정보를 제공하는 공식 사이트",
+  "recommended_for": "실시간 속보·날씨 확인이 필요한 사람",
+  "official": true,
+  "free": "무료",
+  "signup": "불필요",
+  "tags": [
+   "YTN",
+   "속보",
+   "뉴스채널",
+   "날씨"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "한겨레",
+  "url": "https://www.hani.co.kr",
+  "description": "정치·경제·사회 뉴스를 전하는 한겨레신문 공식 홈페이지",
+  "recommended_for": "종합 일간지 독자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "한겨레",
+   "신문",
+   "정치뉴스",
+   "사회뉴스"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "경향신문",
+  "url": "https://www.khan.co.kr",
+  "description": "정치·경제·사회 뉴스를 전하는 경향신문 공식 홈페이지",
+  "recommended_for": "종합 일간지 독자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "경향신문",
+   "신문",
+   "정치뉴스",
+   "경제뉴스"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "조선일보",
+  "url": "https://www.chosun.com",
+  "description": "정치·경제·사회 뉴스를 전하는 조선일보 공식 홈페이지",
+  "recommended_for": "종합 일간지 독자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "조선일보",
+   "신문",
+   "정치뉴스",
+   "경제뉴스"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "중앙일보",
+  "url": "https://www.joongang.co.kr",
+  "description": "정치·경제·사회 뉴스를 전하는 중앙일보 공식 홈페이지",
+  "recommended_for": "종합 일간지 독자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "중앙일보",
+   "신문",
+   "정치뉴스",
+   "경제뉴스"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "동아일보",
+  "url": "https://www.donga.com",
+  "description": "정치·경제·사회 뉴스를 전하는 동아일보 공식 홈페이지",
+  "recommended_for": "종합 일간지 독자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "동아일보",
+   "신문",
+   "정치뉴스",
+   "사회뉴스"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "매일경제",
+  "url": "https://www.mk.co.kr",
+  "description": "경제·증권·부동산 뉴스를 전하는 매일경제 공식 홈페이지",
+  "recommended_for": "경제·주식 투자 관심자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "매일경제",
+   "매경",
+   "경제뉴스",
+   "증권"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "한국경제",
+  "url": "https://www.hankyung.com",
+  "description": "경제·증권·산업 뉴스를 전하는 한국경제신문 공식 홈페이지",
+  "recommended_for": "경제·주식 투자 관심자",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "한국경제",
+   "한경",
+   "경제뉴스",
+   "증권"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "머니투데이",
+  "url": "https://www.mt.co.kr",
+  "description": "경제·증권·산업 뉴스를 전하는 머니투데이 공식 홈페이지",
+  "recommended_for": "경제·주식 투자 관심자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "머니투데이",
+   "경제뉴스",
+   "증권",
+   "산업"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "이데일리",
+  "url": "https://www.edaily.co.kr",
+  "description": "경제·증권·금융 뉴스를 전하는 이데일리 공식 홈페이지",
+  "recommended_for": "경제·금융 투자 관심자",
+  "official": true,
+  "free": "무료",
+  "signup": "선택",
+  "tags": [
+   "이데일리",
+   "경제뉴스",
+   "증권",
+   "금융"
+  ]
+ },
+ {
+  "category": "news",
+  "name": "Reuters",
+  "url": "https://www.reuters.com",
+  "description": "전 세계 정치·경제·금융 뉴스를 전하는 로이터 통신 공식 홈페이지",
+  "recommended_for": "글로벌 경제·금융 뉴스가 필요한 사람",
+  "official": true,
+  "free": "일부유료",
+  "signup": "선택",
+  "tags": [
+   "로이터",
+   "Reuters",
+   "글로벌뉴스",
+   "금융뉴스"
+  ]
+ }
+]

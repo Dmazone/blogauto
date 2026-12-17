@@ -1,0 +1,15 @@
+:root{--bg:#0b0f23;--card:#151b36;--text:#eef1ff;--muted:#a7b0d8;--accent:#ffd84d;--line:#28305a}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','Malgun Gothic',sans-serif;background:var(--bg);color:var(--text)}
+a{color:inherit;text-decoration:none}header{display:flex;gap:18px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800}.logo span{color:var(--accent)}nav a{margin-right:14px;color:var(--muted)}nav a:hover{color:var(--text)}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 60px}.hero{text-align:center;padding:36px 0 10px}.hero h1{font-size:40px;margin:0 0 10px}.hero p{color:var(--muted);font-size:18px}
+.searchbox{display:flex;gap:8px;max-width:640px;margin:26px auto}.searchbox input{flex:1;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:17px}
+.searchbox button{padding:0 24px;border:0;border-radius:14px;background:var(--accent);font-weight:800;font-size:16px;cursor:pointer}
+.chips{text-align:center}.chips a{display:inline-block;margin:4px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.card:hover{border-color:var(--accent)}
+.card h2,.card h3{margin:0 0 8px}.card p{color:var(--muted);line-height:1.55;margin:6px 0}.icon{font-size:34px}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:#232c55;color:var(--accent);font-size:12px;margin:2px 4px 2px 0}
+.go{display:inline-block;margin-top:10px;color:var(--accent);font-weight:700}.domain{color:#7f89b8;font-size:13px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);text-align:center}footer a{margin:0 8px}
+.prose{line-height:1.75;color:#dbe1ff}.prose h2{margin-top:34px}.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-top:24px}

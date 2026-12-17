@@ -1,37 +1,13 @@
-{{- if lt hugo.Version "0.146.0" }}
-{{- errorf "=> hugo v0.146.0 or greater is required for hugo-PaperMod to build " }}
-{{- end -}}
-
-<!DOCTYPE html>
-{{- $theme := site.Params.defaultTheme | default "auto" }}
-{{- if eq $theme "dark" }}
-<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="dark">
-{{- else if eq $theme "light" }}
-<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="light">
-{{- else }}
-<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="auto">
-{{- end }}
-
-<head>
-    {{- partial "head.html" . }}
-</head>
-
-{{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
-<body class="list" id="top">
-{{- else }}
-<body id="top">
-{{- end }}
-    {{ partialCached "header.html" . .Page -}}
-    <div class="sidebar-ad sidebar-ad-left">
-      {{- partial "sidebar-left.html" . }}
-    </div>
-    <div class="sidebar-ad sidebar-ad-right">
-      {{- partial "sidebar-ads.html" . }}
-    </div>
-    <main class="main">
-        {{- block "main" . }}{{ end }}
-    </main>
-    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
-</body>
-
-</html>
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}비밀링크 | 유용한 사이트 모음{{ else }}{{ .Title }} | 비밀링크{{ end }}</title>
+<meta name="description" content="{{ .Description | default "아는 사람만 아는 유용한 사이트, 분야별로 한 번에. 주식·AI 도구·쇼핑·여행·정부 사이트 모음." }}">
+{{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}"><link rel="stylesheet" href="/css/portal.css"><link rel="icon" href="/favicon.ico">
+<meta property="og:title" content="{{ .Title }}"><meta property="og:description" content="{{ .Description }}"><meta property="og:type" content="website">
+</head><body>
+<header><a class="logo" href="/">비밀<span>링크</span></a><nav>
+<a href="/stock/">주식</a><a href="/ai-tools/">AI 도구</a><a href="/shopping/">쇼핑</a><a href="/travel/">여행</a><a href="/government/">정부·공공</a><a href="/ai-md/">AI md 모음</a><a href="/prompts/">프롬프트 모음</a><a href="/about/">소개</a>
+</nav></header><main>{{ block "main" . }}{{ end }}</main>
+<footer><div>비밀링크 — 아는 사람만 아는 유용한 사이트, 분야별로 한 번에.</div>
+<div><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></footer>
+</body></html>

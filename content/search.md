@@ -1,9 +1,6 @@
 ---
-title: "검색"
+title: "사이트 검색"
+description: "등록된 링크만 검색해요."
 layout: "search"
-summary: "검색"
-placeholder: "검색어를 입력하세요..."
-robotsNoIndex: true
-sitemap:
-  disable: true
+noindex: true
 ---
