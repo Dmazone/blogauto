@@ -12,4 +12,7 @@ main{max-width:1080px;margin:0 auto;padding:28px 20px 60px}.hero{text-align:cent
 .badge{display:inline-block;padding:3px 9px;border-radius:999px;background:#232c55;color:var(--accent);font-size:12px;margin:2px 4px 2px 0}
 .go{display:inline-block;margin-top:10px;color:var(--accent);font-weight:700}.domain{color:#7f89b8;font-size:13px;word-break:break-all}
 footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);text-align:center}footer a{margin:0 8px}
-.prose{line-height:1.75;color:#dbe1ff}.prose h2{margin-top:34px}.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-top:24px}
+.prose{line-height:1.75;color:#dbe1ff}.prose h2{margin-top:34px}.prose a{color:var(--accent);text-decoration:underline}
+.prose pre{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow-x:auto;line-height:1.6}
+.prose pre code{font-family:ui-monospace,'Cascadia Mono',Consolas,monospace;font-size:14px;color:#eef1ff;white-space:pre}
+.prose code{font-family:ui-monospace,Consolas,monospace;background:#232c55;border-radius:5px;padding:1px 5px;font-size:.92em}.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-top:24px}

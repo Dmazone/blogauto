@@ -6,5 +6,9 @@
 <div class="grid">{{ range .Site.Data.categories }}
 <a class="card" href="/{{ .slug }}/"><div class="icon">{{ .icon }}</div><h2>{{ .name }} 사이트 모음</h2><p>{{ .intro }}</p><span class="badge">링크 {{ .count }}개</span><div class="go">바로 보기 →</div></a>
 {{ end }}</div>
+<div class="grid">
+<a class="card" href="/ai-md/"><div class="icon">🗂️</div><h2>AI md 파일 모음</h2><p>AGENTS.md처럼 AI 에이전트에게 일을 맡길 때 쓰는 지시 파일 템플릿 6개. 복사해서 바로 쓰세요.</p><span class="badge">템플릿 6개</span><div class="go">바로 보기 →</div></a>
+<a class="card" href="/prompts/"><div class="icon">✍️</div><h2>프롬프트 모음</h2><p>글쓰기·번역·마케팅·쇼츠 대본까지, 대괄호 부분만 바꾸면 되는 프롬프트 12개.</p><span class="badge">프롬프트 12개</span><div class="go">바로 보기 →</div></a>
+</div>
 <section class="prose"><h2>어떻게 고르나요?</h2><p>공식 주소를 우선 등록하고, 왜 가는지 한 줄로 설명해요. 죽은 링크와 바뀐 주소는 계속 점검합니다. 링크마다 추천 대상과 무료·회원가입 여부를 적어두니, 들어가기 전에 판단할 수 있어요.</p></section>
 {{ end }}

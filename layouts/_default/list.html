@@ -1,5 +1,6 @@
 {{ define "main" }}
-{{ $slug := .Params.slug }}{{ $cat := index (where .Site.Data.categories "slug" $slug) 0 }}
+{{ $slug := .Params.slug }}{{ $cats := where .Site.Data.categories "slug" $slug }}
+{{ if $cats }}{{ $cat := index $cats 0 }}
 <h1>{{ $cat.icon }} {{ .Title }}</h1><div class="prose"><p>{{ $cat.intro }}</p><h2>고르는 기준</h2><p>{{ $cat.guide }}</p></div>
 <div class="grid">{{ range where .Site.Data.links "category" $slug }}
 <div class="card"><h3>{{ .name }}</h3><div class="domain">{{ .url }}</div><p>{{ .description }}</p><p>추천: {{ .recommended_for }}</p>
@@ -9,4 +10,7 @@
 <p><b>공식 사이트만 모았나요?</b><br>공식 주소를 우선 등록하고, 공식 여부를 배지로 표시해요.</p>
 <p><b>링크가 안 열리면요?</b><br><a href="/contact/">문의 페이지</a>로 알려주시면 확인해서 고칠게요.</p>
 <p><b>사이트를 추가해달라고 할 수 있나요?</b><br>네, 분야와 주소를 보내주시면 검토해서 등록해요.</p></div>
+{{ else }}
+<article class="prose"><h1>{{ .Title }}</h1>{{ .Content }}</article>
+{{ end }}
 {{ end }}
