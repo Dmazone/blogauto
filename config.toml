@@ -2,9 +2,10 @@ baseURL = "https://bimil.site/"
 languageCode = "ko-KR"
 title = "비밀링크 | 유용한 사이트 모음"
 hasCJKLanguage = true
-enableRobotsTXT = true
+enableRobotsTXT = false
 buildDrafts = false
 buildFuture = false
+disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "아는 사람만 아는 유용한 사이트, 분야별로 한 번에."

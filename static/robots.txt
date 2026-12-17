@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Disallow: /tags/
+Disallow: /search/
 
 Sitemap: https://bimil.site/sitemap.xml
