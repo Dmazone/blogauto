@@ -5,7 +5,7 @@
 {{- $c := index (where $d.categories "id" $slug) 0 }}{{ $ls := slice }}{{ range $c.links }}{{ $l := index $by . }}{{ if not $l }}{{ errorf "bimil: 분야 %s에 없는 링크 %q" $slug . }}{{ end }}{{ $ls = $ls | append $l }}{{ end -}}
 {{- $o := 0 }}{{ $f := 0 }}{{ $n := 0 }}{{ range $ls }}{{ if in .badges "O" }}{{ $o = add $o 1 }}{{ end }}{{ if or (in .badges "F") (in .badges "G") }}{{ $f = add $f 1 }}{{ end }}{{ if in .badges "N" }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
 <div class="w">
-<div class="con plate"><div><p class="no num">{{ printf "%02d" (int $g.no) }}</p><h1>{{ $g.name }}</h1>{{ range $g.lead }}<p>{{ . }}</p>{{ end }}</div>
+<div class="con plate"><div>{{ safeHTML $g.icon }}<p class="no num">{{ printf "%02d" (int $g.no) }}</p><h1>{{ $g.name }}</h1>{{ range $g.lead }}<p>{{ . }}</p>{{ end }}</div>
 <dl class="gau"><div><dt>사이트</dt><dd>{{ len $ls }}</dd></div><div><dt>공식</dt><dd>{{ $o }}</dd></div>{{ $p := 0 }}{{ $sg := 0 }}{{ range $ls }}{{ if in .badges "P" }}{{ $p = add $p 1 }}{{ end }}{{ if in .badges "S" }}{{ $sg = add $sg 1 }}{{ end }}{{ end }}<div><dt>{{ if $f }}무료로 이용{{ else }}일부만 유료{{ end }}</dt><dd>{{ if $f }}{{ $f }}{{ else }}{{ $p }}{{ end }}</dd></div><div><dt>{{ if $n }}가입 불필요{{ else }}가입 선택{{ end }}</dt><dd>{{ if $n }}{{ $n }}{{ else }}{{ $sg }}{{ end }}</dd></div></dl></div>
 <nav class="toc" aria-label="이 페이지 차례"><a href="#sites">사이트</a><a href="#can">할 수 있는 일</a><a href="#when">쓰는 상황</a><a href="#jobs">대표 작업</a><a href="#care">주의할 점</a><a href="#faq">자주 묻는 질문</a></nav>
 <section id="sites"><h2>사이트 {{ len $ls }}곳</h2><div class="tb pl"><div class="hd" aria-hidden="true"><span>사이트</span><span>운영</span><span>요금</span><span>가입</span><span>연결</span></div>{{ range $ls }}{{ partial "bimil-row.html" . }}{{ end }}</div>

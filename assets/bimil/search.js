@@ -91,7 +91,7 @@ function show(){var q=$('q').value.trim(),o=$('res');$('clr').hidden=!q;$('home'
  if(!n&&!r.pages.length)o.append(h('div',{c:'none'},[h('p',{x:hid?'찾은 링크 '+hid+'개가 조건에 맞지 않아 숨겨졌습니다.':'"'+q+'"에 맞는 링크가 없습니다. 하려는 일을 짧게 적어 보세요. 예: 등본 떼기'}),hid?h('button',{type:'button',c:'btn',x:'조건 풀고 보기',on:clearF}):h('a',{c:'btn',href:'https://bimil.site/contact/',x:'없는 사이트 알려주기'})]));
  note(n,hid)}
 function note(n,hid){$('cnt').textContent=n+'개'+(hid?', 조건에 맞지 않아 숨긴 링크 '+hid+'개':'')}
-function filt(){var n=0,all=0;document.querySelectorAll('#all .lk').forEach(function(e){var ok=pass(byU[e.querySelector('a').dataset.u]);e.hidden=!ok;all++;if(ok)n++});document.querySelectorAll('#all section').forEach(function(s){s.hidden=!s.querySelector('.lk:not([hidden])')});if(F.O+F.F+F.N)note(n,all-n);else $('cnt').textContent='링크 '+D.links.length+'개'}
+function filt(){$('all').classList.toggle('sh',!(F.O||F.F||F.N));var n=0,all=0;document.querySelectorAll('#all .lk').forEach(function(e){var ok=pass(byU[e.querySelector('a').dataset.u]);e.hidden=!ok;all++;if(ok)n++});document.querySelectorAll('#all section').forEach(function(s){s.hidden=!s.querySelector('.lk:not([hidden])')});if(F.O+F.F+F.N)note(n,all-n);else $('cnt').textContent='링크 '+D.links.length+'개'}
 function clearF(){F={O:0,F:0,N:0};document.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed','false')});show()}
 /* ---------- 즐겨찾기, 최근 ---------- */
 function mine(){[['fv',fav],['rc',rec]].forEach(function(p){$(p[0]).hidden=!p[1].length;$(p[0]).querySelector('.rows').replaceChildren.apply($(p[0]).querySelector('.rows'),p[1].map(function(u){return card(byU[u])}))});document.querySelectorAll('.st').forEach(function(b){b.setAttribute('aria-pressed',String(fav.indexOf(b.dataset.u)>=0))})}
