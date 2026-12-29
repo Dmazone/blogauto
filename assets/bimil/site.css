@@ -173,3 +173,6 @@ main{padding-bottom:84px}
 @media (min-width:1100px){.it .tb{margin:0;border:0}}
 /* 휴대폰에서 검색 중일 때: 숫자판과 예시를 접어 결과가 바로 보이게 한다 */
 @media (max-width:699px){.con:has(#clr:not([hidden])) .gau,.con:has(#clr:not([hidden])) .ex{display:none}.con:has(#clr:not([hidden]))>div{padding-bottom:18px}.con:has(#clr:not([hidden])) h1{font-size:21px;margin-bottom:14px}#res>h2:first-child{margin-top:22px}}
+.prose table{width:100%;margin:14px 0;border-collapse:collapse;border:1px solid var(--ln);font-size:16px;line-height:1.65}.prose th,.prose td{padding:11px 16px;border:1px solid var(--ln);text-align:left;vertical-align:top}.prose thead th{background:var(--pn,#121c2f);color:var(--ink);font-weight:700}.prose td:first-child{color:var(--ink);width:11em}
+@media (max-width:499px){.prose td:first-child{width:7.5em}.prose th,.prose td{padding:10px 11px}}
+@media (min-width:1000px){.prose{max-width:none;display:grid;grid-template-columns:280px minmax(0,46em);column-gap:56px}.prose>*{grid-column:2}.prose>h1{grid-column:1/-1;font-size:52px;letter-spacing:-.04em;margin-bottom:34px}.prose>h2{grid-column:1;margin:56px 0 0;padding-top:22px;font-size:21px;line-height:1.45}.prose>h2+*{margin-top:56px;padding-top:20px;border-top:1px solid var(--ln)}.prose>h2+table{padding:0;border:1px solid var(--ln)}.prose>h2+h3{margin-top:56px}}
