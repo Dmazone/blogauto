@@ -1,0 +1,5767 @@
+{
+ "note": "badges: O 공식, F 무료, G 이용 무료(상품값과 수수료는 따로), P 일부 유료, C 유료, N 가입 불필요, S 가입 선택, R 가입 필요, I 가입 없이 본인인증. check: A 연결과 이름 확인, B 응답만 확인, X 확인 불가. badgeCheck: 처음에 판단으로 붙인 요금·가입 표시를 공식 안내로 검증한 결과(확인, 확인 못 함)와 근거. 이 항목이 없으면 원래 사이트의 표시를 그대로 옮긴 것. questions는 분야별 자주 묻는 질문. intents의 links는 추천 순서, bundles의 steps는 진행 순서",
+ "checked": "2026-12-29",
+ "categories": [
+  {
+   "id": "stock",
+   "name": "주식·투자",
+   "links": [
+    "한국거래소 KRX",
+    "금융감독원 전자공시 DART",
+    "네이버페이 증권",
+    "한국예탁결제원 SEIBro",
+    "금융투자협회",
+    "한국은행 경제통계 ECOS",
+    "KB증권",
+    "미래에셋증권",
+    "삼성증권",
+    "키움증권",
+    "토스증권",
+    "Investing.com",
+    "Yahoo Finance",
+    "TradingView",
+    "증권정보포털 SEIBro 배당정보"
+   ]
+  },
+  {
+   "id": "ai-tools",
+   "name": "AI 도구",
+   "links": [
+    "ChatGPT",
+    "Claude",
+    "Google Gemini",
+    "Perplexity",
+    "Midjourney",
+    "Runway",
+    "ElevenLabs",
+    "Canva",
+    "Notion AI",
+    "GitHub Copilot",
+    "Cursor",
+    "DeepL 번역",
+    "Suno",
+    "Gamma",
+    "뤼튼 Wrtn"
+   ]
+  },
+  {
+   "id": "shopping",
+   "name": "쇼핑·가격비교",
+   "links": [
+    "쿠팡",
+    "네이버쇼핑",
+    "다나와",
+    "11번가",
+    "G마켓",
+    "옥션",
+    "SSG닷컴",
+    "롯데온",
+    "무신사",
+    "오늘의집",
+    "알리익스프레스",
+    "아마존",
+    "에누리 가격비교",
+    "당근",
+    "번개장터"
+   ]
+  },
+  {
+   "id": "travel",
+   "name": "여행·항공·숙소",
+   "links": [
+    "스카이스캐너",
+    "네이버 항공권",
+    "대한항공",
+    "제주항공",
+    "부킹닷컴",
+    "아고다",
+    "야놀자",
+    "여기어때",
+    "에어비앤비",
+    "코레일 KTX",
+    "SRT",
+    "한국관광공사 VisitKorea",
+    "외교부 해외안전여행",
+    "인천국제공항"
+   ]
+  },
+  {
+   "id": "government",
+   "name": "정부·공공·민원",
+   "links": [
+    "정부24",
+    "홈택스",
+    "국민건강보험공단",
+    "국민연금공단",
+    "고용24",
+    "복지로",
+    "대법원 전자소송",
+    "인터넷등기소",
+    "위택스",
+    "병무청",
+    "경찰청 교통민원24 이파인",
+    "국토교통부 실거래가 공개시스템",
+    "한국장학재단",
+    "소상공인시장진흥공단",
+    "K-Startup 창업지원포털"
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "금융·은행·카드",
+   "links": [
+    "KB국민은행",
+    "신한은행",
+    "하나은행",
+    "우리은행",
+    "NH농협은행",
+    "IBK기업은행",
+    "카카오뱅크",
+    "토스뱅크",
+    "케이뱅크",
+    "금융결제원 계좌정보통합관리서비스",
+    "금융감독원 금융소비자 정보포털 파인",
+    "홈택스",
+    "신한카드",
+    "삼성카드",
+    "현대카드"
+   ]
+  },
+  {
+   "id": "real-estate",
+   "name": "부동산",
+   "links": [
+    "국토교통부 실거래가 공개시스템",
+    "네이버 부동산",
+    "직방",
+    "다방",
+    "호갱노노",
+    "KB부동산",
+    "한국부동산원",
+    "청약홈",
+    "LH청약플러스",
+    "인터넷등기소",
+    "온비드",
+    "부동산114",
+    "아실",
+    "주택도시보증공사 HUG",
+    "부동산공시가격 알리미",
+    "서울부동산정보광장",
+    "정부24"
+   ]
+  },
+  {
+   "id": "phone",
+   "name": "핸드폰·전자기기",
+   "links": [
+    "삼성전자",
+    "Apple 대한민국",
+    "SK텔레콤",
+    "KT",
+    "LG유플러스",
+    "알뜰폰허브",
+    "스마트초이스",
+    "다나와",
+    "에누리 가격비교",
+    "GSMArena",
+    "PhoneArena",
+    "이동전화 단말기 자급제",
+    "핸드폰찾기콜센터",
+    "LG전자",
+    "샤오미 코리아"
+   ]
+  },
+  {
+   "id": "file-tools",
+   "name": "파일 변환·문서 도구",
+   "links": [
+    "Smallpdf",
+    "iLovePDF",
+    "PDF24 Tools",
+    "Convertio",
+    "CloudConvert",
+    "TinyPNG",
+    "Sejda PDF",
+    "Zamzar",
+    "Online-Convert",
+    "Google 문서",
+    "Google 드라이브",
+    "Microsoft 365 온라인",
+    "한컴오피스 웹",
+    "Canva"
+   ]
+  },
+  {
+   "id": "news",
+   "name": "뉴스·경제",
+   "links": [
+    "연합뉴스",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "SBS 뉴스",
+    "YTN",
+    "한겨레",
+    "경향신문",
+    "조선일보",
+    "중앙일보",
+    "동아일보",
+    "매일경제",
+    "한국경제",
+    "머니투데이",
+    "이데일리",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "life",
+   "name": "생활·안전·취업",
+   "links": [
+    "경찰민원24 유실물",
+    "응급의료포털 E-Gen",
+    "건강보험심사평가원",
+    "예방접종도우미",
+    "아이사랑",
+    "외교부 여권안내",
+    "피싱안심SOS",
+    "엠세이퍼",
+    "대한법률구조공단",
+    "찾기쉬운 생활법령정보",
+    "로드플러스 고속도로 교통정보",
+    "고속버스통합예매",
+    "시외버스 티머니",
+    "기상청 날씨누리",
+    "잡알리오",
+    "큐넷",
+    "잡코리아",
+    "사람인",
+    "노인장기요양보험",
+    "국가동물보호정보시스템"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "name": "한국거래소 KRX",
+   "url": "https://www.krx.co.kr",
+   "description": "국내 주식·채권·파생상품 시장 정보와 상장 공시를 확인하는 공식 거래소",
+   "recommend": "국내 주식 투자자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "거래소",
+    "krx"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "금융감독원 전자공시 DART",
+   "url": "https://dart.fss.or.kr",
+   "description": "기업 사업보고서와 주요 공시를 원문으로 조회하는 공식 전자공시 시스템",
+   "recommend": "기업 분석·공시 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "다트",
+    "dart",
+    "재무제표"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "네이버페이 증권",
+   "url": "https://finance.naver.com",
+   "description": "국내외 주가, 지수, 종목 토론과 뉴스를 한눈에 보는 증권 정보",
+   "recommend": "초보 투자자·시세 확인",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 네이버 전체 서비스 목록에는 있음",
+   "alias": [
+    "네이버증권",
+    "네이버금융",
+    "주가"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국예탁결제원 SEIBro",
+   "url": "https://seibro.or.kr",
+   "description": "주식 배당, 권리, 증권 보유 정보를 조회하는 예탁결제 공식 서비스",
+   "recommend": "배당·권리 확인",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "세이브로",
+    "배당"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "금융투자협회",
+   "url": "https://www.kofia.or.kr",
+   "description": "펀드, 채권, 증권사 통계와 투자자 교육을 제공하는 협회 공식 사이트",
+   "recommend": "펀드·채권 투자자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "금투협"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국은행 경제통계 ECOS",
+   "url": "https://ecos.bok.or.kr",
+   "description": "금리, 환율, 물가 등 거시경제 통계를 조회하는 한국은행 공식 시스템",
+   "recommend": "경제지표 분석",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "에코스",
+    "기준금리"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "KB증권",
+   "url": "https://www.kbsec.com",
+   "description": "국내외 주식 거래와 리서치, 연금 서비스를 제공하는 증권사",
+   "recommend": "KB 계좌 보유자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "국민증권"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "미래에셋증권",
+   "url": "https://securities.miraeasset.com",
+   "description": "해외주식과 ETF, 연금 중심의 거래·자산관리 서비스를 제공하는 증권사",
+   "recommend": "해외주식·ETF 투자자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "삼성증권",
+   "url": "https://www.samsungpop.com",
+   "description": "주식·펀드 거래와 투자 정보를 제공하는 삼성증권 공식 사이트",
+   "recommend": "삼성증권 고객",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 주소는 2026년 8월 회사 보고서에 적힌 것과 같음. 410은 자동 접속을 막는 응답으로 보임",
+   "alias": [],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "키움증권",
+   "url": "https://www.kiwoom.com",
+   "description": "영웅문 HTS·MTS로 국내외 주식 거래를 지원하는 증권사",
+   "recommend": "단타·차트 투자자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "영웅문"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "토스증권",
+   "url": "https://www.tossinvest.com",
+   "description": "쉬운 화면으로 국내외 주식을 사고파는 모바일 증권 서비스",
+   "recommend": "초보·모바일 투자자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "Investing.com",
+   "url": "https://kr.investing.com",
+   "description": "전 세계 지수, 환율, 원자재, 암호화폐 시세를 실시간으로 보는 금융 포털",
+   "recommend": "글로벌 시장 확인",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "인베스팅닷컴",
+    "코인",
+    "환율"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com",
+   "description": "미국 주식 시세, 재무정보와 뉴스를 제공하는 글로벌 금융 서비스",
+   "recommend": "미국 주식 투자자",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "야후파이낸스"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "TradingView",
+   "url": "https://kr.tradingview.com",
+   "description": "고급 차트와 기술적 분석, 종목 스크리너를 제공하는 차트 플랫폼",
+   "recommend": "차트 분석 투자자",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "트레이딩뷰"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "증권정보포털 SEIBro 배당정보",
+   "url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/dividend/BIP_CNTS01041V.xml",
+   "description": "상장기업 배당 일정과 배당금을 조회하는 공식 배당 정보 페이지",
+   "recommend": "배당 투자자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "세이브로",
+    "배당금"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "description": "글쓰기, 코딩, 분석을 돕는 OpenAI의 대표 대화형 AI",
+   "recommend": "글쓰기·업무 자동화",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "챗지피티",
+    "지피티",
+    "gpt"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Claude",
+   "url": "https://claude.ai",
+   "description": "긴 문서 분석과 코딩에 강한 Anthropic의 대화형 AI",
+   "recommend": "문서분석·코딩",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "B",
+   "checkNote": "공식 요금 안내 페이지로 확인. 로그인 화면은 열지 못함",
+   "alias": [
+    "클로드"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Google Gemini",
+   "url": "https://gemini.google.com",
+   "description": "구글 검색·문서와 연동되는 Google의 멀티모달 AI",
+   "recommend": "구글 사용자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "제미나이",
+    "구글"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai",
+   "description": "출처를 함께 제시하며 답하는 AI 검색 엔진",
+   "recommend": "리서치·자료조사",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "퍼플렉시티"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com",
+   "description": "텍스트 설명으로 고품질 이미지를 생성하는 AI 이미지 도구",
+   "recommend": "디자인·이미지 제작",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "미드저니"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Runway",
+   "url": "https://runway.com",
+   "description": "텍스트와 이미지로 영상을 생성·편집하는 AI 영상 도구",
+   "recommend": "영상 제작자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "런웨이",
+    "runwayml"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "description": "자연스러운 음성 합성과 더빙을 제공하는 AI 음성 도구",
+   "recommend": "유튜버·더빙 제작",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "일레븐랩스",
+    "tts"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Canva",
+   "url": "https://www.canva.com",
+   "description": "카드뉴스와 썸네일 디자인 도구. 2026년 12월 문을 닫은 Remove.bg의 배경 지우기도 여기서 이용",
+   "recommend": "썸네일·카드뉴스 제작",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "캔바",
+    "포스터",
+    "removebg",
+    "리무브bg",
+    "누끼",
+    "캔바",
+    "Canva"
+   ],
+   "categories": [
+    "ai-tools",
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Notion AI",
+   "url": "https://www.notion.com/product/ai",
+   "description": "노션 문서 안에서 요약과 글쓰기를 돕는 AI 기능",
+   "recommend": "노션 사용자·기획자",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "노션"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "description": "코드 자동완성과 개발 보조를 제공하는 AI 코딩 도구",
+   "recommend": "개발자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "깃허브",
+    "코파일럿"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Cursor",
+   "url": "https://cursor.com",
+   "description": "AI와 대화하며 코드를 작성·수정하는 AI 코드 에디터",
+   "recommend": "개발자·바이브코딩",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "커서"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "DeepL 번역",
+   "url": "https://www.deepl.com/ko/translator",
+   "description": "자연스러운 문장 번역에 강한 AI 번역 서비스",
+   "recommend": "번역·해외 업무",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "딥엘",
+    "번역기"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Suno",
+   "url": "https://suno.com",
+   "description": "가사와 설명으로 노래를 생성하는 AI 음악 도구",
+   "recommend": "음악 제작·쇼츠 BGM",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "수노"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Gamma",
+   "url": "https://gamma.app",
+   "description": "주제만 입력하면 발표자료와 문서를 만들어 주는 AI 도구",
+   "recommend": "발표자료 제작",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "감마",
+    "피피티",
+    "ppt"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "뤼튼 Wrtn",
+   "url": "https://wrtn.ai",
+   "description": "한국어 글쓰기와 챗봇 기능을 제공하는 국내 AI 서비스",
+   "recommend": "한국어 글쓰기",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "공식 고객센터로 확인. 로그인 없이 웹에서 채팅 가능. 2027년 초 종료 검토 보도가 있었고 회사는 확정되지 않았다고 밝힘",
+   "alias": [],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "쿠팡",
+   "url": "https://www.coupang.com",
+   "description": "로켓배송으로 빠른 배송이 강점인 국내 대표 온라인 쇼핑몰",
+   "recommend": "빠른 배송이 필요한 사람",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "공식 페이지에 상품과 로그인, 회원가입 메뉴가 함께 있음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 자동 접속은 거부(403)",
+   "alias": [
+    "로켓배송",
+    "coupang"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "네이버쇼핑",
+   "url": "https://shopping.naver.com",
+   "description": "여러 쇼핑몰 가격을 비교하고 네이버페이로 결제하는 쇼핑 검색",
+   "recommend": "가격비교·네이버페이 사용자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인 못 함",
+    "note": "페이지를 열 수 없음"
+   },
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 네이버 전체 서비스 목록에는 있음",
+   "alias": [
+    "네이버플러스",
+    "스토어",
+    "가격비교"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "다나와",
+   "url": "https://www.danawa.com",
+   "description": "PC 부품과 가전 가격비교에 특화된 국내 가격비교 사이트",
+   "recommend": "PC·가전 구매자",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 로그인과 회원가입 메뉴가 있어 가입 선택으로 고침",
+   "alias": [
+    "견적",
+    "조립컴퓨터",
+    "다나와"
+   ],
+   "categories": [
+    "shopping",
+    "phone"
+   ]
+  },
+  {
+   "name": "11번가",
+   "url": "https://www.11st.co.kr",
+   "description": "다양한 상품과 할인 쿠폰을 제공하는 오픈마켓 쇼핑몰",
+   "recommend": "쿠폰·할인 쇼핑",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "로그인 화면에 비회원 주문조회와 비회원 주문 안내가 있음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 상품 페이지로 확인",
+   "alias": [
+    "십일번가"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "G마켓",
+   "url": "https://www.gmarket.co.kr",
+   "description": "다양한 상품을 갖춘 오픈마켓",
+   "recommend": "오픈마켓 쇼핑",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "로그인 화면에 회원과 비회원 구분이 있음"
+   },
+   "check": "A",
+   "alias": [
+    "지마켓"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "옥션",
+   "url": "https://www.auction.co.kr",
+   "description": "경매와 일반 판매를 함께 운영하는 국내 오픈마켓",
+   "recommend": "중고·경매 쇼핑",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "주문 화면에 비회원으로 구매하기가 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "SSG닷컴",
+   "url": "https://www.ssg.com",
+   "description": "신세계·이마트 상품을 온라인으로 주문하는 통합 쇼핑몰",
+   "recommend": "마트 장보기·백화점 상품",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "첫 화면에서 상품을 보고, 로그인과 회원가입 메뉴가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "쓱닷컴",
+    "이마트몰"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "롯데온",
+   "url": "https://www.lotteon.com",
+   "description": "롯데백화점·마트·하이마트 상품을 모은 통합 쇼핑몰",
+   "recommend": "롯데 상품 구매자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품 화면은 공개. 로그인, 회원가입 메뉴가 따로 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "무신사",
+   "url": "https://www.musinsa.com",
+   "description": "패션 브랜드와 스트릿 의류를 전문으로 판매하는 패션 플랫폼",
+   "recommend": "패션 쇼핑",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "로그인 화면에 비회원 주문 조회가 있고, 도움말에 비회원 구매 안내가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "옷"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "오늘의집",
+   "url": "https://ohou.se",
+   "description": "가구와 인테리어 소품을 사고 집 꾸미기 정보를 보는 플랫폼",
+   "recommend": "인테리어·가구 구매",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "첫 화면에서 내용을 보고, 로그인과 회원가입 메뉴가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "오집"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "알리익스프레스",
+   "url": "https://ko.aliexpress.com",
+   "description": "저렴한 해외 직구 상품을 구매하는 글로벌 쇼핑 플랫폼",
+   "recommend": "해외직구·저가 상품",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품은 가입 없이 보고, 주문과 쿠폰은 계정에 묶인다고 공식 안내에 적혀 있음"
+   },
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "알리"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "아마존",
+   "url": "https://www.amazon.com",
+   "description": "전 세계 상품을 직구할 수 있는 글로벌 최대 온라인 쇼핑몰",
+   "recommend": "미국 직구",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품은 가입 없이 보고, 주문할 때 계정을 만들라고 공식 도움말에 적혀 있음"
+   },
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "amazon"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "에누리 가격비교",
+   "url": "https://www.enuri.com",
+   "description": "가전·생활용품 가격을 비교하고 최저가를 찾는 가격비교 사이트",
+   "recommend": "최저가 탐색",
+   "badges": [
+    "N",
+    "F"
+   ],
+   "check": "A",
+   "alias": [
+    "에누리",
+    "가격비교"
+   ],
+   "categories": [
+    "shopping",
+    "phone"
+   ]
+  },
+  {
+   "name": "당근",
+   "url": "https://www.daangn.com",
+   "description": "동네 기반 중고거래와 지역 생활 정보를 나누는 플랫폼",
+   "recommend": "중고거래·동네생활",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "로그인 없이 검색 화면이 열림. 채팅과 판매는 가입과 휴대폰 본인인증 필요. 가입 필요에서 선택으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "당근마켓"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "번개장터",
+   "url": "https://m.bunjang.co.kr",
+   "description": "패션·전자기기 중고거래에 특화된 중고 플랫폼",
+   "recommend": "중고 패션·전자기기",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품은 가입 없이 보고, 거래하려면 회원가입과 본인인증이 필요하다고 약관에 적혀 있음"
+   },
+   "check": "A",
+   "alias": [
+    "번장"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "스카이스캐너",
+   "url": "https://www.skyscanner.co.kr",
+   "description": "전 세계 항공권과 호텔 가격을 비교하는 여행 검색 서비스",
+   "recommend": "항공권 최저가 탐색",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "자바스크립트 안내까지만 확인",
+   "alias": [
+    "skyscanner",
+    "비행기표"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "네이버 항공권",
+   "url": "https://flight.naver.com",
+   "description": "국내외 항공권 가격과 일정을 비교·예약하는 네이버 서비스",
+   "recommend": "항공권 비교",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트",
+   "alias": [
+    "비행기표"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "대한항공",
+   "url": "https://www.koreanair.com",
+   "description": "항공권 예약과 마일리지 조회. 2026년 12월 17일 아시아나항공과 통합",
+   "recommend": "대한항공·아시아나 이용객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "마일리지",
+    "아시아나항공",
+    "아시아나"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "제주항공",
+   "url": "https://www.jejuair.net",
+   "description": "저비용항공사 제주항공 항공권을 예약하는 공식 사이트",
+   "recommend": "저가 항공 이용객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "저가항공",
+    "lcc"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "부킹닷컴",
+   "url": "https://www.booking.com",
+   "description": "전 세계 호텔과 숙소를 예약하는 글로벌 숙박 플랫폼",
+   "recommend": "해외 숙소 예약",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "접속 확인 단계까지만 확인",
+   "alias": [
+    "booking"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "아고다",
+   "url": "https://www.agoda.com/ko-kr",
+   "description": "아시아 숙소 특가가 많은 글로벌 호텔 예약 플랫폼",
+   "recommend": "아시아 여행 숙소",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "agoda"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "야놀자",
+   "url": "https://nol.yanolja.com",
+   "description": "국내외 숙소와 레저, 교통을 예약하는 여행 플랫폼. 지금 이름은 NOL",
+   "recommend": "국내 숙소 예약",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "nol",
+    "놀"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "여기어때",
+   "url": "https://www.yeogi.com",
+   "description": "국내 숙박과 액티비티를 예약하는 여행 플랫폼",
+   "recommend": "국내 여행·숙박",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "에어비앤비",
+   "url": "https://www.airbnb.co.kr",
+   "description": "현지 가정집과 독채 숙소를 예약하는 공유 숙박 플랫폼",
+   "recommend": "장기·현지 숙소",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "airbnb",
+    "민박"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "코레일 KTX",
+   "url": "https://www.korail.com",
+   "description": "KTX와 SRT, 일반 열차 승차권을 함께 예매하는 공식 사이트. 앱 이름은 코레일+",
+   "recommend": "기차 여행객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "레츠코레일",
+    "기차표",
+    "무궁화호",
+    "코레일플러스",
+    "코레일톡"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "SRT",
+   "url": "https://etk.srail.kr",
+   "description": "2026년 9월부터 코레일과 통합 운영. 예매 화면은 열려 있고 통합회원 전환을 안내",
+   "recommend": "수서역 이용객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "에스알티",
+    "기차표",
+    "수서"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "한국관광공사 VisitKorea",
+   "url": "https://korean.visitkorea.or.kr",
+   "description": "국내 여행지, 축제, 맛집 정보를 제공하는 공식 관광 포털",
+   "recommend": "국내 여행 계획",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "대한민국",
+    "구석구석",
+    "축제"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "외교부 해외안전여행",
+   "url": "https://www.0404.go.kr",
+   "description": "국가별 여행경보와 해외 안전 정보를 확인하는 외교부 공식 사이트",
+   "recommend": "해외여행 준비",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "여행경보",
+    "비자"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "인천국제공항",
+   "url": "https://www.airport.kr",
+   "description": "항공편 운항 정보와 공항 이용 안내를 제공하는 공식 사이트",
+   "recommend": "인천공항 이용객",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "인천공항",
+    "주차"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "정부24",
+   "url": "https://www.gov.kr",
+   "description": "주민등록등본 등 각종 민원 서류를 온라인으로 발급받는 정부 포털",
+   "recommend": "민원 서류 발급",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "등본",
+    "초본",
+    "민원",
+    "정부이십사",
+    "건축물대장",
+    "정부24"
+   ],
+   "categories": [
+    "government",
+    "real-estate"
+   ]
+  },
+  {
+   "name": "홈택스",
+   "url": "https://www.hometax.go.kr",
+   "description": "세금 신고와 납부, 연말정산을 처리하는 국세청 공식 사이트",
+   "recommend": "세금 신고·연말정산",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "국세청",
+    "종소세",
+    "부가세",
+    "현금영수증",
+    "국세청",
+    "홈택스"
+   ],
+   "categories": [
+    "government",
+    "finance"
+   ]
+  },
+  {
+   "name": "국민건강보험공단",
+   "url": "https://www.nhis.or.kr",
+   "description": "건강보험료 조회와 건강검진 정보를 확인하는 공단 공식 사이트",
+   "recommend": "건강보험 가입자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "건보",
+    "건강검진"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국민연금공단",
+   "url": "https://www.nps.or.kr",
+   "description": "국민연금 가입 내역과 예상 연금액을 조회하는 공식 사이트",
+   "recommend": "연금 가입자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "고용24",
+   "url": "https://www.work24.go.kr",
+   "description": "실업급여, 구직, 직업훈련을 신청하는 고용노동부 통합 포털",
+   "recommend": "구직자·실업급여 신청",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "워크넷",
+    "내일배움카드"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "복지로",
+   "url": "https://www.bokjiro.go.kr",
+   "description": "복지 서비스 신청과 자격 조회를 하는 보건복지부 공식 포털",
+   "recommend": "복지 혜택 신청",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "지원금"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "대법원 전자소송",
+   "url": "https://ecfs.scourt.go.kr",
+   "description": "소송 서류를 온라인으로 제출·조회하는 대법원 전자소송 시스템",
+   "recommend": "소송 당사자",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "지급명령",
+    "재판"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "인터넷등기소",
+   "url": "https://www.iros.go.kr",
+   "description": "부동산 등기부등본을 열람·발급받는 대법원 공식 사이트",
+   "recommend": "부동산 거래·등기 확인",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "첫 화면 제목만 받음",
+   "alias": [
+    "등기부등본",
+    "등기부",
+    "등기",
+    "법인등기",
+    "인터넷등기소"
+   ],
+   "categories": [
+    "government",
+    "real-estate"
+   ]
+  },
+  {
+   "name": "위택스",
+   "url": "https://www.wetax.go.kr",
+   "description": "지방세 신고와 납부를 처리하는 행정안전부 공식 사이트",
+   "recommend": "지방세 납부",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "자동차세",
+    "재산세"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "병무청",
+   "url": "https://www.mma.go.kr",
+   "description": "병역 판정과 입영 일정을 조회하는 병무청 공식 사이트",
+   "recommend": "병역 의무자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "군대",
+    "입대"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "경찰청 교통민원24 이파인",
+   "url": "https://www.efine.go.kr",
+   "description": "교통 범칙금과 과태료를 조회·납부하는 경찰청 공식 사이트",
+   "recommend": "운전자",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "벌점",
+    "과속"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국토교통부 실거래가 공개시스템",
+   "url": "https://rt.molit.go.kr",
+   "description": "아파트 등 부동산 실거래 가격을 조회하는 국토부 공식 시스템",
+   "recommend": "부동산 시세 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "실거래가",
+    "아파트값",
+    "전세",
+    "국토교통부",
+    "실거래가",
+    "공개시스템"
+   ],
+   "categories": [
+    "government",
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국장학재단",
+   "url": "https://www.kosaf.go.kr",
+   "description": "국가장학금과 학자금 대출을 신청하는 공식 사이트",
+   "recommend": "대학생·학부모",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "학자금",
+    "등록금"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "소상공인시장진흥공단",
+   "url": "https://www.semas.or.kr",
+   "description": "소상공인 정책자금과 지원사업을 안내하는 공단 공식 사이트",
+   "recommend": "소상공인·자영업자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "정책자금",
+    "자영업"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "K-Startup 창업지원포털",
+   "url": "https://www.k-startup.go.kr",
+   "description": "정부 창업 지원사업 공고와 신청을 모아 보는 공식 포털",
+   "recommend": "예비창업자·스타트업",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "케이스타트업"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "KB국민은행",
+   "url": "https://www.kbstar.com",
+   "description": "예금·대출·환율 조회와 인터넷뱅킹을 제공하는 KB국민은행 공식 홈페이지",
+   "recommend": "환율·금리 확인",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "금융상품, 지점 안내 메뉴와 로그인이 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "국민은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "신한은행",
+   "url": "https://www.shinhan.com",
+   "description": "예금·대출·외환 서비스와 신한 SOL 뱅킹 안내를 제공하는 공식 홈페이지",
+   "recommend": "신한은행 고객",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "예금 상품 설명은 공개, 가입은 영업점과 앱에서 따로 함"
+   },
+   "check": "A",
+   "alias": [
+    "쏠"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "하나은행",
+   "url": "https://www.kebhana.com",
+   "description": "예금·대출·외환·퇴직연금 서비스를 안내하는 하나은행 공식 홈페이지",
+   "recommend": "외환·연금 상담",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "금융상품, 영업점, 환율 메뉴와 로그인이 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "환전"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "우리은행",
+   "url": "https://www.wooribank.com",
+   "description": "예금·대출·카드 연계 서비스와 인터넷뱅킹을 제공하는 우리은행 공식 홈페이지",
+   "recommend": "우리은행 고객",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "금융상품과 환율은 공개 화면, 로그인은 따로 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "NH농협은행",
+   "url": "https://banking.nonghyup.com",
+   "description": "예금·대출·공과금 납부와 인터넷뱅킹을 제공하는 NH농협은행 공식 홈페이지",
+   "recommend": "농협은행 고객",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "금융상품몰과 예금 금리 안내는 공개, 로그인은 따로 있음"
+   },
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "농협"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "IBK기업은행",
+   "url": "https://www.ibk.co.kr",
+   "description": "개인·기업 금융, 대출과 정책자금 안내를 제공하는 IBK기업은행 공식 홈페이지",
+   "recommend": "소상공인·중소기업",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "예금 상품과 금리는 공개 화면, 로그인은 따로 있음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "기업은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "카카오뱅크",
+   "url": "https://www.kakaobank.com",
+   "description": "모바일 계좌·예적금·대출 상품을 안내하는 카카오뱅크 공식 홈페이지",
+   "recommend": "모바일 뱅킹을 선호하는 사람",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품 설명과 금리는 공개. 카카오 공식 안내에 모바일로 계좌를 만든다고 적힘"
+   },
+   "check": "A",
+   "alias": [
+    "카뱅"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "토스뱅크",
+   "url": "https://www.tossbank.com",
+   "description": "모바일 계좌·예적금·대출과 외화 서비스를 안내하는 토스뱅크 공식 홈페이지",
+   "recommend": "외화·예적금 관심자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품 설명은 공개. 토스 공식 안내에 토스 앱 가입 뒤 계좌를 만든다고 적힘"
+   },
+   "check": "A",
+   "alias": [
+    "토뱅"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "케이뱅크",
+   "url": "https://www.kbanknow.com",
+   "description": "모바일 계좌·예적금·대출 상품을 안내하는 케이뱅크 공식 홈페이지",
+   "recommend": "예적금 비교자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상품 메뉴는 공개. 공식 앱 안내에 회원가입은 계좌를 만들 때 한다고 적힘"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "금융결제원 계좌정보통합관리서비스",
+   "url": "https://www.payinfo.or.kr",
+   "description": "본인 명의 계좌와 자동이체를 한 번에 조회·정리할 수 있는 금융결제원 서비스",
+   "recommend": "휴면계좌·자동이체 정리",
+   "badges": [
+    "O",
+    "G",
+    "I"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "누리집은 가입 없이 인증서와 휴대폰 인증으로 이용. 앱은 이용 등록 필요. 가입 필요에서 본인인증으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "어카운트인포",
+    "숨은돈"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "금융감독원 금융소비자 정보포털 파인",
+   "url": "https://fine.fss.or.kr",
+   "description": "예금·대출·보험·연금 상품 비교와 금융 민원 안내를 제공하는 금융감독원 포털",
+   "recommend": "금융상품 비교, 민원·피해 구제",
+   "badges": [
+    "O",
+    "G",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "조회와 상담 안내가 공개 화면이고 로그인 메뉴가 없음(2026년 10월 화면)"
+   },
+   "check": "A",
+   "alias": [
+    "금감원",
+    "보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "신한카드",
+   "url": "https://www.shinhancard.com",
+   "description": "카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 신한카드 공식 홈페이지",
+   "recommend": "신한카드 회원",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "첫 화면에서 카드 상품을 보고, 로그인과 회원가입이 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "삼성카드",
+   "url": "https://www.samsungcard.com",
+   "description": "카드 신청·혜택·이용내역 조회와 금융 서비스를 제공하는 삼성카드 공식 홈페이지",
+   "recommend": "삼성카드 회원",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "카드 상품은 공개, 로그인과 회원가입이 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "현대카드",
+   "url": "https://www.hyundaicard.com",
+   "description": "카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 현대카드 공식 홈페이지",
+   "recommend": "현대카드 회원",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "카드 상품은 공개, 로그인과 회원가입이 있음"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "네이버 부동산",
+   "url": "https://land.naver.com",
+   "description": "매물 검색과 단지 시세, 학군·교통 정보를 확인할 수 있는 부동산 포털",
+   "recommend": "집 매매·전월세",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 네이버 전체 서비스 목록에는 있음",
+   "alias": [
+    "네이버페이",
+    "부동산"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "직방",
+   "url": "https://www.zigbang.com",
+   "description": "원룸·아파트·오피스텔 매물 검색과 시세 정보를 제공하는 부동산 플랫폼",
+   "recommend": "원룸·오피스텔을 찾는 사람",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "방구하기"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "다방",
+   "url": "https://www.dabangapp.com",
+   "description": "원룸·투룸·오피스텔 매물 검색 서비스를 제공하는 부동산 플랫폼",
+   "recommend": "자취방·원룸을 찾는 사람",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "방구하기"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "호갱노노",
+   "url": "https://hogangnono.com",
+   "description": "아파트 실거래가·시세 변동과 단지 정보를 지도에서 확인하는 서비스",
+   "recommend": "아파트 매매를 검토하는 사람",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "KB부동산",
+   "url": "https://kbland.kr",
+   "description": "KB 시세, 매물, 청약과 부동산 통계 정보를 제공하는 KB국민은행 부동산 포털",
+   "recommend": "KB 시세·청약 정보",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "kb시세"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국부동산원",
+   "url": "https://www.reb.or.kr",
+   "description": "부동산 통계, 가격지수와 청약 관련 정보를 제공하는 한국부동산원 공식 홈페이지",
+   "recommend": "부동산 통계·지수 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "감정원"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "청약홈",
+   "url": "https://www.applyhome.co.kr",
+   "description": "아파트 청약 신청·당첨 조회와 분양 정보를 제공하는 한국부동산원 청약 서비스",
+   "recommend": "아파트 청약을 준비하는 사람",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "분양"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "LH청약플러스",
+   "url": "https://apply.lh.or.kr",
+   "description": "LH 공공주택·임대주택 청약 신청과 공고를 확인하는 공식 서비스",
+   "recommend": "공공임대·행복주택 신청자",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "B",
+   "checkNote": "빈 화면만 받음",
+   "alias": [
+    "엘에이치",
+    "임대아파트"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "온비드",
+   "url": "https://www.onbid.co.kr",
+   "description": "공매 물건 검색과 입찰을 처리하는 한국자산관리공사 온비드 공식 서비스",
+   "recommend": "공매·압류재산 입찰",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "캠코"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산114",
+   "url": "https://r114.com",
+   "description": "아파트 시세와 실거래가, 분양 정보, 용어 풀이를 제공하는 부동산 데이터 사이트. 2026년 5월 개편",
+   "recommend": "아파트 시세·분양 정보",
+   "badges": [
+    "F",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 주소를 r114.com으로 바꿈",
+   "alias": [],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "아실",
+   "url": "https://asil.kr",
+   "description": "아파트 실거래가와 매물·가격 변동 분석 정보를 제공하는 부동산 분석 서비스",
+   "recommend": "아파트 가격 흐름 분석",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "갭투자"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "주택도시보증공사 HUG",
+   "url": "https://www.khug.or.kr",
+   "description": "전세보증금 반환보증 가입과 이행 청구를 안내하는 공기업 공식 사이트",
+   "recommend": "전세 세입자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "허그",
+    "전세보증보험"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산공시가격 알리미",
+   "url": "https://www.realtyprice.kr",
+   "description": "공동주택, 단독주택, 토지의 공시가격을 조회하는 국토교통부 서비스",
+   "recommend": "공시가격 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "공시지가"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "서울부동산정보광장",
+   "url": "https://land.seoul.go.kr",
+   "description": "서울 부동산 실거래·공시가격·토지 정보를 조회하는 서울시 공식 포털",
+   "recommend": "서울 부동산 정보 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "공시지가"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "url": "https://www.samsung.com/sec/",
+   "description": "갤럭시 스마트폰·가전 제품 정보와 서비스센터 안내를 제공하는 삼성전자 한국 공식 홈페이지",
+   "recommend": "갤럭시 사용자, 제품·AS 정보",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "제품 화면은 공개, 회원가입 안내가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "갤럭시",
+    "as"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Apple 대한민국",
+   "url": "https://www.apple.com/kr/",
+   "description": "아이폰·아이패드·맥 제품 정보와 지원 서비스를 제공하는 Apple 한국 공식 홈페이지",
+   "recommend": "아이폰 사용자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "제품 화면은 공개, 계정 메뉴는 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "애플",
+    "아이폰"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "SK텔레콤",
+   "url": "https://www.tworld.co.kr",
+   "description": "요금제 변경, 사용량 조회, 분실 신고를 처리하는 T world 고객 사이트",
+   "recommend": "SKT 가입자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "요금제 안내는 공개, 회원가입은 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "skt",
+    "에스케이티",
+    "티월드",
+    "tworld"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "KT",
+   "url": "https://www.kt.com",
+   "description": "요금제·휴대폰·인터넷 결합 상품과 고객 서비스를 안내하는 KT 공식 홈페이지",
+   "recommend": "KT 가입자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "요금제와 가입 안내는 공개, 로그인과 회원가입은 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "케이티"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "url": "https://www.lguplus.com",
+   "description": "요금제·휴대폰·인터넷 결합 상품과 고객 서비스를 안내하는 LG유플러스 공식 홈페이지",
+   "recommend": "LG U+ 가입자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "분실폰 안내와 요금제 메뉴는 공개. 로그인 화면이 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "엘지유플러스",
+    "유플"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "알뜰폰허브",
+   "url": "https://www.mvnohub.kr",
+   "description": "알뜰폰 요금제를 비교하고 가입할 수 있는 한국정보통신진흥협회 운영 포털",
+   "recommend": "알뜰폰 요금제 비교·가입",
+   "badges": [
+    "O",
+    "G",
+    "I"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "요금제 비교는 공개. 신청은 본인인증으로 하고 조회는 이메일과 주문 비밀번호로 함. 가입 선택에서 본인인증으로 고침"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "유심"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "스마트초이스",
+   "url": "https://www.smartchoice.or.kr",
+   "description": "통신 요금제 비교와 단말기 지원금 정보를 제공하는 한국통신사업자연합회 서비스",
+   "recommend": "요금제·지원금 비교",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "요금제 추천은 공개, 환급금 신청은 로그인 필요. 가입 불필요에서 선택으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "공시지원금"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com",
+   "description": "전 세계 스마트폰 스펙·출시 정보와 리뷰를 제공하는 영문 전문 사이트",
+   "recommend": "스마트폰 스펙 비교",
+   "badges": [
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지에스엠아레나"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "PhoneArena",
+   "url": "https://www.phonearena.com",
+   "description": "스마트폰 스펙 비교·리뷰와 최신 모바일 뉴스를 제공하는 영문 전문 사이트",
+   "recommend": "스마트폰 비교·리뷰",
+   "badges": [
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "폰아레나"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "이동전화 단말기 자급제",
+   "url": "https://www.imei.kr",
+   "description": "단말기 IMEI 조회와 분실·도난 여부 확인을 제공하는 한국정보통신진흥협회 서비스",
+   "recommend": "중고폰 구매 전 IMEI 확인",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "분실·도난 조회 무료 표기, 로그인과 회원가입 있음. 가입 불필요에서 선택으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "imei",
+    "도난폰"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "핸드폰찾기콜센터",
+   "url": "https://www.handphone.or.kr",
+   "description": "분실한 휴대폰 습득 조회와 찾기 서비스를 제공하는 공식 콜센터 홈페이지",
+   "recommend": "휴대폰을 분실한 사람",
+   "badges": [
+    "O",
+    "G",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인 못 함",
+    "note": "접속 차단. 습득 조회를 하는 곳이라는 것은 정부 생활법령 안내로 확인. 조회할 때 본인인증이 필요한지는 못 봄"
+   },
+   "check": "B",
+   "checkNote": "접속 차단 안내가 나옴",
+   "alias": [
+    "분실폰"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "LG전자",
+   "url": "https://www.lge.co.kr",
+   "description": "가전·노트북 제품 정보와 서비스센터·소모품 구매를 안내하는 LG전자 공식 홈페이지",
+   "recommend": "LG 가전 사용자, AS·소모품",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "제품과 가격은 공개. 로그인, 회원가입, 비회원 주문조회가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "엘지",
+    "as"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "샤오미 코리아",
+   "url": "https://www.mi.com/kr/",
+   "description": "샤오미 스마트폰·스마트기기 제품 정보와 구매를 안내하는 한국 공식 스토어",
+   "recommend": "샤오미 제품 구매·정보",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "제품 목록과 로그인, 회원가입 메뉴가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "xiaomi"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Smallpdf",
+   "url": "https://smallpdf.com/ko",
+   "description": "PDF 변환·압축·병합·편집 도구를 온라인으로 제공하는 서비스",
+   "recommend": "PDF 변환·압축",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "스몰pdf"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "iLovePDF",
+   "url": "https://www.ilovepdf.com/ko",
+   "description": "PDF 병합·분할·변환·압축 도구를 무료로 제공하는 온라인 서비스",
+   "recommend": "PDF 병합·변환",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "B",
+   "checkNote": "연결 오류 화면이 나옴",
+   "alias": [
+    "아이러브pdf"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "PDF24 Tools",
+   "url": "https://tools.pdf24.org/ko/",
+   "description": "PDF 변환·병합·압축·편집 도구를 제공하는 온라인 서비스",
+   "recommend": "PDF 작업",
+   "badges": [
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Convertio",
+   "url": "https://convertio.co/kr/",
+   "description": "문서·이미지·오디오·동영상 파일을 다양한 형식으로 변환하는 온라인 서비스",
+   "recommend": "파일 형식 변환",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "컨버티오"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "CloudConvert",
+   "url": "https://cloudconvert.com",
+   "description": "문서·이미지·오디오·동영상 등 200개 이상 형식을 변환하는 온라인 서비스",
+   "recommend": "다양한 파일 변환",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "클라우드컨버트"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "TinyPNG",
+   "url": "https://tinypng.com",
+   "description": "PNG·JPG·WebP 이미지를 눈에 잘 띄지 않는 손실 압축으로 줄이는 온라인 도구",
+   "recommend": "이미지 용량 줄이기",
+   "badges": [
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "타이니png"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Sejda PDF",
+   "url": "https://www.sejda.com",
+   "description": "PDF 편집·변환·병합·서명 도구를 제공하는 온라인 서비스",
+   "recommend": "PDF 편집·서명",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "세즈다"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Zamzar",
+   "url": "https://www.zamzar.com",
+   "description": "문서·이미지·동영상·오디오 파일을 변환하는 온라인 파일 변환 서비스",
+   "recommend": "파일 형식 변환",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Online-Convert",
+   "url": "https://www.online-convert.com",
+   "description": "동영상·오디오·이미지·문서 파일을 변환하는 온라인 변환 도구 모음",
+   "recommend": "파일 변환",
+   "badges": [
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Google 문서",
+   "url": "https://docs.google.com",
+   "description": "브라우저에서 문서 작성·공유·협업을 할 수 있는 Google 공식 문서 도구",
+   "recommend": "온라인 문서 작성·협업",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "구글독스",
+    "구글문서"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Google 드라이브",
+   "url": "https://drive.google.com",
+   "description": "파일 저장·공유와 문서·스프레드시트·프레젠테이션 작성을 지원하는 Google 공식 서비스",
+   "recommend": "파일 보관·공유",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "구글드라이브",
+    "클라우드"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Microsoft 365 온라인",
+   "url": "https://www.microsoft.com/ko-kr/microsoft-365/free-office-online-for-the-web",
+   "description": "웹에서 Word·Excel·PowerPoint 문서를 무료로 작성·편집하는 Microsoft 공식 서비스",
+   "recommend": "오피스 문서 편집",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "마이크로소프트",
+    "워드",
+    "엑셀",
+    "파워포인트"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "한컴오피스 웹",
+   "url": "https://www.hancom.com",
+   "description": "한글·한셀·한쇼 등 한컴오피스 제품과 웹 오피스 서비스를 안내하는 공식 홈페이지",
+   "recommend": "한글 문서 작업",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "hwp",
+    "한글파일"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr",
+   "description": "국내외 속보와 정치·경제·사회 뉴스를 전하는 대한민국 대표 통신사",
+   "recommend": "빠른 속보 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "KBS 뉴스",
+   "url": "https://news.kbs.co.kr",
+   "description": "KBS 방송 뉴스와 시사·경제·날씨 정보를 제공하는 공식 뉴스 사이트",
+   "recommend": "방송 뉴스 시청자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트",
+   "alias": [
+    "케이비에스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "MBC 뉴스",
+   "url": "https://imnews.imbc.com",
+   "description": "MBC 방송 뉴스와 시사 프로그램 정보를 제공하는 공식 뉴스 사이트",
+   "recommend": "방송 뉴스 시청자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "엠비씨"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "SBS 뉴스",
+   "url": "https://news.sbs.co.kr",
+   "description": "SBS 방송 뉴스와 경제·사회·연예 뉴스를 제공하는 공식 뉴스 사이트",
+   "recommend": "방송 뉴스 시청자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "에스비에스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "YTN",
+   "url": "https://www.ytn.co.kr",
+   "description": "24시간 뉴스 채널 YTN의 속보·경제·날씨 정보를 제공하는 공식 사이트",
+   "recommend": "실시간 속보·날씨 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "와이티엔"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한겨레",
+   "url": "https://www.hani.co.kr",
+   "description": "정치·경제·사회 뉴스를 전하는 한겨레신문 공식 홈페이지",
+   "recommend": "종합 일간지 독자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "경향신문",
+   "url": "https://www.khan.co.kr",
+   "description": "정치·경제·사회 뉴스를 전하는 경향신문 공식 홈페이지",
+   "recommend": "종합 일간지 독자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "조선일보",
+   "url": "https://www.chosun.com",
+   "description": "정치·경제·사회 뉴스를 전하는 조선일보 공식 홈페이지",
+   "recommend": "종합 일간지 독자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "중앙일보",
+   "url": "https://www.joongang.co.kr",
+   "description": "정치·경제·사회 뉴스를 전하는 중앙일보 공식 홈페이지",
+   "recommend": "종합 일간지 독자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "동아일보",
+   "url": "https://www.donga.com",
+   "description": "정치·경제·사회 뉴스를 전하는 동아일보 공식 홈페이지",
+   "recommend": "종합 일간지 독자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과가 인용한 주소와 같음",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "매일경제",
+   "url": "https://www.mk.co.kr",
+   "description": "경제·증권·부동산 뉴스를 전하는 매일경제 공식 홈페이지",
+   "recommend": "경제·주식 투자 관심자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [
+    "매경"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한국경제",
+   "url": "https://www.hankyung.com",
+   "description": "경제·증권·산업 뉴스를 전하는 한국경제신문 공식 홈페이지",
+   "recommend": "경제·주식 투자 관심자",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "한경"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "머니투데이",
+   "url": "https://www.mt.co.kr",
+   "description": "경제·증권·산업 뉴스를 전하는 머니투데이 공식 홈페이지",
+   "recommend": "경제·주식 투자 관심자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "이데일리",
+   "url": "https://www.edaily.co.kr",
+   "description": "경제·증권·금융 뉴스를 전하는 이데일리 공식 홈페이지",
+   "recommend": "경제·금융 투자 관심자",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com",
+   "description": "전 세계 정치·경제·금융 뉴스를 전하는 로이터 통신 공식 홈페이지",
+   "recommend": "글로벌 경제·금융 뉴스",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "X",
+   "checkNote": "자동 확인 도구가 열 수 없는 사이트. 주소는 위키백과의 공식 누리집 표기와 같음",
+   "alias": [
+    "로이터",
+    "외신"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "경찰민원24 유실물",
+   "url": "https://minwon24.police.go.kr",
+   "description": "습득물 검색과 분실물 신고를 하는 경찰청 통합 민원 사이트. LOST112가 2026년 1월 이곳으로 통합",
+   "recommend": "물건을 잃어버린 사람",
+   "badges": [
+    "O",
+    "G",
+    "I"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "회원가입 없이 간편인증으로 신고. LOST112에서 주소와 이름을 바꿈"
+   },
+   "check": "A",
+   "alias": [
+    "로스트112",
+    "lost112",
+    "유실물",
+    "분실물",
+    "습득물"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "응급의료포털 E-Gen",
+   "url": "https://www.e-gen.or.kr",
+   "description": "지금 문 연 병원과 약국, 응급실을 찾는 응급의료 포털",
+   "recommend": "밤과 휴일에 아픈 사람",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "응급실, 병원, 약국 찾기가 공개 화면이고 가입 안내가 없음"
+   },
+   "check": "A",
+   "alias": [
+    "이젠",
+    "응급실",
+    "휴일지킴이약국"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "건강보험심사평가원",
+   "url": "https://www.hira.or.kr",
+   "description": "병원 찾기와 진료비 확인을 안내하는 심사평가원 공식 사이트",
+   "recommend": "병원비가 궁금한 사람",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "병원·약국 찾기 메뉴는 공개, 로그인과 인증센터가 따로 있음"
+   },
+   "check": "A",
+   "alias": [
+    "심평원"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "예방접종도우미",
+   "url": "https://nip.kdca.go.kr",
+   "description": "예방접종 일정과 기록, 접종 기관을 확인하는 질병관리청 서비스",
+   "recommend": "영유아 부모·어르신",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "의료기관 찾기는 공개, 접종 내역은 로그인. 증명서 비회원 신청 있음"
+   },
+   "check": "A",
+   "alias": [
+    "백신",
+    "접종"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "아이사랑",
+   "url": "https://www.childcare.go.kr",
+   "description": "임신·출산 정보와 어린이집 입소 대기 신청을 제공하는 임신육아 포털",
+   "recommend": "임신부·영유아 부모",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "어린이집 찾기와 로그인, 회원가입 메뉴가 있음"
+   },
+   "check": "A",
+   "alias": [
+    "임신육아종합포털",
+    "어린이집"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "외교부 여권안내",
+   "url": "https://www.passport.go.kr",
+   "description": "여권 발급과 온라인 재발급, 분실 신고, 접수처를 안내하는 공식 사이트",
+   "recommend": "해외여행 준비",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "안내 전체가 공개 화면이고 로그인 안내가 없음"
+   },
+   "check": "A",
+   "alias": [
+    "여권",
+    "재발급"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "피싱안심SOS",
+   "url": "https://www.counterscam112.go.kr",
+   "description": "보이스피싱과 스미싱 신고·상담을 받는 경찰청 통합대응단 사이트",
+   "recommend": "사기가 의심될 때",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인 못 함",
+    "note": "주소와 신고 메뉴는 한국인터넷진흥원 안내와 같음. 신고할 때 본인인증이 필요한지는 못 봄"
+   },
+   "check": "A",
+   "alias": [
+    "보이스피싱지킴이",
+    "1394"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "엠세이퍼",
+   "url": "https://www.msafer.or.kr",
+   "description": "내 명의로 개통된 휴대폰을 조회하고 새 개통을 막는 명의도용 방지 서비스",
+   "recommend": "명의도용이 걱정되는 사람",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "정부가 무료 서비스로 안내. 공동인증서로 본인인증. 가입 필요에서 본인인증으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "msafer",
+    "명의도용"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "대한법률구조공단",
+   "url": "https://www.klac.or.kr",
+   "description": "법률 상담 예약과 소송 지원을 제공하는 공공기관. 전화 132",
+   "recommend": "법률 도움이 필요한 사람",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "상담 무료, 본인인증 메뉴 있음. 소송 지원은 심사 뒤 비용이 들 수 있음"
+   },
+   "check": "A",
+   "alias": [
+    "무료법률상담"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "찾기쉬운 생활법령정보",
+   "url": "https://www.easylaw.go.kr",
+   "description": "생활 속 상황별 법령을 쉬운 말로 풀어 주는 법제처 서비스",
+   "recommend": "법이 궁금한 사람",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "내용은 모두 공개. 로그인과 회원관리 메뉴가 있어 가입 불필요에서 선택으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "이지로"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "로드플러스 고속도로 교통정보",
+   "url": "https://www.roadplus.co.kr",
+   "description": "고속도로 소통 상황과 구간별 소요 시간을 보는 한국도로공사 서비스",
+   "recommend": "장거리 운전자",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "교통 정보가 공개 화면이고 로그인 메뉴가 없음"
+   },
+   "check": "A",
+   "alias": [
+    "고속도로",
+    "정체",
+    "roadplus"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "고속버스통합예매",
+   "url": "https://www.kobus.co.kr",
+   "description": "고속버스 시간표 조회와 승차권 예매를 하는 통합 사이트",
+   "recommend": "고속버스 이용객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "공식 앱 안내에 회원, 비회원 예매가 모두 적혀 있음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "코버스",
+    "버스표"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "시외버스 티머니",
+   "url": "https://txbus.t-money.co.kr",
+   "description": "시외버스 시간표 조회와 승차권 예매를 하는 통합 사이트",
+   "recommend": "시외버스 이용객",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "회원 로그인 없이 휴대폰번호나 카드번호, 예매번호로 예매를 조회할 수 있음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "버스표",
+    "티머니"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "기상청 날씨누리",
+   "url": "https://www.weather.go.kr",
+   "description": "동네예보, 특보, 레이더를 보는 기상청 공식 날씨 서비스",
+   "recommend": "날씨 확인",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "날씨와 특보가 공개 화면이고 로그인 메뉴가 없음"
+   },
+   "check": "A",
+   "alias": [
+    "날씨",
+    "일기예보"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "잡알리오",
+   "url": "https://job.alio.go.kr",
+   "description": "공공기관 채용 공고를 모아 보는 정부 채용정보 시스템",
+   "recommend": "공공기관 취업 준비",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "채용정보가 공개 화면이고 로그인 메뉴가 없음"
+   },
+   "check": "A",
+   "alias": [
+    "공기업",
+    "공공기관",
+    "채용"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "큐넷",
+   "url": "https://www.q-net.or.kr",
+   "description": "국가자격시험 접수와 합격 확인, 자격증 발급을 하는 산업인력공단 사이트",
+   "recommend": "자격증 준비",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "시험 일정과 공개문제는 공개, 접수 메뉴와 회원가입이 따로 있음. 가입 필요에서 선택으로 고침"
+   },
+   "check": "A",
+   "alias": [
+    "q-net",
+    "자격증",
+    "기사"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "잡코리아",
+   "url": "https://www.jobkorea.co.kr",
+   "description": "채용 공고 검색과 이력서 지원을 제공하는 민간 채용 사이트",
+   "recommend": "구직자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "채용 공고가 공개 화면이고 로그인, 회원가입 메뉴가 있음"
+   },
+   "check": "B",
+   "checkNote": "점검 안내가 나옴",
+   "alias": [],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "사람인",
+   "url": "https://www.saramin.co.kr",
+   "description": "채용 공고 검색과 이력서 지원을 제공하는 민간 채용 사이트",
+   "recommend": "구직자",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "개인회원과 기업회원 로그인, 회원가입 화면 확인"
+   },
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "노인장기요양보험",
+   "url": "https://www.longtermcare.or.kr",
+   "description": "장기요양 인정 신청과 요양기관 찾기를 제공하는 공단 공식 사이트",
+   "recommend": "부모님 돌봄",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "badgeCheck": {
+    "status": "확인",
+    "note": "건강보험공단 안내: 온라인 신청은 인증서 로그인, 서식은 자료실에서 받음"
+   },
+   "check": "B",
+   "checkNote": "검색에 잡힌 공식 페이지로 확인. 첫 화면은 열지 못함",
+   "alias": [
+    "요양등급",
+    "요양원"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국가동물보호정보시스템",
+   "url": "https://www.animal.go.kr",
+   "description": "유기동물 공고와 등록된 반려동물 업체를 찾는 농림축산검역본부 사이트",
+   "recommend": "반려동물을 기르는 사람",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "badgeCheck": {
+    "status": "확인 못 함",
+    "note": "업체와 공고 조회에 로그인이 필요한지는 못 봄"
+   },
+   "check": "B",
+   "checkNote": "공공데이터포털에 적힌 공식 주소와 같음. 첫 화면은 자동 접속을 받지 않아 열지 못함",
+   "alias": [
+    "동물등록",
+    "유기견",
+    "입양",
+    "동물보호관리시스템"
+   ],
+   "categories": [
+    "life"
+   ]
+  }
+ ],
+ "intents": [
+  {
+   "task": "사진 용량 줄이기",
+   "keywords": "이미지 압축 사진 크기 줄이기 축소 메일 첨부 용량 초과 jpg png",
+   "links": [
+    "TinyPNG",
+    "Convertio"
+   ],
+   "tip": "눈으로 확인해 글자가 뭉개지지 않았는지 보세요."
+  },
+  {
+   "task": "사진 배경 지우기",
+   "keywords": "누끼 따기 배경 제거 투명 증명사진 배경",
+   "links": [
+    "Canva"
+   ],
+   "tip": "한 번은 무료로 해 볼 수 있고, 계속 쓰려면 유료 요금제가 필요합니다."
+  },
+  {
+   "task": "PDF 합치기",
+   "keywords": "pdf 병합 여러 개 하나로 묶기",
+   "links": [
+    "PDF24 Tools",
+    "iLovePDF",
+    "Smallpdf"
+   ]
+  },
+  {
+   "task": "PDF 나누기",
+   "keywords": "pdf 분할 쪽 페이지 빼기 삭제 추출",
+   "links": [
+    "PDF24 Tools",
+    "iLovePDF",
+    "Sejda PDF"
+   ]
+  },
+  {
+   "task": "PDF 용량 줄이기",
+   "keywords": "pdf 압축 크기",
+   "links": [
+    "PDF24 Tools",
+    "iLovePDF",
+    "Smallpdf"
+   ]
+  },
+  {
+   "task": "PDF를 워드나 엑셀로 바꾸기",
+   "keywords": "pdf 변환 편집 가능 word excel ppt",
+   "links": [
+    "PDF24 Tools",
+    "Smallpdf",
+    "iLovePDF"
+   ]
+  },
+  {
+   "task": "PDF에 서명하기",
+   "keywords": "pdf 사인 도장 글자 넣기 수정 편집",
+   "links": [
+    "Sejda PDF",
+    "PDF24 Tools",
+    "Smallpdf"
+   ]
+  },
+  {
+   "task": "한글 파일 열기",
+   "keywords": "hwp 한글문서 보기 뷰어 한컴 hwpx",
+   "links": [
+    "한컴오피스 웹"
+   ]
+  },
+  {
+   "task": "동영상 형식 바꾸기",
+   "keywords": "영상 변환 mp4 mov 인코딩 확장자",
+   "links": [
+    "CloudConvert",
+    "Convertio",
+    "Online-Convert"
+   ]
+  },
+  {
+   "task": "음악 파일 바꾸기",
+   "keywords": "mp3 변환 음원 추출 wav 오디오",
+   "links": [
+    "Convertio",
+    "Online-Convert",
+    "Zamzar"
+   ]
+  },
+  {
+   "task": "파일 형식 바꾸기",
+   "keywords": "확장자 변환 webp heic jpg 컨버터",
+   "links": [
+    "Convertio",
+    "CloudConvert",
+    "Zamzar"
+   ]
+  },
+  {
+   "task": "무료로 엑셀, 워드 쓰기",
+   "keywords": "오피스 무료 문서 작성 스프레드시트 엑셀 없이",
+   "links": [
+    "Google 문서",
+    "Microsoft 365 온라인"
+   ]
+  },
+  {
+   "task": "큰 파일 보내기",
+   "keywords": "대용량 전송 파일 공유 보관 클라우드 백업",
+   "links": [
+    "Google 드라이브"
+   ]
+  },
+  {
+   "task": "썸네일, 포스터 만들기",
+   "keywords": "카드뉴스 전단지 디자인 초대장 이미지 만들기 유튜브 배너 명함 로고",
+   "links": [
+    "Canva",
+    "Midjourney"
+   ]
+  },
+  {
+   "task": "발표 자료 만들기",
+   "keywords": "ppt 피피티 파워포인트 슬라이드 프레젠테이션",
+   "links": [
+    "Gamma",
+    "Canva",
+    "Microsoft 365 온라인"
+   ]
+  },
+  {
+   "task": "글 대신 써 달라고 하기",
+   "keywords": "글쓰기 블로그 자기소개서 자소서 이력서 이메일 문장 교정 ai",
+   "links": [
+    "ChatGPT",
+    "Claude",
+    "뤼튼 Wrtn"
+   ]
+  },
+  {
+   "task": "긴 글 요약하기",
+   "keywords": "논문 보고서 문서 요약 정리 분석",
+   "links": [
+    "Claude",
+    "ChatGPT",
+    "Notion AI"
+   ]
+  },
+  {
+   "task": "출처 있는 자료 찾기",
+   "keywords": "자료조사 리서치 논문 근거 검색 ai",
+   "links": [
+    "Perplexity",
+    "Google Gemini"
+   ]
+  },
+  {
+   "task": "영어 번역하기",
+   "keywords": "번역기 일본어 중국어 외국어 해석 영작",
+   "links": [
+    "DeepL 번역",
+    "Google Gemini"
+   ]
+  },
+  {
+   "task": "AI로 그림 만들기",
+   "keywords": "이미지 생성 일러스트 그림 그리기",
+   "links": [
+    "Midjourney",
+    "Canva",
+    "Google Gemini"
+   ]
+  },
+  {
+   "task": "AI로 영상 만들기",
+   "keywords": "영상 생성 편집 쇼츠 릴스",
+   "links": [
+    "Runway",
+    "Canva"
+   ]
+  },
+  {
+   "task": "목소리 입히기",
+   "keywords": "더빙 음성 합성 내레이션 읽어주기 tts 성우",
+   "links": [
+    "ElevenLabs"
+   ]
+  },
+  {
+   "task": "노래 만들기",
+   "keywords": "작곡 배경음악 bgm 음악 생성",
+   "links": [
+    "Suno"
+   ]
+  },
+  {
+   "task": "코딩 도움받기",
+   "keywords": "프로그래밍 개발 코드 짜주는 짜기 ai 앱 만들기 바이브코딩 홈페이지",
+   "links": [
+    "Cursor",
+    "GitHub Copilot",
+    "Claude"
+   ]
+  },
+  {
+   "task": "회의록 정리하기",
+   "keywords": "회의 메모 노트 업무 정리",
+   "links": [
+    "Notion AI",
+    "ChatGPT"
+   ]
+  },
+  {
+   "task": "등본 떼기",
+   "keywords": "주민등록등본 초본 가족관계 증명서 발급 민원 서류 출력",
+   "links": [
+    "정부24"
+   ]
+  },
+  {
+   "task": "전입신고 하기",
+   "keywords": "이사 주소 이전 신고 주소 변경",
+   "links": [
+    "정부24"
+   ]
+  },
+  {
+   "task": "건축물대장 떼기",
+   "keywords": "건물 위반건축물 토지대장",
+   "links": [
+    "정부24"
+   ]
+  },
+  {
+   "task": "연말정산 하기",
+   "keywords": "소득공제 간소화 환급 세금 돌려받기 13월의 월급",
+   "links": [
+    "홈택스"
+   ]
+  },
+  {
+   "task": "종합소득세 신고하기",
+   "keywords": "종소세 프리랜서 세금 신고 3.3 부가세 사업자 등록",
+   "links": [
+    "홈택스"
+   ]
+  },
+  {
+   "task": "현금영수증 확인하기",
+   "keywords": "소득공제 등록 조회",
+   "links": [
+    "홈택스"
+   ]
+  },
+  {
+   "task": "자동차세, 재산세 내기",
+   "keywords": "지방세 납부 세금 내기 주민세 취득세",
+   "links": [
+    "위택스"
+   ]
+  },
+  {
+   "task": "과태료, 범칙금 확인하기",
+   "keywords": "과속 딱지 신호위반 벌점 주차위반 교통",
+   "links": [
+    "경찰청 교통민원24 이파인"
+   ]
+  },
+  {
+   "task": "실업급여 신청하기",
+   "keywords": "퇴사 구직급여 실직 고용보험",
+   "links": [
+    "고용24"
+   ]
+  },
+  {
+   "task": "일자리 찾기",
+   "keywords": "구직 취업 채용 알바 이직 이력서 직업훈련 내일배움카드 국비",
+   "links": [
+    "고용24",
+    "잡코리아",
+    "사람인"
+   ]
+  },
+  {
+   "task": "받을 수 있는 지원금 찾기",
+   "keywords": "복지 혜택 보조금 바우처 기초연금 육아 저소득 정부지원",
+   "links": [
+    "복지로",
+    "정부24"
+   ]
+  },
+  {
+   "task": "국민연금 얼마 받는지 보기",
+   "keywords": "노령연금 예상 수령액 연금 조회 노후",
+   "links": [
+    "국민연금공단"
+   ]
+  },
+  {
+   "task": "건강검진 대상인지 보기",
+   "keywords": "건강보험 건강보험료 검진 결과 보험료 월급",
+   "links": [
+    "국민건강보험공단"
+   ]
+  },
+  {
+   "task": "장학금 신청하기",
+   "keywords": "국가장학금 학자금 대출 등록금 대학생",
+   "links": [
+    "한국장학재단"
+   ]
+  },
+  {
+   "task": "입대일 확인하기",
+   "keywords": "군대 병역 신체검사 입영 예비군",
+   "links": [
+    "병무청"
+   ]
+  },
+  {
+   "task": "돈 못 받아서 소송하기",
+   "keywords": "지급명령 소액재판 떼인 돈 고소 전자소송 법원",
+   "links": [
+    "대법원 전자소송"
+   ]
+  },
+  {
+   "task": "가게 운영 자금 구하기",
+   "keywords": "소상공인 대출 자영업 정책자금 사업자",
+   "links": [
+    "소상공인시장진흥공단",
+    "IBK기업은행"
+   ]
+  },
+  {
+   "task": "창업 지원 받기",
+   "keywords": "스타트업 사업화 예비창업 공고",
+   "links": [
+    "K-Startup 창업지원포털",
+    "소상공인시장진흥공단"
+   ]
+  },
+  {
+   "task": "아파트 실거래가 보기",
+   "keywords": "집값 시세 매매가 얼마에 팔렸는지 전세가",
+   "links": [
+    "국토교통부 실거래가 공개시스템",
+    "호갱노노",
+    "아실"
+   ]
+  },
+  {
+   "task": "원룸, 자취방 구하기",
+   "keywords": "월세 방 구하기 투룸 오피스텔 전세 집 찾기",
+   "links": [
+    "직방",
+    "다방",
+    "네이버 부동산"
+   ]
+  },
+  {
+   "task": "집 사려고 알아보기",
+   "keywords": "아파트 매매 매물 단지 비교",
+   "links": [
+    "네이버 부동산",
+    "호갱노노",
+    "KB부동산"
+   ]
+  },
+  {
+   "task": "등기부등본 확인하기",
+   "keywords": "전세사기 전세 계약 계약서 예방 집주인 확인 근저당 법인등기",
+   "links": [
+    "인터넷등기소"
+   ],
+   "tip": "계약 직전에 한 번 더 떼어 보세요."
+  },
+  {
+   "task": "아파트 청약 넣기",
+   "keywords": "분양 당첨 가점 신혼부부 특별공급",
+   "links": [
+    "청약홈",
+    "LH청약플러스"
+   ]
+  },
+  {
+   "task": "임대주택 신청하기",
+   "keywords": "행복주택 공공임대 lh 청년주택",
+   "links": [
+    "LH청약플러스"
+   ]
+  },
+  {
+   "task": "공매 물건 찾기",
+   "keywords": "경매 압류 재산 입찰 캠코",
+   "links": [
+    "온비드"
+   ]
+  },
+  {
+   "task": "공시지가 확인하기",
+   "keywords": "공시가격 토지 땅값 서울",
+   "links": [
+    "부동산공시가격 알리미",
+    "서울부동산정보광장",
+    "한국부동산원"
+   ]
+  },
+  {
+   "task": "부동산 통계 보기",
+   "keywords": "집값 지수 추이 전망",
+   "links": [
+    "한국부동산원",
+    "KB부동산",
+    "부동산114"
+   ]
+  },
+  {
+   "task": "항공권 싸게 사기",
+   "keywords": "비행기표 최저가 항공편 비교 저가항공",
+   "links": [
+    "스카이스캐너",
+    "네이버 항공권",
+    "제주항공"
+   ]
+  },
+  {
+   "task": "마일리지 쓰기",
+   "keywords": "항공 적립 보너스 항공권 좌석승급",
+   "links": [
+    "대한항공"
+   ],
+   "tip": "아시아나 마일리지도 이제 대한항공에서 확인합니다."
+  },
+  {
+   "task": "기차표 예매하기",
+   "keywords": "ktx srt 열차 승차권 명절 예매 코레일",
+   "links": [
+    "코레일 KTX",
+    "SRT"
+   ],
+   "tip": "2026년 9월부터 한곳에서 함께 예매합니다. SRT만 쓰던 회원은 통합회원 가입이 필요합니다."
+  },
+  {
+   "task": "해외 숙소 예약하기",
+   "keywords": "호텔 해외여행 여행 일본 베트남 유럽 숙박 게스트하우스",
+   "links": [
+    "부킹닷컴",
+    "아고다",
+    "에어비앤비"
+   ]
+  },
+  {
+   "task": "국내 숙소 예약하기",
+   "keywords": "펜션 호텔 모텔 풀빌라 국내여행 숙박",
+   "links": [
+    "야놀자",
+    "여기어때",
+    "에어비앤비"
+   ]
+  },
+  {
+   "task": "주말에 놀러 갈 곳 찾기",
+   "keywords": "국내여행지 축제 가볼만한곳 나들이 맛집",
+   "links": [
+    "한국관광공사 VisitKorea"
+   ]
+  },
+  {
+   "task": "여행 가도 안전한 나라인지 보기",
+   "keywords": "여행경보 해외 안전 위험 비자",
+   "links": [
+    "외교부 해외안전여행"
+   ]
+  },
+  {
+   "task": "공항 출발 시간 확인하기",
+   "keywords": "비행기 도착 지연 연착 결항 인천공항 주차 혼잡도 터미널",
+   "links": [
+    "인천국제공항"
+   ]
+  },
+  {
+   "task": "가장 싼 곳 찾기",
+   "keywords": "최저가 가격비교 할인 싸게 사기 쇼핑",
+   "links": [
+    "네이버쇼핑",
+    "다나와",
+    "에누리 가격비교"
+   ]
+  },
+  {
+   "task": "컴퓨터 견적 내기",
+   "keywords": "조립pc 부품 노트북 가격",
+   "links": [
+    "다나와",
+    "에누리 가격비교"
+   ]
+  },
+  {
+   "task": "내일 바로 받기",
+   "keywords": "빠른배송 새벽배송 새벽 배송 당일 로켓배송",
+   "links": [
+    "쿠팡",
+    "SSG닷컴"
+   ]
+  },
+  {
+   "task": "장보기",
+   "keywords": "마트 식료품 신선식품 이마트 롯데마트",
+   "links": [
+    "SSG닷컴",
+    "롯데온",
+    "쿠팡"
+   ]
+  },
+  {
+   "task": "중고로 팔기",
+   "keywords": "중고거래 안 쓰는 물건 처분 중고 사기",
+   "links": [
+    "당근",
+    "번개장터",
+    "옥션"
+   ]
+  },
+  {
+   "task": "해외 직구하기",
+   "keywords": "직구 미국 중국 배송대행",
+   "links": [
+    "아마존",
+    "알리익스프레스"
+   ]
+  },
+  {
+   "task": "옷 사기",
+   "keywords": "패션 의류 신발 브랜드",
+   "links": [
+    "무신사",
+    "번개장터"
+   ]
+  },
+  {
+   "task": "가구, 인테리어 보기",
+   "keywords": "집 꾸미기 소품 자취 침대 책상",
+   "links": [
+    "오늘의집"
+   ]
+  },
+  {
+   "task": "쿠폰, 할인 찾기",
+   "keywords": "세일 특가 오픈마켓",
+   "links": [
+    "11번가",
+    "G마켓",
+    "옥션"
+   ]
+  },
+  {
+   "task": "휴대폰 요금 줄이기",
+   "keywords": "요금제 비교 통신비 알뜰폰 유심 저렴한",
+   "links": [
+    "알뜰폰허브",
+    "스마트초이스"
+   ]
+  },
+  {
+   "task": "휴대폰 지원금 비교하기",
+   "keywords": "공시지원금 보조금 기기변경 번호이동 새 폰 사기",
+   "links": [
+    "스마트초이스",
+    "SK텔레콤",
+    "KT",
+    "LG유플러스"
+   ]
+  },
+  {
+   "task": "중고폰 도난 여부 확인하기",
+   "keywords": "imei 분실폰 조회 중고 휴대폰 사기 전",
+   "links": [
+    "이동전화 단말기 자급제"
+   ]
+  },
+  {
+   "task": "잃어버린 휴대폰 찾기",
+   "keywords": "핸드폰 분실 신고 습득",
+   "links": [
+    "핸드폰찾기콜센터",
+    "경찰민원24 유실물"
+   ]
+  },
+  {
+   "task": "스마트폰 성능 비교하기",
+   "keywords": "스펙 사양 리뷰 갤럭시 아이폰 비교",
+   "links": [
+    "GSMArena",
+    "PhoneArena"
+   ]
+  },
+  {
+   "task": "휴대폰 고치기",
+   "keywords": "수리 as 서비스센터 액정 배터리 교체 고장",
+   "links": [
+    "삼성전자",
+    "Apple 대한민국",
+    "LG전자"
+   ]
+  },
+  {
+   "task": "가전 고치기",
+   "keywords": "세탁기 냉장고 에어컨 수리 필터 소모품 as",
+   "links": [
+    "LG전자",
+    "삼성전자"
+   ]
+  },
+  {
+   "task": "샤오미 제품 보기",
+   "keywords": "보조배터리 로봇청소기 홍미",
+   "links": [
+    "샤오미 코리아"
+   ]
+  },
+  {
+   "task": "잠자는 돈 찾기",
+   "keywords": "휴면계좌 숨은 돈 안쓰는 통장 정리 계좌 조회 자동이체 해지",
+   "links": [
+    "금융결제원 계좌정보통합관리서비스"
+   ]
+  },
+  {
+   "task": "예금, 적금 이자 비교하기",
+   "keywords": "금리 높은 곳 통장 저축 목돈 이자",
+   "links": [
+    "금융감독원 금융소비자 정보포털 파인",
+    "토스뱅크",
+    "케이뱅크"
+   ]
+  },
+  {
+   "task": "대출 비교하기",
+   "keywords": "신용대출 전세대출 주택담보대출 이자 금리 갈아타기",
+   "links": [
+    "금융감독원 금융소비자 정보포털 파인",
+    "카카오뱅크",
+    "KB국민은행"
+   ]
+  },
+  {
+   "task": "금융 사기 신고하기",
+   "keywords": "보이스피싱 스미싱 피해 구제 신고",
+   "links": [
+    "피싱안심SOS",
+    "금융감독원 금융소비자 정보포털 파인"
+   ],
+   "tip": "돈을 보냈다면 사이트보다 112와 은행 고객센터 전화가 먼저입니다."
+  },
+  {
+   "task": "금융 민원 넣기",
+   "keywords": "보험 분쟁 은행 민원 불만",
+   "links": [
+    "금융감독원 금융소비자 정보포털 파인"
+   ]
+  },
+  {
+   "task": "환율 확인하기",
+   "keywords": "환전 달러 엔화 외화 유로",
+   "links": [
+    "Investing.com",
+    "KB국민은행",
+    "하나은행"
+   ]
+  },
+  {
+   "task": "은행 홈페이지 찾기",
+   "keywords": "인터넷뱅킹 이체 통장 개설",
+   "links": [
+    "KB국민은행",
+    "신한은행",
+    "우리은행",
+    "NH농협은행",
+    "하나은행"
+   ]
+  },
+  {
+   "task": "신용카드 혜택 보기",
+   "keywords": "카드 추천 신청 연회비 포인트",
+   "links": [
+    "신한카드",
+    "삼성카드",
+    "현대카드"
+   ]
+  },
+  {
+   "task": "주식 시세 보기",
+   "keywords": "주가 코스피 코스닥 종목 지수",
+   "links": [
+    "네이버페이 증권",
+    "한국거래소 KRX"
+   ]
+  },
+  {
+   "task": "주식 시작하기",
+   "keywords": "증권 계좌 개설 초보 앱 투자",
+   "links": [
+    "토스증권",
+    "키움증권",
+    "삼성증권",
+    "KB증권"
+   ]
+  },
+  {
+   "task": "기업 공시 보기",
+   "keywords": "재무제표 사업보고서 실적 매출 회사 분석",
+   "links": [
+    "금융감독원 전자공시 DART",
+    "한국거래소 KRX"
+   ]
+  },
+  {
+   "task": "미국 주식 보기",
+   "keywords": "해외주식 나스닥 s&p 애플 테슬라 etf",
+   "links": [
+    "Yahoo Finance",
+    "Investing.com",
+    "미래에셋증권"
+   ]
+  },
+  {
+   "task": "차트 분석하기",
+   "keywords": "기술적 분석 보조지표 캔들 스크리너",
+   "links": [
+    "TradingView",
+    "키움증권"
+   ]
+  },
+  {
+   "task": "배당금 확인하기",
+   "keywords": "배당주 배당일 배당락 배당 일정",
+   "links": [
+    "증권정보포털 SEIBro 배당정보",
+    "한국예탁결제원 SEIBro"
+   ]
+  },
+  {
+   "task": "펀드, 채권 알아보기",
+   "keywords": "투자 교육 증권사 비교 수수료",
+   "links": [
+    "금융투자협회"
+   ]
+  },
+  {
+   "task": "금리, 물가 통계 보기",
+   "keywords": "경제지표 gdp 기준금리 통계",
+   "links": [
+    "한국은행 경제통계 ECOS"
+   ]
+  },
+  {
+   "task": "코인 시세 보기",
+   "keywords": "비트코인 암호화폐 가상화폐 원자재 금값",
+   "links": [
+    "Investing.com"
+   ]
+  },
+  {
+   "task": "속보 보기",
+   "keywords": "뉴스 사건 사고 실시간",
+   "links": [
+    "연합뉴스",
+    "YTN"
+   ]
+  },
+  {
+   "task": "방송 뉴스 보기",
+   "keywords": "티비 뉴스 다시보기",
+   "links": [
+    "YTN",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "SBS 뉴스"
+   ]
+  },
+  {
+   "task": "경제 신문 보기",
+   "keywords": "경제뉴스 증권 산업 기사",
+   "links": [
+    "매일경제",
+    "한국경제",
+    "머니투데이",
+    "이데일리"
+   ]
+  },
+  {
+   "task": "신문 사설 여러 곳 비교하기",
+   "keywords": "일간지 정치 사회 기사 신문",
+   "links": [
+    "경향신문",
+    "동아일보",
+    "조선일보",
+    "중앙일보",
+    "한겨레"
+   ]
+  },
+  {
+   "task": "해외 뉴스 보기",
+   "keywords": "외신 영어 뉴스 국제",
+   "links": [
+    "Reuters"
+   ]
+  },
+  {
+   "task": "날씨 확인하기",
+   "keywords": "일기예보 비 눈 태풍 미세먼지 기온 특보",
+   "links": [
+    "기상청 날씨누리"
+   ]
+  },
+  {
+   "task": "지금 문 연 병원, 약국 찾기",
+   "keywords": "응급실 야간 휴일 주말 진료 아플때 병원",
+   "links": [
+    "응급의료포털 E-Gen",
+    "건강보험심사평가원"
+   ],
+   "tip": "위급하면 먼저 119에 전화하세요."
+  },
+  {
+   "task": "병원비가 맞는지 확인하기",
+   "keywords": "진료비 비급여 병원 찾기 심평원",
+   "links": [
+    "건강보험심사평가원"
+   ]
+  },
+  {
+   "task": "예방접종 확인하기",
+   "keywords": "백신 독감 접종 기록 아기 접종",
+   "links": [
+    "예방접종도우미"
+   ]
+  },
+  {
+   "task": "어린이집 대기 신청하기",
+   "keywords": "보육 입소 육아 임신 출산",
+   "links": [
+    "아이사랑"
+   ]
+  },
+  {
+   "task": "여권 만들기",
+   "keywords": "재발급 갱신 여권 분실 사진 규격 만료",
+   "links": [
+    "외교부 여권안내",
+    "정부24"
+   ]
+  },
+  {
+   "task": "지갑, 물건 찾기",
+   "keywords": "분실물 유실물 습득물 가방 신분증 두고 내린",
+   "links": [
+    "경찰민원24 유실물"
+   ]
+  },
+  {
+   "task": "내 명의 휴대폰 확인하기",
+   "keywords": "명의도용 대포폰 개통 막기 가입사실",
+   "links": [
+    "엠세이퍼"
+   ]
+  },
+  {
+   "task": "무료 법률 상담 받기",
+   "keywords": "변호사 소송 상담 법률구조",
+   "links": [
+    "대한법률구조공단",
+    "찾기쉬운 생활법령정보"
+   ]
+  },
+  {
+   "task": "고속도로 막히는지 보기",
+   "keywords": "교통정보 정체 도로 상황 소요 시간 귀성",
+   "links": [
+    "로드플러스 고속도로 교통정보"
+   ]
+  },
+  {
+   "task": "버스표 예매하기",
+   "keywords": "고속버스 시외버스 터미널 승차권",
+   "links": [
+    "고속버스통합예매",
+    "시외버스 티머니"
+   ]
+  },
+  {
+   "task": "공기업 채용 보기",
+   "keywords": "공공기관 채용 공고 ncs",
+   "links": [
+    "잡알리오"
+   ]
+  },
+  {
+   "task": "자격증 시험 접수하기",
+   "keywords": "기사 산업기사 기능사 국가기술자격",
+   "links": [
+    "큐넷"
+   ]
+  },
+  {
+   "task": "부모님 요양 등급 신청하기",
+   "keywords": "장기요양 요양원 요양보호사 치매 돌봄",
+   "links": [
+    "노인장기요양보험"
+   ]
+  },
+  {
+   "task": "전세보증보험 가입하기",
+   "keywords": "보증금 반환보증 허그 전세금",
+   "links": [
+    "주택도시보증공사 HUG"
+   ]
+  },
+  {
+   "task": "강아지, 고양이 맡길 곳 찾기",
+   "keywords": "강아지 호텔 고양이 호텔 애견호텔 애견 반려견 반려묘 반려동물 펫시터 위탁 맡기기 유치원",
+   "links": [
+    "국가동물보호정보시스템"
+   ],
+   "tip": "이 목록에는 업체를 바로 예약하는 사이트가 없습니다. 등록된 업체인지 업종 ‘동물위탁관리업’에서 먼저 확인하세요."
+  },
+  {
+   "task": "유기동물 찾고 입양하기",
+   "keywords": "강아지 입양 고양이 입양 유기견 유기묘 분양 잃어버린 강아지 실종",
+   "links": [
+    "국가동물보호정보시스템"
+   ]
+  },
+  {
+   "task": "반려동물과 묵을 숙소 찾기",
+   "keywords": "강아지 동반 숙소 애견동반 펜션 반려견 동반 여행",
+   "links": [
+    "야놀자",
+    "여기어때",
+    "에어비앤비"
+   ],
+   "tip": "검색 조건에서 반려동물 동반을 고르고, 추가 요금은 숙소에 다시 확인하세요."
+  },
+  {
+   "task": "반려동물 용품 사기",
+   "keywords": "강아지 사료 고양이 사료 애견용품 고양이 모래 간식 반려동물 용품",
+   "links": [
+    "다나와",
+    "에누리 가격비교",
+    "쿠팡"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question": "사이트마다 주가가 조금씩 다른 이유는 무엇인가요?",
+   "answer": "바로 보여 주는 곳과 몇 분 늦게 보여 주는 곳이 섞여 있습니다. 해외 주식은 환율을 적용한 시점도 다릅니다. 사이트 화면은 흐름을 보는 데 쓰고, 주문할 때는 거래하는 증권사 화면의 가격을 보세요.",
+   "keywords": "시세 지연 실시간 현재가 가격이 달라 환율 해외주식",
+   "category": "stock",
+   "links": [
+    "한국거래소 KRX",
+    "네이버페이 증권",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "question": "배당금은 어디서 확인하나요?",
+   "answer": "한국예탁결제원의 세이브로에서 종목별 배당 내역을 볼 수 있습니다. 앞으로 나올 배당은 회사가 전자공시에 올린 결정 공시로 확인하세요. 지난해 금액이 올해도 나온다는 보장은 없습니다.",
+   "keywords": "배당 배당금 배당일 배당내역",
+   "category": "stock",
+   "links": [
+    "증권정보포털 SEIBro 배당정보",
+    "금융감독원 전자공시 DART"
+   ]
+  },
+  {
+   "question": "뉴스와 공시 가운데 무엇을 먼저 보나요?",
+   "answer": "공시 원문을 먼저 보세요. 기사는 숫자 일부만 옮기는 경우가 많습니다. 전자공시에서 회사 이름을 검색하면 같은 내용의 원문을 볼 수 있습니다.",
+   "keywords": "공시 원문 기사 뉴스 먼저 실적 발표",
+   "category": "stock",
+   "links": [
+    "금융감독원 전자공시 DART"
+   ]
+  },
+  {
+   "question": "회사 문서를 넣어도 되나요?",
+   "answer": "회사 규정부터 확인하세요. 입력한 내용을 학습에 쓰는지, 끌 수 있는지는 서비스와 요금제마다 다릅니다. 이름, 연락처, 계약 금액은 지우거나 가짜 값으로 바꿔 넣는 편이 안전합니다.",
+   "keywords": "ai 회사 자료 문서 기밀 보안 유출 개인정보 입력 챗gpt 넣어도",
+   "category": "ai-tools",
+   "links": [
+    "ChatGPT",
+    "Claude",
+    "Google Gemini"
+   ]
+  },
+  {
+   "question": "무료로 어디까지 쓸 수 있나요?",
+   "answer": "무료 구간이 있어도 하루 횟수나 쓸 수 있는 기능이 정해져 있고 자주 바뀝니다. 결제하기 전에 같은 작업을 무료로 두세 번 해 보고, 해지 방법과 다음 결제일을 먼저 확인하세요.",
+   "keywords": "ai 무료 한도 횟수 제한 요금제 유료 결제 해지",
+   "category": "ai-tools",
+   "links": [
+    "ChatGPT",
+    "Claude",
+    "Google Gemini",
+    "Perplexity"
+   ]
+  },
+  {
+   "question": "만든 글이나 그림을 판매에 써도 되나요?",
+   "answer": "약관마다 다릅니다. 유료 요금제에서만 상업적 이용을 허용하는 곳도 있습니다. 쓰려는 서비스의 이용약관에서 상업적 이용 항목을 확인하고, 약관 화면을 날짜와 함께 남겨 두세요.",
+   "keywords": "ai 그림 글 상업적 이용 저작권 판매 팔아도",
+   "category": "ai-tools",
+   "links": [
+    "Midjourney",
+    "Canva",
+    "Suno"
+   ]
+  },
+  {
+   "question": "최저가로 들어갔는데 결제할 때 비싸지는 이유는요?",
+   "answer": "비교 화면의 가격에 배송비가 빠졌거나, 특정 카드나 쿠폰을 쓴 값일 수 있습니다. 옵션 하나만 고른 가격인 경우도 있습니다. 장바구니에 담은 뒤 마지막 금액으로 비교하세요.",
+   "keywords": "최저가 결제 금액 달라 비싸 배송비 카드 할인가 장바구니",
+   "category": "shopping",
+   "links": [
+    "다나와",
+    "에누리 가격비교"
+   ]
+  },
+  {
+   "question": "해외 직구는 세금을 더 내나요?",
+   "answer": "물건값과 종류, 보내는 나라에 따라 관세와 부가세가 붙을 수 있습니다. 면세 기준은 바뀔 수 있으니 관세청 안내에서 확인하세요. 비교할 때는 국제 배송비와 반품비까지 더해 보는 편이 정확합니다.",
+   "keywords": "해외 직구 관세 세금 부가세 면세 통관",
+   "category": "shopping",
+   "links": [
+    "알리익스프레스",
+    "아마존"
+   ]
+  },
+  {
+   "question": "중고 거래에서 조심할 것은 무엇인가요?",
+   "answer": "판매자가 보낸 링크에서 결제하지 마세요. 안전결제 화면을 흉내 낸 가짜 페이지일 수 있습니다. 거래하는 앱 안의 결제 기능을 쓰거나, 직접 만나 물건을 확인한 뒤 보내세요.",
+   "keywords": "중고 거래 사기 안전결제 가짜 링크 조심",
+   "category": "shopping",
+   "links": [
+    "번개장터",
+    "당근",
+    "피싱안심SOS"
+   ]
+  },
+  {
+   "question": "비교 사이트와 항공사 홈페이지의 가격이 왜 다른가요?",
+   "answer": "수하물, 좌석 지정, 발권 수수료가 들어 있는지에 따라 달라집니다. 마음에 드는 표를 찾았다면 항공사 홈페이지에서 같은 편의 총액을 한 번 더 보세요. 바꾸거나 취소할 때는 직접 산 표가 처리하기 쉽습니다.",
+   "keywords": "항공권 비행기표 가격 달라 비교 사이트 항공사 수하물 총액",
+   "category": "travel",
+   "links": [
+    "스카이스캐너",
+    "대한항공",
+    "제주항공"
+   ]
+  },
+  {
+   "question": "숙소를 취소하면 돈을 돌려받을 수 있나요?",
+   "answer": "예약한 곳에 적힌 취소 조건을 따릅니다. 같은 방이라도 환불이 안 되는 대신 싼 상품이 섞여 있습니다. 결제 화면에서 무료 취소 마감일이 현지 시각인지 한국 시각인지까지 확인하세요.",
+   "keywords": "숙소 호텔 취소 환불 취소수수료 무료취소",
+   "category": "travel",
+   "links": [
+    "부킹닷컴",
+    "아고다",
+    "야놀자",
+    "여기어때"
+   ]
+  },
+  {
+   "question": "출국 전에 무엇을 확인하나요?",
+   "answer": "여권의 남은 유효기간과 비자 조건은 나라마다 다릅니다. 외교부 여권안내와 해외안전여행 누리집에서 가는 나라를 찾아보세요. 이름의 영문 철자가 여권과 항공권에서 같은지도 보세요.",
+   "keywords": "출국 여권 유효기간 비자 해외여행 확인",
+   "category": "travel",
+   "links": [
+    "외교부 여권안내",
+    "외교부 해외안전여행"
+   ]
+  },
+  {
+   "question": "서류마다 떼는 곳이 다른가요?",
+   "answer": "네. 주민등록등본은 정부24, 가족관계증명서는 대법원 전자가족관계등록시스템, 등기사항증명서는 인터넷등기소입니다. 한곳에서 모두 나오지 않으니 필요한 서류 이름부터 확인하세요.",
+   "keywords": "서류 등본 가족관계증명서 등기 떼는 곳 발급처",
+   "category": "government",
+   "links": [
+    "정부24",
+    "인터넷등기소"
+   ]
+  },
+  {
+   "question": "대행 사이트와 공식 사이트는 어떻게 구별하나요?",
+   "answer": "주소가 go.kr로 끝나는지 먼저 보세요. 공공기관 중에는 or.kr이나 kr을 쓰는 곳도 있습니다. 무료로 발급되는 서류에 수수료를 요구하거나 전화번호부터 묻는다면 닫고, 이곳의 공식 표시가 있는 주소로 다시 들어가세요.",
+   "keywords": "공식 사이트 구별 대행 가짜 수수료 정부 사칭 진짜",
+   "category": "government",
+   "links": [
+    "정부24"
+   ]
+  },
+  {
+   "question": "공동인증서가 없어도 되나요?",
+   "answer": "간편인증을 받는 곳이 많지만 서비스마다 되는 인증이 다릅니다. 신청 화면에서 받는 인증 방법을 먼저 보세요. 온라인이 어렵다면 주민센터나 무인민원발급기를 이용할 수 있습니다.",
+   "keywords": "공동인증서 공인인증서 없이 간편인증 인증서 없어도",
+   "category": "government",
+   "links": [
+    "정부24",
+    "홈택스"
+   ]
+  },
+  {
+   "question": "잊은 계좌를 한 번에 찾을 수 있나요?",
+   "answer": "금융결제원의 계좌정보통합관리서비스에서 여러 금융회사의 내 계좌를 조회할 수 있습니다. 본인인증이 필요합니다. 잔액이 적고 오래 쓰지 않은 계좌는 그 자리에서 정리할 수 있는 경우도 있습니다.",
+   "keywords": "잊은 계좌 안 쓰는 통장 휴면 계좌 찾기 내 계좌 한 번에 조회",
+   "category": "finance",
+   "links": [
+    "금융결제원 계좌정보통합관리서비스"
+   ]
+  },
+  {
+   "question": "은행을 사칭한 사이트는 어떻게 피하나요?",
+   "answer": "문자로 온 링크를 누르지 말고 주소를 직접 넣거나 공식 앱을 여세요. 은행은 보안카드 번호 전체를 묻지 않습니다. 이미 정보를 넣었다면 은행 고객센터에 지급정지를 요청하고 112에 신고하세요.",
+   "keywords": "은행 사칭 가짜 문자 피싱 링크 눌렀 보안카드",
+   "category": "finance",
+   "links": [
+    "피싱안심SOS",
+    "금융감독원 금융소비자 정보포털 파인"
+   ]
+  },
+  {
+   "question": "예금 금리는 어디서 비교하나요?",
+   "answer": "금융감독원의 파인에서 금융상품 비교 화면으로 갈 수 있습니다. 광고에 적힌 금리는 조건을 모두 채웠을 때의 최고 금리인 경우가 많습니다. 기본 금리와 내가 채울 수 있는 조건만 더해 비교하세요.",
+   "keywords": "예금 적금 금리 비교 높은 우대금리",
+   "category": "finance",
+   "links": [
+    "금융감독원 금융소비자 정보포털 파인"
+   ]
+  },
+  {
+   "question": "호가와 실거래가는 무엇이 다른가요?",
+   "answer": "호가는 파는 사람이 부르는 값이고, 실거래가는 계약이 이루어져 신고된 값입니다. 매물 사이트의 가격만 보면 시세를 높게 볼 수 있습니다. 국토교통부 실거래가에서 같은 단지, 같은 면적의 최근 계약을 함께 보세요.",
+   "keywords": "호가 뜻 의미 실거래가 차이 매물 가격 시세",
+   "category": "real-estate",
+   "links": [
+    "국토교통부 실거래가 공개시스템"
+   ]
+  },
+  {
+   "question": "등기사항증명서는 언제 확인하나요?",
+   "answer": "계약하기 전에 한 번, 잔금을 치르기 직전에 한 번 더 보세요. 그사이에 근저당이 생길 수 있습니다. 인터넷등기소에서 주소로 찾을 수 있고 수수료가 듭니다.",
+   "keywords": "등기사항증명서 등기부등본 언제 떼 근저당 잔금",
+   "category": "real-estate",
+   "links": [
+    "인터넷등기소"
+   ]
+  },
+  {
+   "question": "전세 계약 전에 무엇을 보나요?",
+   "answer": "집값에 견준 보증금의 크기, 먼저 잡힌 빚, 집주인이 등기의 소유자와 같은지를 봅니다. 전세보증금 반환보증에 들 수 있는 집인지도 계약 전에 확인하세요. 들 수 없다면 이유를 물어보는 것이 좋습니다.",
+   "keywords": "전세 계약 전 확인 보증금 반환보증 깡통 깡통전세 집주인",
+   "category": "real-estate",
+   "links": [
+    "주택도시보증공사 HUG",
+    "인터넷등기소",
+    "국토교통부 실거래가 공개시스템"
+   ]
+  },
+  {
+   "question": "자급제와 통신사 구매 가운데 무엇이 싼가요?",
+   "answer": "기계값만 보면 알기 어렵습니다. 쓸 기간의 요금을 모두 더해 비교하세요. 통신사 구매는 높은 요금제를 몇 달 유지하는 조건이 붙기도 합니다. 조건이 끝난 뒤의 요금까지 넣어 계산하면 차이가 보입니다.",
+   "keywords": "자급제 통신사 약정 어디가 싼 폰 구매 총액",
+   "category": "phone",
+   "links": [
+    "스마트초이스",
+    "이동전화 단말기 자급제"
+   ]
+  },
+  {
+   "question": "알뜰폰으로 옮겨도 번호가 그대로인가요?",
+   "answer": "번호이동으로 신청하면 쓰던 번호를 유지합니다. 옮기기 전에 남은 약정의 위약금, 가족 결합 할인, 단말기 할부금을 확인하세요. 기존 통신사를 먼저 해지하면 번호를 잃을 수 있습니다.",
+   "keywords": "알뜰폰 번호이동 번호 그대로 유지 옮기",
+   "category": "phone",
+   "links": [
+    "알뜰폰허브",
+    "스마트초이스"
+   ]
+  },
+  {
+   "question": "휴대폰을 잃어버리면 무엇부터 하나요?",
+   "answer": "다른 기기에서 삼성이나 애플의 기기 찾기를 열어 위치를 보고 잠급니다. 그다음 통신사에 분실 신고를 해 사용을 멈추고, 결제 앱과 카드도 정지하세요. 습득물은 경찰민원24에서 찾아볼 수 있습니다.",
+   "keywords": "휴대폰 분실 잃어버렸 도난 정지 위치 추적",
+   "category": "phone",
+   "links": [
+    "경찰민원24 유실물",
+    "핸드폰찾기콜센터"
+   ]
+  },
+  {
+   "question": "개인정보가 든 파일을 올려도 되나요?",
+   "answer": "신분증, 계약서, 급여 자료는 올리지 않는 편이 좋습니다. 온라인 변환은 파일을 그 회사의 서버로 보냅니다. 이런 파일은 컴퓨터에 설치하는 프로그램이나 문서 프로그램의 PDF 저장 기능으로 바꾸세요.",
+   "keywords": "파일 변환 개인정보 올려도 안전 신분증 계약서 업로드 서버",
+   "category": "file-tools",
+   "links": [
+    "한컴오피스 웹",
+    "Microsoft 365 온라인"
+   ]
+  },
+  {
+   "question": "변환했더니 글자가 깨졌습니다.",
+   "answer": "받는 쪽에 같은 글꼴이 없을 때 생깁니다. 원본을 저장할 때 글꼴 포함을 켜거나 PDF로 바꿔 보내세요. 한글 문서는 한컴오피스나 한컴독스에서 PDF로 저장한 뒤 변환하면 덜 어긋납니다.",
+   "keywords": "파일 변환 글자 깨짐 글꼴 폰트 깨져 한글 hwp",
+   "category": "file-tools",
+   "links": [
+    "한컴오피스 웹"
+   ]
+  },
+  {
+   "question": "파일이 커서 올라가지 않습니다.",
+   "answer": "무료 이용에는 파일 크기나 하루 횟수 제한이 있습니다. PDF는 나누기로 쪽을 쪼개고, 그림이 많은 문서는 압축을 먼저 해 보세요. 메일로 보낼 파일이라면 클라우드 링크로 보내는 방법도 있습니다.",
+   "keywords": "파일 용량 커서 안 올라가 업로드 제한 초과",
+   "category": "file-tools",
+   "links": [
+    "TinyPNG",
+    "iLovePDF",
+    "Google 드라이브"
+   ]
+  },
+  {
+   "question": "같은 일을 두고 기사마다 말이 다릅니다.",
+   "answer": "먼저 나온 속보는 나중에 고쳐지는 일이 많습니다. 기사의 수정 시각을 보고, 정부 발표나 판결처럼 원문이 있는 일은 원문을 찾아보세요. 성향이 다른 매체 두 곳을 함께 보면 빠진 사실이 보입니다.",
+   "keywords": "기사 마다 내용 달라 속보 오보 사실 확인",
+   "category": "news",
+   "links": [
+    "연합뉴스",
+    "YTN"
+   ]
+  },
+  {
+   "question": "유료 기사는 어떻게 표시하나요?",
+   "answer": "일부 유료라고 적힌 곳은 기사 일부를 구독자에게만 보여 줍니다. 회원가입만 하면 보이는 기사도 있습니다. 같은 발표를 다룬 무료 기사가 있는지 통신사 뉴스에서 먼저 찾아보세요.",
+   "keywords": "유료 기사 구독 전문 안 보여 로그인",
+   "category": "news",
+   "links": [
+    "연합뉴스",
+    "YTN"
+   ]
+  },
+  {
+   "question": "경제 지표의 원래 숫자는 어디에 있나요?",
+   "answer": "금리와 물가, 환율은 한국은행 경제통계시스템에, 인구와 고용은 국가통계포털에 있습니다. 기사에 적힌 증가율이 지난달과 견준 것인지 지난해 같은 달과 견준 것인지 확인하세요.",
+   "keywords": "경제 지표 통계 물가 금리 원자료 출처 증가율",
+   "category": "news",
+   "links": [
+    "한국은행 경제통계 ECOS"
+   ]
+  }
+ ],
+ "bundles": [
+  {
+   "title": "전월세 계약할 때",
+   "keywords": "전세 월세 계약 보증금 전세사기 예방법 집 구하기 확정일자",
+   "prepare": "신분증, 임대차계약서, 계약금 이체 내역",
+   "steps": [
+    {
+     "step": "시세부터 확인",
+     "why": "주변보다 유난히 싸거나 비싼 집을 먼저 걸러야 뒤 단계가 헛되지 않습니다.",
+     "links": [
+      "국토교통부 실거래가 공개시스템",
+      "네이버 부동산"
+     ],
+     "need": "주소, 전용면적"
+    },
+    {
+     "step": "매물 찾기",
+     "why": "같은 집이 여러 곳에 다른 값으로 올라오기도 하니 두 곳 이상에서 봅니다.",
+     "links": [
+      "직방",
+      "다방"
+     ],
+     "need": "원하는 지역과 예산"
+    },
+    {
+     "step": "등기 확인",
+     "why": "집주인이 맞는지, 근저당이 얼마인지 여기서 드러납니다. 계약 직전과 잔금 날에 다시 떼어 봅니다.",
+     "links": [
+      "인터넷등기소"
+     ],
+     "need": "정확한 주소, 수수료"
+    },
+    {
+     "step": "보증 가입 되는지 확인",
+     "why": "보증금을 못 돌려받을 때를 대비합니다. 가입이 안 되는 집인지 계약 전에 알아야 합니다.",
+     "links": [
+      "주택도시보증공사 HUG"
+     ],
+     "need": "주소, 보증금 액수"
+    },
+    {
+     "step": "임대차 신고",
+     "why": "보증금 6천만 원 또는 월세 30만 원을 넘으면 계약일부터 30일 안에 신고합니다. 지역에 따라 예외가 있습니다.",
+     "links": [
+      "정부24",
+      "찾기쉬운 생활법령정보"
+     ],
+     "need": "임대차계약서"
+    },
+    {
+     "step": "전입신고와 확정일자",
+     "why": "신고 기한은 이사한 날부터 14일이지만, 보증금을 지키려면 이사 당일에 하는 편이 안전합니다.",
+     "links": [
+      "정부24"
+     ],
+     "need": "임대차계약서, 본인 인증"
+    }
+   ]
+  },
+  {
+   "title": "이사할 때",
+   "keywords": "이사 준비 전입 주소 이전 집 옮기기",
+   "prepare": "신분증, 본인 인증 수단",
+   "steps": [
+    {
+     "step": "전입신고",
+     "why": "이사한 날부터 14일 안에 해야 합니다. 뒤에 나오는 주소 변경의 기준이 됩니다.",
+     "links": [
+      "정부24"
+     ],
+     "need": "새 주소, 본인 인증"
+    },
+    {
+     "step": "자동이체 정리",
+     "why": "옛집 관리비와 공과금이 계속 빠져나가지 않게 막습니다.",
+     "links": [
+      "금융결제원 계좌정보통합관리서비스"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "지방세 주소 확인",
+     "why": "재산세와 자동차세 고지서가 옛집으로 가지 않는지 봅니다.",
+     "links": [
+      "위택스"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "안 쓰는 물건 처분",
+     "why": "부피 큰 가구는 받을 사람을 찾는 데 시간이 걸려 이사 전에 올립니다.",
+     "links": [
+      "당근",
+      "번개장터"
+     ],
+     "need": "물건 사진, 치수"
+    },
+    {
+     "step": "새집 가구 보기",
+     "why": "방 치수를 잰 뒤에 고르면 반품할 일이 줄어듭니다.",
+     "links": [
+      "오늘의집"
+     ],
+     "need": "방과 문 치수"
+    }
+   ]
+  },
+  {
+   "title": "연말정산",
+   "keywords": "13월의 월급 소득공제 세액공제 간소화 환급",
+   "prepare": "본인 인증 수단, 회사 제출 마감일",
+   "steps": [
+    {
+     "step": "일괄제공 동의",
+     "why": "회사가 일괄제공을 신청했다면 홈택스에서 동의만 하면 됩니다. 2026년 귀속분 동의 기한은 2027년 1월 19일입니다.",
+     "links": [
+      "홈택스"
+     ],
+     "need": "회사에 이용 여부 확인"
+    },
+    {
+     "step": "간소화 자료 확인",
+     "why": "2026년 귀속분은 2027년 1월 15일에 열립니다. 추가 자료가 반영되는 20일 이후에 받으면 다시 받을 일이 줄어듭니다.",
+     "links": [
+      "홈택스"
+     ],
+     "need": "본인 인증, 부양가족 자료 제공 동의"
+    },
+    {
+     "step": "빠진 자료 챙기기",
+     "why": "안경, 교복, 월세처럼 자동으로 잡히지 않는 항목은 직접 내야 공제됩니다.",
+     "links": [
+      "홈택스"
+     ],
+     "need": "영수증, 월세 계약서와 이체 내역"
+    },
+    {
+     "step": "등본 떼기",
+     "why": "부양가족이나 월세 공제에 주소 확인이 필요할 때 씁니다.",
+     "links": [
+      "정부24"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "서류 하나로 합치기",
+     "why": "여러 파일을 한 PDF로 묶으면 제출과 보관이 쉽습니다. 주민번호가 든 파일은 설치형 프로그램으로 합치는 편이 안전합니다.",
+     "links": [
+      "PDF24 Tools"
+     ],
+     "need": "합칠 PDF 파일"
+    }
+   ]
+  },
+  {
+   "title": "명절에 내려갈 때",
+   "keywords": "명절 설날 추석 귀성 귀경 고향 기차표 버스표 연휴",
+   "prepare": "예매 계정, 결제 수단",
+   "steps": [
+    {
+     "step": "기차표 예매",
+     "why": "명절 승차권은 예매일이 따로 정해집니다. 통합회원이 아니면 미리 가입해 둡니다.",
+     "links": [
+      "코레일 KTX"
+     ],
+     "need": "통합회원 계정"
+    },
+    {
+     "step": "버스표 확인",
+     "why": "기차가 매진이어도 임시 버스가 늘어나는 구간이 있습니다.",
+     "links": [
+      "고속버스통합예매",
+      "시외버스 티머니"
+     ],
+     "need": "출발지와 도착지"
+    },
+    {
+     "step": "길 막히는 시간 피하기",
+     "why": "출발 전에 구간별 소요 시간을 보면 한두 시간 차이로 크게 달라집니다.",
+     "links": [
+      "로드플러스 고속도로 교통정보"
+     ],
+     "need": "출발지와 도착지"
+    },
+    {
+     "step": "날씨 확인",
+     "why": "눈과 비 예보에 따라 출발 시간과 차량 준비가 달라집니다.",
+     "links": [
+      "기상청 날씨누리"
+     ],
+     "need": "경유 지역"
+    },
+    {
+     "step": "연휴에 문 연 병원 알아두기",
+     "why": "고향에서 갑자기 아플 때 찾는 시간을 줄입니다.",
+     "links": [
+      "응급의료포털 E-Gen"
+     ],
+     "need": "머무는 지역"
+    }
+   ]
+  },
+  {
+   "title": "첫 해외여행",
+   "keywords": "해외여행 여권 준비 외국",
+   "prepare": "여권, 해외 결제 카드",
+   "steps": [
+    {
+     "step": "여권 확인",
+     "why": "유효기간이 짧으면 입국을 거절하는 나라가 있어 항공권보다 먼저 봅니다.",
+     "links": [
+      "외교부 여권안내"
+     ],
+     "need": "여권, 여권 사진 파일"
+    },
+    {
+     "step": "여행경보와 입국 조건",
+     "why": "예약한 뒤에 경보가 높은 지역임을 알면 취소 수수료가 듭니다.",
+     "links": [
+      "외교부 해외안전여행"
+     ],
+     "need": "여행할 나라와 도시"
+    },
+    {
+     "step": "항공권 비교",
+     "why": "날짜를 하루 이틀 옮겨 보며 비교한 뒤 항공사 공식 가격과 맞춰 봅니다.",
+     "links": [
+      "스카이스캐너",
+      "네이버 항공권",
+      "대한항공"
+     ],
+     "need": "여권의 영문 이름"
+    },
+    {
+     "step": "숙소 예약",
+     "why": "무료 취소 기한이 있는지 보고, 비행기 도착 시간에 맞춰 고릅니다.",
+     "links": [
+      "부킹닷컴",
+      "아고다"
+     ],
+     "need": "도착과 출발 시간"
+    },
+    {
+     "step": "환율 보기",
+     "why": "환전 시점과 카드 사용 비중을 정하는 기준이 됩니다.",
+     "links": [
+      "Investing.com",
+      "하나은행"
+     ],
+     "need": "예상 경비"
+    },
+    {
+     "step": "출발 당일 확인",
+     "why": "터미널과 지연 여부, 혼잡도를 집에서 나서기 전에 봅니다.",
+     "links": [
+      "인천국제공항"
+     ],
+     "need": "항공편 번호"
+    }
+   ]
+  },
+  {
+   "title": "국내 여행 갈 때",
+   "keywords": "국내여행 여행지 숙소 가볼만한곳 주말 여행",
+   "prepare": "신분증, 예약 확인서",
+   "steps": [
+    {
+     "step": "갈 곳 정하기",
+     "why": "축제와 휴관일을 먼저 보면 헛걸음을 피할 수 있습니다.",
+     "links": [
+      "한국관광공사 VisitKorea"
+     ],
+     "need": "날짜, 동행 인원"
+    },
+    {
+     "step": "이동 수단 예매",
+     "why": "주말과 연휴 표는 숙소보다 먼저 떨어지는 일이 많습니다.",
+     "links": [
+      "코레일 KTX",
+      "고속버스통합예매"
+     ],
+     "need": "출발지와 도착지"
+    },
+    {
+     "step": "숙소 예약",
+     "why": "같은 방도 곳마다 값과 취소 조건이 다릅니다.",
+     "links": [
+      "야놀자",
+      "여기어때"
+     ],
+     "need": "체크인 시간, 인원"
+    },
+    {
+     "step": "날씨 확인",
+     "why": "야외 일정과 실내 일정을 바꿀지 전날 정합니다.",
+     "links": [
+      "기상청 날씨누리"
+     ],
+     "need": "여행 지역"
+    }
+   ]
+  },
+  {
+   "title": "취업 준비",
+   "keywords": "취업 구직 채용 이직 자소서 이력서 면접 신입 공채",
+   "prepare": "이력서, 자격증, 경력 증빙",
+   "steps": [
+    {
+     "step": "구직 등록과 지원 제도 확인",
+     "why": "훈련비와 취업 지원금은 신청해야 받을 수 있어 가장 먼저 확인합니다.",
+     "links": [
+      "고용24"
+     ],
+     "need": "본인 인증, 이력"
+    },
+    {
+     "step": "채용 공고 모으기",
+     "why": "민간과 공공은 공고가 올라오는 곳이 다릅니다.",
+     "links": [
+      "잡코리아",
+      "사람인",
+      "잡알리오"
+     ],
+     "need": "희망 직무와 지역"
+    },
+    {
+     "step": "회사 살펴보기",
+     "why": "사업보고서에서 매출과 직원 수, 평균 급여를 직접 확인합니다.",
+     "links": [
+      "금융감독원 전자공시 DART"
+     ],
+     "need": "회사의 정식 이름"
+    },
+    {
+     "step": "자격증 일정 확인",
+     "why": "원서 접수 기간이 짧아 지원 시기와 맞춰 두어야 합니다.",
+     "links": [
+      "큐넷"
+     ],
+     "need": "증명사진, 응시 자격 서류"
+    },
+    {
+     "step": "자기소개서 다듬기",
+     "why": "초안은 직접 쓰고 문장 점검에 씁니다. 사실이 아닌 경력이 섞이지 않았는지 확인합니다.",
+     "links": [
+      "ChatGPT",
+      "Claude"
+     ],
+     "need": "직접 쓴 초안"
+    },
+    {
+     "step": "제출 파일 정리",
+     "why": "지원 양식에 맞춰 PDF 하나로 묶습니다.",
+     "links": [
+      "PDF24 Tools"
+     ],
+     "need": "이력서, 증명서 파일"
+    }
+   ]
+  },
+  {
+   "title": "회사 그만둘 때",
+   "keywords": "퇴사 퇴직 실업급여 이직 건강보험 국민연금",
+   "prepare": "퇴사일, 이직확인서 처리 여부",
+   "steps": [
+    {
+     "step": "실업급여 대상인지 확인",
+     "why": "퇴사 사유에 따라 갈립니다. 회사가 이직확인서를 처리했는지도 여기서 봅니다.",
+     "links": [
+      "고용24"
+     ],
+     "need": "퇴사 사유, 본인 인증"
+    },
+    {
+     "step": "구직 등록과 수급 신청",
+     "why": "원칙적으로 퇴사 다음 날부터 12개월 안에 받아야 해서 늦게 신청하면 받을 수 있는 날이 줄어듭니다.",
+     "links": [
+      "고용24"
+     ],
+     "need": "신분증, 이력서"
+    },
+    {
+     "step": "건강보험 확인",
+     "why": "지역가입자로 바뀌면 보험료가 오를 수 있습니다. 임의계속가입에는 신청 기한이 있습니다.",
+     "links": [
+      "국민건강보험공단"
+     ],
+     "need": "첫 지역보험료 고지서"
+    },
+    {
+     "step": "국민연금 확인",
+     "why": "소득이 없으면 납부예외를 신청할 수 있습니다. 구직급여를 받는 동안의 지원 제도도 함께 봅니다.",
+     "links": [
+      "국민연금공단"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "세금 확인",
+     "why": "연말에 재직 중이 아니면 이듬해 5월에 직접 신고해 돌려받을 세금이 있을 수 있습니다.",
+     "links": [
+      "홈택스"
+     ],
+     "need": "원천징수영수증"
+    }
+   ]
+  },
+  {
+   "title": "임신과 출산, 육아",
+   "keywords": "임신 출산 육아 아기 출생신고 부모급여 어린이집 신생아",
+   "prepare": "신분증, 국민행복카드, 출생증명서",
+   "steps": [
+    {
+     "step": "임신 정보와 지원 확인",
+     "why": "검진과 바우처처럼 임신 중에 신청하는 것부터 봅니다.",
+     "links": [
+      "아이사랑",
+      "복지로"
+     ],
+     "need": "임신확인서"
+    },
+    {
+     "step": "출생신고",
+     "why": "태어난 날부터 1개월 안에 해야 합니다. 이후 신청의 바탕이 됩니다.",
+     "links": [
+      "정부24"
+     ],
+     "need": "출생증명서, 부모 신분증"
+    },
+    {
+     "step": "출산 지원 한 번에 신청",
+     "why": "부모급여와 아동수당은 출생일을 포함해 60일 안에 신청해야 태어난 달 몫부터 받습니다.",
+     "links": [
+      "정부24",
+      "복지로"
+     ],
+     "need": "부모 명의 계좌"
+    },
+    {
+     "step": "예방접종 일정",
+     "why": "접종 시기를 놓치지 않게 일정과 가까운 기관을 확인합니다.",
+     "links": [
+      "예방접종도우미"
+     ],
+     "need": "아기 주민등록번호"
+    },
+    {
+     "step": "어린이집 대기 신청",
+     "why": "대기가 긴 곳이 있어 이용 시기보다 앞서 신청합니다.",
+     "links": [
+      "아이사랑"
+     ],
+     "need": "희망 어린이집, 입소 시기"
+    }
+   ]
+  },
+  {
+   "title": "아플 때 병원 찾기",
+   "keywords": "병원 약국 응급실 아파요 야간 진료 휴일 주말 문 여는 열나요 병원비",
+   "prepare": "신분증, 먹는 약 목록",
+   "steps": [
+    {
+     "step": "위급하면 119",
+     "why": "의식이 흐리거나 숨쉬기 어렵거나 가슴이 아프면 검색하지 말고 바로 전화합니다. 상담과 이송을 함께 받을 수 있습니다.",
+     "links": [
+      "응급의료포털 E-Gen"
+     ],
+     "need": "현재 위치"
+    },
+    {
+     "step": "지금 여는 곳 찾기",
+     "why": "밤과 휴일에는 운영 시간이 자주 바뀌니 출발 전에 전화로 확인합니다.",
+     "links": [
+      "응급의료포털 E-Gen"
+     ],
+     "need": "현재 위치"
+    },
+    {
+     "step": "병원 정보 보기",
+     "why": "진료 과목과 위치를 비교합니다.",
+     "links": [
+      "건강보험심사평가원"
+     ],
+     "need": "지역, 진료 과목"
+    },
+    {
+     "step": "진료비 확인",
+     "why": "비급여로 낸 돈이 맞는지 확인을 요청할 수 있습니다.",
+     "links": [
+      "건강보험심사평가원"
+     ],
+     "need": "진료비 영수증"
+    },
+    {
+     "step": "검진 대상 확인",
+     "why": "무료 국가검진을 놓치지 않습니다.",
+     "links": [
+      "국민건강보험공단"
+     ],
+     "need": "본인 인증"
+    }
+   ]
+  },
+  {
+   "title": "휴대폰을 잃어버렸을 때",
+   "keywords": "핸드폰 분실 휴대폰 분실 잃어버린 폰 도난 폰 찾기",
+   "prepare": "다른 휴대폰이나 PC, 계정 비밀번호",
+   "steps": [
+    {
+     "step": "위치 찾기와 원격 잠금",
+     "why": "전원이 꺼지기 전에 해야 합니다. 아이폰은 나의 찾기, 갤럭시는 삼성 계정의 위치 찾기를 씁니다.",
+     "links": [
+      "Apple 대한민국",
+      "삼성전자"
+     ],
+     "need": "기기에 쓰던 계정"
+    },
+    {
+     "step": "통신사에 분실 신고",
+     "why": "발신을 막아 요금과 소액결제 피해를 줄입니다.",
+     "links": [
+      "SK텔레콤",
+      "KT",
+      "LG유플러스"
+     ],
+     "need": "가입자 본인 확인"
+    },
+    {
+     "step": "습득물 조회",
+     "why": "우체국과 경찰서로 들어온 휴대폰을 찾아봅니다.",
+     "links": [
+      "핸드폰찾기콜센터",
+      "경찰민원24 유실물"
+     ],
+     "need": "모델명, 잃어버린 곳과 날짜"
+    },
+    {
+     "step": "명의도용 확인",
+     "why": "폰에 신분증 사진이 있었다면 새 개통을 막아 둡니다.",
+     "links": [
+      "엠세이퍼"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "금융 계좌 점검",
+     "why": "모르는 이체가 있는지 보고, 있으면 은행에 바로 전화합니다.",
+     "links": [
+      "금융결제원 계좌정보통합관리서비스"
+     ],
+     "need": "본인 인증"
+    }
+   ]
+  },
+  {
+   "title": "지갑을 잃어버렸을 때",
+   "keywords": "지갑 분실 신분증 분실 카드 분실 가방 유실물 두고 내린",
+   "prepare": "분실 시각과 장소",
+   "steps": [
+    {
+     "step": "카드 정지",
+     "why": "가장 먼저 합니다. 한 카드사에 신고하면서 다른 카드까지 함께 신고할 수 있는지 물어보세요.",
+     "links": [
+      "신한카드",
+      "삼성카드",
+      "현대카드"
+     ],
+     "need": "카드사 고객센터 번호"
+    },
+    {
+     "step": "신분증 분실 신고",
+     "why": "주민등록증을 다른 사람이 쓰지 못하게 막습니다.",
+     "links": [
+      "정부24"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "유실물 조회",
+     "why": "지갑은 며칠 뒤에 들어오기도 하니 일주일은 다시 검색합니다.",
+     "links": [
+      "경찰민원24 유실물"
+     ],
+     "need": "색상, 특징, 장소"
+    },
+    {
+     "step": "명의도용 막기",
+     "why": "신분증이 함께 사라졌다면 휴대폰 개통을 제한합니다.",
+     "links": [
+      "엠세이퍼"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "개인정보 노출 등록",
+     "why": "새 계좌 개설과 카드 발급을 더 까다롭게 확인하도록 등록합니다.",
+     "links": [
+      "금융감독원 금융소비자 정보포털 파인"
+     ],
+     "need": "본인 인증"
+    }
+   ]
+  },
+  {
+   "title": "금융 사기를 당했을 때",
+   "keywords": "보이스피싱 스미싱 사기 당했어요 송금 계좌이체 피싱 지급정지",
+   "prepare": "송금 내역, 상대 번호와 문자",
+   "steps": [
+    {
+     "step": "전화부터",
+     "why": "돈을 보냈다면 112와 은행 고객센터에 지급정지를 요청합니다. 사이트를 여는 것보다 먼저입니다.",
+     "links": [
+      "피싱안심SOS"
+     ],
+     "need": "송금한 계좌와 시각"
+    },
+    {
+     "step": "악성 앱 차단",
+     "why": "모르는 앱을 깔았다면 비행기 모드로 바꾸고 다른 전화로 신고합니다. 전화를 가로채는 앱이 있습니다.",
+     "links": [
+      "피싱안심SOS"
+     ],
+     "need": "다른 휴대폰"
+    },
+    {
+     "step": "내 계좌 한꺼번에 막기",
+     "why": "다른 계좌로 피해가 번지는 것을 막습니다.",
+     "links": [
+      "금융결제원 계좌정보통합관리서비스"
+     ],
+     "need": "다른 휴대폰이나 PC"
+    },
+    {
+     "step": "개인정보 노출 등록",
+     "why": "새 계좌와 카드가 만들어지는 것을 막습니다.",
+     "links": [
+      "금융감독원 금융소비자 정보포털 파인"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "휴대폰 개통 막기",
+     "why": "내 이름으로 새 번호가 열렸는지 보고 제한을 겁니다.",
+     "links": [
+      "엠세이퍼"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "법률 도움",
+     "why": "피해금을 돌려받는 절차가 막힐 때 상담합니다. 전화는 132입니다.",
+     "links": [
+      "대한법률구조공단"
+     ],
+     "need": "신고 접수 서류"
+    }
+   ]
+  },
+  {
+   "title": "과태료와 범칙금",
+   "keywords": "과태료 범칙금 과속 주차위반 신호위반 딱지 벌점 단속",
+   "prepare": "차량 번호, 본인 인증",
+   "steps": [
+    {
+     "step": "단속 내역 조회",
+     "why": "문자 속 주소를 누르지 말고 직접 접속합니다. 사칭 문자가 많습니다.",
+     "links": [
+      "경찰청 교통민원24 이파인"
+     ],
+     "need": "본인 인증"
+    },
+    {
+     "step": "주정차 위반 확인",
+     "why": "주정차는 지방자치단체가 부과해 조회하는 곳이 다릅니다.",
+     "links": [
+      "위택스"
+     ],
+     "need": "차량 번호"
+    },
+    {
+     "step": "납부 전에 비교",
+     "why": "과태료와 범칙금은 벌점 여부가 다릅니다. 고지서의 기한과 감경 조건을 확인합니다.",
+     "links": [
+      "찾기쉬운 생활법령정보"
+     ],
+     "need": "고지서"
+    }
+   ]
+  },
+  {
+   "title": "중고폰 살 때",
+   "keywords": "중고폰 중고 휴대폰 imei 분실폰 구매",
+   "prepare": "판매자 정보, IMEI 번호",
+   "steps": [
+    {
+     "step": "적정 가격 확인",
+     "why": "새 제품 가격을 알아야 중고 값이 싼지 판단할 수 있습니다.",
+     "links": [
+      "다나와",
+      "에누리 가격비교"
+     ],
+     "need": "모델명, 용량"
+    },
+    {
+     "step": "성능 비교",
+     "why": "출시 연도와 배터리, 지원 통신망을 비교합니다.",
+     "links": [
+      "GSMArena"
+     ],
+     "need": "비교할 모델"
+    },
+    {
+     "step": "매물 찾기",
+     "why": "직접 만나 켜 보고 살 수 있는 곳부터 봅니다.",
+     "links": [
+      "당근",
+      "번개장터"
+     ],
+     "need": "원하는 모델"
+    },
+    {
+     "step": "도난 여부 조회",
+     "why": "돈을 보내기 전에 합니다. 분실 신고된 폰은 개통이 막힙니다.",
+     "links": [
+      "이동전화 단말기 자급제"
+     ],
+     "need": "IMEI 번호(*#06#)"
+    },
+    {
+     "step": "요금제 고르기",
+     "why": "약정 없이 쓰므로 알뜰폰 요금과 비교합니다.",
+     "links": [
+      "알뜰폰허브",
+      "스마트초이스"
+     ],
+     "need": "한 달 데이터 사용량"
+    }
+   ]
+  },
+  {
+   "title": "유튜브 시작",
+   "keywords": "유튜브 영상 제작 채널 쇼츠 크리에이터",
+   "prepare": "채널 주제, 촬영 기기",
+   "steps": [
+    {
+     "step": "대본 쓰기",
+     "why": "찍기 전에 말할 순서를 정해 두면 다시 찍는 횟수가 줄어듭니다.",
+     "links": [
+      "ChatGPT",
+      "Claude"
+     ],
+     "need": "주제, 영상 길이"
+    },
+    {
+     "step": "목소리 만들기",
+     "why": "직접 녹음하지 않을 때만 씁니다. 상업 이용 조건은 요금제마다 다릅니다.",
+     "links": [
+      "ElevenLabs"
+     ],
+     "need": "대본"
+    },
+    {
+     "step": "배경음악",
+     "why": "무료 요금제로 만든 곡은 수익 창출에 쓰지 못할 수 있어 약관을 확인합니다.",
+     "links": [
+      "Suno"
+     ],
+     "need": "분위기, 길이"
+    },
+    {
+     "step": "장면 만들기",
+     "why": "부족한 화면만 채웁니다. 실제처럼 보이는 AI 영상은 유튜브에 표시해야 할 수 있습니다.",
+     "links": [
+      "Runway"
+     ],
+     "need": "참고 이미지"
+    },
+    {
+     "step": "썸네일",
+     "why": "제목과 함께 읽히는지 작은 크기로 줄여 봅니다.",
+     "links": [
+      "Canva"
+     ],
+     "need": "영상의 한 장면"
+    }
+   ]
+  },
+  {
+   "title": "가게 차릴 때",
+   "keywords": "창업 가게 개업 자영업 소상공인 사업자등록 식당 카페",
+   "prepare": "사업 계획, 임대차계약서",
+   "steps": [
+    {
+     "step": "지원사업 확인",
+     "why": "사업자 등록 전에만 신청할 수 있는 사업이 있어 가장 먼저 봅니다.",
+     "links": [
+      "K-Startup 창업지원포털",
+      "소상공인시장진흥공단"
+     ],
+     "need": "업종, 예정 지역"
+    },
+    {
+     "step": "상가 계약 전 확인",
+     "why": "건물 용도가 업종과 맞지 않으면 영업 허가를 받지 못할 수 있습니다.",
+     "links": [
+      "정부24",
+      "인터넷등기소"
+     ],
+     "need": "상가 주소"
+    },
+    {
+     "step": "사업자 등록",
+     "why": "사업을 시작한 날부터 20일 안에 신청합니다.",
+     "links": [
+      "홈택스"
+     ],
+     "need": "임대차계약서, 필요하면 허가증"
+    },
+    {
+     "step": "정책자금 알아보기",
+     "why": "시중 대출보다 조건이 나은 자금이 있는지 비교합니다.",
+     "links": [
+      "소상공인시장진흥공단",
+      "IBK기업은행"
+     ],
+     "need": "사업자등록증, 매출 자료"
+    },
+    {
+     "step": "전단지와 간판 시안",
+     "why": "시안을 미리 만들어 가면 제작 상담이 빨라집니다.",
+     "links": [
+      "Canva"
+     ],
+     "need": "상호, 연락처"
+    }
+   ]
+  },
+  {
+   "title": "주식 처음",
+   "keywords": "주식 시작 초보 투자 증권 계좌",
+   "prepare": "투자할 여윳돈의 한도",
+   "steps": [
+    {
+     "step": "시세와 용어 익히기",
+     "why": "돈을 넣기 전에 화면 보는 법부터 익힙니다.",
+     "links": [
+      "네이버페이 증권"
+     ],
+     "need": "관심 있는 회사"
+    },
+    {
+     "step": "회사 살펴보기",
+     "why": "소문 대신 회사가 직접 낸 보고서를 읽습니다.",
+     "links": [
+      "금융감독원 전자공시 DART"
+     ],
+     "need": "회사의 정식 이름"
+    },
+    {
+     "step": "증권사 비교",
+     "why": "수수료와 환전 비용이 달라 한 곳만 보고 정하지 않습니다.",
+     "links": [
+      "금융투자협회",
+      "키움증권",
+      "토스증권"
+     ],
+     "need": "주로 살 상품"
+    },
+    {
+     "step": "배당 확인",
+     "why": "배당 기준일이 지나고 사면 이번 배당은 받지 못합니다.",
+     "links": [
+      "한국예탁결제원 SEIBro"
+     ],
+     "need": "종목 이름"
+    },
+    {
+     "step": "사기 업체 피하기",
+     "why": "수익을 보장한다는 권유는 등록된 업체인지 먼저 확인합니다.",
+     "links": [
+      "금융감독원 금융소비자 정보포털 파인"
+     ],
+     "need": "업체 이름"
+    }
+   ]
+  },
+  {
+   "title": "부모님 노후 챙기기",
+   "keywords": "부모님 노후 효도 연금 요양 치매 돌봄 어르신",
+   "prepare": "부모님 신분증, 위임이 필요한지 확인",
+   "steps": [
+    {
+     "step": "연금 확인",
+     "why": "예상 수령액을 알아야 나머지 지원을 가늠할 수 있습니다.",
+     "links": [
+      "국민연금공단"
+     ],
+     "need": "부모님 본인 인증"
+    },
+    {
+     "step": "받을 수 있는 복지 확인",
+     "why": "기초연금처럼 신청해야 나오는 지원이 많습니다.",
+     "links": [
+      "복지로"
+     ],
+     "need": "소득과 재산 정보"
+    },
+    {
+     "step": "건강검진 예약",
+     "why": "올해 대상인지, 어떤 검사가 무료인지 봅니다.",
+     "links": [
+      "국민건강보험공단"
+     ],
+     "need": "부모님 본인 인증"
+    },
+    {
+     "step": "예방접종 확인",
+     "why": "나이에 따라 무료인 접종이 있습니다.",
+     "links": [
+      "예방접종도우미"
+     ],
+     "need": "생년월일"
+    },
+    {
+     "step": "요양 등급 신청",
+     "why": "거동이 불편해지면 등급을 받아야 방문 요양 등을 이용할 수 있습니다.",
+     "links": [
+      "노인장기요양보험"
+     ],
+     "need": "신청서, 의사소견서 안내"
+    }
+   ]
+  }
+ ],
+ "prompts": [
+  {
+   "title": "블로그 글 초안",
+   "category": "글쓰기"
+  },
+  {
+   "title": "긴 글 3줄 요약",
+   "category": "글쓰기"
+  },
+  {
+   "title": "어색한 문장 다듬기",
+   "category": "글쓰기"
+  },
+  {
+   "title": "자연스러운 번역",
+   "category": "번역·언어"
+  },
+  {
+   "title": "외국어 댓글·메시지 답장",
+   "category": "번역·언어"
+  },
+  {
+   "title": "상품 설명문",
+   "category": "마케팅·판매"
+  },
+  {
+   "title": "SNS 홍보 글",
+   "category": "마케팅·판매"
+  },
+  {
+   "title": "쇼츠 제목 뽑기",
+   "category": "유튜브·영상"
+  },
+  {
+   "title": "쇼츠 대본 (30초)",
+   "category": "유튜브·영상"
+  },
+  {
+   "title": "회의 메모 정리",
+   "category": "일·업무"
+  },
+  {
+   "title": "엑셀 수식 만들기",
+   "category": "일·업무"
+  },
+  {
+   "title": "코드 오류 찾기",
+   "category": "일·업무"
+  }
+ ],
+ "md": [
+  {
+   "title": "AGENTS.md 기본형",
+   "description": "프로젝트 목적, 작업 규칙, 금지 사항을 에이전트에게 알려주는 지시 파일"
+  },
+  {
+   "title": "글쓰기 스타일 파일",
+   "description": "글투와 문장 구조를 고정하는 스타일 규칙"
+  },
+  {
+   "title": "코드 작업 규칙 파일",
+   "description": "코딩 에이전트의 작업 범위와 확인 절차"
+  },
+  {
+   "title": "쇼츠 제작 체크 파일",
+   "description": "영상 제작 전후에 확인할 점검 항목"
+  },
+  {
+   "title": "회의 정리 양식",
+   "description": "회의 기록을 같은 형식으로 정리하는 양식"
+  },
+  {
+   "title": "내보내기 전 검수 파일",
+   "description": "공개하기 전 점검할 체크리스트"
+  }
+ ]
+}

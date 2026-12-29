@@ -1,0 +1,4 @@
+{{- $here := .RelPermalink -}}
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="w"><div class="bar"><a class="logo" href="/">비밀링크</a><nav aria-label="모음과 소개">{{ range slice (slice "/prompts/" "프롬프트 모음") (slice "/ai-md/" "AI md 모음") (slice "/about/" "소개") }}<a href="{{ index . 0 }}"{{ if eq (index . 0) $here }} aria-current="page"{{ end }}>{{ index . 1 }}</a>{{ end }}</nav></div>
+<nav class="ten" aria-label="분야"><details><summary>분야 10개</summary><ul>{{ range site.Data.bimil_guide }}{{ $u := printf "/%s/" .id }}<li><a href="{{ $u }}"{{ if eq $u $here }} aria-current="page"{{ end }}>{{ .nav }}</a></li>{{ end }}</ul></details></nav></div></header>
