@@ -3,12 +3,13 @@
 {{- if $g.id }}{{ $desc = printf "%s. %s에서 할 수 있는 일, 쓰는 상황, 대표 작업과 주의할 점을 사이트 목록과 함께 정리했습니다." $g.short $g.name }}{{ end -}}
 {{- $css := resources.Get "bimil/site.css" | minify | fingerprint -}}
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{{ if .IsHome }}비밀링크 | 하려는 일로 찾는 사이트 모음{{ else }}{{ .Title }} | 비밀링크{{ end }}</title>
+{{ $title := printf "%s | 비밀링크" .Title }}{{ if .IsHome }}{{ $title = "비밀링크 | 하려는 일로 찾는 사이트 모음" }}{{ end }}<title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
 <meta name="theme-color" content="#0d1524">
-<link rel="canonical" href="{{ .Permalink }}"><link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"><link rel="icon" href="/favicon.ico">
-<meta property="og:title" content="{{ .Title }}"><meta property="og:description" content="{{ $desc }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ .Permalink }}">
+<link rel="canonical" href="{{ .Permalink }}"><link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="{{ $title }}"><meta property="og:description" content="{{ $desc }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ .Permalink }}"><meta property="og:site_name" content="비밀링크"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{{ "og.png" | absURL }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+{{ if not .Params.noindex }}{{ with .Permalink }}{{ partial "bimil-ld.html" (dict "p" $ "g" $g "desc" $desc "title" $title) }}{{ end }}{{ end }}
 </head><body>
 {{ partial "bimil-top.html" . }}
 <main id="main">{{ block "main" . }}{{ end }}</main>
