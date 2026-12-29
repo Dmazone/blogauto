@@ -169,3 +169,7 @@ main{padding-bottom:84px}
 .plate>div>p:not(.no){font-size:16px}.prose{padding-top:34px;font-size:16.5px}#main section[id]{scroll-margin-top:14px}}
 @media (max-height:480px){.toc{position:static}}
 @media (max-width:359px){.lk i{padding-left:9px;font-size:13px}.lk i.ck::before{margin-right:5px}}
+/* 검색 결과 상자 안의 표: 상자 테두리와 겹치지 않게 한다 */
+@media (min-width:1100px){.it .tb{margin:0;border:0}}
+/* 휴대폰에서 검색 중일 때: 숫자판과 예시를 접어 결과가 바로 보이게 한다 */
+@media (max-width:699px){.con:has(#clr:not([hidden])) .gau,.con:has(#clr:not([hidden])) .ex{display:none}.con:has(#clr:not([hidden]))>div{padding-bottom:18px}.con:has(#clr:not([hidden])) h1{font-size:21px;margin-bottom:14px}#res>h2:first-child{margin-top:22px}}
