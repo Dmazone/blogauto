@@ -933,6 +933,7 @@
 - [울주군](https://www.ulju.ulsan.kr): 간절곶과 영남알프스, 군정과 민원
 - [춘천시](https://www.chuncheon.go.kr): 의암호와 닭갈비, 시정과 민원
 - [원주시](https://www.wonju.go.kr): 치악산과 혁신도시, 시정과 민원
+- [강릉시](https://www.gn.go.kr): 경포와 커피거리, 시정과 민원
 - [동해시](https://www.dh.go.kr): 추암과 묵호, 시정과 민원
 - [태백시](https://www.taebaek.go.kr): 태백산과 황지, 시정과 민원
 - [속초시](https://www.sokcho.go.kr): 설악산과 청초호, 시정과 민원
@@ -1154,6 +1155,7 @@
 - [국립군산대학교](https://www.kunsan.ac.kr): 국립 해양과 공학, 군산
 - [호원대학교](https://www.howon.ac.kr): 실용음악과 항공, 군산
 - [예원예술대학교](https://www.yewon.ac.kr): 만화와 공연, 임실
+- [전남대학교](https://www.jnu.ac.kr): 국립 종합대학, 광주
 - [조선대학교](https://www.chosun.ac.kr): 사립 종합대학, 광주
 - [광주과학기술원](https://www.gist.ac.kr): 이공계 연구 중심, 광주
 - [광주교육대학교](https://www.gnue.ac.kr): 국립 초등교원, 광주
@@ -1945,6 +1947,7 @@
 - [고위공직자범죄수사처](https://www.cio.go.kr): 고위공직자 범죄 신고
 - [법제처](https://www.moleg.go.kr): 법령 해석과 입법
 - [국민참여입법센터](https://opinion.lawmaking.go.kr): 입법 예고와 의견
+- [영문법령 번역센터](https://elaw.klri.re.kr): 한국 법령 영문판
 - [자치법규정보시스템](https://www.elis.go.kr): 시도와 시군구 조례
 - [규제정보포털](https://www.better.go.kr): 규제 확인과 건의
 - [국회 전자청원](https://petitions.assembly.go.kr): 국민 청원
@@ -2021,14 +2024,19 @@
 
 ## 채용·자격증·훈련 사이트
 
+- [원티드](https://www.wanted.co.kr): IT와 직무별 채용
 - [알바몬](https://www.albamon.com): 아르바이트 구인
+- [알바천국](https://www.alba.co.kr): 아르바이트 구인
 - [링크드인](https://www.linkedin.com): 직무 인맥과 채용
 - [리멤버](https://rememberapp.co.kr): 명함 관리와 경력 채용
 - [점핏](https://jumpit.saramin.co.kr): 개발자 채용
+- [캐치](https://www.catch.co.kr): 기업 분석과 신입 채용
+- [잡플래닛](https://www.jobplanet.co.kr): 회사 평가와 연봉
 - [블라인드](https://www.teamblind.com/kr): 직장인 회사 평가
 - [커리어](https://www.career.co.kr): 채용 공고
 - [피플앤잡](https://www.peoplenjob.com): 외국계 채용
 - [월드잡플러스](https://www.worldjob.or.kr): 해외 취업
+- [KOTRA 해외경제정보드림](https://dream.kotra.or.kr): 나라별 시장과 취업 정보
 - [자소설닷컴](https://jasoseol.com): 공채 일정과 자기소개서
 - [링커리어](https://linkareer.com): 대외 활동과 인턴
 - [콘테스트코리아](https://www.contestkorea.com): 공모전 모음
@@ -2038,8 +2046,11 @@
 - [너스케입](https://www.nurscape.net): 간호사 채용
 - [훈장마을](https://www.hunjang.com): 학원 강사 채용
 - [민간자격정보서비스](https://www.pqi.or.kr): 민간 자격 등록 확인
+- [대한상공회의소 자격평가사업단](https://license.korcham.net): 컴활과 워드 자격
 - [한국방송통신전파진흥원 자격검정](https://www.cq.or.kr): 통신과 무선 자격
+- [한국데이터산업진흥원 데이터자격](https://www.dataq.or.kr): SQLD와 ADsP
 - [한국공인회계사회 AT](https://at.kicpa.or.kr): 회계와 세무 실무 자격
+- [금융투자협회 자격시험](https://license.kofia.or.kr): 투자권유와 분석사
 - [국제무역연구원 무역교육](https://newtradecampus.kita.net): 무역 교육과 자격
 - [국가직무능력표준 NCS](https://www.ncs.go.kr): 직무 기준과 학습 자료
 - [STEP 온라인평생교육원](https://www.step.or.kr): 기술 온라인 교육
@@ -2047,8 +2058,10 @@
 - [서울런](https://slearn.seoul.go.kr): 서울 청소년 학습 지원
 - [서울특별시평생학습포털](https://sll.seoul.go.kr): 서울 무료 강좌
 - [최저임금위원회](https://www.minimumwage.go.kr): 최저임금 결정 자료
+- [한국고용정보원](https://www.keis.or.kr): 직업 전망과 연구
 - [한국고용노동교육원](https://www.keli.kr): 노동 교육
 - [건설근로자공제회](https://www.cw.or.kr): 건설 퇴직공제금 조회
+- [한국노총](https://inochong.org): 노동조합 연맹
 - [민주노총](https://nodong.org): 노동조합 연맹
 - [서울노동권익센터](https://www.labors.or.kr): 서울 노동 상담
 - [여성경력온센터(새일센터)](https://saeil.mogef.go.kr): 경력 단절 여성 취업
@@ -2088,6 +2101,7 @@
 - [Docker](https://www.docker.com): 컨테이너
 - [Kubernetes](https://kubernetes.io/ko): 컨테이너 운영
 - [Postman](https://www.postman.com): API 시험
+- [npm](https://www.npmjs.com): 자바스크립트 패키지
 - [PyPI](https://pypi.org): 파이썬 패키지
 - [Jira](https://www.atlassian.com/ko): 업무와 이슈 관리
 - [Slack](https://slack.com/intl/ko-kr): 업무 메신저
@@ -2133,26 +2147,34 @@
 - [Clip Studio Paint](https://www.clipstudio.net/kr): 만화와 일러스트
 - [Procreate](https://procreate.com): 아이패드 드로잉
 - [Unity](https://unity.com/kr): 게임과 3D 엔진
+- [Unreal Engine](https://www.unrealengine.com/ko): 게임과 3D 엔진
 - [Miro](https://miro.com/ko): 온라인 화이트보드
 - [Zeplin](https://zeplin.io): 디자인 전달
 - [Adobe Color](https://color.adobe.com/ko): 색 조합 찾기
+- [Coolors](https://coolors.co): 색 조합 생성
 - [Pantone](https://www.pantone.com): 표준 색상
 - [Font Awesome](https://fontawesome.com): 아이콘
 - [Material Design](https://m3.material.io): 구글 디자인 지침
 - [Human Interface Guidelines](https://developer.apple.com/design): 애플 디자인 지침
 - [The Noun Project](https://thenounproject.com): 아이콘
+- [Flaticon](https://www.flaticon.com/kr): 아이콘
 - [산돌구름](https://www.sandollcloud.com): 글꼴 구독
 - [네이버 글꼴 모음](https://hangeul.naver.com): 나눔 글꼴
 - [서울서체](https://www.seoul.go.kr/seoul/font.do): 서울남산체와 한강체
 - [윤디자인](https://www.yoondesign.com): 글꼴 제작
 - [Adobe Fonts](https://fonts.adobe.com): 구독 글꼴
+- [Unsplash](https://unsplash.com/ko): 무료 사진
+- [Pexels](https://www.pexels.com/ko-kr): 무료 사진과 영상
+- [Pixabay](https://pixabay.com/ko): 무료 사진과 음악
 - [Getty Images](https://www.gettyimageskorea.com): 유료 사진
 - [아이클릭아트](https://www.iclickart.co.kr): 국내 그림 소재
 - [한국관광콘텐츠랩](https://phoko.visitkorea.or.kr): 한국 풍경 사진
 - [Freesound](https://freesound.org): 효과음 공유
 - [한국디자인진흥원](https://www.kidp.or.kr): 디자인 지원과 인증
 - [디자인DB](https://www.designdb.com): 디자인 동향 자료
+- [동대문디자인플라자](https://ddp.or.kr): 전시와 행사
 - [디자인플러스](https://design.co.kr): 디자인 잡지
+- [Behance](https://www.behance.net): 작품 공유
 - [노트폴리오](https://notefolio.net): 국내 작품 공유
 - [디자인하우스](https://www.designhouse.co.kr): 디자인 잡지와 전시
 - [서울디자인재단](https://www.seouldesign.or.kr): 서울 디자인 행사
@@ -2165,6 +2187,7 @@
 - [기상자료개방포털](https://data.kma.go.kr): 과거 날씨 자료
 - [국가기상위성센터](https://nmsc.kma.go.kr): 위성 영상
 - [기상레이더센터](https://radar.kma.go.kr): 강수 레이더
+- [한강홍수통제소](https://www.hrfco.go.kr): 하천 수위
 - [산사태정보시스템](https://sansatai.forest.go.kr): 산사태 위험 지도
 - [국가산불위험예보](https://forestfire.nifos.go.kr): 산불 위험 지수
 - [바다누리 해양정보](https://www.khoa.go.kr/oceangrid/khoa/intro.do): 바다 날씨와 조석
@@ -2195,6 +2218,7 @@
 - [온실가스종합정보센터](https://www.gir.go.kr): 온실가스 통계
 - [순환자원정보센터](https://www.re.or.kr): 재활용 거래
 - [자원순환보증금관리센터](https://www.cosmo.or.kr): 빈용기 보증금
+- [수도권매립지관리공사](https://www.slc.or.kr): 매립지 관리
 - [한국배터리순환자원협회](https://www.kbra.net): 폐건전지 수거
 - [한국원자력산업협회](https://www.kaif.or.kr): 원자력 자료
 - [서울도시가스](https://www.seoulgas.co.kr): 요금 조회와 이사 신청
@@ -2208,6 +2232,8 @@
 - [WHO](https://www.who.int): 세계 보건 자료
 - [UNESCO](https://unesco.org): 교육과 문화유산
 - [UNICEF](https://www.unicef.org): 어린이 권리
+- [UNHCR 한국](https://www.unhcr.org/kr): 난민 지원
+- [OECD](https://www.oecd.org): 회원국 경제 비교
 - [WTO](https://www.wto.org): 세계 무역 규범
 - [ILO](https://www.ilo.org): 노동 기준
 - [FAO](https://www.fao.org): 식량과 농업 자료
@@ -2217,6 +2243,7 @@
 - [국제적십자위원회](https://www.icrc.org): 분쟁 지역 구호
 - [세계지식포럼](https://www.wkforum.org): 해마다 여는 포럼
 - [국제사법재판소](https://www.icj-cij.org): 국제 재판
+- [주한미국대사관](https://kr.usembassy.gov/ko): 비자와 시민 서비스
 - [주한중국대사관](https://kr.china-embassy.gov.cn): 비자와 여행 정보
 - [주한영국대사관](https://www.gov.uk/world/organisations/british-embassy-seoul.ko): 비자와 여행 정보
 - [주한프랑스대사관](https://kr.diplomatie.gouv.fr/fr): 비자와 문화
@@ -2226,6 +2253,7 @@
 - [주한스페인대사관](https://www.exteriores.gob.es/Embajadas/seul/ko): 비자와 문화
 - [주한스위스대사관](https://www.eda.admin.ch/seoul): 비자와 여행 정보
 - [주한유럽연합대표부](https://www.eeas.europa.eu/delegations/south-korea_ko): EU 소식
+- [영국문화원](https://www.britishcouncil.kr): 영어 교육과 유학
 - [괴테인스티투트](https://www.goethe.de/ins/kr/ko): 독일어와 문화
 - [일본국제교류기금 서울](https://www.jpf.or.kr): 일본어와 문화
 - [한아세안센터](https://www.aseankorea.org): 동남아 교류
@@ -2237,6 +2265,7 @@
 - [Study in Australia](https://www.studyaustralia.gov.au): 호주 유학 안내
 - [EduCanada](https://www.educanada.ca): 캐나다 유학 안내
 - [캐나다 이민국](https://www.canada.ca/en/services/immigration-citizenship.html): 캐나다 비자
+- [호주 내무부](https://immi.homeaffairs.gov.au): 호주 비자
 - [뉴질랜드 이민성](https://www.immigration.govt.nz): 뉴질랜드 비자
 - [영국 비자](https://www.gov.uk/browse/visas-immigration): 영국 비자 안내
 - [대만 영사사무국](https://www.boca.gov.tw): 대만 비자
@@ -2253,7 +2282,9 @@
 
 ## 영화·방송·음악·게임 사이트
 
+- [CGV](https://www.cgv.co.kr): 영화 예매
 - [롯데시네마](https://www.lottecinema.co.kr): 영화 예매
+- [메가박스](https://www.megabox.co.kr): 영화 예매
 - [넷플릭스](https://www.netflix.com/kr): 영화와 드라마 구독
 - [티빙](https://www.tving.com): 방송과 드라마 구독
 - [웨이브](https://www.wavve.com): 방송과 영화 구독
@@ -2299,6 +2330,7 @@
 - [라이엇 게임즈](https://www.riotgames.com/ko): 리그 오브 레전드
 - [블리자드](https://www.blizzard.com/ko-kr): 스타크래프트와 오버워치
 - [Steam](https://store.steampowered.com): PC 게임 장터
+- [플레이스테이션](https://www.playstation.com/ko-kr): 콘솔 게임
 - [Xbox](https://www.xbox.com/ko-KR): 콘솔 게임
 - [닌텐도](https://www.nintendo.com/kr): 콘솔 게임
 - [로블록스](https://www.roblox.com/ko): 게임 제작과 놀이
@@ -2330,6 +2362,7 @@
 - [대성쎌틱](https://www.celtic.co.kr): 보일러
 - [다이슨](https://www.dyson.co.kr): 청소기와 드라이어
 - [필립스 코리아](https://www.philips.co.kr): 면도기와 주방 가전
+- [소니코리아](https://www.sony.co.kr): 카메라와 오디오
 - [캐논코리아](https://kr.canon): 카메라와 프린터
 - [후지필름 코리아](https://www.fujifilm-korea.co.kr): 카메라와 필름
 - [HP 코리아](https://www.hp.com/kr-ko): 노트북과 프린터
@@ -2352,6 +2385,7 @@
 - [깨끗한나라](https://www.kleannara.com): 휴지와 기저귀
 - [락앤락](https://www.locknlock.com): 밀폐 용기
 - [모나미](https://www.monami.com): 필기구
+- [레고](https://www.lego.com/ko-kr): 조립 완구
 - [아가방앤컴퍼니](https://www.agabangncompany.com): 유아복과 용품
 - [보령메디앙스](https://www.medience.co.kr): 유아용품
 - [유한양행](https://www.yuhan.co.kr): 의약품
@@ -2371,6 +2405,7 @@
 
 ## 패션·화장품·잡화 사이트
 
+- [유니클로](https://www.uniqlo.com/kr/ko): 기본 의류
 - [스파오](https://spao.com): 의류
 - [나이키](https://www.nike.com/kr): 운동화와 운동복
 - [푸마](https://kr.puma.com): 운동화와 운동복

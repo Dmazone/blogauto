@@ -1882,6 +1882,7 @@
     "울주군",
     "춘천시",
     "원주시",
+    "강릉시",
     "동해시",
     "태백시",
     "속초시",
@@ -2146,6 +2147,7 @@
      "links": [
       "춘천시",
       "원주시",
+      "강릉시",
       "동해시",
       "태백시",
       "속초시",
@@ -2392,6 +2394,7 @@
     "국립군산대학교",
     "호원대학교",
     "예원예술대학교",
+    "전남대학교",
     "조선대학교",
     "광주과학기술원",
     "광주교육대학교",
@@ -2577,6 +2580,7 @@
       "국립군산대학교",
       "호원대학교",
       "예원예술대학교",
+      "전남대학교",
       "조선대학교",
       "광주과학기술원",
       "광주교육대학교",
@@ -4361,6 +4365,7 @@
     "고위공직자범죄수사처",
     "법제처",
     "국민참여입법센터",
+    "영문법령 번역센터",
     "자치법규정보시스템",
     "규제정보포털",
     "국회 전자청원",
@@ -4404,6 +4409,7 @@
      "links": [
       "법제처",
       "국민참여입법센터",
+      "영문법령 번역센터",
       "자치법규정보시스템",
       "규제정보포털",
       "국회 전자청원",
@@ -4561,14 +4567,19 @@
    "id": "jobs",
    "name": "채용·자격증·훈련",
    "links": [
+    "원티드",
     "알바몬",
+    "알바천국",
     "링크드인",
     "리멤버",
     "점핏",
+    "캐치",
+    "잡플래닛",
     "블라인드",
     "커리어",
     "피플앤잡",
     "월드잡플러스",
+    "KOTRA 해외경제정보드림",
     "자소설닷컴",
     "링커리어",
     "콘테스트코리아",
@@ -4578,8 +4589,11 @@
     "너스케입",
     "훈장마을",
     "민간자격정보서비스",
+    "대한상공회의소 자격평가사업단",
     "한국방송통신전파진흥원 자격검정",
+    "한국데이터산업진흥원 데이터자격",
     "한국공인회계사회 AT",
+    "금융투자협회 자격시험",
     "국제무역연구원 무역교육",
     "국가직무능력표준 NCS",
     "STEP 온라인평생교육원",
@@ -4587,8 +4601,10 @@
     "서울런",
     "서울특별시평생학습포털",
     "최저임금위원회",
+    "한국고용정보원",
     "한국고용노동교육원",
     "건설근로자공제회",
+    "한국노총",
     "민주노총",
     "서울노동권익센터",
     "여성경력온센터(새일센터)",
@@ -4599,14 +4615,19 @@
     {
      "t": "구인구직",
      "links": [
+      "원티드",
       "알바몬",
+      "알바천국",
       "링크드인",
       "리멤버",
       "점핏",
+      "캐치",
+      "잡플래닛",
       "블라인드",
       "커리어",
       "피플앤잡",
       "월드잡플러스",
+      "KOTRA 해외경제정보드림",
       "자소설닷컴",
       "링커리어",
       "콘테스트코리아",
@@ -4621,8 +4642,11 @@
      "t": "자격·훈련",
      "links": [
       "민간자격정보서비스",
+      "대한상공회의소 자격평가사업단",
       "한국방송통신전파진흥원 자격검정",
+      "한국데이터산업진흥원 데이터자격",
       "한국공인회계사회 AT",
+      "금융투자협회 자격시험",
       "국제무역연구원 무역교육",
       "국가직무능력표준 NCS",
       "STEP 온라인평생교육원",
@@ -4635,8 +4659,10 @@
      "t": "노동 권리·경력",
      "links": [
       "최저임금위원회",
+      "한국고용정보원",
       "한국고용노동교육원",
       "건설근로자공제회",
+      "한국노총",
       "민주노총",
       "서울노동권익센터",
       "여성경력온센터(새일센터)",
@@ -4681,6 +4707,7 @@
     "Docker",
     "Kubernetes",
     "Postman",
+    "npm",
     "PyPI",
     "Jira",
     "Slack",
@@ -4755,6 +4782,7 @@
       "Docker",
       "Kubernetes",
       "Postman",
+      "npm",
       "PyPI",
       "Jira",
       "Slack"
@@ -4815,26 +4843,34 @@
     "Clip Studio Paint",
     "Procreate",
     "Unity",
+    "Unreal Engine",
     "Miro",
     "Zeplin",
     "Adobe Color",
+    "Coolors",
     "Pantone",
     "Font Awesome",
     "Material Design",
     "Human Interface Guidelines",
     "The Noun Project",
+    "Flaticon",
     "산돌구름",
     "네이버 글꼴 모음",
     "서울서체",
     "윤디자인",
     "Adobe Fonts",
+    "Unsplash",
+    "Pexels",
+    "Pixabay",
     "Getty Images",
     "아이클릭아트",
     "한국관광콘텐츠랩",
     "Freesound",
     "한국디자인진흥원",
     "디자인DB",
+    "동대문디자인플라자",
     "디자인플러스",
+    "Behance",
     "노트폴리오",
     "디자인하우스",
     "서울디자인재단",
@@ -4855,6 +4891,7 @@
       "Clip Studio Paint",
       "Procreate",
       "Unity",
+      "Unreal Engine",
       "Miro",
       "Zeplin"
      ]
@@ -4863,11 +4900,13 @@
      "t": "색·글꼴·아이콘",
      "links": [
       "Adobe Color",
+      "Coolors",
       "Pantone",
       "Font Awesome",
       "Material Design",
       "Human Interface Guidelines",
       "The Noun Project",
+      "Flaticon",
       "산돌구름",
       "네이버 글꼴 모음",
       "서울서체",
@@ -4878,6 +4917,9 @@
     {
      "t": "사진·영상 소재",
      "links": [
+      "Unsplash",
+      "Pexels",
+      "Pixabay",
       "Getty Images",
       "아이클릭아트",
       "한국관광콘텐츠랩",
@@ -4889,7 +4931,9 @@
      "links": [
       "한국디자인진흥원",
       "디자인DB",
+      "동대문디자인플라자",
       "디자인플러스",
+      "Behance",
       "노트폴리오",
       "디자인하우스",
       "서울디자인재단",
@@ -4907,6 +4951,7 @@
     "기상자료개방포털",
     "국가기상위성센터",
     "기상레이더센터",
+    "한강홍수통제소",
     "산사태정보시스템",
     "국가산불위험예보",
     "바다누리 해양정보",
@@ -4937,6 +4982,7 @@
     "온실가스종합정보센터",
     "순환자원정보센터",
     "자원순환보증금관리센터",
+    "수도권매립지관리공사",
     "한국배터리순환자원협회",
     "한국원자력산업협회",
     "서울도시가스",
@@ -4951,6 +4997,7 @@
       "기상자료개방포털",
       "국가기상위성센터",
       "기상레이더센터",
+      "한강홍수통제소",
       "산사태정보시스템",
       "국가산불위험예보",
       "바다누리 해양정보",
@@ -4991,6 +5038,7 @@
       "온실가스종합정보센터",
       "순환자원정보센터",
       "자원순환보증금관리센터",
+      "수도권매립지관리공사",
       "한국배터리순환자원협회",
       "한국원자력산업협회",
       "서울도시가스",
@@ -5009,6 +5057,8 @@
     "WHO",
     "UNESCO",
     "UNICEF",
+    "UNHCR 한국",
+    "OECD",
     "WTO",
     "ILO",
     "FAO",
@@ -5018,6 +5068,7 @@
     "국제적십자위원회",
     "세계지식포럼",
     "국제사법재판소",
+    "주한미국대사관",
     "주한중국대사관",
     "주한영국대사관",
     "주한프랑스대사관",
@@ -5027,6 +5078,7 @@
     "주한스페인대사관",
     "주한스위스대사관",
     "주한유럽연합대표부",
+    "영국문화원",
     "괴테인스티투트",
     "일본국제교류기금 서울",
     "한아세안센터",
@@ -5038,6 +5090,7 @@
     "Study in Australia",
     "EduCanada",
     "캐나다 이민국",
+    "호주 내무부",
     "뉴질랜드 이민성",
     "영국 비자",
     "대만 영사사무국",
@@ -5060,6 +5113,8 @@
       "WHO",
       "UNESCO",
       "UNICEF",
+      "UNHCR 한국",
+      "OECD",
       "WTO",
       "ILO",
       "FAO",
@@ -5074,6 +5129,7 @@
     {
      "t": "주한 대사관·문화원",
      "links": [
+      "주한미국대사관",
       "주한중국대사관",
       "주한영국대사관",
       "주한프랑스대사관",
@@ -5083,6 +5139,7 @@
       "주한스페인대사관",
       "주한스위스대사관",
       "주한유럽연합대표부",
+      "영국문화원",
       "괴테인스티투트",
       "일본국제교류기금 서울",
       "한아세안센터"
@@ -5099,6 +5156,7 @@
       "Study in Australia",
       "EduCanada",
       "캐나다 이민국",
+      "호주 내무부",
       "뉴질랜드 이민성",
       "영국 비자",
       "대만 영사사무국",
@@ -5125,7 +5183,9 @@
    "id": "entertainment",
    "name": "영화·방송·음악·게임",
    "links": [
+    "CGV",
     "롯데시네마",
+    "메가박스",
     "넷플릭스",
     "티빙",
     "웨이브",
@@ -5171,6 +5231,7 @@
     "라이엇 게임즈",
     "블리자드",
     "Steam",
+    "플레이스테이션",
     "Xbox",
     "닌텐도",
     "로블록스",
@@ -5195,7 +5256,9 @@
     {
      "t": "영화·방송",
      "links": [
+      "CGV",
       "롯데시네마",
+      "메가박스",
       "넷플릭스",
       "티빙",
       "웨이브",
@@ -5251,6 +5314,7 @@
       "라이엇 게임즈",
       "블리자드",
       "Steam",
+      "플레이스테이션",
       "Xbox",
       "닌텐도",
       "로블록스",
@@ -5292,6 +5356,7 @@
     "대성쎌틱",
     "다이슨",
     "필립스 코리아",
+    "소니코리아",
     "캐논코리아",
     "후지필름 코리아",
     "HP 코리아",
@@ -5314,6 +5379,7 @@
     "깨끗한나라",
     "락앤락",
     "모나미",
+    "레고",
     "아가방앤컴퍼니",
     "보령메디앙스",
     "유한양행",
@@ -5344,6 +5410,7 @@
       "대성쎌틱",
       "다이슨",
       "필립스 코리아",
+      "소니코리아",
       "캐논코리아",
       "후지필름 코리아",
       "HP 코리아",
@@ -5376,6 +5443,7 @@
       "깨끗한나라",
       "락앤락",
       "모나미",
+      "레고",
       "아가방앤컴퍼니",
       "보령메디앙스",
       "유한양행",
@@ -5405,6 +5473,7 @@
    "id": "style",
    "name": "패션·화장품·잡화",
    "links": [
+    "유니클로",
     "스파오",
     "나이키",
     "푸마",
@@ -5455,6 +5524,7 @@
     {
      "t": "패션 브랜드",
      "links": [
+      "유니클로",
       "스파오",
       "나이키",
       "푸마",
@@ -18639,6 +18709,22 @@
    ]
   },
   {
+   "name": "강릉시",
+   "url": "https://www.gn.go.kr",
+   "description": "경포와 커피거리, 시정과 민원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "local-gov"
+   ]
+  },
+  {
    "name": "동해시",
    "url": "https://www.dh.go.kr",
    "description": "추암과 묵호, 시정과 민원",
@@ -22114,6 +22200,22 @@
    "name": "예원예술대학교",
    "url": "https://www.yewon.ac.kr",
    "description": "만화와 공연, 임실",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "university"
+   ]
+  },
+  {
+   "name": "전남대학교",
+   "url": "https://www.jnu.ac.kr",
+   "description": "국립 종합대학, 광주",
    "recommend": "",
    "badges": [
     "O",
@@ -35375,6 +35477,22 @@
    ]
   },
   {
+   "name": "영문법령 번역센터",
+   "url": "https://elaw.klri.re.kr",
+   "description": "한국 법령 영문판",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "law"
+   ]
+  },
+  {
    "name": "자치법규정보시스템",
    "url": "https://www.elis.go.kr",
    "description": "시도와 시군구 조례",
@@ -36495,8 +36613,40 @@
    ]
   },
   {
+   "name": "원티드",
+   "url": "https://www.wanted.co.kr",
+   "description": "IT와 직무별 채용",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
    "name": "알바몬",
    "url": "https://www.albamon.com",
+   "description": "아르바이트 구인",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "알바천국",
+   "url": "https://www.alba.co.kr",
    "description": "아르바이트 구인",
    "recommend": "",
    "badges": [
@@ -36546,6 +36696,38 @@
    "name": "점핏",
    "url": "https://jumpit.saramin.co.kr",
    "description": "개발자 채용",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "캐치",
+   "url": "https://www.catch.co.kr",
+   "description": "기업 분석과 신입 채용",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "잡플래닛",
+   "url": "https://www.jobplanet.co.kr",
+   "description": "회사 평가와 연봉",
    "recommend": "",
    "badges": [
     "O",
@@ -36615,6 +36797,22 @@
     "O",
     "F",
     "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "KOTRA 해외경제정보드림",
+   "url": "https://dream.kotra.or.kr",
+   "description": "나라별 시장과 취업 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
    ],
    "check": "A",
    "alias": [],
@@ -36767,6 +36965,22 @@
    ]
   },
   {
+   "name": "대한상공회의소 자격평가사업단",
+   "url": "https://license.korcham.net",
+   "description": "컴활과 워드 자격",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
    "name": "한국방송통신전파진흥원 자격검정",
    "url": "https://www.cq.or.kr",
    "description": "통신과 무선 자격",
@@ -36783,9 +36997,41 @@
    ]
   },
   {
+   "name": "한국데이터산업진흥원 데이터자격",
+   "url": "https://www.dataq.or.kr",
+   "description": "SQLD와 ADsP",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
    "name": "한국공인회계사회 AT",
    "url": "https://at.kicpa.or.kr",
    "description": "회계와 세무 실무 자격",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "금융투자협회 자격시험",
+   "url": "https://license.kofia.or.kr",
+   "description": "투자권유와 분석사",
    "recommend": "",
    "badges": [
     "O",
@@ -36911,6 +37157,22 @@
    ]
   },
   {
+   "name": "한국고용정보원",
+   "url": "https://www.keis.or.kr",
+   "description": "직업 전망과 연구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
    "name": "한국고용노동교육원",
    "url": "https://www.keli.kr",
    "description": "노동 교육",
@@ -36935,6 +37197,22 @@
     "O",
     "F",
     "I"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "한국노총",
+   "url": "https://inochong.org",
+   "description": "노동조합 연맹",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
    ],
    "check": "A",
    "alias": [],
@@ -37510,6 +37788,22 @@
    "badges": [
     "O",
     "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "developer"
+   ]
+  },
+  {
+   "name": "npm",
+   "url": "https://www.npmjs.com",
+   "description": "자바스크립트 패키지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
     "S"
    ],
    "check": "A",
@@ -38191,6 +38485,22 @@
    ]
   },
   {
+   "name": "Unreal Engine",
+   "url": "https://www.unrealengine.com/ko",
+   "description": "게임과 3D 엔진",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
    "name": "Miro",
    "url": "https://miro.com/ko",
    "description": "온라인 화이트보드",
@@ -38231,6 +38541,22 @@
     "O",
     "F",
     "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
+   "name": "Coolors",
+   "url": "https://coolors.co",
+   "description": "색 조합 생성",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
    ],
    "check": "A",
    "alias": [],
@@ -38319,6 +38645,22 @@
    ]
   },
   {
+   "name": "Flaticon",
+   "url": "https://www.flaticon.com/kr",
+   "description": "아이콘",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
    "name": "산돌구름",
    "url": "https://www.sandollcloud.com",
    "description": "글꼴 구독",
@@ -38391,6 +38733,54 @@
     "O",
     "P",
     "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
+   "name": "Unsplash",
+   "url": "https://unsplash.com/ko",
+   "description": "무료 사진",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
+   "name": "Pexels",
+   "url": "https://www.pexels.com/ko-kr",
+   "description": "무료 사진과 영상",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
+   "name": "Pixabay",
+   "url": "https://pixabay.com/ko",
+   "description": "무료 사진과 음악",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
    ],
    "check": "A",
    "alias": [],
@@ -38495,6 +38885,22 @@
    ]
   },
   {
+   "name": "동대문디자인플라자",
+   "url": "https://ddp.or.kr",
+   "description": "전시와 행사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
    "name": "디자인플러스",
    "url": "https://design.co.kr",
    "description": "디자인 잡지",
@@ -38503,6 +38909,22 @@
     "O",
     "F",
     "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "design"
+   ]
+  },
+  {
+   "name": "Behance",
+   "url": "https://www.behance.net",
+   "description": "작품 공유",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
    ],
    "check": "A",
    "alias": [],
@@ -38642,6 +39064,22 @@
    "name": "기상레이더센터",
    "url": "https://radar.kma.go.kr",
    "description": "강수 레이더",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "environment"
+   ]
+  },
+  {
+   "name": "한강홍수통제소",
+   "url": "https://www.hrfco.go.kr",
+   "description": "하천 수위",
    "recommend": "",
    "badges": [
     "O",
@@ -39135,6 +39573,22 @@
    ]
   },
   {
+   "name": "수도권매립지관리공사",
+   "url": "https://www.slc.or.kr",
+   "description": "매립지 관리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "environment"
+   ]
+  },
+  {
    "name": "한국배터리순환자원협회",
    "url": "https://www.kbra.net",
    "description": "폐건전지 수거",
@@ -39295,6 +39749,38 @@
    ]
   },
   {
+   "name": "UNHCR 한국",
+   "url": "https://www.unhcr.org/kr",
+   "description": "난민 지원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "global"
+   ]
+  },
+  {
+   "name": "OECD",
+   "url": "https://www.oecd.org",
+   "description": "회원국 경제 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "global"
+   ]
+  },
+  {
    "name": "WTO",
    "url": "https://www.wto.org",
    "description": "세계 무역 규범",
@@ -39439,6 +39925,22 @@
    ]
   },
   {
+   "name": "주한미국대사관",
+   "url": "https://kr.usembassy.gov/ko",
+   "description": "비자와 시민 서비스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "global"
+   ]
+  },
+  {
    "name": "주한중국대사관",
    "url": "https://kr.china-embassy.gov.cn",
    "description": "비자와 여행 정보",
@@ -39570,6 +40072,22 @@
    "name": "주한유럽연합대표부",
    "url": "https://www.eeas.europa.eu/delegations/south-korea_ko",
    "description": "EU 소식",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "global"
+   ]
+  },
+  {
+   "name": "영국문화원",
+   "url": "https://www.britishcouncil.kr",
+   "description": "영어 교육과 유학",
    "recommend": "",
    "badges": [
     "O",
@@ -39746,6 +40264,22 @@
    "name": "캐나다 이민국",
    "url": "https://www.canada.ca/en/services/immigration-citizenship.html",
    "description": "캐나다 비자",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "global"
+   ]
+  },
+  {
+   "name": "호주 내무부",
+   "url": "https://immi.homeaffairs.gov.au",
+   "description": "호주 비자",
    "recommend": "",
    "badges": [
     "O",
@@ -39967,8 +40501,40 @@
    ]
   },
   {
+   "name": "CGV",
+   "url": "https://www.cgv.co.kr",
+   "description": "영화 예매",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "entertainment"
+   ]
+  },
+  {
    "name": "롯데시네마",
    "url": "https://www.lottecinema.co.kr",
+   "description": "영화 예매",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "entertainment"
+   ]
+  },
+  {
+   "name": "메가박스",
+   "url": "https://www.megabox.co.kr",
    "description": "영화 예매",
    "recommend": "",
    "badges": [
@@ -40703,6 +41269,22 @@
    ]
   },
   {
+   "name": "플레이스테이션",
+   "url": "https://www.playstation.com/ko-kr",
+   "description": "콘솔 게임",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "entertainment"
+   ]
+  },
+  {
    "name": "Xbox",
    "url": "https://www.xbox.com/ko-KR",
    "description": "콘솔 게임",
@@ -41151,6 +41733,22 @@
    ]
   },
   {
+   "name": "소니코리아",
+   "url": "https://www.sony.co.kr",
+   "description": "카메라와 오디오",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "N"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "home-living"
+   ]
+  },
+  {
    "name": "캐논코리아",
    "url": "https://kr.canon",
    "description": "카메라와 프린터",
@@ -41503,6 +42101,22 @@
    ]
   },
   {
+   "name": "레고",
+   "url": "https://www.lego.com/ko-kr",
+   "description": "조립 완구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "home-living"
+   ]
+  },
+  {
    "name": "아가방앤컴퍼니",
    "url": "https://www.agabangncompany.com",
    "description": "유아복과 용품",
@@ -41756,6 +42370,22 @@
    "alias": [],
    "categories": [
     "home-living"
+   ]
+  },
+  {
+   "name": "유니클로",
+   "url": "https://www.uniqlo.com/kr/ko",
+   "description": "기본 의류",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "S"
+   ],
+   "check": "A",
+   "alias": [],
+   "categories": [
+    "style"
    ]
   },
   {
