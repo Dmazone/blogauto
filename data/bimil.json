@@ -5648,7 +5648,8 @@
    ],
    "categories": [
     "stock"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "한국예탁결제원 SEIBro",
@@ -5705,7 +5706,8 @@
    ],
    "categories": [
     "stock"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "KB증권",
@@ -5756,7 +5758,8 @@
    "alias": [],
    "categories": [
     "stock"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "키움증권",
@@ -5901,7 +5904,8 @@
    ],
    "categories": [
     "ai-tools"
-   ]
+   ],
+   "why": "안내 페이지로 대조"
   },
   {
    "name": "Google Gemini",
@@ -6147,7 +6151,8 @@
    "alias": [],
    "categories": [
     "ai-tools"
-   ]
+   ],
+   "why": "안내 페이지로 대조"
   },
   {
    "name": "쿠팡",
@@ -6171,7 +6176,8 @@
    ],
    "categories": [
     "shopping"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "네이버쇼핑",
@@ -6196,7 +6202,8 @@
    ],
    "categories": [
     "shopping"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "다나와",
@@ -6217,7 +6224,8 @@
    "categories": [
     "shopping",
     "phone"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "11번가",
@@ -6240,7 +6248,8 @@
    ],
    "categories": [
     "shopping"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "G마켓",
@@ -6392,7 +6401,8 @@
    ],
    "categories": [
     "shopping"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "아마존",
@@ -6415,7 +6425,8 @@
    ],
    "categories": [
     "shopping"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "에누리 가격비교",
@@ -6497,7 +6508,8 @@
    ],
    "categories": [
     "travel"
-   ]
+   ],
+   "why": "첫 화면 일부만"
   },
   {
    "name": "네이버 항공권",
@@ -6515,7 +6527,8 @@
    ],
    "categories": [
     "travel"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "대한항공",
@@ -6573,7 +6586,8 @@
    ],
    "categories": [
     "travel"
-   ]
+   ],
+   "why": "첫 화면 일부만"
   },
   {
    "name": "아고다",
@@ -6592,7 +6606,8 @@
    ],
    "categories": [
     "travel"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "야놀자",
@@ -6867,7 +6882,8 @@
    ],
    "categories": [
     "government"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "대법원 전자소송",
@@ -6910,7 +6926,8 @@
    "categories": [
     "government",
     "real-estate"
-   ]
+   ],
+   "why": "첫 화면 일부만"
   },
   {
    "name": "위택스",
@@ -7030,7 +7047,8 @@
    ],
    "categories": [
     "government"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "K-Startup 창업지원포털",
@@ -7157,7 +7175,8 @@
    ],
    "categories": [
     "finance"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "IBK기업은행",
@@ -7180,7 +7199,8 @@
    ],
    "categories": [
     "finance"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "카카오뱅크",
@@ -7369,7 +7389,8 @@
    ],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "직방",
@@ -7387,7 +7408,8 @@
    ],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "다방",
@@ -7420,7 +7442,8 @@
    "alias": [],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "KB부동산",
@@ -7494,7 +7517,8 @@
    ],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "빈 화면 응답"
   },
   {
    "name": "온비드",
@@ -7528,7 +7552,8 @@
    "alias": [],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "아실",
@@ -7546,7 +7571,8 @@
    ],
    "categories": [
     "real-estate"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "주택도시보증공사 HUG",
@@ -7740,7 +7766,8 @@
    ],
    "categories": [
     "phone"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "스마트초이스",
@@ -7842,7 +7869,8 @@
    ],
    "categories": [
     "phone"
-   ]
+   ],
+   "why": "접속 차단 안내"
   },
   {
    "name": "LG전자",
@@ -7922,7 +7950,8 @@
    ],
    "categories": [
     "file-tools"
-   ]
+   ],
+   "why": "연결 오류 화면"
   },
   {
    "name": "PDF24 Tools",
@@ -8166,7 +8195,8 @@
    ],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "SBS 뉴스",
@@ -8251,7 +8281,8 @@
    "alias": [],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "협회 명단 대조"
   },
   {
    "name": "중앙일보",
@@ -8268,7 +8299,8 @@
    "alias": [],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "협회 명단 대조"
   },
   {
    "name": "동아일보",
@@ -8285,7 +8317,8 @@
    "alias": [],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "협회 명단 대조"
   },
   {
    "name": "매일경제",
@@ -8304,7 +8337,8 @@
    ],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "협회 명단 대조"
   },
   {
    "name": "한국경제",
@@ -8374,7 +8408,8 @@
    ],
    "categories": [
     "news"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "경찰민원24 유실물",
@@ -8653,7 +8688,8 @@
    ],
    "categories": [
     "life"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "시외버스 티머니",
@@ -8677,7 +8713,8 @@
    ],
    "categories": [
     "life"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "기상청 날씨누리",
@@ -8769,7 +8806,8 @@
    "alias": [],
    "categories": [
     "life"
-   ]
+   ],
+   "why": "점검 안내 화면"
   },
   {
    "name": "사람인",
@@ -8813,7 +8851,8 @@
    ],
    "categories": [
     "life"
-   ]
+   ],
+   "why": "검색으로 대조"
   },
   {
    "name": "국가동물보호정보시스템",
@@ -8839,7 +8878,8 @@
    ],
    "categories": [
     "life"
-   ]
+   ],
+   "why": "공공 목록 대조"
   },
   {
    "name": "KRX 정보데이터시스템",
@@ -36353,11 +36393,12 @@
     "G",
     "R"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "business"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "카카오비즈니스",
@@ -38145,11 +38186,12 @@
     "F",
     "S"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "developer"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "토스 개발자센터",
@@ -38289,11 +38331,12 @@
     "F",
     "S"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "developer"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "카카오테크",
@@ -38689,11 +38732,12 @@
     "F",
     "N"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "design"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "서울서체",
@@ -40913,11 +40957,12 @@
     "C",
     "R"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "entertainment"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "Spotify",
@@ -41393,11 +41438,12 @@
     "P",
     "S"
    ],
-   "check": "B",
+   "check": "X",
    "alias": [],
    "categories": [
     "entertainment"
-   ]
+   ],
+   "why": "자동 접속 차단"
   },
   {
    "name": "카카오웹툰",

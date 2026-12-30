@@ -1,3 +1,5 @@
+/* 전체 클릭 수: 링크 주소만 보낸다. 쿠키와 식별값은 만들지 않고, 같은 창에서 같은 링크는 한 번만 센다 */
+window.bimilHit=function(u){try{var k='bh:'+u;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1);navigator.sendBeacon('/api/hit',u)}catch(e){}};
 /* 분야 페이지의 묶음 넘김. 스크립트가 없으면 모든 묶음이 차례로 보인다 */
 (function(){
 var pg=document.getElementById('pg');if(!pg)return;
@@ -23,4 +25,17 @@ box.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTo
 function hash(){var m=/^#p(\d+)$/.exec(location.hash);if(m&&pp[m[1]-1]){go(m[1]-1);return true}}
 addEventListener('hashchange',hash);if(!hash())go(0);
 document.addEventListener('pointerdown',function(e){var t=e.target.closest('.gt a,.gf button,.gm');if(!t||calm.matches)return;t.classList.remove('hit');void t.offsetWidth;t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},420)},{passive:true});
+})();
+
+/* 별표와 최근 본 링크: 이 기기에만 저장. 첫 화면과 같은 칸을 쓴다 */
+(function(){
+var KF='bimil.fav',KR='bimil.recent',calm=matchMedia('(prefers-reduced-motion:reduce)');
+function get(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.filter(function(x){return typeof x==='string'}):[]}catch(e){return[]}}
+function put(k,a){try{localStorage.setItem(k,JSON.stringify(a));return true}catch(e){return false}}
+var fav=get(KF),S='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4-5.7-3.2-5.7 3.2 1.2-6.4L2.8 9.7l6.4-.8z"/></svg>',t=document.createElement('div'),tm;t.id='toast';t.setAttribute('role','status');t.hidden=true;document.body.append(t);
+function say(x){t.textContent=x;t.hidden=false;clearTimeout(tm);tm=setTimeout(function(){t.hidden=true},2200)}
+document.querySelectorAll('.pl .lk').forEach(function(l){var a=l.querySelector('a'),b=document.createElement('button');b.type='button';b.className='st';b.dataset.u=a.dataset.u;b.setAttribute('aria-pressed',String(fav.indexOf(a.dataset.u)>=0));b.setAttribute('aria-label',l.querySelector('strong').textContent+' 즐겨찾기');b.innerHTML=S;l.append(b)});
+document.addEventListener('click',function(e){var b=e.target.closest('.st'),a=e.target.closest('a[data-u]');if(b){fav=get(KF);var u=b.dataset.u,i=fav.indexOf(u);if(i>=0)fav.splice(i,1);else fav.unshift(u);var ok=put(KF,fav.slice(0,60));document.querySelectorAll('.st').forEach(function(x){if(x.dataset.u===u)x.setAttribute('aria-pressed',String(i<0))});say(!ok?'이 브라우저에서는 저장 불가':i>=0?'즐겨찾기에서 뺌':'즐겨찾기에 저장. 첫 화면 내 링크에서 보기')}else if(a)seen(a.dataset.u)});
+document.addEventListener('auxclick',function(e){var a=e.target.closest('a[data-u]');if(a&&e.button===1)seen(a.dataset.u)});
+function seen(u){put(KR,[u].concat(get(KR).filter(function(x){return x!==u})).slice(0,8));if(window.bimilHit)bimilHit(u)}
 })();
