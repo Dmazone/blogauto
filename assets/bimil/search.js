@@ -116,5 +116,5 @@ document.addEventListener('change',function(e){var i=e.target;if(!i.closest||!i.
 document.addEventListener('click',function(e){var b=e.target.closest('.wf button');if(b){b.closest('details').querySelectorAll('input').forEach(function(i){delete done[i.value]});save(KW,Object.keys(done));sync();toast('완료 표시를 지웠습니다.')}});
 /* 다른 지시서가 닫히며 화면이 밀려도, 방금 연 지시서의 제목이 보이게 한다 */
 $('work').addEventListener('toggle',function(e){var d=e.target;if(!d.open||!d.closest('.wo'))return;requestAnimationFrame(function(){var y=d.getBoundingClientRect().top,b=$('flt').getBoundingClientRect().bottom;if(y<Math.max(0,b)||y>innerHeight-90)d.scrollIntoView({block:'start',behavior:'instant'})})},true);
-sync();mine();filt();fromHash();openWork();window.BIMIL={find:S.find};
+sync();mine();filt();fromHash();openWork();if($('lifeall'))$('lifeall').onclick=function(){$('life').classList.add('op');var x=$('life').querySelectorAll('.lk a')[3];if(x)x.focus({preventScroll:true})};window.BIMIL={find:S.find};
 })();
