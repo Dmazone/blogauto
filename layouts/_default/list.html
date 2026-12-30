@@ -9,21 +9,22 @@
 <dl class="gau"><div><dt>사이트</dt><dd>{{ len $ls }}</dd></div><div><dt>공식</dt><dd>{{ $o }}</dd></div>{{ $p := 0 }}{{ $sg := 0 }}{{ range $ls }}{{ if in .badges "P" }}{{ $p = add $p 1 }}{{ end }}{{ if in .badges "S" }}{{ $sg = add $sg 1 }}{{ end }}{{ end }}<div><dt>{{ if $f }}무료로 이용{{ else }}일부만 유료{{ end }}</dt><dd>{{ if $f }}{{ $f }}{{ else }}{{ $p }}{{ end }}</dd></div><div><dt>{{ if $n }}가입 불필요{{ else }}가입 선택{{ end }}</dt><dd>{{ if $n }}{{ $n }}{{ else }}{{ $sg }}{{ end }}</dd></div></dl></div>
 <nav class="toc" aria-label="이 페이지 차례"><a href="#sites">사이트</a><a href="#can">할 수 있는 일</a><a href="#when">쓰는 상황</a><a href="#jobs">대표 작업</a><a href="#care">주의할 점</a><a href="#faq">자주 묻는 질문</a></nav>
 <section id="sites"><h2>사이트 {{ len $ls }}곳</h2><div class="tb pl"><div class="hd" aria-hidden="true"><span>사이트</span><span>운영</span><span>요금</span><span>가입</span><span>연결</span></div>{{ range $ls }}{{ partial "bimil-row.html" . }}{{ end }}</div>
-<p class="key"><span><b>이용 무료</b> 사이트는 무료, 상품값과 수수료는 따로</span><span><b>확인 불가</b> 자동 확인에 응답이 없었음. 사이트가 닫혔다는 뜻은 아님</span><span>연결을 확인한 날 {{ $d.checked }}</span></p></section>
+<p class="key"><span><b>이용 무료</b> 사이트는 무료, 상품값과 수수료는 따로</span><span><b>확인 불가</b> 자동 확인에 응답이 없었음. 폐쇄라는 뜻은 아님</span><span>연결을 확인한 날 {{ $d.checked }}</span></p></section>
 <section id="can"><h2>할 수 있는 일</h2><dl class="can">{{ range $g.can }}<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></section>
-<section id="when"><h2>이런 상황에서 씁니다</h2><div class="when">{{ range $g.when }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p>{{ template "go" (dict "l" .links "by" $by) }}</div>{{ end }}</div></section>
+<section id="when"><h2>쓰는 상황</h2><div class="when">{{ range $g.when }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p>{{ template "go" (dict "l" .links "by" $by) }}</div>{{ end }}</div></section>
 <section id="jobs"><h2>대표 작업</h2><div class="jobs">{{ range $g.jobs }}<div><h3>{{ .title }}</h3><ol>{{ range .steps }}<li>{{ . }}</li>{{ end }}</ol>{{ template "go" (dict "l" .links "by" $by) }}</div>{{ end }}</div>
-{{- $w := slice }}{{ range $i, $b := $d.bundles }}{{ $k := 0 }}{{ range .steps }}{{ range .links }}{{ if in $c.links . }}{{ $k = add $k 1 }}{{ end }}{{ end }}{{ end }}{{ if ge $k 1 }}{{ $w = $w | append (dict "no" (add $i 1) "t" .title "n" (len .steps) "k" $k) }}{{ end }}{{ end -}}
-{{ with first 6 (sort $w "k" "desc") }}<h3 class="sm">이 분야가 들어간 작업 지시서</h3><div class="cat">{{ range . }}<a href="/#w{{ .no }}">{{ .t }}<span class="num">{{ .n }}단계</span></a>{{ end }}</div>{{ end }}</section>
+{{- $w := slice }}{{ range $i, $b := $d.bundles }}{{ $k := 0 }}{{ range .steps }}{{ range .links }}{{ if in $c.links . }}{{ $k = add $k 1 }}{{ end }}{{ end }}{{ end }}{{ if ge $k 1 }}{{ $w = $w | append (dict "no" (add $i 1) "slug" .slug "t" .title "n" (len .steps) "k" $k) }}{{ end }}{{ end -}}
+{{ with first 6 (sort $w "k" "desc") }}<h3 class="sm">이 분야가 들어간 작업 지시서</h3><div class="cat">{{ range . }}<a href="/work/{{ .slug }}/">{{ .t }}<span class="num">{{ .n }}단계</span></a>{{ end }}</div>{{ end }}</section>
 <section id="read"><h2>알아 두면 좋은 것</h2><div class="rd">{{ range $g.read }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}</div></section>
+{{ with where site.Data.bimil_posts "c" $slug }}<section id="more"><h2>가이드</h2><div class="gl">{{ range . }}<a href="/guide/{{ .id }}/"><strong>{{ .t }}</strong><em>{{ .d }}</em></a>{{ end }}</div></section>{{ end }}
 <section id="care"><div class="care"><h2>주의할 점</h2><dl>{{ range $g.care }}<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></div></section>
 <section id="faq"><h2>자주 묻는 질문</h2><dl class="can qa2">{{ range index site.Data.bimil_faq $slug }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl></section>
-{{ $all := site.Data.bimil_guide }}{{ $pi := mod (add (int $g.no) 8) 10 }}{{ $ni := mod (int $g.no) 10 }}
+{{ $all := site.Data.bimil_guide }}{{ $pi := mod (add (int $g.no) 9) 11 }}{{ $ni := mod (int $g.no) 11 }}
 <nav class="pn" aria-label="다른 분야">{{ with index $all $pi }}<a href="/{{ .id }}/"><span>앞 분야</span>{{ .name }}</a>{{ end }}<a href="/"><span>첫 화면</span>할 일로 찾기</a>{{ with index $all $ni }}<a href="/{{ .id }}/"><span>다음 분야</span>{{ .name }}</a>{{ end }}</nav>
 </div>
 {{ else }}
 <div class="w"><article class="prose"><h1>{{ .Title }}</h1>{{ .Content }}</article></div>
-<script>document.querySelectorAll('.prose pre').forEach(function(p){var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='복사';b.onclick=function(){var t=p.querySelector('code')||p;navigator.clipboard.writeText(t.innerText).then(function(){b.textContent='복사했습니다';setTimeout(function(){b.textContent='복사'},1800)},function(){getSelection().selectAllChildren(t);b.textContent='선택했습니다'})};var d=document.createElement('div');d.className='pw';p.replaceWith(d);d.append(b,p)})</script>
+<script>document.querySelectorAll('.prose pre').forEach(function(p){var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='복사';b.onclick=function(){var t=p.querySelector('code')||p;navigator.clipboard.writeText(t.innerText).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='복사'},1800)},function(){getSelection().selectAllChildren(t);b.textContent='선택됨'})};var d=document.createElement('div');d.className='pw';p.replaceWith(d);d.append(b,p)})</script>
 {{ end }}
 {{ end }}
 {{ define "go" }}<p class="go">{{ $by := .by }}{{ range .l }}{{ $l := index $by . }}{{ if not $l }}{{ errorf "bimil: 읽을거리에 없는 링크 %q" . }}{{ end }}<a href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.name }}</a>{{ end }}</p>{{ end }}

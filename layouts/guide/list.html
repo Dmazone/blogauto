@@ -1,0 +1,2 @@
+{{ define "main" }}<div class="w"><div class="con wk one"><div><h1>가이드</h1><p>링크를 열기 전에 읽어 두면 덜 헤매는 글. 표와 계산 예시 중심.</p></div></div>
+<section><h2>전체 {{ len site.Data.bimil_posts }}편</h2><div class="gl">{{ range site.Data.bimil_posts }}<a href="/guide/{{ .id }}/"><strong>{{ .t }}</strong><em>{{ .d }}</em></a>{{ end }}</div></section></div>{{ end }}

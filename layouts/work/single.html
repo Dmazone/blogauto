@@ -1,0 +1,10 @@
+{{ define "main" }}{{ $d := site.Data.bimil }}{{ $b := index $d.bundles (int .Params.no) }}{{- $by := dict }}{{ range $d.links }}{{ $by = merge $by (dict .name .) }}{{ end -}}
+{{ $g := index (where site.Data.bimil_guide "id" $b.cat) 0 }}
+<div class="w"><p class="bc"><a href="/">첫 화면</a><a href="/work/">지시서</a><a href="/{{ $g.id }}/">{{ $g.name }}</a></p>
+<div class="con wk"><div><p class="no num">{{ printf "%02d" (add (int .Params.no) 1) }}</p><h1>{{ $b.title }}</h1><p>{{ $b.sum }}.</p></div><dl class="gau"><div><dt>단계</dt><dd>{{ len $b.steps }}</dd></div><div><dt>걸리는 시간</dt><dd class="tx">{{ $b.time }}</dd></div><div class="fw"><dt>준비물</dt><dd class="tx">{{ $b.prepare }}</dd></div></dl></div>
+<section id="steps"><h2>순서</h2><ol class="ws">{{ range $k, $s := $b.steps }}<li><span class="num">{{ add $k 1 }}</span><div><h3>{{ .step }}</h3><p>{{ .why }}</p><p class="nd2">필요한 것 <b>{{ .need }}</b></p>{{ with .links }}<p class="go">{{ range . }}{{ $l := index $by . }}<a href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.name }}</a>{{ end }}</p>{{ end }}</div></li>{{ end }}</ol></section>
+<section id="stuck"><h2>막히는 곳</h2><dl class="can">{{ range $b.stuck }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}.</dd></div>{{ end }}</dl></section>
+<section id="done"><h2>끝났는지 확인</h2><ul class="dl">{{ range $b.done }}<li>{{ . }}</li>{{ end }}</ul><p class="sub">제도와 기한은 바뀔 수 있음. 신청 전에 공식 사이트에서 다시 확인. 내용 확인일 {{ .Lastmod.Format "2006-01-02" }}</p></section>
+{{ with where (where $d.bundles "cat" $b.cat) "slug" "ne" $b.slug }}<section><h2>함께 볼 지시서</h2><div class="cat">{{ range first 6 . }}<a href="/work/{{ .slug }}/">{{ .title }}<span class="num">{{ len .steps }}단계</span></a>{{ end }}</div></section>{{ end }}
+{{ with where site.Data.bimil_posts "c" $b.cat }}<section><h2>가이드</h2><div class="gl">{{ range . }}<a href="/guide/{{ .id }}/"><strong>{{ .t }}</strong><em>{{ .d }}</em></a>{{ end }}</div></section>{{ end }}
+</div>{{ end }}

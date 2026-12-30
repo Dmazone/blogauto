@@ -1,6 +1,6 @@
 # 비밀링크
 
-> 하려는 일을 적으면 맞는 사이트를 찾아 주는 한국어 링크 안내입니다. 공식 사이트를 먼저 싣고 요금과 가입 여부를 함께 적습니다. 로그인 없이 씁니다. 링크를 확인한 날: 2026-12-29
+> 하려는 일을 적으면 맞는 사이트를 찾아 주는 한국어 링크 안내임. 공식 사이트를 먼저 싣고 요금과 가입 여부를 함께 적음. 로그인 없이 씀. 링크를 확인한 날: 2026-12-29
 
 ## 분야
 
@@ -14,6 +14,53 @@
 - [핸드폰·전자기기](https://bimil.site/phone/): 제조사, 요금제, 알뜰폰, 분실 대응
 - [파일 변환·문서 도구](https://bimil.site/file-tools/): PDF, 이미지, 문서 변환과 압축
 - [뉴스·경제](https://bimil.site/news/): 속보, 경제지, 방송, 해외 뉴스
+- [생활·안전·취업](https://bimil.site/life/): 병원, 분실, 사기, 법률, 날씨, 자격증
+
+## 작업 지시서
+
+- [전월세 계약할 때](https://bimil.site/work/lease/): 시세, 등기, 보증 가입 가능 여부를 계약금 보내기 전에 끝내는 순서
+- [이사할 때](https://bimil.site/work/moving/): 주소 하나가 바뀌면 따라 바뀌는 것들의 순서
+- [연말정산](https://bimil.site/work/year-end-tax/): 간소화 자료만 내고 끝내면 놓치는 공제가 생김
+- [명절에 내려갈 때](https://bimil.site/work/holiday-trip/): 표, 길, 날씨, 병원 순서
+- [첫 해외여행](https://bimil.site/work/first-trip/): 여권이 먼저, 항공권은 그 다음
+- [국내 여행 갈 때](https://bimil.site/work/korea-trip/): 날짜를 정하고 표, 숙소, 일정 순서로 좁히는 방법
+- [취업 준비](https://bimil.site/work/job-search/): 공고부터 보지 않고 받을 수 있는 지원을 먼저 챙기는 순서
+- [회사 그만둘 때](https://bimil.site/work/quit-job/): 퇴사 날짜가 정해지면 바로 볼 것
+- [임신과 출산, 육아](https://bimil.site/work/birth-care/): 신청해야 나오는 지원을 기한 순서로 정리
+- [아플 때 병원 찾기](https://bimil.site/work/find-hospital/): 위급한지 먼저 가르고, 지금 여는 곳을 찾는 순서
+- [휴대폰을 잃어버렸을 때](https://bimil.site/work/lost-phone/): 전원이 꺼지기 전에 잠그고, 그 다음 신고
+- [지갑을 잃어버렸을 때](https://bimil.site/work/lost-wallet/): 카드, 신분증, 명의 순서로 막기
+- [금융 사기를 당했을 때](https://bimil.site/work/fraud-response/): 검색보다 전화가 먼저
+- [과태료와 범칙금](https://bimil.site/work/traffic-fine/): 고지서를 보기 전에 조회처부터 구분하는 순서
+- [중고폰 살 때](https://bimil.site/work/used-phone/): 돈 보내기 전에 도난 조회, 만나서 기능 확인
+- [유튜브 시작](https://bimil.site/work/start-youtube/): 장비보다 대본
+- [가게 차릴 때](https://bimil.site/work/open-shop/): 지원사업, 상가, 허가, 등록 순서
+- [주식 처음](https://bimil.site/work/first-stock/): 계좌보다 화면 읽는 법이 먼저
+- [부모님 노후 챙기기](https://bimil.site/work/parents-care/): 신청해야 나오는 것부터
+- [아파트 청약 처음](https://bimil.site/work/apartment-subscription/): 점수보다 공고문이 먼저
+- [알뜰폰으로 옮길 때](https://bimil.site/work/switch-to-mvno/): 기존 회선을 먼저 해지하면 번호가 사라짐
+- [잠자는 돈 찾기](https://bimil.site/work/find-hidden-money/): 수수료를 받고 찾아 준다는 곳은 필요 없음
+- [프리랜서 종합소득세](https://bimil.site/work/freelancer-tax/): 해마다 5월에 신고
+- [해외 직구할 때](https://bimil.site/work/overseas-shopping/): 싸 보이는 값에서 배송비, 세금, 반품비를 더해 보는 순서
+- [반려동물을 잃어버렸을 때](https://bimil.site/work/lost-pet/): 공고 기간이 지나면 다른 집으로 갈 수 있음
+- [보고서 PDF로 내기](https://bimil.site/work/submit-pdf/): 원본 저장, 합치기, 줄이기, 열어 보기 순서
+- [받을 수 있는 지원금 찾기](https://bimil.site/work/find-benefits/): 이름을 몰라도 조건으로 찾는 순서
+- [여권 새로 만들 때](https://bimil.site/work/renew-passport/): 사진, 신청, 수령 순서
+- [빌려준 돈 못 받을 때](https://bimil.site/work/unpaid-loan/): 감정보다 기록
+
+## 가이드
+
+- [사업보고서 읽는 순서](https://bimil.site/guide/read-business-report/): 수백 쪽짜리 사업보고서에서 먼저 볼 다섯 곳과 넘겨도 되는 곳. 매출, 이익, 현금흐름, 주석을 읽는 순서 정리.
+- [AI에게 일 시키는 네 칸](https://bimil.site/guide/ask-ai-four-boxes/): 목적, 읽는 사람, 재료, 결과 모양. 네 칸만 채우면 다시 묻는 횟수가 줄어듦. 고치기 전과 후 예시 포함.
+- [진짜 최저가 계산법](https://bimil.site/guide/real-lowest-price/): 목록 가격이 아니라 결제 금액으로 비교하는 방법. 배송비, 카드 조건, 설치비, 반품비까지 넣은 비교표 양식.
+- [항공권 취소 조건 읽는 법](https://bimil.site/guide/flight-ticket-rules/): 같은 좌석인데 값이 다른 이유는 조건. 결제 전에 볼 여섯 가지와 비교 사이트, 항공사 직접 구매의 차이.
+- [서류별 발급처 찾기표](https://bimil.site/guide/where-to-get-documents/): 등본, 가족관계증명서, 소득금액증명, 등기, 건강보험 자격득실까지. 어떤 서류를 어디서 떼는지 한 장으로 정리.
+- [예금 고르는 순서](https://bimil.site/guide/compare-deposits/): 최고 금리 숫자보다 기본 금리와 우대 조건. 세금 뗀 이자 계산 예시와 예금자 보호 한도까지 네 단계로 비교.
+- [등기사항증명서 읽는 법](https://bimil.site/guide/read-property-register/): 표제부, 갑구, 을구에서 볼 것. 전세 계약 전에 보증금이 안전한지 따져 보는 계산 예시와 등기에 안 나오는 위험.
+- [휴대폰 값, 2년 총액으로 비교](https://bimil.site/guide/phone-total-cost/): 자급제와 알뜰폰, 통신사 약정을 2년 총비용으로 비교하는 계산표. 월 요금만 보면 놓치는 다섯 가지.
+- [파일 형식 고르기](https://bimil.site/guide/file-format-guide/): JPG, PNG, WebP, PDF, DOCX, HWPX, MP4. 받는 사람이 무엇을 할지에 따라 고르는 표와 용량이 안 줄어드는 이유.
+- [기사 사실 확인 5분](https://bimil.site/guide/check-news-facts/): 공유하기 전에 날짜, 원문, 숫자, 사진, 다른 언론사를 차례로 확인하는 방법. 제목과 본문이 다를 때 보는 법.
+- [급할 때 거는 번호 한 장](https://bimil.site/guide/emergency-numbers/): 119, 112, 1332, 132, 118, 110. 상황별로 어디에 먼저 전화할지 정리한 표와 전화할 때 말하는 순서.
 
 ## 양식
 
@@ -204,3 +251,26 @@
 - [머니투데이](https://www.mt.co.kr): 경제·증권·산업 뉴스를 전하는 머니투데이 공식 홈페이지
 - [이데일리](https://www.edaily.co.kr): 경제·증권·금융 뉴스를 전하는 이데일리 공식 홈페이지
 - [Reuters](https://www.reuters.com): 전 세계 정치·경제·금융 뉴스를 전하는 로이터 통신 공식 홈페이지
+
+## 생활·안전·취업 사이트
+
+- [경찰민원24 유실물](https://minwon24.police.go.kr): 습득물 검색과 분실물 신고를 하는 경찰청 통합 민원 사이트. LOST112가 2026년 1월 이곳으로 통합
+- [응급의료포털 E-Gen](https://www.e-gen.or.kr): 지금 문 연 병원과 약국, 응급실을 찾는 응급의료 포털
+- [건강보험심사평가원](https://www.hira.or.kr): 병원 찾기와 진료비 확인을 안내하는 심사평가원 공식 사이트
+- [예방접종도우미](https://nip.kdca.go.kr): 예방접종 일정과 기록, 접종 기관을 확인하는 질병관리청 서비스
+- [아이사랑](https://www.childcare.go.kr): 임신·출산 정보와 어린이집 입소 대기 신청을 제공하는 임신육아 포털
+- [외교부 여권안내](https://www.passport.go.kr): 여권 발급과 온라인 재발급, 분실 신고, 접수처를 안내하는 공식 사이트
+- [피싱안심SOS](https://www.counterscam112.go.kr): 보이스피싱과 스미싱 신고·상담을 받는 경찰청 통합대응단 사이트
+- [엠세이퍼](https://www.msafer.or.kr): 내 명의로 개통된 휴대폰을 조회하고 새 개통을 막는 명의도용 방지 서비스
+- [대한법률구조공단](https://www.klac.or.kr): 법률 상담 예약과 소송 지원을 제공하는 공공기관. 전화 132
+- [찾기쉬운 생활법령정보](https://www.easylaw.go.kr): 생활 속 상황별 법령을 쉬운 말로 풀어 주는 법제처 서비스
+- [로드플러스 고속도로 교통정보](https://www.roadplus.co.kr): 고속도로 소통 상황과 구간별 소요 시간을 보는 한국도로공사 서비스
+- [고속버스통합예매](https://www.kobus.co.kr): 고속버스 시간표 조회와 승차권 예매를 하는 통합 사이트
+- [시외버스 티머니](https://txbus.t-money.co.kr): 시외버스 시간표 조회와 승차권 예매를 하는 통합 사이트
+- [기상청 날씨누리](https://www.weather.go.kr): 동네예보, 특보, 레이더를 보는 기상청 공식 날씨 서비스
+- [잡알리오](https://job.alio.go.kr): 공공기관 채용 공고를 모아 보는 정부 채용정보 시스템
+- [큐넷](https://www.q-net.or.kr): 국가자격시험 접수와 합격 확인, 자격증 발급을 하는 산업인력공단 사이트
+- [잡코리아](https://www.jobkorea.co.kr): 채용 공고 검색과 이력서 지원을 제공하는 민간 채용 사이트
+- [사람인](https://www.saramin.co.kr): 채용 공고 검색과 이력서 지원을 제공하는 민간 채용 사이트
+- [노인장기요양보험](https://www.longtermcare.or.kr): 장기요양 인정 신청과 요양기관 찾기를 제공하는 공단 공식 사이트
+- [국가동물보호정보시스템](https://www.animal.go.kr): 유기동물 공고와 등록된 반려동물 업체를 찾는 농림축산검역본부 사이트

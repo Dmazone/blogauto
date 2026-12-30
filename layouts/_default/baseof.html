@@ -1,9 +1,9 @@
 {{- $g := dict }}{{ if eq .Kind "section" }}{{ with where site.Data.bimil_guide "id" (path.Base .RelPermalink) }}{{ $g = index . 0 }}{{ end }}{{ end -}}
-{{- $desc := .Description | default "하려는 일을 적으면 맞는 사이트를 찾아 드립니다. 주식, AI 도구, 쇼핑, 여행, 정부 업무 등 10개 분야의 공식 사이트와 상황별 순서를 정리했습니다." -}}
-{{- if $g.id }}{{ $desc = printf "%s. %s에서 할 수 있는 일, 쓰는 상황, 대표 작업과 주의할 점을 사이트 목록과 함께 정리했습니다." $g.short $g.name }}{{ end -}}
+{{- $desc := .Description | default "할 일만 적으면 바로 그 사이트. 주식, AI 도구, 쇼핑, 여행, 정부 업무 등 11개 분야의 공식 링크와 상황별 작업 지시서." -}}
+{{- if $g.id }}{{ $desc = printf "%s. %s에서 할 수 있는 일, 쓰는 상황, 대표 작업과 주의할 점을 사이트 목록과 함께 정리." $g.short $g.name }}{{ end -}}
 {{- $css := resources.Get "bimil/site.css" | minify | fingerprint -}}
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-{{ $title := printf "%s | 비밀링크" .Title }}{{ if .IsHome }}{{ $title = "비밀링크 | 하려는 일로 찾는 사이트 모음" }}{{ end }}<title>{{ $title }}</title>
+{{ $title := printf "%s | 비밀링크" .Title }}{{ if .IsHome }}{{ $title = "비밀링크 | 할 일로 찾는 공식 사이트 모음" }}{{ end }}<title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
 <meta name="theme-color" content="#0d1524">

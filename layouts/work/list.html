@@ -1,0 +1,2 @@
+{{ define "main" }}{{ $d := site.Data.bimil }}<div class="w"><div class="con wk one"><div><h1>작업 지시서</h1><p>무엇부터 할지, 어디서 막히는지, 끝났는지 확인하는 법까지. 상황 {{ len $d.bundles }}가지.</p></div></div>
+{{ range $g := site.Data.bimil_guide }}{{ with where $d.bundles "cat" $g.id }}<section><h2>{{ $g.name }}</h2><div class="gl">{{ range . }}<a href="/work/{{ .slug }}/"><strong>{{ .title }}</strong><em>{{ len .steps }}단계, {{ .time }}</em></a>{{ end }}</div></section>{{ end }}{{ end }}</div>{{ end }}
