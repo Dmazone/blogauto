@@ -1,0 +1,17 @@
+name: 후보 확인
+on:
+  push:
+    branches: [cand-check]
+    paths: [urls.json]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py
+      - run: |
+          git add result.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "확인 결과 [CF-Pages-Skip]" && git push
