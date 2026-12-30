@@ -1,6 +1,6 @@
 # 비밀링크
 
-> 하려는 일을 적으면 맞는 사이트를 찾아 주는 한국어 링크 안내임. 공식 사이트를 먼저 싣고 요금과 가입 여부를 함께 적음. 로그인 없이 씀. 링크를 확인한 날: 2026-12-29
+> 하려는 일을 적으면 맞는 사이트를 찾아 주는 한국어 링크 안내임. 공식 사이트를 먼저 싣고 요금과 가입 여부를 함께 적음. 로그인 없이 씀. 링크를 확인한 날: 2026-12-30
 
 ## 분야
 
@@ -89,6 +89,46 @@
 - [Yahoo Finance](https://finance.yahoo.com): 미국 주식 시세, 재무정보와 뉴스를 제공하는 글로벌 금융 서비스
 - [TradingView](https://kr.tradingview.com): 고급 차트와 기술적 분석, 종목 스크리너를 제공하는 차트 플랫폼
 - [증권정보포털 SEIBro 배당정보](https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/dividend/BIP_CNTS01041V.xml): 상장기업 배당 일정과 배당금을 조회하는 공식 배당 정보 페이지
+- [KRX 정보데이터시스템](https://data.krx.co.kr): 지수, 종목, 수급 통계를 표로 내려받는 거래소 자료실
+- [KIND 상장공시시스템](https://kind.krx.co.kr): 상장사 수시 공시와 거래정지, 신규 상장 조회
+- [금융투자협회 전자공시](https://dis.kofia.or.kr): 펀드 보수와 수익률, 증권사 수수료 공시
+- [K-OTC](https://www.k-otc.or.kr): 비상장 주식 제도권 장외시장 시세
+- [한국투자증권](https://securities.koreainvestment.com): 국내외 주식과 채권, 공모주 거래 증권사
+- [NH투자증권](https://www.nhsec.com): 나무와 QV를 운영하는 종합 증권사
+- [신한투자증권](https://www.shinhansec.com): 주식, 펀드, 연금 계좌 증권사
+- [하나증권](https://www.hanaw.com): 하나금융그룹 증권사
+- [대신증권](https://www.daishin.com): 크레온을 운영하는 증권사
+- [유안타증권](https://www.myasset.com): 중화권 주식 거래에 강한 증권사
+- [카카오페이증권](https://www.kakaopaysec.com): 카카오페이와 이어진 소액 투자 증권사
+- [교보증권](https://www.iprovest.com): 교보생명 계열 증권사
+- [한화투자증권](https://www.hanwhawm.com): 한화금융 계열 증권사
+- [SK증권](https://www.sks.co.kr): 주식과 채권 거래 증권사
+- [TIGER ETF](https://www.tigeretf.com): 미래에셋자산운용 ETF 구성 종목과 분배금 조회
+- [삼성자산운용 KODEX](https://www.samsungfund.com): KODEX ETF와 펀드 기준가, 분배금 조회
+- [RISE ETF](https://kbam.co.kr/): KB자산운용 ETF 상품과 분배 일정 조회
+- [ACE ETF](https://www.aceetf.co.kr): 한국투자신탁운용 ETF 상품 조회
+- [SOL ETF](https://www.soletf.com): 신한자산운용 ETF 상품과 월배당 조회
+- [PLUS ETF](https://www.plusetf.co.kr): 한화자산운용 ETF 상품 조회
+- [KIWOOM ETF](https://www.kiwoometf.com): 키움투자자산운용 ETF 상품 조회
+- [펀드다모아](https://fundamoa.kofia.or.kr): 유형별 펀드 수익률과 보수 비교
+- [한국예탁결제원](https://www.ksd.or.kr): 주식과 채권을 보관하고 결제하는 기관
+- [채권정보센터](https://www.kofiabond.or.kr): 채권 금리와 발행, 유통 통계
+- [한국상장회사협의회](https://www.klca.or.kr): 유가증권시장 상장사 단체, 표준 정관과 실무 자료
+- [코스닥협회](https://www.kosdaqca.or.kr): 코스닥 상장사 단체, 공시 실무 자료
+- [전국투자자교육협의회](https://www.kcie.or.kr): 주식과 펀드 기초를 배우는 무료 강의
+- [자본시장연구원](https://www.kcmi.re.kr): 증권시장 연구 보고서
+- [한국ESG기준원](https://www.cgs.or.kr): 상장사 지배구조와 ESG 등급 조회
+- [기업집단포털](https://www.egroup.go.kr): 대기업 계열사와 지분 구조 조회
+- [한국은행](https://www.bok.or.kr): 기준금리 결정과 통화정책 발표
+- [KOSIS 국가통계포털](https://kosis.kr): 물가, 고용, 인구 통계 원자료
+- [KDI 경제교육정보센터](https://eiec.kdi.re.kr): 경제 정책 자료와 쉬운 경제 읽을거리
+- [미국 SEC EDGAR](https://www.sec.gov/edgar/search/): 미국 상장사 공시 원문 검색
+- [FRED](https://fred.stlouisfed.org): 미국 연준 은행이 모은 경제 지표 그래프
+- [미국 연방준비제도](https://www.federalreserve.gov): 미국 기준금리 발표와 회의록
+- [Nasdaq](https://www.nasdaq.com): 나스닥 시세와 실적 발표 일정
+- [NYSE](https://www.nyse.com): 뉴욕증권거래소 상장 기업과 휴장일
+- [세계은행 데이터](https://data.worldbank.org): 나라별 경제 통계 비교
+- [IMF](https://www.imf.org): 세계 경제 전망과 나라별 보고서
 
 ## AI 도구 사이트
 

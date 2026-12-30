@@ -1,6 +1,6 @@
 {
  "note": "badges: O 공식, F 무료, G 이용 무료(상품값과 수수료는 따로), P 일부 유료, C 유료, N 가입 불필요, S 가입 선택, R 가입 필요, I 가입 없이 본인인증. check: A 연결과 이름 확인, B 응답만 확인, X 확인 불가. badgeCheck: 처음에 판단으로 붙인 요금·가입 표시를 공식 안내로 검증한 결과(확인, 확인 못 함)와 근거. 이 항목이 없으면 원래 사이트의 표시를 그대로 옮긴 것. questions는 분야별 자주 묻는 질문. intents의 links는 추천 순서, bundles의 steps는 진행 순서",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "categories": [
   {
    "id": "stock",
@@ -20,7 +20,129 @@
     "Investing.com",
     "Yahoo Finance",
     "TradingView",
-    "증권정보포털 SEIBro 배당정보"
+    "증권정보포털 SEIBro 배당정보",
+    "KRX 정보데이터시스템",
+    "KIND 상장공시시스템",
+    "금융투자협회 전자공시",
+    "K-OTC",
+    "한국투자증권",
+    "NH투자증권",
+    "신한투자증권",
+    "하나증권",
+    "대신증권",
+    "유안타증권",
+    "카카오페이증권",
+    "교보증권",
+    "한화투자증권",
+    "SK증권",
+    "TIGER ETF",
+    "삼성자산운용 KODEX",
+    "RISE ETF",
+    "ACE ETF",
+    "SOL ETF",
+    "PLUS ETF",
+    "KIWOOM ETF",
+    "펀드다모아",
+    "한국예탁결제원",
+    "채권정보센터",
+    "한국상장회사협의회",
+    "코스닥협회",
+    "전국투자자교육협의회",
+    "자본시장연구원",
+    "한국ESG기준원",
+    "기업집단포털",
+    "한국은행",
+    "KOSIS 국가통계포털",
+    "KDI 경제교육정보센터",
+    "미국 SEC EDGAR",
+    "FRED",
+    "미국 연방준비제도",
+    "Nasdaq",
+    "NYSE",
+    "세계은행 데이터",
+    "IMF"
+   ],
+   "pages": [
+    {
+     "t": "시세·공시",
+     "links": [
+      "한국거래소 KRX",
+      "금융감독원 전자공시 DART",
+      "네이버페이 증권",
+      "한국예탁결제원 SEIBro",
+      "증권정보포털 SEIBro 배당정보",
+      "Investing.com",
+      "Yahoo Finance",
+      "TradingView",
+      "KRX 정보데이터시스템",
+      "KIND 상장공시시스템",
+      "금융투자협회 전자공시",
+      "K-OTC"
+     ]
+    },
+    {
+     "t": "증권사",
+     "links": [
+      "KB증권",
+      "미래에셋증권",
+      "삼성증권",
+      "키움증권",
+      "토스증권",
+      "한국투자증권",
+      "NH투자증권",
+      "신한투자증권",
+      "하나증권",
+      "대신증권",
+      "유안타증권",
+      "카카오페이증권",
+      "교보증권",
+      "한화투자증권",
+      "SK증권"
+     ]
+    },
+    {
+     "t": "ETF·펀드",
+     "links": [
+      "TIGER ETF",
+      "삼성자산운용 KODEX",
+      "RISE ETF",
+      "ACE ETF",
+      "SOL ETF",
+      "PLUS ETF",
+      "KIWOOM ETF",
+      "펀드다모아"
+     ]
+    },
+    {
+     "t": "제도·교육",
+     "links": [
+      "금융투자협회",
+      "한국예탁결제원",
+      "채권정보센터",
+      "한국상장회사협의회",
+      "코스닥협회",
+      "전국투자자교육협의회",
+      "자본시장연구원",
+      "한국ESG기준원",
+      "기업집단포털"
+     ]
+    },
+    {
+     "t": "지표·해외",
+     "links": [
+      "한국은행 경제통계 ECOS",
+      "한국은행",
+      "KOSIS 국가통계포털",
+      "KDI 경제교육정보센터",
+      "미국 SEC EDGAR",
+      "FRED",
+      "미국 연방준비제도",
+      "Nasdaq",
+      "NYSE",
+      "세계은행 데이터",
+      "IMF"
+     ]
+    }
    ]
   },
   {
@@ -3488,6 +3610,763 @@
    ],
    "categories": [
     "life"
+   ]
+  },
+  {
+   "name": "KRX 정보데이터시스템",
+   "url": "https://data.krx.co.kr",
+   "description": "지수, 종목, 수급 통계를 표로 내려받는 거래소 자료실",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "거래량",
+    "외국인",
+    "기관",
+    "통계"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "KIND 상장공시시스템",
+   "url": "https://kind.krx.co.kr",
+   "description": "상장사 수시 공시와 거래정지, 신규 상장 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "거래소공시",
+    "관리종목",
+    "공모주"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "금융투자협회 전자공시",
+   "url": "https://dis.kofia.or.kr",
+   "description": "펀드 보수와 수익률, 증권사 수수료 공시",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "펀드비교",
+    "수수료비교"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "K-OTC",
+   "url": "https://www.k-otc.or.kr",
+   "description": "비상장 주식 제도권 장외시장 시세",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "비상장",
+    "장외주식"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국투자증권",
+   "url": "https://securities.koreainvestment.com",
+   "description": "국내외 주식과 채권, 공모주 거래 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "한투",
+    "뱅키스"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "NH투자증권",
+   "url": "https://www.nhsec.com",
+   "description": "나무와 QV를 운영하는 종합 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "나무증권",
+    "QV"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "신한투자증권",
+   "url": "https://www.shinhansec.com",
+   "description": "주식, 펀드, 연금 계좌 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "신한금융투자"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "하나증권",
+   "url": "https://www.hanaw.com",
+   "description": "하나금융그룹 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "하나금융투자"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "대신증권",
+   "url": "https://www.daishin.com",
+   "description": "크레온을 운영하는 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "크레온"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "유안타증권",
+   "url": "https://www.myasset.com",
+   "description": "중화권 주식 거래에 강한 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "티레이더"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "카카오페이증권",
+   "url": "https://www.kakaopaysec.com",
+   "description": "카카오페이와 이어진 소액 투자 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "카카오증권"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "교보증권",
+   "url": "https://www.iprovest.com",
+   "description": "교보생명 계열 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "교보"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한화투자증권",
+   "url": "https://www.hanwhawm.com",
+   "description": "한화금융 계열 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "한화"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "SK증권",
+   "url": "https://www.sks.co.kr",
+   "description": "주식과 채권 거래 증권사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "에스케이증권"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "TIGER ETF",
+   "url": "https://www.tigeretf.com",
+   "description": "미래에셋자산운용 ETF 구성 종목과 분배금 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "타이거",
+    "상장지수펀드"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "삼성자산운용 KODEX",
+   "url": "https://www.samsungfund.com",
+   "description": "KODEX ETF와 펀드 기준가, 분배금 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "코덱스",
+    "삼성자산운용"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "RISE ETF",
+   "url": "https://kbam.co.kr/",
+   "description": "KB자산운용 ETF 상품과 분배 일정 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "라이즈",
+    "kbstar"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "ACE ETF",
+   "url": "https://www.aceetf.co.kr",
+   "description": "한국투자신탁운용 ETF 상품 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "에이스"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "SOL ETF",
+   "url": "https://www.soletf.com",
+   "description": "신한자산운용 ETF 상품과 월배당 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "쏠",
+    "월배당"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "PLUS ETF",
+   "url": "https://www.plusetf.co.kr",
+   "description": "한화자산운용 ETF 상품 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "플러스",
+    "고배당"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "KIWOOM ETF",
+   "url": "https://www.kiwoometf.com",
+   "description": "키움투자자산운용 ETF 상품 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "코세프",
+    "kosef"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "펀드다모아",
+   "url": "https://fundamoa.kofia.or.kr",
+   "description": "유형별 펀드 수익률과 보수 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "펀드비교"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국예탁결제원",
+   "url": "https://www.ksd.or.kr",
+   "description": "주식과 채권을 보관하고 결제하는 기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "예탁원",
+    "실물증권",
+    "미수령주식"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "채권정보센터",
+   "url": "https://www.kofiabond.or.kr",
+   "description": "채권 금리와 발행, 유통 통계",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "국고채",
+    "회사채",
+    "금리"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국상장회사협의회",
+   "url": "https://www.klca.or.kr",
+   "description": "유가증권시장 상장사 단체, 표준 정관과 실무 자료",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "상장협"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "코스닥협회",
+   "url": "https://www.kosdaqca.or.kr",
+   "description": "코스닥 상장사 단체, 공시 실무 자료",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "코스닥"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "전국투자자교육협의회",
+   "url": "https://www.kcie.or.kr",
+   "description": "주식과 펀드 기초를 배우는 무료 강의",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "투자교육",
+    "초보"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "자본시장연구원",
+   "url": "https://www.kcmi.re.kr",
+   "description": "증권시장 연구 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "리포트",
+    "보고서"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국ESG기준원",
+   "url": "https://www.cgs.or.kr",
+   "description": "상장사 지배구조와 ESG 등급 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지배구조",
+    "등급"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "기업집단포털",
+   "url": "https://www.egroup.go.kr",
+   "description": "대기업 계열사와 지분 구조 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "재벌",
+    "지분",
+    "계열사"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "한국은행",
+   "url": "https://www.bok.or.kr",
+   "description": "기준금리 결정과 통화정책 발표",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "기준금리",
+    "금통위"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "KOSIS 국가통계포털",
+   "url": "https://kosis.kr",
+   "description": "물가, 고용, 인구 통계 원자료",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "통계청",
+    "물가지수"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "KDI 경제교육정보센터",
+   "url": "https://eiec.kdi.re.kr",
+   "description": "경제 정책 자료와 쉬운 경제 읽을거리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경제공부",
+    "나라경제"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "미국 SEC EDGAR",
+   "url": "https://www.sec.gov/edgar/search/",
+   "description": "미국 상장사 공시 원문 검색",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "10-K",
+    "미국공시"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "FRED",
+   "url": "https://fred.stlouisfed.org",
+   "description": "미국 연준 은행이 모은 경제 지표 그래프",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "미국금리",
+    "환율",
+    "지표"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "미국 연방준비제도",
+   "url": "https://www.federalreserve.gov",
+   "description": "미국 기준금리 발표와 회의록",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "연준",
+    "fomc",
+    "금리"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "url": "https://www.nasdaq.com",
+   "description": "나스닥 시세와 실적 발표 일정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "나스닥",
+    "실적"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "NYSE",
+   "url": "https://www.nyse.com",
+   "description": "뉴욕증권거래소 상장 기업과 휴장일",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "뉴욕증시",
+    "휴장일"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "세계은행 데이터",
+   "url": "https://data.worldbank.org",
+   "description": "나라별 경제 통계 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "world",
+    "bank",
+    "gdp"
+   ],
+   "categories": [
+    "stock"
+   ]
+  },
+  {
+   "name": "IMF",
+   "url": "https://www.imf.org",
+   "description": "세계 경제 전망과 나라별 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "국제통화기금",
+    "전망"
+   ],
+   "categories": [
+    "stock"
    ]
   }
  ],

@@ -91,7 +91,7 @@ function show(){var q=$('q').value.trim(),o=$('res');$('clr').hidden=!q;$('home'
  if(!n&&!r.pages.length)o.append(h('div',{c:'none'},[h('p',{x:hid?'찾은 링크 '+hid+'개가 조건에 맞지 않아 숨겨졌음.':'"'+q+'"에 맞는 링크가 없음. 하려는 일을 짧게 적어 볼 것. 예: 등본 떼기'}),hid?h('button',{type:'button',c:'btn',x:'조건 풀고 보기',on:clearF}):h('a',{c:'btn',href:'https://bimil.site/contact/',x:'없는 사이트 알려주기'})]));
  note(n,hid)}
 function note(n,hid){$('cnt').textContent=n+'개'+(hid?', 조건에 맞지 않아 숨긴 링크 '+hid+'개':'')}
-function filt(){document.body.classList.toggle('fl',!!(F.O||F.F||F.N));var n=0,all=0;document.querySelectorAll('#all .lk').forEach(function(e){var ok=pass(byU[e.querySelector('a').dataset.u]);e.hidden=!ok;all++;if(ok)n++});document.querySelectorAll('#all section').forEach(function(s){s.hidden=!s.querySelector('.lk:not([hidden])')});if(F.O+F.F+F.N)note(n,all-n);else $('cnt').textContent='링크 '+D.links.length+'개'}
+function filt(){document.body.classList.toggle('fl',!!(F.O||F.F||F.N));var n=0,all=0;document.querySelectorAll('#all .lk').forEach(function(e){var ok=pass(byU[e.querySelector('a').dataset.u]);e.hidden=!ok;all++;if(ok)n++});document.querySelectorAll('#all section').forEach(function(s){s.hidden=!s.querySelector('.lk:not([hidden])')});if(F.O+F.F+F.N)note(n,all-n);else $('cnt').textContent='링크 '+D.links.length+'개';if(window.bimilCut)bimilCut(!!(F.O+F.F+F.N))}
 function clearF(){F={O:0,F:0,N:0};document.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed','false')});show()}
 /* ---------- 즐겨찾기, 최근 ---------- */
 function mine(){[['fv',fav],['rc',rec]].forEach(function(p){$(p[0]).hidden=!p[1].length;$(p[0]).querySelector('.rows').replaceChildren.apply($(p[0]).querySelector('.rows'),p[1].map(function(u){return card(byU[u])}))});document.querySelectorAll('.st').forEach(function(b){b.setAttribute('aria-pressed',String(fav.indexOf(b.dataset.u)>=0))})}
@@ -133,3 +133,9 @@ function tb(){var h=location.hash.slice(1),e=h&&!/=/.test(h)&&$(h);if(e&&($('spe
 document.addEventListener('pointerdown',function(e){var t=e.target.closest('.ct,.btn,.gl a,.cat a,.mo a,#flt button,.wo summary,.d2 a,.d3 a');if(!t||calm.matches)return;t.classList.remove('hit');void t.offsetWidth;t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},420)},{passive:true});
 document.querySelectorAll('.con>.gau dd').forEach(function(e){var n=+e.textContent,s=0;if(!n||calm.matches||n<10)return;function f(t){s=s||t;var k=Math.min(1,(t-s)/520);e.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)});
 })();
+
+/* 조건으로 좁혔을 때 분야마다 열 곳까지만 먼저 보인다 */
+window.bimilCut=function(on){document.querySelectorAll('#all section').forEach(function(s){var b=s.querySelector('.gm'),l=[].slice.call(s.querySelectorAll('.lk'));l.forEach(function(e){e.classList.remove('xc')});var v=on?l.filter(function(e){return!e.hidden}).slice(10):[];
+if(!b){b=document.createElement('button');b.type='button';b.className='gm';s.querySelector('.tb').after(b);b.addEventListener('click',function(){s.querySelectorAll('.xc').forEach(function(e){e.classList.remove('xc')});b.hidden=true})}
+b.hidden=!v.length;b.textContent=v.length+'곳 더 보기';v.forEach(function(e){e.classList.add('xc')})})};
+if(document.body.classList.contains('fl'))bimilCut(true);
