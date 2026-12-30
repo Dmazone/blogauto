@@ -163,7 +163,137 @@
     "DeepL 번역",
     "Suno",
     "Gamma",
-    "뤼튼 Wrtn"
+    "뤼튼 Wrtn",
+    "Microsoft Copilot",
+    "Grok",
+    "DeepSeek",
+    "Mistral AI",
+    "Meta AI",
+    "Poe",
+    "라이너",
+    "업스테이지",
+    "NotebookLM",
+    "Google 번역",
+    "Grammarly",
+    "QuillBot",
+    "플리토",
+    "리드레이",
+    "Otter",
+    "Napkin AI",
+    "Adobe Firefly",
+    "Stability AI",
+    "Leonardo AI",
+    "Ideogram",
+    "Kling AI",
+    "Luma AI",
+    "HeyGen",
+    "Vrew",
+    "CapCut",
+    "Hugging Face",
+    "Google AI Studio",
+    "Claude 개발자 문서",
+    "OpenAI 개발자 문서",
+    "Google Colab",
+    "Kaggle",
+    "Replit",
+    "Ollama",
+    "AI Hub",
+    "한국지능정보사회진흥원",
+    "K-MOOC",
+    "엔트리",
+    "Elements of AI",
+    "DeepLearning.AI",
+    "개인정보보호위원회",
+    "소프트웨어정책연구소",
+    "OECD.AI",
+    "스탠퍼드 HAI",
+    "KAIST 김재철AI대학원"
+   ],
+   "pages": [
+    {
+     "t": "대화·검색",
+     "links": [
+      "ChatGPT",
+      "Claude",
+      "Google Gemini",
+      "Perplexity",
+      "뤼튼 Wrtn",
+      "Microsoft Copilot",
+      "Grok",
+      "DeepSeek",
+      "Mistral AI",
+      "Meta AI",
+      "Poe",
+      "라이너",
+      "업스테이지"
+     ]
+    },
+    {
+     "t": "글·번역·업무",
+     "links": [
+      "Notion AI",
+      "DeepL 번역",
+      "Gamma",
+      "NotebookLM",
+      "Google 번역",
+      "Grammarly",
+      "QuillBot",
+      "플리토",
+      "리드레이",
+      "Otter",
+      "Napkin AI"
+     ]
+    },
+    {
+     "t": "그림·영상·소리",
+     "links": [
+      "Midjourney",
+      "Runway",
+      "ElevenLabs",
+      "Canva",
+      "Suno",
+      "Adobe Firefly",
+      "Stability AI",
+      "Leonardo AI",
+      "Ideogram",
+      "Kling AI",
+      "Luma AI",
+      "HeyGen",
+      "Vrew",
+      "CapCut"
+     ]
+    },
+    {
+     "t": "개발",
+     "links": [
+      "GitHub Copilot",
+      "Cursor",
+      "Hugging Face",
+      "Google AI Studio",
+      "Claude 개발자 문서",
+      "OpenAI 개발자 문서",
+      "Google Colab",
+      "Kaggle",
+      "Replit",
+      "Ollama",
+      "AI Hub"
+     ]
+    },
+    {
+     "t": "배우기·제도",
+     "links": [
+      "한국지능정보사회진흥원",
+      "K-MOOC",
+      "엔트리",
+      "Elements of AI",
+      "DeepLearning.AI",
+      "개인정보보호위원회",
+      "소프트웨어정책연구소",
+      "OECD.AI",
+      "스탠퍼드 HAI",
+      "KAIST 김재철AI대학원"
+     ]
+    }
    ]
   },
   {
@@ -184,7 +314,127 @@
     "아마존",
     "에누리 가격비교",
     "당근",
-    "번개장터"
+    "번개장터",
+    "더현대Hi",
+    "현대Hmall",
+    "GS SHOP",
+    "CJ온스타일",
+    "롯데홈쇼핑",
+    "NS홈쇼핑",
+    "교보문고",
+    "예스24",
+    "알라딘",
+    "올리브영",
+    "컬리",
+    "29CM",
+    "롯데하이마트",
+    "다이소몰",
+    "이케아 코리아",
+    "코스트코 코리아",
+    "참가격",
+    "중고나라",
+    "아름다운가게",
+    "오피넷",
+    "우체국쇼핑",
+    "공영홈쇼핑",
+    "농협몰",
+    "제로페이",
+    "남도장터",
+    "사이소",
+    "e경남몰",
+    "농사랑",
+    "나라장터 종합쇼핑몰",
+    "이베이",
+    "아이허브",
+    "관세청",
+    "유니패스",
+    "한국소비자원",
+    "소비자24",
+    "국제거래 소비자포털",
+    "서울시 전자상거래센터",
+    "제품안전정보센터",
+    "식품안전나라"
+   ],
+   "pages": [
+    {
+     "t": "종합몰",
+     "links": [
+      "쿠팡",
+      "네이버쇼핑",
+      "11번가",
+      "G마켓",
+      "옥션",
+      "SSG닷컴",
+      "롯데온",
+      "더현대Hi",
+      "현대Hmall",
+      "GS SHOP",
+      "CJ온스타일",
+      "롯데홈쇼핑",
+      "NS홈쇼핑"
+     ]
+    },
+    {
+     "t": "분야별 전문",
+     "links": [
+      "무신사",
+      "오늘의집",
+      "교보문고",
+      "예스24",
+      "알라딘",
+      "올리브영",
+      "컬리",
+      "29CM",
+      "롯데하이마트",
+      "다이소몰",
+      "이케아 코리아",
+      "코스트코 코리아"
+     ]
+    },
+    {
+     "t": "비교·중고",
+     "links": [
+      "다나와",
+      "에누리 가격비교",
+      "당근",
+      "번개장터",
+      "참가격",
+      "중고나라",
+      "아름다운가게",
+      "오피넷"
+     ]
+    },
+    {
+     "t": "공공·상생",
+     "links": [
+      "우체국쇼핑",
+      "공영홈쇼핑",
+      "농협몰",
+      "제로페이",
+      "남도장터",
+      "사이소",
+      "e경남몰",
+      "농사랑",
+      "나라장터 종합쇼핑몰"
+     ]
+    },
+    {
+     "t": "직구·소비자보호",
+     "links": [
+      "알리익스프레스",
+      "아마존",
+      "이베이",
+      "아이허브",
+      "관세청",
+      "유니패스",
+      "한국소비자원",
+      "소비자24",
+      "국제거래 소비자포털",
+      "서울시 전자상거래센터",
+      "제품안전정보센터",
+      "식품안전나라"
+     ]
+    }
    ]
   },
   {
@@ -204,7 +454,130 @@
     "SRT",
     "한국관광공사 VisitKorea",
     "외교부 해외안전여행",
-    "인천국제공항"
+    "인천국제공항",
+    "진에어",
+    "트리니티항공",
+    "에어부산",
+    "이스타항공",
+    "에어프레미아",
+    "한국공항공사",
+    "Google 항공편",
+    "공항철도",
+    "서울교통공사",
+    "가보고 싶은 섬",
+    "버스타고",
+    "한국도로공사",
+    "카카오맵",
+    "티맵",
+    "호텔스닷컴",
+    "익스피디아",
+    "트립닷컴",
+    "마이리얼트립",
+    "클룩",
+    "하나투어",
+    "모두투어",
+    "노랑풍선",
+    "숲나들e",
+    "국립공원공단",
+    "국립공원 예약시스템",
+    "고캠핑",
+    "비짓서울",
+    "비짓제주",
+    "비짓부산",
+    "국가유산포털",
+    "궁능유적본부",
+    "국립중앙박물관",
+    "하이코리아",
+    "K-ETA",
+    "미국 ESTA",
+    "Visit Japan Web",
+    "일본정부관광국",
+    "싱가포르관광청",
+    "홍콩관광청",
+    "스위스관광청",
+    "IATA"
+   ],
+   "pages": [
+    {
+     "t": "항공·공항",
+     "links": [
+      "스카이스캐너",
+      "네이버 항공권",
+      "대한항공",
+      "제주항공",
+      "인천국제공항",
+      "진에어",
+      "트리니티항공",
+      "에어부산",
+      "이스타항공",
+      "에어프레미아",
+      "한국공항공사",
+      "Google 항공편"
+     ]
+    },
+    {
+     "t": "기차·버스·배·길",
+     "links": [
+      "코레일 KTX",
+      "SRT",
+      "공항철도",
+      "서울교통공사",
+      "가보고 싶은 섬",
+      "버스타고",
+      "한국도로공사",
+      "카카오맵",
+      "티맵"
+     ]
+    },
+    {
+     "t": "숙소·여행사",
+     "links": [
+      "부킹닷컴",
+      "아고다",
+      "야놀자",
+      "여기어때",
+      "에어비앤비",
+      "호텔스닷컴",
+      "익스피디아",
+      "트립닷컴",
+      "마이리얼트립",
+      "클룩",
+      "하나투어",
+      "모두투어",
+      "노랑풍선"
+     ]
+    },
+    {
+     "t": "국내 여행지",
+     "links": [
+      "한국관광공사 VisitKorea",
+      "숲나들e",
+      "국립공원공단",
+      "국립공원 예약시스템",
+      "고캠핑",
+      "비짓서울",
+      "비짓제주",
+      "비짓부산",
+      "국가유산포털",
+      "궁능유적본부",
+      "국립중앙박물관"
+     ]
+    },
+    {
+     "t": "출국·해외",
+     "links": [
+      "외교부 해외안전여행",
+      "하이코리아",
+      "K-ETA",
+      "미국 ESTA",
+      "Visit Japan Web",
+      "일본정부관광국",
+      "싱가포르관광청",
+      "홍콩관광청",
+      "스위스관광청",
+      "IATA"
+     ]
+    }
    ]
   },
   {
@@ -4367,6 +4740,2300 @@
    ],
    "categories": [
     "stock"
+   ]
+  },
+  {
+   "name": "Microsoft Copilot",
+   "url": "https://copilot.com/",
+   "description": "검색과 문서 작업을 돕는 마이크로소프트 대화형 AI",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "코파일럿",
+    "빙"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Grok",
+   "url": "https://grok.com",
+   "description": "xAI가 만든 대화형 AI",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "그록",
+    "엑스"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "DeepSeek",
+   "url": "https://www.deepseek.com",
+   "description": "추론 모델을 공개한 중국 AI 회사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "딥시크"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Mistral AI",
+   "url": "https://mistral.ai",
+   "description": "유럽 AI 회사의 대화형 도구와 모델",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "미스트랄",
+    "르챗"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Meta AI",
+   "url": "https://www.meta.ai",
+   "description": "메타가 만든 대화형 AI",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "메타",
+    "라마"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Poe",
+   "url": "https://poe.com",
+   "description": "여러 AI 모델을 한 곳에서 쓰는 서비스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "포",
+    "쿼라"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "라이너",
+   "url": "https://liner.com",
+   "description": "출처를 함께 보여 주는 검색 AI",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "liner",
+    "논문검색"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "업스테이지",
+   "url": "https://www.upstage.ai",
+   "description": "문서 인식과 한국어 모델을 만드는 국내 AI 회사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "upstage",
+    "솔라"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "NotebookLM",
+   "url": "https://notebooklm.google.com",
+   "description": "올린 자료 안에서만 답하는 구글 노트",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "노트북엘엠",
+    "요약"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Google 번역",
+   "url": "https://translate.google.com",
+   "description": "문장, 문서, 사이트 번역",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "구글번역",
+    "영어"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Grammarly",
+   "url": "https://www.grammarly.com",
+   "description": "영어 문법과 문장 교정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "그래머리",
+    "영작"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "QuillBot",
+   "url": "https://quillbot.com",
+   "description": "영어 문장 바꿔 쓰기와 요약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "퀼봇"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "플리토",
+   "url": "https://www.flitto.com",
+   "description": "사람과 AI 번역을 함께 쓰는 국내 서비스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "flitto"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "리드레이",
+   "url": "https://readray.ai/ko/",
+   "description": "영상과 문서를 요약 노트로 정리, 옛 릴리스 AI",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "유튜브요약",
+    "lilys",
+    "릴리스"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Otter",
+   "url": "https://otter.ai",
+   "description": "영어 회의 녹음을 글로 받아쓰기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "회의록",
+    "오터"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Napkin AI",
+   "url": "https://www.napkin.ai",
+   "description": "글을 도식과 그림으로 바꾸는 도구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "냅킨",
+    "다이어그램"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Adobe Firefly",
+   "url": "https://www.adobe.com/kr/products/firefly.html",
+   "description": "상업용을 고려한 어도비 이미지 생성",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "파이어플라이"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Stability AI",
+   "url": "https://stability.ai",
+   "description": "Stable Diffusion을 만든 이미지 AI 회사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "스테이블디퓨전"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Leonardo AI",
+   "url": "https://leonardo.ai",
+   "description": "게임과 디자인용 이미지 생성",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "레오나르도"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Ideogram",
+   "url": "https://ideogram.ai",
+   "description": "글자가 들어간 그림을 잘 만드는 도구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "이디오그램",
+    "로고"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Kling AI",
+   "url": "https://kling.ai/",
+   "description": "글과 사진으로 짧은 영상 만들기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "클링"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Luma AI",
+   "url": "https://lumalabs.ai",
+   "description": "영상과 3D 장면 생성",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "루마"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "HeyGen",
+   "url": "https://www.heygen.com",
+   "description": "말하는 아바타 영상 만들기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "헤이젠",
+    "아바타"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Vrew",
+   "url": "https://vrew.ai/ko/",
+   "description": "영상 자막 자동 생성과 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "브루",
+    "자막"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "CapCut",
+   "url": "https://www.capcut.com",
+   "description": "휴대폰과 웹에서 쓰는 영상 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "캡컷"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Hugging Face",
+   "url": "https://huggingface.co",
+   "description": "공개 AI 모델과 데이터 저장소",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "허깅페이스",
+    "모델"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Google AI Studio",
+   "url": "https://aistudio.google.com",
+   "description": "Gemini 모델 시험과 API 키 발급",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "제미나이api"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Claude 개발자 문서",
+   "url": "https://platform.claude.com/docs/ko/home",
+   "description": "Claude API와 도구 사용 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "클로드",
+    "api",
+    "문서"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "OpenAI 개발자 문서",
+   "url": "https://developers.openai.com/api/docs",
+   "description": "OpenAI API 사용 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "gpt",
+    "api",
+    "문서"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Google Colab",
+   "url": "https://colab.research.google.com",
+   "description": "브라우저에서 돌리는 파이썬 실습장",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "코랩",
+    "파이썬"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Kaggle",
+   "url": "https://www.kaggle.com",
+   "description": "데이터 분석 대회와 공개 데이터",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "캐글"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Replit",
+   "url": "https://replit.com",
+   "description": "브라우저에서 앱을 만들고 배포",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "레플릿"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Ollama",
+   "url": "https://ollama.com",
+   "description": "내 컴퓨터에서 AI 모델 실행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "올라마",
+    "로컬"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "AI Hub",
+   "url": "https://www.aihub.or.kr",
+   "description": "한국어 학습용 데이터를 여는 공공 포털",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "에이아이허브",
+    "데이터셋"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "한국지능정보사회진흥원",
+   "url": "https://www.nia.or.kr",
+   "description": "AI와 데이터 정책을 맡은 공공기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "nia"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "K-MOOC",
+   "url": "https://www.kmooc.kr",
+   "description": "국내 대학의 무료 온라인 강의",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "케이무크",
+    "강의"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "엔트리",
+   "url": "https://playentry.org",
+   "description": "블록 코딩과 AI를 배우는 무료 교육 도구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "코딩",
+    "초등"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "Elements of AI",
+   "url": "https://www.elementsofai.com",
+   "description": "헬싱키 대학이 만든 무료 AI 입문 강의",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "헬싱키"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "DeepLearning.AI",
+   "url": "https://www.deeplearning.ai",
+   "description": "앤드루 응이 만든 AI 강의 모음",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "딥러닝"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "개인정보보호위원회",
+   "url": "https://www.pipc.go.kr",
+   "description": "AI 서비스의 개인정보 기준과 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "개인정보위"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "소프트웨어정책연구소",
+   "url": "https://spri.kr",
+   "description": "AI와 소프트웨어 산업 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "spri"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "OECD.AI",
+   "url": "https://oecd.ai",
+   "description": "나라별 AI 정책과 통계",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "오이시디"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "스탠퍼드 HAI",
+   "url": "https://hai.stanford.edu",
+   "description": "해마다 AI 지표 보고서를 내는 대학 연구소",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "ai",
+    "index"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "KAIST 김재철AI대학원",
+   "url": "https://gsai.kaist.ac.kr",
+   "description": "국내 AI 대학원의 연구와 입학 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "카이스트"
+   ],
+   "categories": [
+    "ai-tools"
+   ]
+  },
+  {
+   "name": "더현대Hi",
+   "url": "https://www.thehyundai.com",
+   "description": "현대백화점 온라인몰, 옛 더현대닷컴",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "현대백화점",
+    "더현대닷컴"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "현대Hmall",
+   "url": "https://www.hmall.com",
+   "description": "현대홈쇼핑 온라인몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "현대홈쇼핑"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "GS SHOP",
+   "url": "https://www.gsshop.com",
+   "description": "GS샵 홈쇼핑과 온라인몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "지에스샵"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "CJ온스타일",
+   "url": "https://www.cjonstyle.com",
+   "description": "CJ 홈쇼핑과 라이브 쇼핑",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "씨제이"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "롯데홈쇼핑",
+   "url": "https://www.lotteimall.com",
+   "description": "롯데 홈쇼핑 온라인몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "롯데아이몰"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "NS홈쇼핑",
+   "url": "https://www.nsmall.com",
+   "description": "식품 비중이 큰 홈쇼핑",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "엔에스"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "교보문고",
+   "url": "https://www.kyobobook.co.kr",
+   "description": "책과 전자책, 매장 재고 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "책",
+    "서점"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "예스24",
+   "url": "https://www.yes24.com",
+   "description": "책과 공연 예매",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "yes24",
+    "서점"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "알라딘",
+   "url": "https://www.aladin.co.kr",
+   "description": "새 책과 중고 책 구매, 판매",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "중고책",
+    "서점"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "올리브영",
+   "url": "https://www.oliveyoung.co.kr",
+   "description": "화장품과 건강식품 매장, 온라인몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "화장품"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "컬리",
+   "url": "https://www.kurly.com",
+   "description": "새벽 배송 식품몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "마켓컬리",
+    "새벽배송"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "29CM",
+   "url": "https://www.29cm.co.kr",
+   "description": "패션과 생활 소품 편집몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "이십구센티"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "롯데하이마트",
+   "url": "https://www.e-himart.co.kr",
+   "description": "가전 매장과 온라인몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "하이마트",
+    "가전"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "다이소몰",
+   "url": "https://www.daisomall.co.kr",
+   "description": "생활용품과 매장 재고 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "다이소"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "이케아 코리아",
+   "url": "https://www.ikea.com/kr/ko/",
+   "description": "가구 치수와 매장 재고 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "ikea",
+    "가구"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "코스트코 코리아",
+   "url": "https://www.costco.co.kr",
+   "description": "회원제 대용량 할인점",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "costco"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "참가격",
+   "url": "https://www.price.go.kr",
+   "description": "한국소비자원이 조사한 생필품 가격 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "물가",
+    "생필품가격"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "중고나라",
+   "url": "https://web.joongna.com",
+   "description": "개인 간 중고 거래",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "중고"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "아름다운가게",
+   "url": "https://www.beautifulstore.org",
+   "description": "물품 기부와 재사용 매장",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "기부"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "오피넷",
+   "url": "https://www.opinet.co.kr",
+   "description": "주유소별 기름값 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "기름값",
+    "휘발유",
+    "경유"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "우체국쇼핑",
+   "url": "https://mall.epost.go.kr",
+   "description": "지역 특산물 직거래 장터",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "특산물"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "공영홈쇼핑",
+   "url": "https://www.gongyoungshop.kr",
+   "description": "중소기업과 농수산물 공공 홈쇼핑",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "공영쇼핑"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "농협몰",
+   "url": "https://www.nonghyupmall.com",
+   "description": "농협이 운영하는 농축산물 쇼핑몰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "농산물",
+    "한우"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "제로페이",
+   "url": "https://www.zeropay.or.kr",
+   "description": "소상공인 간편결제와 가맹점 찾기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지역상품권"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "남도장터",
+   "url": "https://www.jnmall.kr",
+   "description": "전라남도 농수산물 직거래",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전남"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "사이소",
+   "url": "https://www.cyso.co.kr",
+   "description": "경상북도 농특산물 직거래",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "경북"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "e경남몰",
+   "url": "https://egnmall.kr",
+   "description": "경상남도 농특산물 직거래",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "경남"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "농사랑",
+   "url": "https://www.nongsarang.co.kr",
+   "description": "충청남도 농특산물 직거래",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "충남"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "나라장터 종합쇼핑몰",
+   "url": "https://shop.g2b.go.kr",
+   "description": "공공기관 조달 물품 단가 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "조달청",
+    "공공조달"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "이베이",
+   "url": "https://www.ebay.com",
+   "description": "경매와 즉시 구매 해외 장터",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "ebay"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "아이허브",
+   "url": "https://kr.iherb.com",
+   "description": "영양제와 건강식품 직구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "iherb",
+    "영양제"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "관세청",
+   "url": "https://www.customs.go.kr",
+   "description": "해외 직구 통관과 세금 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "관세",
+    "통관"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "유니패스",
+   "url": "https://unipass.customs.go.kr",
+   "description": "통관 진행 조회와 개인통관고유부호 발급",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "통관번호",
+    "직구"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "한국소비자원",
+   "url": "https://www.kca.go.kr",
+   "description": "상품 비교 정보와 피해 구제",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "소비자원",
+    "환불"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "소비자24",
+   "url": "https://www.consumer.go.kr",
+   "description": "리콜 정보와 피해 상담 통합 창구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "리콜"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "국제거래 소비자포털",
+   "url": "https://crossborder.kca.go.kr",
+   "description": "해외 직구 피해 상담과 사기 사이트 목록",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "직구사기"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "서울시 전자상거래센터",
+   "url": "https://ecc.seoul.go.kr",
+   "description": "쇼핑몰 안전 등급과 사기 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "사기쇼핑몰"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "제품안전정보센터",
+   "url": "https://www.safetykorea.kr",
+   "description": "KC 인증과 리콜 제품 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "kc인증"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "식품안전나라",
+   "url": "https://www.foodsafetykorea.go.kr",
+   "description": "식품 회수와 영양 성분, 업체 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "식품리콜"
+   ],
+   "categories": [
+    "shopping"
+   ]
+  },
+  {
+   "name": "진에어",
+   "url": "https://www.jinair.com",
+   "description": "국내선과 국제선 저비용 항공사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "진에어"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "트리니티항공",
+   "url": "https://www.trinityairways.com/",
+   "description": "국내선과 국제선 항공사, 옛 티웨이항공",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "티웨이",
+    "트리니티"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "에어부산",
+   "url": "https://www.airbusan.com",
+   "description": "부산 출발 노선이 많은 항공사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "부산"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "이스타항공",
+   "url": "https://www.eastarjet.com",
+   "description": "국내선과 국제선 저비용 항공사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "이스타"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "에어프레미아",
+   "url": "https://www.airpremia.com",
+   "description": "장거리 노선을 넓힌 항공사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "프레미아"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "한국공항공사",
+   "url": "https://www.airport.co.kr",
+   "description": "김포, 김해, 제주 등 국내 공항 운항 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "김포공항",
+    "제주공항"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "Google 항공편",
+   "url": "https://www.google.com/travel/flights",
+   "description": "날짜별 항공권 가격 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "구글항공"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "공항철도",
+   "url": "https://www.airportrailroad.com",
+   "description": "서울역과 인천공항을 잇는 열차 시간과 요금",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "arex",
+    "직통열차"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "서울교통공사",
+   "url": "https://www.seoulmetro.co.kr",
+   "description": "서울 지하철 노선과 첫차, 막차",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지하철",
+    "막차"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "가보고 싶은 섬",
+   "url": "https://island.theksa.co.kr",
+   "description": "여객선 예매와 운항 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "배편",
+    "여객선",
+    "울릉도"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "버스타고",
+   "url": "https://www.bustago.or.kr",
+   "description": "시외버스 예매",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "시외버스"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "한국도로공사",
+   "url": "https://www.ex.co.kr",
+   "description": "통행료와 휴게소 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "고속도로",
+    "통행료"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "카카오맵",
+   "url": "https://map.kakao.com",
+   "description": "길찾기와 로드뷰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지도",
+    "길찾기"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "티맵",
+   "url": "https://www.tmapmobility.com/",
+   "description": "내비게이션과 실시간 교통",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "내비",
+    "tmap"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "호텔스닷컴",
+   "url": "https://kr.hotels.com",
+   "description": "전 세계 호텔 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "호텔"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "익스피디아",
+   "url": "https://www.expedia.co.kr",
+   "description": "항공과 호텔 묶음 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "expedia"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "트립닷컴",
+   "url": "https://kr.trip.com",
+   "description": "항공, 호텔, 기차 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "trip"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "마이리얼트립",
+   "url": "https://www.myrealtrip.com",
+   "description": "현지 투어와 항공, 숙소 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "투어"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "클룩",
+   "url": "https://www.klook.com/ko/",
+   "description": "관광지 입장권과 교통권 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "klook",
+    "입장권"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "하나투어",
+   "url": "https://www.hanatour.com",
+   "description": "패키지와 항공권 여행사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "패키지"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "모두투어",
+   "url": "https://www.modetour.com",
+   "description": "패키지와 자유여행 여행사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "패키지"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "노랑풍선",
+   "url": "https://www.ybtour.co.kr",
+   "description": "패키지와 항공권 여행사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "패키지"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "숲나들e",
+   "url": "https://www.foresttrip.go.kr",
+   "description": "전국 자연휴양림 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "휴양림",
+    "숲나들이"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "국립공원공단",
+   "url": "https://www.knps.or.kr",
+   "description": "탐방로 통제와 국립공원 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "등산",
+    "국립공원"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "국립공원 예약시스템",
+   "url": "https://reservation.knps.or.kr",
+   "description": "야영장과 대피소 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "야영장",
+    "대피소"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "고캠핑",
+   "url": "https://gocamping.or.kr",
+   "description": "등록 캠핑장 찾기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "캠핑장"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "비짓서울",
+   "url": "https://korean.visitseoul.net",
+   "description": "서울 관광 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "서울여행"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "비짓제주",
+   "url": "https://www.visitjeju.net",
+   "description": "제주 관광 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "제주여행"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "비짓부산",
+   "url": "https://www.visitbusan.net",
+   "description": "부산 관광 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "부산여행"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "국가유산포털",
+   "url": "https://www.heritage.go.kr",
+   "description": "문화유산 위치와 해설",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "문화재"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "궁능유적본부",
+   "url": "https://royal.khs.go.kr",
+   "description": "경복궁 등 궁궐과 왕릉 관람 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경복궁",
+    "창덕궁"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "국립중앙박물관",
+   "url": "https://www.museum.go.kr",
+   "description": "전시 일정과 관람 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "박물관"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "하이코리아",
+   "url": "https://www.hikorea.go.kr",
+   "description": "외국인 체류와 출입국 민원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "비자",
+    "체류"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "K-ETA",
+   "url": "https://www.k-eta.go.kr",
+   "description": "한국에 오는 외국인의 전자여행허가",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "전자여행허가"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "미국 ESTA",
+   "url": "https://esta.cbp.dhs.gov",
+   "description": "미국 정부가 운영하는 여행 허가 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "C",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "이스타",
+    "미국여행"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "Visit Japan Web",
+   "url": "https://www.vjw.digital.go.jp",
+   "description": "일본 입국 심사와 세관 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "비짓재팬웹",
+    "일본입국"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "일본정부관광국",
+   "url": "https://www.japan.travel/ko/kr/",
+   "description": "일본 지역별 여행 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "일본여행"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "싱가포르관광청",
+   "url": "https://www.visitsingapore.com/ko_kr/",
+   "description": "싱가포르 여행 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "싱가포르"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "홍콩관광청",
+   "url": "https://www.discoverhongkong.com/kr/",
+   "description": "홍콩 여행 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "홍콩"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "스위스관광청",
+   "url": "https://www.myswitzerland.com/ko/",
+   "description": "스위스 여행 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "스위스"
+   ],
+   "categories": [
+    "travel"
+   ]
+  },
+  {
+   "name": "IATA",
+   "url": "https://www.iata.org",
+   "description": "항공 수하물 기준과 공항 코드",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "수하물",
+    "공항코드"
+   ],
+   "categories": [
+    "travel"
    ]
   }
  ],
