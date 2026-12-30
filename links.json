@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T11:55+09:00",
+ "checked": "2026-12-30T12:00+09:00",
  "links": [
   {
    "name": "한국거래소 KRX",
@@ -42,8 +42,10 @@
   {
    "name": "금융투자협회",
    "url": "https://www.kofia.or.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "금융투자협회",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -329,8 +331,10 @@
   {
    "name": "11번가",
    "url": "https://www.11st.co.kr",
+   "code": 502,
+   "title": "11st.co.kr | 502: Bad gateway",
    "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "why": "상대 서버 오류(502)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -559,8 +563,10 @@
   {
    "name": "외교부 해외안전여행",
    "url": "https://www.0404.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "해외안전여행",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -577,16 +583,20 @@
   {
    "name": "정부24",
    "url": "https://www.gov.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "정부24",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
   {
    "name": "홈택스",
    "url": "https://www.hometax.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "국세청 홈택스",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -623,8 +633,10 @@
   {
    "name": "복지로",
    "url": "https://www.bokjiro.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -651,16 +663,20 @@
   {
    "name": "위택스",
    "url": "https://www.wetax.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "WETAX",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
   {
    "name": "병무청",
    "url": "https://www.mma.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "병무청",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -668,15 +684,17 @@
    "name": "경찰청 교통민원24 이파인",
    "url": "https://www.efine.go.kr",
    "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "why": "연결이 끊김: RemoteDisconnected",
    "since": "2026-12-30",
    "days": 1
   },
   {
    "name": "국토교통부 실거래가 공개시스템",
    "url": "https://rt.molit.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "국토교통부 실거래가공개시스템",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -713,10 +731,8 @@
   {
    "name": "KB국민은행",
    "url": "https://www.kbstar.com",
-   "code": 200,
-   "title": "KB국민은행",
-   "kind": "ok",
-   "why": "",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -753,8 +769,10 @@
   {
    "name": "NH농협은행",
    "url": "https://banking.nonghyup.com",
-   "kind": "blocked",
-   "why": "연결이 끊김: ConnectionRefusedError",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -841,8 +859,10 @@
   {
    "name": "현대카드",
    "url": "https://www.hyundaicard.com",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "Index",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1236,10 +1256,10 @@
   {
    "name": "한컴오피스 웹",
    "url": "https://www.hancom.com",
-   "code": 403,
-   "title": "403 Forbidden",
-   "kind": "blocked",
-   "why": "자동 접속 거부(403)",
+   "code": 200,
+   "title": "AI 오케스트레이션 기업 | 한컴(HANCOM)",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1394,8 +1414,10 @@
   {
    "name": "경찰민원24 유실물",
    "url": "https://minwon24.police.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "경찰민원24",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1428,24 +1450,30 @@
   {
    "name": "아이사랑",
    "url": "https://www.childcare.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "메인페이지 > 임신육아종합포털 아이사랑",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
   {
    "name": "외교부 여권안내",
    "url": "https://www.passport.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
   {
    "name": "피싱안심SOS",
    "url": "https://www.counterscam112.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "보이스피싱·스미싱 통합신고 1394 | 피싱안심SOS",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1472,8 +1500,10 @@
   {
    "name": "찾기쉬운 생활법령정보",
    "url": "https://www.easylaw.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "찾기쉬운 생활법령정보",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1516,8 +1546,10 @@
   {
    "name": "잡알리오",
    "url": "https://job.alio.go.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "기획재정부 | 공공기관 채용정보 시스템",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1544,10 +1576,8 @@
   {
    "name": "사람인",
    "url": "https://www.saramin.co.kr",
-   "code": 200,
-   "title": "나에게 딱 맞는 커리어만 매치, 사람인! | 취업, 채용, 커리어 매칭 플랫폼",
-   "kind": "ok",
-   "why": "",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
