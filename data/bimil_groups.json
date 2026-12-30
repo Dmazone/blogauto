@@ -1,0 +1,71 @@
+{
+ "official": 2003,
+ "list": [
+  {
+   "t": "나라와 권리",
+   "c": [
+    "government",
+    "public-org",
+    "local-gov",
+    "law",
+    "welfare"
+   ]
+  },
+  {
+   "t": "돈과 집",
+   "c": [
+    "stock",
+    "finance",
+    "real-estate",
+    "business",
+    "company",
+    "association"
+   ]
+  },
+  {
+   "t": "배움과 일",
+   "c": [
+    "education",
+    "university",
+    "college",
+    "books",
+    "jobs",
+    "science"
+   ]
+  },
+  {
+   "t": "생활",
+   "c": [
+    "life",
+    "health",
+    "food",
+    "shopping",
+    "home-living",
+    "style",
+    "phone",
+    "car",
+    "travel",
+    "environment"
+   ]
+  },
+  {
+   "t": "놀거리와 소식",
+   "c": [
+    "news",
+    "culture",
+    "entertainment",
+    "sports"
+   ]
+  },
+  {
+   "t": "디지털과 세계",
+   "c": [
+    "ai-tools",
+    "file-tools",
+    "developer",
+    "design",
+    "global"
+   ]
+  }
+ ]
+}

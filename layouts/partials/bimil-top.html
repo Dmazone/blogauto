@@ -1,4 +1,4 @@
-{{- $here := .RelPermalink -}}
+{{- $here := .RelPermalink -}}{{- $by := dict }}{{ range site.Data.bimil_guide }}{{ $by = merge $by (dict .id .) }}{{ end -}}
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="w"><div class="bar"><a class="logo" href="/">비밀링크</a><nav aria-label="모음과 소개">{{ range slice (slice "/work/" "지시서") (slice "/guide/" "가이드") (slice "/prompts/" "프롬프트") (slice "/ai-md/" "AI md") (slice "/about/" "소개") }}<a href="{{ index . 0 }}"{{ if eq (index . 0) $here }} aria-current="page"{{ end }}>{{ index . 1 }}</a>{{ end }}</nav></div>
-<nav class="ten" aria-label="분야"><details><summary>분야 11개</summary><ul>{{ range site.Data.bimil_guide }}{{ $u := printf "/%s/" .id }}<li><a href="{{ $u }}"{{ if eq $u $here }} aria-current="page"{{ end }}>{{ .nav }}</a></li>{{ end }}</ul></details></nav></div></header>
+<nav class="fn" aria-label="분야"><details><summary><span>분야</span><b class="num">{{ len site.Data.bimil_guide }}</b>{{ with index $by (path.Base $here) }}<em>{{ .nav }}</em>{{ end }}</summary><div class="fg">{{ range site.Data.bimil_groups.list }}<div><h2>{{ .t }}</h2><ul>{{ range .c }}{{ $g := index $by . }}{{ $u := printf "/%s/" . }}<li><a href="{{ $u }}"{{ if eq $u $here }} aria-current="page"{{ end }}>{{ $g.nav }}<small class="num">{{ $g.n }}</small></a></li>{{ end }}</ul></div>{{ end }}</div></details></nav></div></header>

@@ -6,7 +6,8 @@ pg.classList.add('js');pf.hidden=false;pg.querySelector('.gt').setAttribute('rol
 tabs.forEach(function(t,i){t.id='t'+(i+1);t.setAttribute('role','tab');t.setAttribute('aria-controls',pp[i].id);pp[i].setAttribute('role','tabpanel');pp[i].setAttribute('aria-labelledby',t.id);
 t.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();go(i,1)});
 t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(e.key===' '){e.preventDefault();go(i,1)}if(d){e.preventDefault();go((i+d+tabs.length)%tabs.length,1);tabs[now].focus()}})});
-pg.querySelectorAll('.gm').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){var p=b.parentNode,n=p.querySelectorAll('.lk')[8];p.classList.add('all');if(n)n.querySelector('a').focus({preventScroll:true})})});
+var sm=matchMedia('(max-width:699px)');
+pg.querySelectorAll('.gm').forEach(function(b){function set(){var k=sm.matches?8:20,r=b.dataset.n-k;b.hidden=r<1;b.textContent=r+'곳 더 보기'}set();sm.addEventListener('change',set);b.addEventListener('click',function(){var p=b.parentNode,n=p.querySelectorAll('.lk')[sm.matches?8:20];p.classList.add('all');if(n)n.querySelector('a').focus({preventScroll:true})})});
 function go(i,save,back){if(i===now||!pp[i])return;var d=i>now?1:-1,first=now<0;now=i;
 tabs.forEach(function(t,k){t.setAttribute('aria-selected',String(k===i));t.tabIndex=k===i?0:-1});
 pp.forEach(function(p,k){p.classList.toggle('on',k===i);p.classList.remove('r','l');p.hidden=k!==i});

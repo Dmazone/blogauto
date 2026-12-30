@@ -15,6 +15,31 @@
 - [파일 변환·문서 도구](https://bimil.site/file-tools/): PDF, 이미지, 문서 변환과 압축
 - [뉴스·경제](https://bimil.site/news/): 속보, 경제지, 방송, 해외 뉴스
 - [생활·안전·취업](https://bimil.site/life/): 병원, 분실, 사기, 법률, 날씨, 자격증
+- [공공기관·공기업](https://bimil.site/public-org/): 부처, 위원회, 공기업, 공단의 공식 창구
+- [지자체·시군구청](https://bimil.site/local-gov/): 전국 시도와 시군구 공식 누리집
+- [대학교·사이버대학](https://bimil.site/university/): 입학처, 학사, 장학까지 대학 공식 누리집
+- [전문대학·특수대학](https://bimil.site/college/): 실무 전공, 폴리텍, 사관학교 공식 누리집
+- [교육·시험·강의](https://bimil.site/education/): 교육청, 입시, 어학 시험, 온라인 강의
+- [병원·의약·건강](https://bimil.site/health/): 상급종합병원, 국립 의료기관, 건강 정보
+- [박물관·공연·국가유산](https://bimil.site/culture/): 국립 박물관, 미술관, 공연장, 우리말
+- [서점·도서관·출판](https://bimil.site/books/): 책 구매, 전자책 대출, 논문, 사전
+- [스포츠 단체·리그](https://bimil.site/sports/): 프로 리그, 종목 협회, 구단 공식 누리집
+- [연구기관·과학관](https://bimil.site/science/): 정부출연연, 정책 연구, 과학관, 논문
+- [경제·직능·시민 단체](https://bimil.site/association/): 산업 협회, 전문직 단체, 구호 단체
+- [대기업·IT·물류](https://bimil.site/company/): 주요 그룹과 회사의 공식 누리집
+- [자동차·충전·대중교통](https://bimil.site/car/): 완성차, 중고차, 충전소, 지하철
+- [식품·외식·농수산](https://bimil.site/food/): 식품 회사, 외식 매장, 도매 시세
+- [복지·상담·돌봄](https://bimil.site/welfare/): 상담 전화, 아이와 노인, 장애인 지원
+- [법원·법령·권리 구제](https://bimil.site/law/): 사건 조회, 법령 원문, 신고와 구제
+- [창업·세무·판매](https://bimil.site/business/): 지원 사업, 입찰, 특허, 쇼핑몰
+- [채용·자격증·훈련](https://bimil.site/jobs/): 구인구직, 자격시험, 노동 권리
+- [개발·클라우드](https://bimil.site/developer/): 언어 공식 문서, 저장소, API, 배포
+- [디자인·글꼴·소재](https://bimil.site/design/): 디자인 도구, 글꼴, 사진, 아이콘
+- [날씨·재난·에너지](https://bimil.site/environment/): 기상, 산불, 수목원, 도시가스
+- [국제기구·대사관·유학](https://bimil.site/global/): 유엔, 주한 대사관, 비자, 유학
+- [영화·방송·음악·게임](https://bimil.site/entertainment/): 예매, 구독, 정식 게임과 웹툰
+- [가전·가구·생활용품](https://bimil.site/home-living/): 제조사 공식 누리집, 수리와 이사
+- [패션·화장품·잡화](https://bimil.site/style/): 브랜드 공식 매장, 화장품, 시계
 
 ## 작업 지시서
 
@@ -709,3 +734,1512 @@
 - [중앙치매센터](https://www.nid.or.kr): 치매 검사와 상담 안내
 - [e하늘 장사정보시스템](https://www.15774129.go.kr): 화장장 예약과 장례식장 비교
 - [1365 자원봉사포털](https://www.1365.go.kr): 봉사 신청과 실적 확인
+
+## 공공기관·공기업 사이트
+
+- [국무조정실](https://www.opm.go.kr): 정부 정책 조정, 규제 개선
+- [기획예산처](https://www.mpb.go.kr): 예산 편성과 재정 기획
+- [재정경제부](https://www.mofe.go.kr): 경제 정책과 세제, 국고
+- [통일부](https://www.unikorea.go.kr): 남북 관계, 북한 정보
+- [성평등가족부](https://www.mogef.go.kr): 가족, 청소년, 성평등 정책
+- [기후에너지환경부](https://www.mcee.go.kr): 기후, 에너지, 환경 정책
+- [해양수산부](https://www.mof.go.kr): 바다, 항만, 수산 정책
+- [산업통상부](https://www.motir.go.kr): 산업과 통상 정책
+- [국가보훈부](https://www.mpva.go.kr): 보훈 제도와 유공자 지원
+- [인사혁신처](https://www.mpm.go.kr): 공무원 채용과 인사 제도
+- [조달청](https://www.pps.go.kr): 공공 조달과 비축
+- [방위사업청](https://www.dapa.go.kr): 무기 획득과 방위산업
+- [해양경찰청](https://www.kcg.go.kr): 바다 안전과 구조
+- [농촌진흥청](https://www.rda.go.kr): 농업 기술 연구와 보급
+- [산림청](https://www.forest.go.kr): 산, 숲, 산불 정보
+- [지식재산처](https://www.moip.go.kr): 특허와 상표 정책
+- [질병관리청 감염병포털](https://dportal.kdca.go.kr): 감염병 통계와 신고 현황
+- [새만금개발청](https://www.saemangeum.go.kr): 새만금 개발과 투자
+- [행정중심복합도시건설청](https://www.naacc.go.kr): 세종 도시 건설
+- [우주항공청](https://www.kasa.go.kr): 우주와 항공 정책
+- [재외동포청](https://www.oka.go.kr): 재외동포 민원과 지원
+- [국가유산청](https://www.khs.go.kr): 국가유산 보존과 활용
+- [원자력안전위원회](https://www.nssc.go.kr): 원전 안전 규제
+- [진실·화해위원회](https://www.jinsil.go.kr): 과거사 조사와 신청
+- [청와대](https://www.president.go.kr): 대통령 일정과 브리핑
+- [중앙노동위원회](https://www.nlrc.go.kr): 부당해고 구제, 노동 분쟁
+- [한국전력공사](https://www.kepco.co.kr): 전기 요금 제도와 전력
+- [한국가스공사](https://www.kogas.or.kr): 천연가스 도입과 공급
+- [한국석유공사](https://www.knoc.co.kr): 석유 비축과 개발
+- [한국남동발전](https://www.koenergy.kr): 발전 공기업, 진주
+- [한국동서발전](https://www.ewp.co.kr): 발전 공기업, 울산
+- [한국중부발전](https://www.komipo.co.kr): 발전 공기업, 보령
+- [인천국제공항공사](https://www.airport.kr/co_ko/index.do): 공항 운영과 기업 정보
+- [인천항만공사](https://www.icpa.or.kr): 인천항 운영과 여객
+- [부산항만공사](https://www.busanpa.com): 부산항 운영과 물동량
+- [울산항만공사](https://www.upa.or.kr): 울산항 운영
+- [한국조폐공사](https://www.komsco.com): 화폐, 기념주화, 신분증
+- [한국방송광고진흥공사](https://www.kobaco.co.kr): 공익광고와 방송광고
+- [한국광해광업공단](https://www.komir.or.kr): 광물 자원과 광해 관리
+- [한국농어촌공사](https://www.ekr.or.kr): 농지은행과 저수지
+- [한국농수산식품유통공사](https://www.at.or.kr): 농식품 유통과 수출
+- [한전KPS](https://www.kps.co.kr): 발전 설비 정비
+- [한전KDN](https://www.kdn.com): 전력 IT 서비스
+- [한국전력기술](https://www.kepco-enc.com): 원전 설계
+- [국가철도공단](https://www.kr.or.kr): 철도 건설과 시설 관리
+- [한국자산관리공사](https://www.kamco.or.kr): 국유재산과 채무조정
+- [한국무역보험공사](https://www.ksure.or.kr): 수출 보험과 보증
+- [대한무역투자진흥공사](https://www.kotra.or.kr): 수출 지원과 해외 시장
+- [국민건강보험 일산병원](https://www.nhimc.or.kr): 공단 직영 종합병원
+- [한국환경공단](https://www.keco.or.kr): 대기, 물, 자원순환
+- [한국에너지공단](https://www.energy.or.kr): 에너지 효율과 신재생 지원
+- [한국전력거래소](https://www.kpx.or.kr): 실시간 전력 수급
+- [한국승강기안전공단](https://www.koelsa.or.kr): 승강기 검사와 고장 이력
+- [한국장애인고용공단](https://www.kead.or.kr): 장애인 취업과 고용 장려금
+- [한국보건의료인국가시험원](https://www.kuksiwon.or.kr): 의사, 간호사 국가시험
+- [한국국제협력단](https://www.koica.go.kr): 개발협력과 해외봉사
+- [한국국제교류재단](https://www.kf.or.kr): 문화 교류와 한국학
+- [공무원연금공단](https://www.geps.or.kr): 공무원 연금과 대출
+- [사립학교교직원연금공단](https://www.tp.or.kr): 사학연금 조회와 청구
+- [축산물품질평가원](https://www.ekape.or.kr): 축산물 등급과 이력
+- [한국임업진흥원](https://www.kofpi.or.kr): 임산물과 산촌 지원
+- [한국해양수산개발원](https://www.kmi.re.kr): 해운과 수산 연구
+- [한국해양진흥공사](https://www.kobc.or.kr): 해운 금융과 운임 지수
+- [한국원자력환경공단](https://www.korad.or.kr): 방사성폐기물 관리
+- [한국재정정보원](https://www.fis.kr): 재정 정보 시스템
+- [알리오 공공기관 경영정보](https://www.alio.go.kr): 공공기관 채용과 경영 공시
+
+## 지자체·시군구청 사이트
+
+- [세종특별자치시](https://www.sejong.go.kr): 행정수도 시정, 민원
+- [대전광역시](https://www.daejeon.go.kr): 과학도시 시정, 민원
+- [대구광역시](https://www.daegu.go.kr): 대구 시정, 민원
+- [울산광역시](https://www.ulsan.go.kr): 산업도시 시정, 민원
+- [전남광주통합특별시(옛 광주광역시)](https://www.gwangju.go.kr): 광주 시정, 민원
+- [강원특별자치도](https://state.gwd.go.kr): 강원 도정, 민원
+- [충청북도](https://www.chungbuk.go.kr): 충북 도정, 민원
+- [충청남도](https://www.chungnam.go.kr): 충남 도정, 민원
+- [경상북도](https://www.gb.go.kr): 경북 도정, 민원
+- [경상남도](https://www.gyeongnam.go.kr): 경남 도정, 민원
+- [제주특별자치도](https://www.jeju.go.kr): 제주 도정, 민원
+- [서울 중구청](https://www.junggu.seoul.kr): 명동과 남산, 중구 민원
+- [광진구청](https://www.gwangjin.go.kr): 건대와 어린이대공원, 광진 민원
+- [동대문구청](https://www.ddm.go.kr): 청량리와 약령시, 동대문 민원
+- [중랑구청](https://www.jungnang.go.kr): 망우와 중랑천, 중랑 민원
+- [성북구청](https://www.sb.go.kr): 성북동과 정릉, 성북 민원
+- [강북구청](https://www.gangbuk.go.kr): 북한산과 수유, 강북 민원
+- [도봉구청](https://www.dobong.go.kr): 도봉산과 창동, 도봉 민원
+- [노원구청](https://www.nowon.kr): 상계와 불암산, 노원 민원
+- [서대문구청](https://www.sdm.go.kr): 신촌과 안산, 서대문 민원
+- [양천구청](https://www.yangcheon.go.kr): 목동과 신월, 양천 민원
+- [구로구청](https://www.guro.go.kr): 디지털단지와 항동, 구로 민원
+- [금천구청](https://www.geumcheon.go.kr): 가산과 독산, 금천 민원
+- [동작구청](https://www.dongjak.go.kr): 노량진과 사당, 동작 민원
+- [관악구청](https://www.gwanak.go.kr): 신림과 관악산, 관악 민원
+- [서초구청](https://www.seocho.go.kr): 반포와 양재, 서초 민원
+- [강남구청](https://www.gangnam.go.kr): 테헤란로와 압구정, 강남 민원
+- [송파구청](https://www.songpa.go.kr): 잠실과 문정, 송파 민원
+- [강동구청](https://www.gangdong.go.kr): 천호와 고덕, 강동 민원
+- [수원시](https://www.suwon.go.kr): 수원화성, 시정과 민원
+- [성남시](https://www.seongnam.go.kr): 판교와 분당, 시정과 민원
+- [용인시](https://www.yongin.go.kr): 처인과 수지, 시정과 민원
+- [고양시](https://www.goyang.go.kr): 일산과 킨텍스, 시정과 민원
+- [화성시](https://www.hscity.go.kr): 동탄과 제부도, 시정과 민원
+- [부천시](https://www.bucheon.go.kr): 만화와 영화제, 시정과 민원
+- [남양주시](https://www.nyj.go.kr): 다산과 별내, 시정과 민원
+- [안산시](https://www.ansan.go.kr): 시화호와 대부도, 시정과 민원
+- [평택시](https://www.pyeongtaek.go.kr): 평택항과 고덕, 시정과 민원
+- [안양시](https://www.anyang.go.kr): 평촌과 안양천, 시정과 민원
+- [시흥시](https://www.siheung.go.kr): 배곧과 오이도, 시정과 민원
+- [파주시](https://www.paju.go.kr): 운정과 임진각, 시정과 민원
+- [김포시](https://www.gimpo.go.kr): 한강신도시, 시정과 민원
+- [의정부시](https://www.ui4u.go.kr): 경기 북부 중심, 시정과 민원
+- [광주시(경기)](https://www.gjcity.go.kr): 남한산성, 시정과 민원
+- [하남시](https://www.hanam.go.kr): 미사와 감일, 시정과 민원
+- [광명시](https://www.gm.go.kr): 광명동굴, 시정과 민원
+- [군포시](https://www.gunpo.go.kr): 산본과 철쭉동산, 시정과 민원
+- [양주시](https://www.yangju.go.kr): 옥정과 회암사지, 시정과 민원
+- [오산시](https://www.osan.go.kr): 물향기수목원, 시정과 민원
+- [이천시](https://www.icheon.go.kr): 도자기와 쌀, 시정과 민원
+- [안성시](https://www.anseong.go.kr): 바우덕이, 시정과 민원
+- [구리시](https://www.guri.go.kr): 동구릉, 시정과 민원
+- [의왕시](https://www.uiwang.go.kr): 왕송호수, 시정과 민원
+- [포천시](https://www.pocheon.go.kr): 산정호수, 시정과 민원
+- [양평군](https://www.yp21.go.kr): 두물머리, 군정과 민원
+- [동두천시](https://www.ddc.go.kr): 소요산, 시정과 민원
+- [가평군](https://www.gp.go.kr): 자라섬, 군정과 민원
+- [과천시](https://www.gccity.go.kr): 과천청사와 대공원, 시정과 민원
+- [연천군](https://www.yeoncheon.go.kr): 재인폭포, 군정과 민원
+- [연수구청](https://www.yeonsu.go.kr): 송도국제도시, 민원
+- [인천 남동구청](https://www.namdong.go.kr): 구월과 소래포구, 민원
+- [부평구청](https://www.icbp.go.kr): 부평시장과 굴포천, 민원
+- [강화군](https://www.ganghwa.go.kr): 고인돌과 마니산, 군정과 민원
+- [옹진군](https://www.ongjin.go.kr): 백령도와 덕적도, 군정과 민원
+- [부산 서구청](https://www.bsseogu.go.kr): 송도해수욕장, 민원
+- [부산 동구청](https://www.bsdonggu.go.kr): 부산역과 초량, 민원
+- [동래구청](https://www.dongnae.go.kr): 온천장과 읍성, 민원
+- [부산 남구청](https://www.bsnamgu.go.kr): 오륙도와 대연, 민원
+- [부산 북구청](https://www.bsbukgu.go.kr): 화명과 구포, 민원
+- [해운대구청](https://www.haeundae.go.kr): 해운대와 센텀, 민원
+- [사하구청](https://www.saha.go.kr): 다대포와 감천, 민원
+- [금정구청](https://www.geumjeong.go.kr): 금정산과 범어사, 민원
+- [부산 강서구청](https://www.bsgangseo.go.kr): 명지와 대저, 민원
+- [연제구청](https://www.yeonje.go.kr): 부산시청과 연산, 민원
+- [기장군](https://www.gijang.go.kr): 정관과 대변항, 군정과 민원
+- [대구 동구청](https://www.dong.daegu.kr): 팔공산과 동대구역, 민원
+- [대구 서구청](https://www.dgs.go.kr): 서대구역과 내당, 민원
+- [대구 남구청](https://www.nam.daegu.kr): 앞산과 봉덕, 민원
+- [대구 북구청](https://www.buk.daegu.kr): 칠곡과 엑스코, 민원
+- [수성구청](https://www.suseong.kr): 수성못과 범어, 민원
+- [달서구청](https://www.dalseo.daegu.kr): 월배와 성서, 민원
+- [군위군](https://www.gunwi.go.kr): 화본역과 삼존석굴, 군정과 민원
+- [전남광주 동구청](https://www.donggu.kr): 충장로와 무등산, 민원
+- [전남광주 서구청](https://www.seogu.gwangju.kr): 상무지구, 민원
+- [전남광주 남구청](https://www.namgu.gwangju.kr): 양림동과 봉선, 민원
+- [전남광주 북구청](https://bukgu.gwangju.kr): 용봉과 일곡, 민원
+- [광산구청](https://www.gwangsan.go.kr): 수완과 송정역, 민원
+- [대전 동구청](https://www.donggu.go.kr): 대전역과 대청호, 민원
+- [대전 중구청](https://www.djjunggu.go.kr): 은행동과 보문산, 민원
+- [대전 서구청](https://www.seogu.go.kr): 둔산과 도안, 민원
+- [유성구청](https://www.yuseong.go.kr): 온천과 연구단지, 민원
+- [대덕구청](https://www.daedeok.go.kr): 신탄진과 계족산, 민원
+- [울산 중구청](https://www.junggu.ulsan.kr): 태화강 국가정원, 민원
+- [울산 남구청](https://www.ulsannamgu.go.kr): 장생포와 삼산, 민원
+- [울산 동구청](https://www.donggu.ulsan.kr): 대왕암공원, 민원
+- [울산 북구청](https://www.bukgu.ulsan.kr): 강동과 송정, 민원
+- [울주군](https://www.ulju.ulsan.kr): 간절곶과 영남알프스, 군정과 민원
+- [춘천시](https://www.chuncheon.go.kr): 의암호와 닭갈비, 시정과 민원
+- [원주시](https://www.wonju.go.kr): 치악산과 혁신도시, 시정과 민원
+- [태백시](https://www.taebaek.go.kr): 태백산과 황지, 시정과 민원
+- [삼척시](https://www.samcheok.go.kr): 환선굴과 장호항, 시정과 민원
+- [홍천군](https://www.hongcheon.go.kr): 홍천강과 한우, 군정과 민원
+- [횡성군](https://www.hsg.go.kr): 횡성한우, 군정과 민원
+- [영월군](https://www.yw.go.kr): 동강과 별마로, 군정과 민원
+- [평창군](https://www.pc.go.kr): 대관령과 올림픽, 군정과 민원
+- [정선군](https://www.jeongseon.go.kr): 아리랑과 오일장, 군정과 민원
+- [화천군](https://www.ihc.go.kr): 산천어축제, 군정과 민원
+- [양구군](https://www.yanggu.go.kr): 두타연과 박수근, 군정과 민원
+- [강원 고성군](https://www.gwgs.go.kr): 통일전망대, 군정과 민원
+- [양양군](https://www.yangyang.go.kr): 낙산과 서핑, 군정과 민원
+- [청주시](https://www.cheongju.go.kr): 직지와 청남대, 시정과 민원
+- [충주시](https://www.chungju.go.kr): 충주호와 사과, 시정과 민원
+- [제천시](https://www.jecheon.go.kr): 의림지와 영화제, 시정과 민원
+- [보은군](https://www.boeun.go.kr): 속리산과 대추, 군정과 민원
+- [옥천군](https://www.oc.go.kr): 정지용과 대청호, 군정과 민원
+- [영동군](https://www.yd21.go.kr): 와인과 국악, 군정과 민원
+- [증평군](https://www.jp.go.kr): 좌구산과 인삼, 군정과 민원
+- [괴산군](https://www.goesan.go.kr): 산막이옛길, 군정과 민원
+- [음성군](https://www.eumseong.go.kr): 품바와 고추, 군정과 민원
+- [단양군](https://www.danyang.go.kr): 도담삼봉, 군정과 민원
+- [천안시](https://www.cheonan.go.kr): 독립기념관, 시정과 민원
+- [공주시](https://www.gongju.go.kr): 공산성과 무령왕릉, 시정과 민원
+- [아산시](https://www.asan.go.kr): 온양온천과 현충사, 시정과 민원
+- [서산시](https://www.seosan.go.kr): 간월암과 마애불, 시정과 민원
+- [논산시](https://www.nonsan.go.kr): 딸기와 탑정호, 시정과 민원
+- [계룡시](https://www.gyeryong.go.kr): 계룡대, 시정과 민원
+- [당진시](https://www.dangjin.go.kr): 왜목마을, 시정과 민원
+- [금산군](https://www.geumsan.go.kr): 인삼, 군정과 민원
+- [부여군](https://www.buyeo.go.kr): 부소산성과 궁남지, 군정과 민원
+- [서천군](https://www.seocheon.go.kr): 국립생태원, 군정과 민원
+- [청양군](https://www.cheongyang.go.kr): 칠갑산과 구기자, 군정과 민원
+- [홍성군](https://www.hongseong.go.kr): 내포와 남당항, 군정과 민원
+- [예산군](https://www.yesan.go.kr): 수덕사와 예당호, 군정과 민원
+- [태안군](https://www.taean.go.kr): 꽃지와 안면도, 군정과 민원
+- [전주시](https://www.jeonju.go.kr): 한옥마을, 시정과 민원
+- [군산시](https://www.gunsan.go.kr): 근대거리와 고군산군도, 시정과 민원
+- [익산시](https://www.iksan.go.kr): 미륵사지, 시정과 민원
+- [정읍시](https://www.jeongeup.go.kr): 내장산, 시정과 민원
+- [김제시](https://www.gimje.go.kr): 지평선축제, 시정과 민원
+- [완주군](https://www.wanju.go.kr): 로컬푸드와 대둔산, 군정과 민원
+- [무주군](https://www.muju.go.kr): 덕유산과 반딧불, 군정과 민원
+- [장수군](https://www.jangsu.go.kr): 사과와 한우, 군정과 민원
+- [임실군](https://www.imsil.go.kr): 치즈와 옥정호, 군정과 민원
+- [순창군](https://www.sunchang.go.kr): 고추장과 강천산, 군정과 민원
+- [고창군](https://www.gochang.go.kr): 선운산과 청보리, 군정과 민원
+- [부안군](https://www.buan.go.kr): 변산반도와 채석강, 군정과 민원
+- [목포시](https://www.mokpo.go.kr): 유달산과 갓바위, 시정과 민원
+- [여수시](https://www.yeosu.go.kr): 오동도와 밤바다, 시정과 민원
+- [나주시](https://www.naju.go.kr): 배와 혁신도시, 시정과 민원
+- [광양시](https://www.gwangyang.go.kr): 매화마을, 시정과 민원
+- [담양군](https://www.damyang.go.kr): 죽녹원, 군정과 민원
+- [곡성군](https://www.gokseong.go.kr): 기차마을, 군정과 민원
+- [고흥군](https://www.goheung.go.kr): 나로우주센터, 군정과 민원
+- [보성군](https://www.boseong.go.kr): 녹차밭과 꼬막, 군정과 민원
+- [장흥군](https://www.jangheung.go.kr): 편백숲 우드랜드, 군정과 민원
+- [해남군](https://www.haenam.go.kr): 땅끝마을, 군정과 민원
+- [영암군](https://www.yeongam.go.kr): 월출산, 군정과 민원
+- [무안군](https://www.muan.go.kr): 갯벌과 양파, 군정과 민원
+- [함평군](https://www.hampyeong.go.kr): 나비축제, 군정과 민원
+- [영광군](https://www.yeonggwang.go.kr): 굴비와 백수해안, 군정과 민원
+- [완도군](https://www.wando.go.kr): 전복과 청산도, 군정과 민원
+- [진도군](https://www.jindo.go.kr): 신비의 바닷길, 군정과 민원
+- [신안군](https://www.shinan.go.kr): 천사대교와 증도, 군정과 민원
+- [포항시](https://www.pohang.go.kr): 호미곶과 영일대, 시정과 민원
+- [경주시](https://www.gyeongju.go.kr): 불국사와 대릉원, 시정과 민원
+- [안동시](https://www.andong.go.kr): 하회마을, 시정과 민원
+- [구미시](https://www.gumi.go.kr): 금오산과 산업단지, 시정과 민원
+- [영주시](https://www.yeongju.go.kr): 부석사와 소수서원, 시정과 민원
+- [상주시](https://www.sangju.go.kr): 곶감과 자전거, 시정과 민원
+- [경산시](https://www.gbgs.go.kr): 갓바위와 대학가, 시정과 민원
+- [의성군](https://www.usc.go.kr): 마늘과 컬링, 군정과 민원
+- [영덕군](https://www.yd.go.kr): 대게와 블루로드, 군정과 민원
+- [청도군](https://www.cheongdo.go.kr): 반시와 운문사, 군정과 민원
+- [성주군](https://www.sj.go.kr): 참외와 성밖숲, 군정과 민원
+- [봉화군](https://www.bonghwa.go.kr): 분천역과 백두대간, 군정과 민원
+- [울진군](https://www.uljin.go.kr): 성류굴과 금강송, 군정과 민원
+- [창원시](https://www.changwon.go.kr): 진해와 마산, 시정과 민원
+- [통영시](https://www.tongyeong.go.kr): 케이블카와 동피랑, 시정과 민원
+- [사천시](https://www.sacheon.go.kr): 항공우주와 삼천포, 시정과 민원
+- [밀양시](https://www.miryang.go.kr): 영남루와 얼음골, 시정과 민원
+- [양산시](https://www.yangsan.go.kr): 통도사와 물금, 시정과 민원
+- [제주시청](https://www.jejusi.go.kr): 제주시 민원, 생활 정보
+- [서귀포시청](https://www.seogwipo.go.kr): 서귀포 민원, 생활 정보
+
+## 대학교·사이버대학 사이트
+
+- [서울대학교](https://www.snu.ac.kr): 국립 종합대학, 관악
+- [고려대학교](https://www.korea.ac.kr): 사립 종합대학, 안암
+- [이화여자대학교](https://www.ewha.ac.kr): 사립 여자대학, 대현동
+- [중앙대학교](https://www.cau.ac.kr): 사립 종합대학, 흑석동
+- [경희대학교](https://www.khu.ac.kr): 사립 종합대학, 회기와 용인
+- [한국외국어대학교](https://www.hufs.ac.kr): 외국어와 국제학, 이문동
+- [서울시립대학교](https://www.uos.ac.kr): 공립 종합대학, 전농동
+- [동국대학교](https://www.dongguk.edu): 사립 종합대학, 필동
+- [홍익대학교](https://www.hongik.ac.kr): 미술과 공학, 상수동
+- [숙명여자대학교](https://www.sookmyung.ac.kr): 사립 여자대학, 청파동
+- [국민대학교](https://www.kookmin.ac.kr): 사립 종합대학, 정릉
+- [숭실대학교](https://ssu.ac.kr): 사립 종합대학, 상도동
+- [세종대학교](https://www.sejong.ac.kr): 사립 종합대학, 군자동
+- [서울과학기술대학교](https://www.seoultech.ac.kr): 국립 과학기술, 공릉동
+- [광운대학교](https://www.kw.ac.kr): 전자와 정보, 월계동
+- [명지대학교](https://www.mju.ac.kr): 사립 종합대학, 서대문과 용인
+- [상명대학교](https://www.smu.ac.kr): 사립 종합대학, 홍지동
+- [덕성여자대학교](https://www.duksung.ac.kr): 사립 여자대학, 쌍문동
+- [동덕여자대학교](https://www.dongduk.ac.kr): 사립 여자대학, 월곡동
+- [서울여자대학교](https://www.swu.ac.kr): 사립 여자대학, 공릉동
+- [성신여자대학교](https://www.sungshin.ac.kr): 사립 여자대학, 돈암동
+- [삼육대학교](https://www.syu.ac.kr): 보건과 신학, 공릉동
+- [한성대학교](https://www.hansung.ac.kr): 사립 종합대학, 삼선동
+- [한국체육대학교](https://www.knsu.ac.kr): 국립 체육, 방이동
+- [서울교육대학교](https://www.snue.ac.kr): 국립 초등교원, 서초동
+- [한국예술종합학교](https://www.karts.ac.kr): 국립 예술, 석관동
+- [추계예술대학교](https://www.chugye.ac.kr): 음악과 미술, 북아현동
+- [총신대학교](https://www.csu.ac.kr): 신학과 교육, 사당동
+- [성공회대학교](https://www.skhu.ac.kr): 인문과 사회, 항동
+- [한국성서대학교](https://www.bible.ac.kr): 신학과 보건, 상계동
+- [인하대학교](https://www.inha.ac.kr): 공학과 물류, 인천
+- [인천대학교](https://www.inu.ac.kr): 국립 종합대학, 송도
+- [단국대학교](https://www.dankook.ac.kr): 사립 종합대학, 죽전과 천안
+- [경기대학교](https://www.kyonggi.ac.kr): 사립 종합대학, 수원
+- [가톨릭대학교](https://www.catholic.ac.kr): 의학과 인문, 부천
+- [한국항공대학교](https://www.kau.ac.kr): 항공과 우주, 고양
+- [한국공학대학교](https://www.tukorea.ac.kr): 산학 공학, 시흥
+- [수원대학교](https://www.suwon.ac.kr): 사립 종합대학, 화성
+- [강남대학교](https://web.kangnam.ac.kr): 복지와 산업, 용인
+- [협성대학교](https://www.uhs.ac.kr): 신학과 디자인, 화성
+- [평택대학교](https://www.ptu.ac.kr): 국제와 물류, 평택
+- [안양대학교](https://www.anyang.ac.kr): 사립 종합대학, 안양
+- [신한대학교](https://www.shinhan.ac.kr): 보건과 산업, 의정부
+- [을지대학교](https://www.eulji.ac.kr): 보건 의료, 성남과 의정부
+- [차의과학대학교](https://www.cha.ac.kr): 생명과 의학, 포천
+- [한경국립대학교](https://www.hknu.ac.kr): 국립 종합대학, 안성
+- [경인교육대학교](https://www.ginue.ac.kr): 국립 초등교원, 인천과 안양
+- [서울신학대학교](https://www.stu.ac.kr): 신학과 복지, 부천
+- [성결대학교](https://www.sungkyul.ac.kr): 사립 종합대학, 안양
+- [중앙승가대학교](https://www.sangha.ac.kr): 불교학, 김포
+- [강원대학교](https://www.kangwon.ac.kr): 국립 종합대학, 춘천
+- [한림대학교](https://www.hallym.ac.kr): 의학과 인문, 춘천
+- [춘천교육대학교](https://www.cnue.ac.kr): 국립 초등교원, 춘천
+- [상지대학교](https://www.sangji.ac.kr): 한의학과 보건, 원주
+- [가톨릭관동대학교](https://www.cku.ac.kr): 의학과 항공, 강릉
+- [충북대학교](https://www.chungbuk.ac.kr): 국립 종합대학, 청주
+- [청주대학교](https://www.cju.ac.kr): 사립 종합대학, 청주
+- [서원대학교](https://www.seowon.ac.kr): 교육과 산업, 청주
+- [한국교원대학교](https://www.knue.ac.kr): 국립 교원 양성, 청주
+- [청주교육대학교](https://www.cje.ac.kr): 국립 초등교원, 청주
+- [극동대학교](https://www.kdu.ac.kr): 항공과 보건, 음성
+- [중원대학교](https://www.jwu.ac.kr): 항공과 의료, 괴산
+- [충남대학교](https://www.cnu.ac.kr): 국립 종합대학, 대전
+- [한남대학교](https://www.hannam.ac.kr): 사립 종합대학, 대전
+- [배재대학교](https://www.pcu.ac.kr): 사립 종합대학, 대전
+- [국립한밭대학교](https://www.hanbat.ac.kr): 국립 산업 공학, 대전
+- [국립공주대학교](https://www.kongju.ac.kr): 국립 사범과 공학, 공주
+- [공주교육대학교](https://www.gjue.ac.kr): 국립 초등교원, 공주
+- [순천향대학교](https://www.sch.ac.kr): 의학과 콘텐츠, 아산
+- [호서대학교](https://www.hoseo.ac.kr): 벤처와 공학, 아산
+- [선문대학교](https://sunmoon.ac.kr): 국제와 공학, 아산
+- [백석대학교](https://www.bu.ac.kr): 신학과 보건, 천안
+- [한국기술교육대학교](https://www.koreatech.ac.kr): 기술 교육, 천안
+- [한서대학교](https://www.hanseo.ac.kr): 항공 특성화, 서산
+- [한국전통문화대학교](https://www.knuh.ac.kr): 국립 국가유산, 부여
+- [전북대학교](https://www.jbnu.ac.kr): 국립 종합대학, 전주
+- [전주대학교](https://www.jj.ac.kr): 사립 종합대학, 전주
+- [전주교육대학교](https://www.jnue.kr): 국립 초등교원, 전주
+- [원광대학교](https://www.wku.ac.kr): 한의학과 의학, 익산
+- [우석대학교](https://www.woosuk.ac.kr): 한의학과 약학, 완주
+- [국립군산대학교](https://www.kunsan.ac.kr): 국립 해양과 공학, 군산
+- [호원대학교](https://www.howon.ac.kr): 실용음악과 항공, 군산
+- [예원예술대학교](https://www.yewon.ac.kr): 만화와 공연, 임실
+- [조선대학교](https://www.chosun.ac.kr): 사립 종합대학, 광주
+- [광주과학기술원](https://www.gist.ac.kr): 이공계 연구 중심, 광주
+- [광주교육대학교](https://www.gnue.ac.kr): 국립 초등교원, 광주
+- [광주대학교](https://www.gwangju.ac.kr): 사립 종합대학, 광주
+- [남부대학교](https://www.nambu.ac.kr): 보건과 경찰, 광주
+- [국립순천대학교](https://www.scnu.ac.kr): 국립 농업과 사범, 순천
+- [국립목포대학교](https://www.mokpo.ac.kr): 국립 종합대학, 무안
+- [국립목포해양대학교](https://www.mmu.ac.kr): 국립 해기사 양성, 목포
+- [한국에너지공과대학교](https://www.kentech.ac.kr): 에너지 특성화, 나주
+- [동신대학교](https://www.dsu.ac.kr): 한의학과 에너지, 나주
+- [세한대학교](https://www.sehan.ac.kr): 항공과 스포츠, 영암
+- [초당대학교](https://www.cdu.ac.kr): 항공 정비, 무안
+- [제주국제대학교](https://www.jeju.ac.kr): 관광과 실용, 제주
+- [경북대학교](https://www.knu.ac.kr): 국립 종합대학, 대구
+- [영남대학교](https://www.yu.ac.kr): 사립 종합대학, 경산
+- [대구대학교](https://www.daegu.ac.kr): 특수교육과 재활, 경산
+- [대구한의대학교](https://www.dhu.ac.kr): 한의학, 경산
+- [대구경북과학기술원](https://www.dgist.ac.kr): 이공계 연구 중심, 대구
+- [대구교육대학교](https://www.dnue.ac.kr): 국립 초등교원, 대구
+- [포항공과대학교](https://www.postech.ac.kr): 이공계 연구 중심, 포항
+- [한동대학교](https://www.handong.edu): 글로벌 융합, 포항
+- [경운대학교](https://www.ikw.ac.kr): 항공과 보건, 구미
+- [국립경국대학교](https://www.gknu.ac.kr): 국립 종합대학, 안동
+- [경주대학교](https://www.gu.ac.kr): 관광과 문화, 경주
+- [김천대학교](https://www.gimcheon.ac.kr): 보건 특성화, 김천
+- [부산대학교](https://www.pusan.ac.kr): 국립 종합대학, 부산
+- [국립부경대학교](https://www.pknu.ac.kr): 국립 수산과 공학, 부산
+- [국립한국해양대학교](https://www.kmou.ac.kr): 국립 해운과 조선, 부산
+- [동아대학교](https://www.donga.ac.kr): 사립 종합대학, 부산
+- [동의대학교](https://www.deu.ac.kr): 한의학과 게임, 부산
+- [경성대학교](https://kscms.ks.ac.kr): 예술과 약학, 부산
+- [부산외국어대학교](https://www.bufs.ac.kr): 외국어와 통상, 부산
+- [신라대학교](https://www.silla.ac.kr): 항공과 보건, 부산
+- [동명대학교](https://www.tu.ac.kr): 항만과 게임, 부산
+- [동서대학교](https://www.dongseo.ac.kr): 디자인과 영상, 부산
+- [고신대학교](https://www.kosin.ac.kr): 의학과 신학, 부산
+- [부산가톨릭대학교](https://www.cup.ac.kr): 보건과 신학, 부산
+- [영산대학교](https://www.ysu.ac.kr): 호텔과 태권도, 양산
+- [부산교육대학교](https://www.bnue.ac.kr): 국립 초등교원, 부산
+- [울산대학교](https://www.ulsan.ac.kr): 공학과 의학, 울산
+- [울산과학기술원](https://www.unist.ac.kr): 이공계 연구 중심, 울산
+- [경상국립대학교](https://www.gnu.ac.kr): 국립 종합대학, 진주
+- [경남대학교](https://www.kyungnam.ac.kr): 사립 종합대학, 창원
+- [국립창원대학교](https://www.changwon.ac.kr): 국립 공학과 인문, 창원
+- [한양사이버대학교](https://www.hycu.ac.kr): 온라인 학위, 한양 계열
+- [경희사이버대학교](https://www.khcu.ac.kr): 온라인 학위, 경희 계열
+- [서울사이버대학교](https://www.iscu.ac.kr): 온라인 학위, 상담과 복지
+- [세종사이버대학교](https://www.sjcu.ac.kr): 온라인 학위, 실용 학과
+- [사이버한국외국어대학교](https://www.cufs.ac.kr): 온라인 외국어 학위
+- [고려사이버대학교](https://www.cuk.edu): 온라인 학위, 고려 계열
+- [서울디지털대학교](https://www.sdu.ac.kr): 온라인 학위, 실무 학과
+- [원광디지털대학교](https://www.wdu.ac.kr): 온라인 학위, 웰빙과 한방
+- [대구사이버대학교](https://www.dcu.ac.kr): 온라인 학위, 재활과 상담
+- [부산디지털대학교](https://www.bdu.ac.kr): 온라인 학위, 부산
+- [디지털서울문화예술대학교](https://www.scau.ac.kr): 온라인 문화예술 학위
+- [숭실사이버대학교](https://www.kcu.ac): 온라인 학위, 숭실 계열
+
+## 전문대학·특수대학 사이트
+
+- [인하공업전문대학](https://www.inhatc.ac.kr): 항공과 공업, 인천
+- [동양미래대학교](https://www.dongyang.ac.kr): 공학과 IT, 서울 고척
+- [명지전문대학](https://www.mjc.ac.kr): 실무 전문대, 서울 홍은
+- [한양여자대학교](https://www.hywoman.ac.kr): 여자 전문대, 서울 행당
+- [서일대학교](https://www.seoil.ac.kr): 실무 전문대, 서울 면목
+- [배화여자대학교](https://www.baewha.ac.kr): 여자 전문대, 서울 필운
+- [인덕대학교](https://www.induk.ac.kr): 디자인과 공학, 서울 월계
+- [서울여자간호대학교](https://www.snjc.ac.kr): 간호 전문대, 서울 홍제
+- [서울예술대학교](https://www.seoularts.ac.kr): 공연과 영상, 안산
+- [동서울대학교](https://www.du.ac.kr): 전자와 디자인, 성남
+- [신구대학교](https://www.shingu.ac.kr): 사진과 식물원, 성남
+- [유한대학교](https://www.yuhan.ac.kr): 기계와 보건, 부천
+- [부천대학교](https://www.bc.ac.kr): 실무 전문대, 부천
+- [경기과학기술대학교](https://www.gtec.ac.kr): 산업 기술, 시흥
+- [안산대학교](https://www.ansan.ac.kr): 보건과 실무, 안산
+- [신안산대학교](https://www.sau.ac.kr): 공업과 보건, 안산
+- [수원과학대학교](https://www.ssc.ac.kr): 간호와 항공, 화성
+- [수원여자대학교](https://www.swwu.ac.kr): 보건 여자 전문대, 수원
+- [오산대학교](https://www.osan.ac.kr): 뷰티와 자동차, 오산
+- [장안대학교](https://www.jangan.ac.kr): 실무 전문대, 화성
+- [국제대학교](https://www.kookje.ac.kr): 실무 전문대, 평택
+- [여주대학교](https://www.yit.ac.kr): 군사와 보건, 여주
+- [연성대학교](https://www.yeonsung.ac.kr): 뷰티와 항공, 안양
+- [대림대학교](https://www.daelim.ac.kr): 자동차와 공학, 안양
+- [계원예술대학교](https://www.kaywon.ac.kr): 디자인 전문대, 의왕
+- [경민대학교](https://www.kyungmin.ac.kr): 실무 전문대, 의정부
+- [서정대학교](https://www.seojeong.ac.kr): 소방과 반려동물, 양주
+- [청강문화산업대학교](https://www.ck.ac.kr): 만화와 게임, 이천
+- [국제예술대학교](https://www.kua.ac.kr): 실용 예술, 서울
+- [재능대학교](https://www.jeiu.ac.kr): 바이오와 실무, 인천
+- [백석예술대학교](https://www.bau.ac.kr): 음악과 외식, 서울 방배
+- [정화예술대학교](https://www.jb.ac.kr): 미용과 방송, 서울 남산
+- [송곡대학교](https://www.songgok.ac.kr): 실무 전문대, 춘천
+- [세경대학교](https://www.saekyung.ac.kr): 실무 전문대, 영월
+- [송호대학교](https://www.songho.ac.kr): 보건과 철도, 횡성
+- [강원도립대학교](https://www.gw.ac.kr): 공립 전문대, 강릉
+- [충청대학교](https://www.ok.ac.kr): 실무 전문대, 청주
+- [충북보건과학대학교](https://www.chsu.ac.kr): 보건과 반도체, 청주
+- [충북도립대학교](https://www.cpu.ac.kr): 공립 전문대, 옥천
+- [대원대학교](https://www.daewon.ac.kr): 철도와 간호, 제천
+- [대전보건대학교](https://www.hit.ac.kr): 보건 전문대, 대전
+- [우송정보대학](https://www.wsi.ac.kr): 외식과 철도, 대전
+- [백석문화대학교](https://www.bscu.ac.kr): 외식과 뷰티, 천안
+- [연암대학교](https://www.yonam.ac.kr): 스마트농업과 축산, 천안
+- [신성대학교](https://www.shinsung.ac.kr): 철강과 간호, 당진
+- [아주자동차대학교](https://www.motor.ac.kr): 자동차 특성화, 보령
+- [충남도립대학교](https://www.cnsu.ac.kr): 공립 전문대, 청양
+- [전주비전대학교](https://www.jvision.ac.kr): 보건과 공학, 전주
+- [군장대학교](https://www.kunjang.ac.kr): 실무 전문대, 군산
+- [군산간호대학교](https://www.kcn.ac.kr): 간호 전문대, 군산
+- [원광보건대학교](https://www.wu.ac.kr): 보건 전문대, 익산
+- [전북과학대학교](https://www.jbsc.ac.kr): 간호와 실무, 정읍
+- [한국농수산대학교](https://www.af.ac.kr): 국립 농어업, 전주
+- [조선이공대학교](https://www.cst.ac.kr): 공업과 자동차, 광주
+- [광주보건대학교](https://www.ghu.ac.kr): 보건 전문대, 광주
+- [서영대학교](https://www.seoyeong.ac.kr): 보건과 군사, 광주와 파주
+- [한영대학교](https://www.hanyeong.ac.kr): 석유화학 실무, 여수
+- [목포과학대학교](https://www.msu.ac.kr): 간호와 실무, 목포
+- [제주한라대학교](https://www.chu.ac.kr): 간호와 말산업, 제주
+- [영진전문대학교](https://www.yju.ac.kr): 주문식 IT, 대구
+- [계명문화대학교](https://www.kmcu.ac.kr): 실무 전문대, 대구
+- [수성대학교](https://www.sc.ac.kr): 보건과 VR, 대구
+- [대구과학대학교](https://www.tsu.ac.kr): 간호와 측지, 대구
+- [대구공업대학교](https://www.ttc.ac.kr): 공업 전문대, 대구
+- [경북보건대학교](https://www.gch.ac.kr): 간호와 보건, 김천
+- [구미대학교](https://www.gumi.ac.kr): 기계와 보건, 구미
+- [문경대학교](https://www.mkc.ac.kr): 간호와 도자기, 문경
+- [경북전문대학교](https://www.kbc.ac.kr): 철도와 간호, 영주
+- [부산과학기술대학교](https://www.bist.ac.kr): 간호와 자동차, 부산
+- [부산여자대학교](https://www.bwc.ac.kr): 항공과 뷰티, 부산
+- [대동대학교](https://www.daedong.ac.kr): 간호와 뷰티, 부산
+- [부산보건대학교](https://www.bhu.ac.kr): 보건 전문대, 부산
+- [울산과학대학교](https://www.uc.ac.kr): 공업과 간호, 울산
+- [마산대학교](https://www.masan.ac.kr): 간호와 보건, 창원
+- [연암공과대학교](https://www.yc.ac.kr): LG 연계 공학, 진주
+- [진주보건대학교](https://www.jhc.ac.kr): 간호와 보건, 진주
+- [김해대학교](https://www.gimhae.ac.kr): 간호와 물류, 김해
+- [거제대학교](https://www.koje.ac.kr): 조선과 간호, 거제
+- [국립창원대학교 거창캠퍼스](https://www.gc.ac.kr): 공립 전문대, 거창
+- [경남도립남해대학](https://www.namhae.ac.kr): 공립 전문대, 남해
+- [한국승강기대학교](https://www.klc.ac.kr): 승강기 특성화, 거창
+- [한국폴리텍대학](https://www.kopo.ac.kr): 국책 기술 교육, 전국 캠퍼스
+- [국군간호사관학교](https://www.kafna.ac.kr): 간호 장교 양성, 대전
+- [경찰대학](https://www.police.ac.kr): 경찰 간부 양성, 아산
+- [국방대학교](https://www.kndu.ac.kr): 안보 대학원, 논산
+
+## 교육·시험·강의 사이트
+
+- [서울특별시교육청](https://www.sen.go.kr): 서울 학교 행정과 전입학
+- [부산광역시교육청](https://www.pen.go.kr): 부산 학교 행정과 전입학
+- [대구광역시교육청](https://www.dge.go.kr): 대구 학교 행정과 전입학
+- [인천광역시교육청](https://www.ice.go.kr): 인천 학교 행정과 전입학
+- [광주광역시교육청](https://www.gen.go.kr): 광주 학교 행정과 전입학
+- [대전광역시교육청](https://www.dje.go.kr): 대전 학교 행정과 전입학
+- [경기도교육청](https://www.goe.go.kr): 경기 학교 행정과 전입학
+- [강원특별자치도교육청](https://www.gwe.go.kr): 강원 학교 행정과 전입학
+- [충청북도교육청](https://www.cbe.go.kr): 충북 학교 행정과 전입학
+- [충청남도교육청](https://www.cne.go.kr): 충남 학교 행정과 전입학
+- [경상북도교육청](https://www.gbe.kr): 경북 학교 행정과 전입학
+- [경상남도교육청](https://www.gne.go.kr): 경남 학교 행정과 전입학
+- [제주특별자치도교육청](https://www.jje.go.kr): 제주 학교 행정과 전입학
+- [한국교육과정평가원](https://www.kice.re.kr): 수능 출제와 기출문제
+- [한국대학교육협의회](https://www.kcue.or.kr): 대학 입학 전형과 평가
+- [한국전문대학교육협의회](https://www.kcce.or.kr): 전문대 입학 지원
+- [전문대학포털 프로칼리지](https://www.procollege.kr): 전문대 입시 정보
+- [유웨이](https://www.uway.com): 대학 원서 접수, 입시
+- [TOEIC 한국TOEIC위원회](https://exam.toeic.co.kr): 토익 접수와 성적
+- [TOEFL](https://www.ets.org/toefl.html): 토플 접수와 안내
+- [IELTS](https://www.ielts.org): 아이엘츠 시험 안내
+- [HSK 한국사무국](https://www.hsk.or.kr): 중국어능력시험 접수
+- [한국사능력검정시험](https://www.historyexam.go.kr): 한국사 시험 접수와 기출
+- [한국어능력시험 TOPIK](https://www.topik.go.kr): 외국인 한국어 시험
+- [TEPS](https://www.teps.or.kr): 텝스 접수와 성적
+- [학점은행제](https://www.cb.or.kr): 학점 인정과 학위 신청
+- [독학학위제](https://bdes.nile.or.kr): 독학사 시험 접수
+- [온국민평생배움터](https://www.all.go.kr): 학습 이력 관리
+- [중앙교육연수원](https://www.neti.go.kr): 교육 공무원 연수
+- [한국교육개발원](https://www.kedi.re.kr): 교육 정책 연구
+- [교육통계서비스](https://kess.kedi.re.kr): 학교와 학생 통계
+- [한국과학창의재단](https://www.kosac.re.kr): 과학 교육과 문화
+- [국립특수교육원](https://www.nise.go.kr): 특수교육 자료
+- [국립국제교육원](https://www.niied.go.kr): 유학과 교환 프로그램
+- [한국교직원공제회](https://www.ktcu.or.kr): 교직원 저축과 대여
+- [에듀넷 티클리어](https://www.edunet.net): 교과 자료와 수업
+- [디지털교과서](https://webdt.edunet.net): 디지털 교과서 보기
+- [EBS 초등](https://primary.ebs.co.kr): 초등 강의와 교재
+- [EBS 중학](https://mid.ebs.co.kr): 중학 강의와 교재
+- [메가스터디](https://www.megastudy.net): 수능 인터넷 강의
+- [이투스](https://www.etoos.com): 수능 인터넷 강의
+- [대성마이맥](https://www.mimacstudy.com): 수능 인터넷 강의
+- [엠베스트](https://mbest.co.kr): 중등 인터넷 강의
+- [아이스크림에듀](https://www.i-screamedu.co.kr): 초등 홈러닝
+- [해커스](https://www.hackers.com): 어학 시험 준비
+- [에듀윌](https://www.eduwill.net): 자격증과 공무원 강의
+- [클래스101](https://class101.net): 취미와 부업 강의
+- [패스트캠퍼스](https://fastcampus.co.kr): 직무와 IT 강의
+- [인프런](https://www.inflearn.com): 개발과 데이터 강의
+- [코세라](https://www.coursera.org): 세계 대학 강의와 수료증
+- [edX](https://www.edx.org): 세계 대학 공개 강의
+- [칸아카데미 한국어](https://ko.khanacademy.org): 수학과 과학 무료 강의
+- [듀오링고](https://ko.duolingo.com): 게임처럼 배우는 외국어
+
+## 병원·의약·건강 사이트
+
+- [삼성서울병원](https://www.samsunghospital.com): 상급종합병원, 서울 일원
+- [고려대학교의료원](https://www.kumc.or.kr): 안암, 구로, 안산 병원
+- [한양대학교병원](https://seoul.hyumc.com): 상급종합병원, 서울 왕십리
+- [중앙대학교병원](https://ch.cauhs.or.kr): 상급종합병원, 서울 흑석
+- [이대목동병원](https://mokdong.eumc.ac.kr): 상급종합병원, 서울 목동
+- [건국대학교병원](https://www.kuh.ac.kr): 상급종합병원, 서울 화양
+- [분당서울대학교병원](https://www.snubh.org): 상급종합병원, 성남
+- [아주대학교병원](https://hosp.ajoumc.or.kr): 권역외상센터, 수원
+- [가천대 길병원](https://www.gilhospital.com): 상급종합병원, 인천
+- [인하대병원](https://www.inha.com): 상급종합병원, 인천
+- [순천향대학교 부천병원](https://www.schmc.ac.kr): 상급종합병원, 부천
+- [한림대학교성심병원](https://hallym.hallym.or.kr): 상급종합병원, 안양
+- [강원대학교병원](https://www.knuh.or.kr): 국립대병원, 춘천
+- [충북대학교병원](https://www.cbnuh.or.kr): 국립대병원, 청주
+- [충남대학교병원](https://www.cnuh.co.kr): 국립대병원, 대전
+- [건양대학교병원](https://www.kyuh.ac.kr): 상급종합병원, 대전
+- [전남대학교병원](https://www.cnuh.com): 국립대병원, 광주
+- [경북대학교병원](https://www.knuh.kr): 국립대병원, 대구
+- [계명대학교 동산병원](https://www.dsmc.or.kr): 상급종합병원, 대구
+- [칠곡경북대학교병원](https://www.knuch.kr): 암과 어린이, 대구
+- [부산대학교병원](https://www.pnuh.or.kr): 국립대병원, 부산
+- [양산부산대학교병원](https://www.pnuyh.or.kr): 국립대병원, 양산
+- [인제대학교 백병원](https://www.paik.ac.kr): 부산, 해운대, 상계, 일산
+- [고신대학교복음병원](https://www.kosinmed.or.kr): 상급종합병원, 부산
+- [경상국립대학교병원](https://www.gnuh.co.kr): 국립대병원, 진주
+- [제주대학교병원](https://www.jejunuh.co.kr): 국립대병원, 제주
+- [국립암센터](https://www.ncc.re.kr): 암 진료와 연구, 고양
+- [국립재활원](https://www.nrc.go.kr): 재활 진료와 보조기기
+- [국립정신건강센터](https://www.ncmh.go.kr): 정신건강 진료와 위기 지원
+- [국립소록도병원](https://www.sorokdo.go.kr): 한센병 진료, 고흥
+- [서울의료원](https://www.seoulmc.or.kr): 시립 종합병원, 서울 신내
+- [서울적십자병원](https://www.rch.or.kr): 적십자 종합병원
+- [한국원자력의학원](https://www.kirams.re.kr): 방사선 의학과 암 진료
+- [서울대학교치과병원](https://www.snudh.org): 치과 전문 진료
+- [국립보건연구원](https://www.nih.go.kr): 질병 연구와 임상
+- [한국건강증진개발원](https://www.khepi.or.kr): 금연, 절주, 건강 증진
+- [금연길라잡이](https://www.nosmokeguide.go.kr): 금연 상담과 클리닉
+- [한국의약품안전관리원](https://www.drugsafe.or.kr): 부작용 신고와 피해 구제
+- [국립장기조직혈액관리원](https://www.konos.go.kr): 장기 기증 희망 등록
+- [대한적십자사](https://www.redcross.or.kr): 구호, 헌혈, 응급처치 교육
+- [대한심폐소생협회](https://www.kacpr.org): 심폐소생술 교육
+- [대한의사협회](https://www.kma.org): 의사 단체, 건강 정보
+- [대한약사회](https://www.kpanet.or.kr): 약사 단체, 약국 정보
+- [대한병원협회](https://www.kha.or.kr): 병원 단체
+- [대한당뇨병학회](https://www.diabetes.or.kr): 당뇨 식사와 관리
+- [대한고혈압학회](https://www.koreanhypertension.org): 고혈압 관리와 진료 지침
+- [대한암협회](https://www.kcscancer.org): 암 환자 지원과 정보
+- [한국치매협회](https://www.silverweb.or.kr): 치매 예방과 가족 지원
+- [대한비만학회](https://general.kosso.or.kr): 비만 관리 정보
+- [대한소아청소년과학회](https://www.pediatrics.or.kr): 소아 건강 정보
+- [대한산부인과학회](https://www.ksog.org): 여성 건강 정보
+
+## 박물관·공연·국가유산 사이트
+
+- [국립민속박물관](https://www.nfm.go.kr): 생활 문화 전시, 서울 삼청
+- [국립고궁박물관](https://www.gogung.go.kr): 조선 왕실 유물, 경복궁
+- [대한민국역사박물관](https://www.much.go.kr): 근현대사 전시, 광화문
+- [국립한글박물관](https://www.hangeul.go.kr): 한글 전시와 자료, 용산
+- [국립현대미술관](https://www.mmca.go.kr): 서울, 과천, 덕수궁, 청주
+- [서울시립미술관](https://sema.seoul.go.kr): 서소문과 분관 전시
+- [서울역사박물관](https://museum.seoul.go.kr): 서울 역사 전시
+- [독립기념관](https://www.i815.or.kr): 독립운동사 전시, 천안
+- [국립경주박물관](https://gyeongju.museum.go.kr): 신라 유물, 경주
+- [국립부여박물관](https://buyeo.museum.go.kr): 백제 유물, 부여
+- [국립공주박물관](https://gongju.museum.go.kr): 무령왕릉 유물, 공주
+- [국립광주박물관](https://gwangju.museum.go.kr): 아시아 도자와 유물, 광주
+- [국립전주박물관](https://jeonju.museum.go.kr): 선비 문화, 전주
+- [국립대구박물관](https://daegu.museum.go.kr): 복식과 유물, 대구
+- [국립김해박물관](https://gimhae.museum.go.kr): 가야 유물, 김해
+- [국립제주박물관](https://jeju.museum.go.kr): 제주 역사, 제주
+- [국립진주박물관](https://jinju.museum.go.kr): 임진왜란 전시, 진주
+- [국립해양박물관](https://www.mmk.or.kr): 바다 전시, 부산 영도
+- [부산시립미술관](https://art.busan.go.kr): 현대 미술, 해운대
+- [대구미술관](https://daeguartmuseum.or.kr): 현대 미술, 대구
+- [광주시립미술관](https://gjartmuse.jeonnam-gwangju.go.kr): 호남 미술, 광주
+- [리움미술관](https://www.leeumhoam.org): 고미술과 현대, 한남
+- [아모레퍼시픽미술관](https://apma.amorepacific.com): 현대 미술, 용산
+- [소마미술관](https://soma.kspo.or.kr): 조각과 전시, 올림픽공원
+- [백남준아트센터](https://njp.ggcf.kr): 미디어 아트, 용인
+- [경기도미술관](https://gmoma.ggcf.kr): 현대 미술, 안산
+- [경기도박물관](https://musenet.ggcf.kr): 경기 역사 전시, 용인
+- [예술의전당](https://www.sac.or.kr): 공연과 전시 예매, 서초
+- [세종문화회관](https://www.sejongpac.or.kr): 공연과 전시 예매, 광화문
+- [국립극장](https://www.ntok.go.kr): 창극, 무용, 국악 공연
+- [국립국악원](https://www.gugak.go.kr): 국악 공연과 교육
+- [LG아트센터 서울](https://www.lgart.com): 기획 공연, 마곡
+- [국립오페라단](https://www.nationalopera.org): 오페라 공연
+- [국립발레단](https://www.korean-national-ballet.kr): 발레 공연
+- [국립극단](https://www.ntck.or.kr): 연극 공연
+- [국립심포니오케스트라](https://www.knso.or.kr): 교향악 공연
+- [서울시립교향악단](https://www.seoulphil.or.kr): 교향악 공연
+- [KBS교향악단](https://www.kbssymphony.org): 교향악 공연
+- [국립아시아문화전당](https://www.acc.go.kr): 전시와 공연, 광주
+- [부산문화회관](https://www.bscc.or.kr): 공연과 전시, 부산
+- [대구오페라하우스](https://www.daeguoperahouse.org): 오페라, 대구
+- [정동극장](https://www.jeongdong.or.kr): 전통과 창작 공연, 정동
+- [국가유산진흥원](https://www.kh.or.kr): 궁중 문화 행사와 공연
+- [국립무형유산원](https://www.nihc.go.kr): 무형유산 전시와 공연, 전주
+- [국립문화유산연구원](https://www.nrich.go.kr): 유산 연구 자료
+- [한국민속촌](https://www.koreanfolk.co.kr): 전통 마을 체험, 용인
+- [한국학중앙연구원](https://www.aks.ac.kr): 한국학 연구와 자료
+- [한국민족문화대백과사전](https://encykorea.aks.ac.kr): 한국 문화 백과
+- [한국고전번역원](https://www.itkc.or.kr): 고전 번역과 원문
+- [조선왕조실록](https://sillok.history.go.kr): 실록 원문과 번역
+- [한국사데이터베이스](https://db.history.go.kr): 역사 사료 검색
+- [국사편찬위원회](https://www.history.go.kr): 역사 편찬과 자료
+- [디지털한글박물관](https://archives.hangeul.go.kr): 한글 자료 보기
+- [문화포털](https://www.culture.go.kr): 공연, 전시, 문화 행사
+- [한국문화예술위원회](https://www.arko.or.kr): 예술 지원과 문화누리
+- [한국콘텐츠진흥원](https://www.kocca.kr): 콘텐츠 산업 지원
+- [한국문화예술교육진흥원](https://www.arte.or.kr): 예술 교육
+- [한국공예디자인문화진흥원](https://www.kcdf.or.kr): 공예와 디자인
+- [서울문화재단](https://www.sfac.or.kr): 서울 예술 지원과 축제
+- [경기문화재단](https://www.ggcf.kr): 경기 문화 지원
+- [예술인복지재단](https://www.kawf.kr): 예술 활동 증명과 지원
+- [공연예술통합전산망](https://www.kopis.or.kr): 공연 예매 통계
+- [세종학당재단](https://www.ksif.or.kr): 해외 한국어 교육
+- [국립국어원](https://www.korean.go.kr): 어문 규범과 상담
+- [표준국어대사전](https://stdict.korean.go.kr): 표준어 뜻풀이
+- [우리말샘](https://opendict.korean.go.kr): 열린 국어사전
+
+## 서점·도서관·출판 사이트
+
+- [영풍문고](https://www.ypbooks.co.kr): 책 구매와 매장 재고
+- [리디](https://ridibooks.com): 전자책과 웹소설
+- [윌라](https://www.welaaa.com): 오디오북 구독
+- [국립중앙도서관 디지털컬렉션](https://nl.go.kr/NL/contents/N20101000000.do): 옛 자료 원문 보기
+- [국회도서관](https://www.nanet.go.kr): 논문과 법률 자료
+- [국립어린이청소년도서관](https://www.nlcy.go.kr): 어린이 책과 독서
+- [국립장애인도서관](https://www.nld.go.kr): 대체 자료와 점자
+- [도서관 정보나루](https://www.data4library.kr): 인기 대출 도서 통계
+- [서울도서관](https://lib.seoul.go.kr): 서울시청 도서관
+- [서울특별시교육청 전자도서관](https://e-lib.sen.go.kr): 전자책 무료 대출
+- [경기도사이버도서관](https://www.library.kr): 전자책과 상호대차
+- [부산도서관](https://library.busan.go.kr): 부산 대표 도서관
+- [대구광역시립중앙도서관](https://library.daegu.go.kr): 대구 공공도서관
+- [DBpia](https://www.dbpia.co.kr): 국내 논문 검색
+- [KCI 한국학술지인용색인](https://www.kci.go.kr): 국내 학술지 논문
+- [Google 학술검색](https://scholar.google.co.kr): 세계 논문 검색
+- [민음사](https://minumsa.com): 세계문학전집
+- [문학동네](https://www.munhak.com): 한국과 해외 문학
+- [위즈덤하우스](https://www.wisdomhouse.co.kr): 교양과 실용
+- [김영사](https://www.gimmyoung.com): 교양과 과학
+- [문학과지성사](https://moonji.com): 시와 소설
+- [한길사](https://www.hangilsa.co.kr): 인문 고전
+- [사계절출판사](https://www.sakyejul.net): 어린이와 청소년
+- [비룡소](https://bir.co.kr): 그림책
+- [웅진씽크빅](https://www.wjthinkbig.com): 학습지와 전집
+- [한빛미디어](https://www.hanbit.co.kr): IT와 실용
+- [길벗](https://www.gilbut.co.kr): IT와 수험
+- [위키북스](https://wikibook.co.kr): IT 전문
+- [시공사](https://www.sigongsa.com): 만화와 교양
+- [비상교육](https://www.visang.com): 교과서와 참고서
+- [동아출판](https://www.bookdonga.com): 교과서와 참고서
+- [YBM](https://www.ybm.co.kr): 어학 교재와 시험
+- [개념원리](https://www.imath.kr): 수학 참고서
+- [한국출판문화산업진흥원](https://www.kpipa.or.kr): 출판 지원과 통계
+- [서울국제도서전](https://sibf.kr): 해마다 여는 책 축제
+- [한국문학번역원](https://www.ltikorea.or.kr): 한국 문학 해외 소개
+- [Cambridge Dictionary](https://dictionary.cambridge.org): 영어 학습 사전
+- [위키백과](https://ko.wikipedia.org): 위키백과 한국어판
+- [프로젝트 구텐베르크](https://www.gutenberg.org): 저작권 끝난 고전 전자책
+
+## 스포츠 단체·리그 사이트
+
+- [대한체육회](https://www.sports.or.kr): 체육 행정과 국가대표
+- [대한장애인체육회](https://www.koreanpc.kr): 장애인 체육 지원
+- [스포츠윤리센터](https://www.k-sec.or.kr): 체육계 인권 침해 신고
+- [KBO](https://www.koreabaseball.com): 프로야구 일정과 기록
+- [K리그](https://www.kleague.com): 프로축구 일정과 기록
+- [KBL](https://www.kbl.or.kr): 남자 프로농구 일정
+- [WKBL](https://www.wkbl.or.kr): 여자 프로농구 일정
+- [한국배구연맹](https://www.kovo.co.kr): 프로배구 일정과 기록
+- [KLPGA](https://www.klpga.co.kr): 여자 프로골프
+- [한국기원](https://www.baduk.or.kr): 바둑 기전과 기사
+- [한국e스포츠협회](https://www.e-sports.or.kr): e스포츠 리그와 선수
+- [대한축구협회](https://www.kfa.or.kr): 축구 국가대표와 등록
+- [대한야구소프트볼협회](https://www.korea-baseball.com): 아마 야구 대회
+- [대한민국농구협회](https://www.koreabasketball.or.kr): 농구 대회와 등록
+- [대한배구협회](https://www.kva.or.kr): 배구 대회와 등록
+- [대한수영연맹](https://www.korswim.co.kr): 수영 대회와 기록
+- [대한육상연맹](https://www.kaaf.or.kr): 육상 대회와 기록
+- [대한골프협회](https://www.kgagolf.or.kr): 골프 규칙과 핸디캡
+- [대한태권도협회](https://www.koreataekwondo.co.kr): 태권도 심사와 대회
+- [국기원](https://www.kukkiwon.or.kr): 태권도 단증과 교육
+- [대한양궁협회](https://www.archery.or.kr): 양궁 국가대표와 대회
+- [대한사격연맹](https://www.shooting.or.kr): 사격 대회
+- [대한펜싱협회](https://fencing.sports.or.kr): 펜싱 대회
+- [대한사이클연맹](https://cycling.or.kr): 사이클 대회
+- [대한산악연맹](https://www.kaf.or.kr): 등산과 스포츠클라이밍
+- [대한철인3종협회](https://www.triathlon.or.kr): 철인3종 대회
+- [대한핸드볼협회](https://www.handballkorea.com): 핸드볼 리그와 대회
+- [대한볼링협회](https://www.bowling.or.kr): 볼링 대회
+- [대한요트협회](https://www.ksaf.org): 요트 교육과 대회
+- [KIA 타이거즈](https://www.tigers.co.kr): 광주 야구단
+- [삼성 라이온즈](https://www.samsunglions.com): 대구 야구단
+- [SSG 랜더스](https://www.ssglanders.com): 인천 야구단
+- [한화 이글스](https://www.hanwhaeagles.co.kr): 대전 야구단
+- [전북 현대 모터스](https://www.hyundai-motorsfc.com): 전주 축구단
+- [수원 삼성 블루윙즈](https://www.bluewings.kr): 수원 축구단
+- [MLB](https://www.mlb.com): 미국 프로야구
+- [NBA](https://www.nba.com): 미국 프로농구
+- [프리미어리그](https://www.premierleague.com): 잉글랜드 프로축구
+- [UEFA](https://www.uefa.com): 유럽 축구 대회
+- [국민체력100](https://nfa.kspo.or.kr): 체력 측정과 처방
+- [세계태권도연맹](https://www.worldtaekwondo.org): 국제 태권도 대회
+- [한국도핑방지위원회](https://www.kada-ad.or.kr): 금지 약물 검색
+- [서울시설공단](https://www.sisul.or.kr): 월드컵경기장, 고척돔 운영
+
+## 연구기관·과학관 사이트
+
+- [한국과학기술연구원 KIST](https://www.kist.re.kr): 종합 과학기술 연구
+- [한국전자통신연구원 ETRI](https://www.etri.re.kr): 통신과 AI 연구
+- [한국원자력연구원](https://www.kaeri.re.kr): 원자력 연구
+- [한국생명공학연구원](https://www.kribb.re.kr): 바이오 연구
+- [한국화학연구원](https://www.krict.re.kr): 화학과 신약 연구
+- [한국기계연구원](https://www.kimm.re.kr): 기계와 로봇 연구
+- [한국표준과학연구원](https://www.kriss.re.kr): 측정 표준과 표준시
+- [한국천문연구원](https://www.kasi.re.kr): 천문과 우주 관측
+- [천문우주지식정보](https://astro.kasi.re.kr): 일출, 월령, 천문 현상
+- [한국지질자원연구원](https://www.kigam.re.kr): 지질과 자원 연구
+- [한국에너지기술연구원](https://www.kier.re.kr): 에너지 기술 연구
+- [한국전기연구원](https://www.keri.re.kr): 전기와 전력 연구
+- [한국철도기술연구원](https://www.krri.re.kr): 철도 연구
+- [한국건설기술연구원](https://www.kict.re.kr): 건설과 도로 연구
+- [한국해양과학기술원](https://www.kiost.ac.kr): 바다 연구
+- [극지연구소](https://www.kopri.re.kr): 남극과 북극 연구
+- [한국식품연구원](https://www.kfri.re.kr): 식품 연구
+- [한국한의학연구원](https://www.kiom.re.kr): 한의학 연구
+- [한국생산기술연구원](https://www.kitech.re.kr): 제조 기술 지원
+- [한국기초과학지원연구원](https://www.kbsi.re.kr): 연구 장비 지원
+- [한국핵융합에너지연구원](https://www.kfe.re.kr): 인공태양 KSTAR
+- [한국재료연구원](https://www.kims.re.kr): 소재 연구
+- [국가녹색기술연구소](https://www.nigt.re.kr): 기후 기술 정책
+- [기초과학연구원 IBS](https://www.ibs.re.kr): 기초과학 연구
+- [고등과학원](https://www.kias.re.kr): 수학과 물리 이론
+- [한국뇌연구원](https://www.kbri.re.kr): 뇌 연구
+- [국가독성과학연구소](https://www.kitox.re.kr): 독성 연구
+- [한국개발연구원 KDI](https://www.kdi.re.kr): 경제 전망과 정책 연구
+- [산업연구원](https://www.kiet.re.kr): 산업 정책 연구
+- [대외경제정책연구원](https://www.kiep.go.kr): 국제 경제 연구
+- [한국노동연구원](https://www.kli.re.kr): 노동 정책 연구
+- [한국보건사회연구원](https://www.kihasa.re.kr): 보건과 복지 연구
+- [한국교통연구원](https://www.koti.re.kr): 교통 정책 연구
+- [한국환경연구원](https://www.kei.re.kr): 환경 정책 연구
+- [한국농촌경제연구원](https://www.krei.re.kr): 농업 경제와 관측
+- [한국행정연구원](https://www.kipa.re.kr): 행정 연구
+- [과학기술정책연구원](https://www.stepi.re.kr): 과학기술 정책
+- [한국법제연구원](https://www.klri.re.kr): 법제 연구와 영문 법령
+- [한국여성정책연구원](https://www.kwdi.re.kr): 성평등 정책 연구
+- [한국청소년정책연구원](https://www.nypi.re.kr): 청소년 정책 연구
+- [건축공간연구원](https://www.auri.re.kr): 건축과 도시 연구
+- [국립중앙과학관](https://www.science.go.kr): 전시와 천체관, 대전
+- [국립과천과학관](https://www.sciencecenter.go.kr): 전시와 천체투영관, 과천
+- [국립대구과학관](https://www.dnsm.or.kr): 전시와 체험, 대구
+- [한국연구재단](https://www.nrf.re.kr): 연구비 지원
+- [한국과학기술기획평가원](https://www.kistep.re.kr): 연구개발 평가
+- [국가과학기술지식정보서비스 NTIS](https://www.ntis.go.kr): 연구개발 과제 검색
+- [한국과학기술한림원](https://www.kast.or.kr): 석학 단체
+- [사이언스타임즈](https://www.sciencetimes.co.kr): 과학 뉴스
+- [ESA](https://www.esa.int): 유럽 우주 탐사
+- [Nature](https://www.nature.com): 국제 과학 학술지
+- [arXiv](https://arxiv.org): 공개 논문 저장소
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov): 의학 논문 검색
+
+## 경제·직능·시민 단체 사이트
+
+- [대한상공회의소](https://www.korcham.net): 기업 단체와 자격시험
+- [한국무역협회](https://www.kita.net): 무역 통계와 수출 지원
+- [한국경영자총협회](https://www.kefplaza.com): 노사 관계와 임금 자료
+- [한국중견기업연합회](https://www.fomek.or.kr): 중견기업 단체
+- [한국프랜차이즈산업협회](https://www.ikfa.or.kr): 가맹점 창업 정보
+- [한국디스플레이산업협회](https://www.kdia.org): 디스플레이 산업 자료
+- [한국배터리산업협회](https://www.k-bia.or.kr): 배터리 산업 자료
+- [한국자동차모빌리티산업협회](https://www.kama.or.kr): 자동차 통계
+- [한국철강협회](https://www.kosa.or.kr): 철강 통계
+- [한국기계산업진흥회](https://www.koami.or.kr): 기계 산업 자료
+- [한국제약바이오협회](https://www.kpbma.or.kr): 제약 산업 자료
+- [한국바이오협회](https://www.koreabio.org): 바이오 산업 자료
+- [한국의료기기산업협회](https://www.kmdia.or.kr): 의료기기 산업 자료
+- [대한화장품협회](https://www.kcia.or.kr): 화장품 산업 자료
+- [대한전문건설협회](https://www.kosca.or.kr): 전문건설 업체 찾기
+- [한국주택협회](https://www.housing.or.kr): 주택 건설 단체
+- [한국정보통신공사협회](https://www.kica.or.kr): 통신공사 업체 정보
+- [한국인공지능·소프트웨어산업협회](https://www.sw.or.kr): SW 산업, 노임 단가
+- [한국인터넷기업협회](https://www.kinternet.org): 인터넷 기업 단체
+- [한국온라인쇼핑협회](https://www.kolsa.or.kr): 온라인 쇼핑 통계
+- [한국해운협회](https://www.oneksa.kr): 해운 단체
+- [한국여행업협회](https://www.kata.or.kr): 여행사 등록과 불편 처리
+- [대한숙박업중앙회](https://www.motel.or.kr): 숙박업 위생 교육
+- [대한변호사협회](https://www.koreanbar.or.kr): 변호사 찾기
+- [한국공인회계사회](https://www.kicpa.or.kr): 회계사와 감사 자료
+- [한국세무사회](https://www.kacta.or.kr): 세무사 찾기
+- [대한변리사회](https://www.kpaa.or.kr): 변리사 찾기
+- [한국공인노무사회](https://www.kcplaa.or.kr): 노무사 찾기
+- [한국기술사회](https://www.kpea.or.kr): 기술사 단체
+- [대한건축학회](https://www.aik.or.kr): 건축 학술 자료
+- [한국사회복지사협회](https://www.welfare.net): 사회복지사 자격과 채용
+- [대한영양사협회](https://www.dietitian.or.kr): 식단과 영양 정보
+- [한국교원단체총연합회](https://www.kfta.or.kr): 교원 단체
+- [사회복지공동모금회 사랑의열매](https://chest.or.kr): 기부와 배분
+- [굿네이버스](https://www.goodneighbors.kr): 아동과 구호 후원
+- [월드비전](https://www.worldvision.or.kr): 해외 아동 후원
+- [초록우산](https://www.chorogusan.or.kr): 국내외 아동 후원
+- [세이브더칠드런](https://www.sc.or.kr): 아동 권리와 후원
+- [컴패션](https://www.compassion.or.kr): 어린이 결연 후원
+- [기아대책](https://www.kfhi.or.kr): 구호와 개발 후원
+- [밀알복지재단](https://www.miral.org): 장애인 지원
+- [푸르메재단](https://www.purme.org): 어린이 재활병원
+- [국경없는의사회 한국](https://www.msf.or.kr): 의료 구호
+- [굿윌스토어](https://goodwillstore.org): 기증과 장애인 일자리
+- [환경운동연합](https://kfem.or.kr): 환경 운동
+- [녹색연합](https://www.greenkorea.org): 환경 운동
+- [참여연대](https://www.peoplepower21.org): 시민 감시 운동
+- [경실련](https://ccej.or.kr): 경제 정의 운동
+- [한국YMCA전국연맹](https://www.ymcakorea.kr): 청소년과 시민 운동
+- [한국YWCA연합회](https://www.ywca.or.kr): 여성과 돌봄 운동
+- [한국스카우트연맹](https://www.scout.or.kr): 청소년 활동
+- [흥사단](https://www.yka.or.kr): 시민 교육
+
+## 대기업·IT·물류 사이트
+
+- [현대자동차그룹](https://www.hyundaimotorgroup.com): 자동차 그룹 소식
+- [LG](https://www.lg.co.kr): 가전, 화학, 통신 그룹
+- [포스코홀딩스](https://www.posco-inc.com): 철강과 소재 그룹
+- [한화](https://www.hanwha.co.kr): 방산과 에너지 그룹
+- [GS](https://www.gs.co.kr): 에너지와 유통 그룹
+- [신세계그룹](https://www.shinsegaegroupnewsroom.com): 유통 그룹 소식
+- [CJ](https://www.cj.net): 식품, 물류, 콘텐츠 그룹
+- [두산](https://www.doosan.com): 에너지와 로봇 그룹
+- [LS](https://www.lsholdings.com): 전선과 전력 그룹
+- [효성](https://www.hyosung.com): 섬유와 소재 그룹
+- [코오롱](https://www.kolon.com): 소재와 패션 그룹
+- [한진](https://www.hanjin.com): 택배와 물류
+- [카카오](https://www.kakaocorp.com): 메신저와 플랫폼 기업
+- [네이버 기업 소개](https://www.navercorp.com): 검색과 플랫폼 기업
+- [셀트리온](https://www.celltrion.com): 바이오 의약품
+- [삼성바이오로직스](https://samsungbiologics.com): 바이오 의약품 생산
+- [LG화학](https://www.lgchem.com): 석유화학과 소재
+- [LG에너지솔루션](https://www.lgensol.com): 배터리
+- [삼성SDI](https://www.samsungsdi.co.kr): 배터리와 소재
+- [삼성전기](https://www.samsungsem.com): 전자 부품
+- [LG디스플레이](https://www.lgdisplay.com): 디스플레이
+- [현대제철](https://www.hyundai-steel.com): 철강
+- [고려아연](https://www.koreazinc.co.kr): 비철금속
+- [한화에어로스페이스](https://www.hanwhaaerospace.com): 항공 엔진과 방산
+- [한화오션](https://www.hanwhaocean.com): 조선
+- [삼성중공업](https://www.samsungshi.com): 조선
+- [HD한국조선해양](https://www.hd-ksoe.com): 조선
+- [두산에너빌리티](https://www.doosanenerbility.com): 발전 설비
+- [LS전선](https://www.lscns.co.kr): 전선
+- [현대로템](https://www.hyundai-rotem.co.kr): 철도 차량과 방산
+- [OCI](https://www.oci.co.kr): 화학 소재
+- [한국타이어앤테크놀로지](https://www.hankooktire.com): 타이어
+- [넥센타이어](https://www.nexentire.com): 타이어
+- [삼성물산](https://www.samsungcnt.com): 건설, 상사, 패션
+- [현대건설](https://www.hdec.kr): 건설과 플랜트
+- [GS건설](https://www.gsenc.com): 건설, 자이
+- [대우건설](https://www.daewooenc.com): 건설, 푸르지오
+- [DL이앤씨](https://www.dlenc.co.kr): 건설, e편한세상
+- [포스코이앤씨](https://www.poscoenc.com): 건설, 더샵
+- [IPARK현대산업개발](https://ipark-dvp.com/ko): 건설, 아이파크
+- [CJ대한통운](https://www.cjlogistics.com): 택배 조회와 물류
+- [롯데글로벌로지스](https://www.lotteglogis.com): 택배 조회와 물류
+- [경동택배](https://kdexp.com): 큰 짐 택배 조회
+- [팬오션](https://www.panocean.com): 벌크 해운
+- [현대글로비스](https://www.glovis.net): 물류와 완성차 운송
+- [삼성SDS](https://www.samsungsds.com): 기업 IT와 클라우드
+- [LG CNS](https://www.lgcns.com): 기업 IT와 클라우드
+- [NHN](https://www.nhn.com): 게임과 결제, 클라우드
+- [넥슨컴퍼니](https://company.nexon.com): 게임 기업 정보
+- [안랩](https://www.ahnlab.com): 백신과 보안
+- [더존비즈온](https://www.douzone.com): 회계와 ERP
+- [가비아](https://www.gabia.com): 도메인과 호스팅
+
+## 자동차·충전·대중교통 사이트
+
+- [현대자동차](https://www.hyundai.com/kr/ko/e): 차종, 견적, 시승
+- [기아](https://www.kia.com/kr): 차종, 견적, 시승
+- [제네시스](https://www.genesis.com/kr/ko): 차종, 견적, 시승
+- [KG모빌리티](https://www.kg-mobility.com): 차종, 견적, 시승
+- [르노코리아](https://www.renault.co.kr): 차종, 견적, 시승
+- [폭스바겐 코리아](https://www.volkswagen.co.kr): 차종, 견적, 서비스
+- [토요타 코리아](https://www.toyota.co.kr): 차종, 견적, 서비스
+- [혼다코리아](https://www.hondakorea.co.kr): 자동차와 모터사이클
+- [포르쉐 코리아](https://www.porsche.com/korea/ko): 차종과 딜러
+- [랜드로버 코리아](https://www.landroverkorea.co.kr): 차종과 서비스
+- [폴스타 코리아](https://www.polestar.com/kr): 전기차와 시승
+- [BYD 코리아](https://www.bydauto.kr): 전기차와 시승
+- [디앤에이모터스](https://www.dnamotors.co.kr): 이륜차
+- [야마하 모터 코리아](https://www.ysk.co.kr): 모터사이클
+- [엔카](https://www.encar.com): 중고차 매물과 진단
+- [헤이딜러](https://www.heydealer.com): 내 차 판매 견적
+- [보배드림](https://www.bobaedream.co.kr): 중고차와 자동차 커뮤니티
+- [자동차리콜센터](https://www.car.go.kr): 리콜 대상 확인과 신고
+- [카히스토리](https://www.carhistory.or.kr): 중고차 사고 이력
+- [스피드메이트](https://www.speedmate.com): 정비와 타이어
+- [현대모비스](https://www.mobis.com): 순정 부품
+- [자동차 배출가스등급](https://www.mecar.or.kr): 배출가스 등급 조회
+- [SK에너지](https://www.skenergy.com): 주유소 찾기
+- [GS칼텍스](https://www.gscaltex.com): 주유소 찾기
+- [S-OIL](https://www.s-oil.com): 주유소 찾기
+- [채비](https://www.chaevi.com): 전기차 충전
+- [모두의주차장](https://www.moduparking.com): 주차장 찾기와 공유
+- [하이패스](https://www.hipass.co.kr): 통행료 조회와 카드
+- [서울교통정보 TOPIS](https://topis.seoul.go.kr): 실시간 도로와 버스
+- [인천교통공사](https://www.ictr.or.kr): 인천 지하철
+- [광주교통공사](https://www.grtc.co.kr): 광주 지하철
+- [대전교통공사](https://www.djtc.kr): 대전 지하철
+- [쏘카](https://www.socar.kr): 시간 단위 차량 공유
+- [카카오모빌리티](https://www.kakaomobility.com): 택시와 대리, 길 안내
+
+## 식품·외식·농수산 사이트
+
+- [CJ제일제당](https://www.cj.co.kr): 비비고와 햇반
+- [농심](https://www.nongshim.com): 라면과 스낵
+- [오뚜기](https://www.otoki.com): 라면과 카레, 소스
+- [삼양식품](https://www.samyangfoods.com): 불닭볶음면
+- [대상](https://www.daesang.com): 청정원과 종가
+- [동원F&B](https://www.dongwonfnb.com): 참치와 김
+- [샘표](https://www.sempio.com): 간장과 발효
+- [삼립](https://spcsamlip.co.kr): 빵과 샌드위치
+- [오리온](https://www.orionworld.com): 초코파이와 스낵
+- [롯데웰푸드](https://www.lottewellfood.com): 과자와 빙과
+- [크라운제과](https://www.crown.co.kr): 과자
+- [해태제과](https://www.ht.co.kr): 과자
+- [빙그레](https://www.bing.co.kr): 유제품과 아이스크림
+- [매일유업](https://www.maeil.com): 우유와 분유
+- [남양유업](https://company.namyangi.com): 우유와 분유
+- [동서식품](https://www.dongsuh.co.kr): 커피와 시리얼
+- [하림](https://www.harim.com): 닭고기
+- [정식품](https://www.vegemil.co.kr): 두유
+- [한국인삼공사 정관장](https://www.kgc.co.kr): 홍삼
+- [이디야커피](https://www.ediya.com): 매장과 메뉴
+- [메가MGC커피](https://www.mega-mgccoffee.com): 매장과 메뉴
+- [빽다방](https://paikdabang.com): 매장과 메뉴
+- [파리바게뜨](https://www.paris.co.kr): 매장과 케이크
+- [배스킨라빈스](https://www.baskinrobbins.co.kr): 매장과 아이스크림
+- [맥도날드](https://www.mcdonalds.co.kr): 매장, 메뉴, 배달
+- [버거킹](https://www.burgerking.co.kr): 매장, 메뉴, 배달
+- [KFC](https://www.kfckorea.com): 매장, 메뉴, 배달
+- [BBQ](https://www.bbq.co.kr): 매장과 치킨 주문
+- [bhc](https://www.bhc.co.kr): 매장과 치킨 주문
+- [굽네치킨](https://www.goobne.co.kr): 매장과 치킨 주문
+- [피자헛](https://www.pizzahut.co.kr): 매장과 피자 주문
+- [미스터피자](https://www.mrpizza.co.kr): 매장과 피자 주문
+- [아웃백](https://www.outback.co.kr): 매장과 예약
+- [본죽](https://www.bonif.co.kr): 매장과 메뉴
+- [농산물유통정보 KAMIS](https://www.kamis.or.kr): 채소와 과일 도매 시세
+- [농식품정보누리](https://www.foodnuri.go.kr): 제철 식재료와 요리법
+- [농사로](https://www.nongsaro.go.kr): 작목별 농사 기술
+- [귀농귀촌 그린대로](https://www.greendaero.go.kr): 귀농 교육과 지원
+- [국립농산물품질관리원](https://www.naqs.go.kr): 원산지와 농업경영체
+- [친환경인증 관리정보](https://www.enviagro.go.kr): 유기농 인증 확인
+- [축산물이력제](https://www.mtrace.go.kr): 소와 돼지 이력 조회
+- [수산물이력제](https://www.fishtrace.go.kr): 수산물 이력 조회
+- [국립수산물품질관리원](https://www.nfqs.go.kr): 수산물 검사
+- [서울특별시농수산식품공사](https://www.garak.co.kr): 가락시장 경매 시세
+- [수협중앙회](https://www.suhyup.co.kr): 수산업 협동조합
+- [한식진흥원](https://www.hansik.or.kr): 한식 소개와 요리법
+- [만개의레시피](https://www.10000recipe.com): 집밥 요리법
+- [세계김치연구소](https://www.wikim.re.kr): 김치 연구
+- [캐치테이블](https://app.catchtable.co.kr): 식당 예약
+
+## 복지·상담·돌봄 사이트
+
+- [한국생명존중희망재단](https://www.kfsp.or.kr): 자살 예방과 유족 지원
+- [청소년상담 1388](https://www.1388.go.kr): 청소년 고민 상담
+- [한국여성의전화](https://www.hotline.or.kr): 가정폭력 상담
+- [한국성폭력상담소](https://www.sisters.or.kr): 성폭력 상담
+- [한국가정법률상담소](https://lawhome.or.kr): 가족 법률 상담
+- [다누리 다문화가족](https://www.liveinkorea.kr): 다문화 가족 지원, 여러 언어
+- [보건복지상담센터 129](https://www.129.go.kr): 복지 제도 전화 상담
+- [중앙육아종합지원센터](https://central.childcare.go.kr): 육아 정보와 장난감
+- [아동권리보장원](https://www.ncrc.or.kr): 입양, 실종아동, 학대 예방
+- [한부모가족 양육비이행관리원](https://www.childsupport.or.kr): 양육비 받기 지원
+- [한국노인인력개발원](https://www.kordi.or.kr): 노인 일자리
+- [노인일자리 여기](https://www.seniorro.or.kr): 노인 일자리 신청
+- [한국장애인개발원](https://www.koddi.or.kr): 장애인 정책과 편의
+- [한국농아인협회](https://www.deafkorea.com): 수어 통역과 지원
+- [한국수어사전](https://sldict.korean.go.kr): 수어 동작 영상
+- [장애인기업종합지원센터](https://www.debc.or.kr): 장애인 창업 지원
+- [전국푸드뱅크](https://www.foodbank1377.org): 식품 기부와 이용
+- [스포츠강좌이용권](https://svoucher.kspo.or.kr): 저소득 청소년 체육
+- [동물자유연대](https://www.animals.or.kr): 동물 구조와 입양
+- [동물권행동 카라](https://www.ekara.org): 동물 구조와 입양
+- [포인핸드](https://pawinhand.kr): 유기동물 입양 정보
+- [한국동물병원협회](https://www.kaha.or.kr): 동물병원 단체
+- [대한수의사회](https://www.kvma.or.kr): 수의사와 반려동물 정보
+
+## 법원·법령·권리 구제 사이트
+
+- [법원 나의 사건검색](https://ssgo.scourt.go.kr): 사건 진행 조회
+- [공소청](https://www.spo.go.kr): 검찰 소식과 민원
+- [서울중앙지방법원](https://seoul.scourt.go.kr): 재판 안내와 민원
+- [서울가정법원](https://slfamily.scourt.go.kr): 이혼, 상속, 가사 재판
+- [서울회생법원](https://slb.scourt.go.kr): 개인회생과 파산
+- [형사사법포털](https://www.kics.go.kr): 수사와 재판 진행 조회
+- [고위공직자범죄수사처](https://www.cio.go.kr): 고위공직자 범죄 신고
+- [법제처](https://www.moleg.go.kr): 법령 해석과 입법
+- [국민참여입법센터](https://opinion.lawmaking.go.kr): 입법 예고와 의견
+- [규제정보포털](https://www.better.go.kr): 규제 확인과 건의
+- [국회 전자청원](https://petitions.assembly.go.kr): 국민 청원
+- [청원24](https://www.cheongwon.go.kr): 행정기관 청원
+- [공정거래위원회](https://www.ftc.go.kr): 불공정 거래와 약관
+- [한국공정거래조정원](https://www.kofair.or.kr): 가맹과 하도급 분쟁
+- [가맹사업정보제공시스템](https://franchise.ftc.go.kr): 가맹본부 정보공개서
+- [한국저작권위원회](https://www.copyright.or.kr): 저작권 등록과 상담
+- [한국저작권보호원](https://www.kcopa.or.kr): 저작권 침해 신고
+- [한국지식재산보호원](https://www.koipa.re.kr): 위조 상품 신고
+- [방송미디어통신심의위원회](https://www.kocsc.or.kr): 불법 정보와 권리침해 신고
+- [경찰청 사이버범죄 신고시스템](https://ecrm.police.go.kr): 사이버 사기와 해킹 신고
+- [보호나라 KNVD](https://knvd.krcert.or.kr): 보안 취약점 정보
+- [법률홈닥터](https://lawhomedoctor.moj.go.kr): 무료 법률 상담
+- [서울지방변호사회](https://www.seoulbar.or.kr): 변호사와 상담
+- [대한공증인협회](https://www.koreanotary.or.kr): 공증 사무소 찾기
+- [법무부 전자공증](https://enotary.moj.go.kr): 온라인 공증
+- [대한상사중재원](https://www.kcab.or.kr): 상거래 분쟁 중재
+- [로톡](https://www.lawtalk.co.kr): 변호사 상담 예약
+- [로앤비](https://www.lawnb.com): 법률 정보 검색
+- [법률신문](https://www.lawtimes.co.kr): 법조 뉴스
+- [출입국·외국인정책본부](https://www.immigration.go.kr): 출입국 정책
+- [교정본부](https://www.corrections.go.kr): 접견 예약과 교정
+
+## 창업·세무·판매 사이트
+
+- [창업진흥원](https://www.kised.or.kr): 창업 교육과 자금
+- [중소벤처기업진흥공단](https://www.kosmes.or.kr): 정책 자금과 연수
+- [기술보증기금](https://www.kibo.or.kr): 기술 기업 보증
+- [창조경제혁신센터](https://ccei.creativekorea.or.kr): 지역 창업 지원
+- [서울경제진흥원](https://www.sba.seoul.kr): 서울 기업 지원
+- [경기도경제과학진흥원](https://www.gbsa.or.kr): 경기 기업 지원
+- [중소기업기술정보진흥원](https://www.tipa.or.kr): 기술 개발 지원
+- [한국산업기술진흥원](https://www.kiat.or.kr): 산업 기술 지원
+- [정보통신산업진흥원](https://www.nipa.kr): ICT 기업 지원
+- [한국사회적기업진흥원](https://www.socialenterprise.or.kr): 사회적기업 인증
+- [한국청년기업가정신재단](https://www.koef.or.kr): 청년 창업 교육
+- [디캠프](https://dcamp.kr): 스타트업 행사와 공간
+- [온라인법인설립시스템](https://www.startbiz.go.kr): 법인 설립 신고
+- [나라장터](https://www.g2b.go.kr): 공공 입찰
+- [특허로](https://www.patent.go.kr): 특허와 상표 출원
+- [키프리스](https://www.kipris.or.kr): 특허와 상표 검색
+- [국세법령정보시스템](https://taxlaw.nts.go.kr): 세법 해석과 판례
+- [관세법령정보포털](https://unipass.customs.go.kr/clip/index.do): 품목 분류와 관세율
+- [식품안전관리인증원](https://www.haccp.or.kr): HACCP 인증
+- [국가기술표준원](https://www.kats.go.kr): KC 인증과 제품 안전
+- [한국표준협회](https://www.ksa.or.kr): KS와 품질 교육
+- [한국생산성본부](https://www.kpc.or.kr): 경영 교육과 자격
+- [한국능률협회](https://www.kma.or.kr): 경영 교육
+- [GS1 코리아](https://www.gs1kr.org): 바코드 발급
+- [네이버 비즈니스](https://business.naver.com): 스마트플레이스와 광고
+- [카카오비즈니스](https://business.kakao.com): 채널과 톡스토어
+- [구글 비즈니스 프로필](https://business.google.com): 구글 지도 가게 등록
+- [구글 서치 콘솔](https://search.google.com/search-console): 검색 노출 관리
+- [고도몰](https://www.godo.co.kr): 쇼핑몰 제작
+- [아임웹](https://imweb.me): 홈페이지와 쇼핑몰 제작
+- [식스샵](https://www.sixshop.com): 쇼핑몰 제작
+- [메이크샵](https://www.makeshop.co.kr): 쇼핑몰 제작
+- [쇼피파이](https://www.shopify.com/kr): 해외 쇼핑몰 제작
+- [와디즈](https://www.wadiz.io): 크라우드펀딩
+- [텀블벅](https://www.tumblbug.com): 창작 후원
+- [크몽](https://kmong.com): 프리랜서 의뢰
+- [토스페이먼츠](https://www.tosspayments.com): 온라인 결제 연동
+- [KG이니시스](https://www.inicis.com): 온라인 결제 연동
+- [NHN KCP](https://www.kcp.co.kr): 온라인 결제 연동
+- [모두싸인](https://www.modusign.co.kr): 전자 계약
+- [글로싸인](https://www.glosign.com): 전자 계약
+
+## 채용·자격증·훈련 사이트
+
+- [알바몬](https://www.albamon.com): 아르바이트 구인
+- [링크드인](https://www.linkedin.com): 직무 인맥과 채용
+- [리멤버](https://rememberapp.co.kr): 명함 관리와 경력 채용
+- [점핏](https://jumpit.saramin.co.kr): 개발자 채용
+- [블라인드](https://www.teamblind.com/kr): 직장인 회사 평가
+- [커리어](https://www.career.co.kr): 채용 공고
+- [피플앤잡](https://www.peoplenjob.com): 외국계 채용
+- [월드잡플러스](https://www.worldjob.or.kr): 해외 취업
+- [자소설닷컴](https://jasoseol.com): 공채 일정과 자기소개서
+- [링커리어](https://linkareer.com): 대외 활동과 인턴
+- [콘테스트코리아](https://www.contestkorea.com): 공모전 모음
+- [씽굿](https://www.thinkcontest.com): 공모전 모음
+- [게임잡](https://www.gamejob.co.kr): 게임 업계 채용
+- [디자이너잡](https://www.designerjob.co.kr): 디자인 채용
+- [너스케입](https://www.nurscape.net): 간호사 채용
+- [훈장마을](https://www.hunjang.com): 학원 강사 채용
+- [민간자격정보서비스](https://www.pqi.or.kr): 민간 자격 등록 확인
+- [한국방송통신전파진흥원 자격검정](https://www.cq.or.kr): 통신과 무선 자격
+- [한국공인회계사회 AT](https://at.kicpa.or.kr): 회계와 세무 실무 자격
+- [국제무역연구원 무역교육](https://newtradecampus.kita.net): 무역 교육과 자격
+- [국가직무능력표준 NCS](https://www.ncs.go.kr): 직무 기준과 학습 자료
+- [STEP 온라인평생교육원](https://www.step.or.kr): 기술 온라인 교육
+- [GSEEK 지식](https://www.gseek.kr): 경기도 무료 강좌
+- [서울런](https://slearn.seoul.go.kr): 서울 청소년 학습 지원
+- [서울특별시평생학습포털](https://sll.seoul.go.kr): 서울 무료 강좌
+- [최저임금위원회](https://www.minimumwage.go.kr): 최저임금 결정 자료
+- [한국고용노동교육원](https://www.keli.kr): 노동 교육
+- [건설근로자공제회](https://www.cw.or.kr): 건설 퇴직공제금 조회
+- [민주노총](https://nodong.org): 노동조합 연맹
+- [서울노동권익센터](https://www.labors.or.kr): 서울 노동 상담
+- [여성경력온센터(새일센터)](https://saeil.mogef.go.kr): 경력 단절 여성 취업
+- [서울시50플러스재단](https://50plus.or.kr): 중장년 교육과 일자리
+- [퇴직연금 종합안내](https://www.moel.go.kr/pension): 퇴직연금 제도
+
+## 개발·클라우드 사이트
+
+- [Python](https://www.python.org): 파이썬 공식 문서
+- [JavaScript MDN](https://developer.mozilla.org/ko): 웹 표준 문서
+- [TypeScript](https://www.typescriptlang.org): 타입스크립트 공식
+- [Node.js](https://nodejs.org/ko): 자바스크립트 실행 환경
+- [React](https://ko.react.dev): 리액트 공식 문서
+- [Next.js](https://nextjs.org): 리액트 프레임워크
+- [Vue.js](https://ko.vuejs.org): 뷰 공식 문서
+- [Angular](https://angular.dev): 앵귤러 공식 문서
+- [Svelte](https://svelte.dev): 스벨트 공식 문서
+- [Java](https://www.java.com/ko): 자바 실행 환경
+- [Kotlin](https://kotlinlang.org): 코틀린 공식 문서
+- [Spring](https://spring.io): 자바 프레임워크
+- [Go](https://go.dev): 고 언어 공식
+- [PHP](https://www.php.net): PHP 공식 문서
+- [Ruby](https://www.ruby-lang.org/ko): 루비 공식
+- [Flutter](https://flutter.dev): 모바일 앱 프레임워크
+- [Django](https://www.djangoproject.com): 파이썬 웹 프레임워크
+- [Laravel](https://laravel.com): PHP 프레임워크
+- [R Project](https://www.r-project.org): 통계 언어
+- [PyTorch](https://pytorch.org): 딥러닝 라이브러리
+- [TensorFlow](https://www.tensorflow.org): 딥러닝 라이브러리
+- [GitHub](https://github.com): 코드 저장소와 협업
+- [GitLab](https://about.gitlab.com): 코드 저장소와 배포
+- [Bitbucket](https://bitbucket.org): 코드 저장소
+- [Visual Studio Code](https://code.visualstudio.com): 코드 편집기
+- [JetBrains](https://www.jetbrains.com/ko-kr): 개발 도구 모음
+- [Android Studio](https://developer.android.com): 안드로이드 개발
+- [Apple Developer](https://developer.apple.com/kr): 애플 플랫폼 개발
+- [Docker](https://www.docker.com): 컨테이너
+- [Kubernetes](https://kubernetes.io/ko): 컨테이너 운영
+- [Postman](https://www.postman.com): API 시험
+- [PyPI](https://pypi.org): 파이썬 패키지
+- [Jira](https://www.atlassian.com/ko): 업무와 이슈 관리
+- [Slack](https://slack.com/intl/ko-kr): 업무 메신저
+- [AWS](https://aws.amazon.com/ko): 아마존 클라우드
+- [Google Cloud](https://cloud.google.com): 구글 클라우드
+- [Microsoft Azure](https://azure.microsoft.com/ko-kr): 마이크로소프트 클라우드
+- [네이버클라우드](https://www.ncloud.com): 국내 클라우드
+- [NHN Cloud](https://www.nhncloud.com): 국내 클라우드
+- [Cloudflare](https://www.cloudflare.com/ko-kr): CDN과 보안
+- [Vercel](https://vercel.com): 웹 배포
+- [Netlify](https://www.netlify.com): 웹 배포
+- [Firebase](https://firebase.google.com): 앱 백엔드
+- [Supabase](https://supabase.com): 오픈소스 백엔드
+- [MySQL](https://www.mysql.com): 데이터베이스
+- [PostgreSQL](https://www.postgresql.org): 데이터베이스
+- [MongoDB](https://www.mongodb.com): 문서형 데이터베이스
+- [Redis](https://redis.io): 메모리 데이터베이스
+- [Ubuntu](https://ubuntu.com): 리눅스 배포판
+- [Linux Foundation](https://www.linuxfoundation.org): 오픈소스 재단
+- [카카오 디벨로퍼스](https://developers.kakao.com): 카카오 API
+- [네이버 개발자센터](https://developers.naver.com): 네이버 API
+- [토스 개발자센터](https://developers.tosspayments.com): 결제 API
+- [프로그래머스](https://programmers.co.kr): 코딩 시험 연습
+- [백준 온라인 저지](https://www.acmicpc.net): 알고리즘 문제
+- [코드트리](https://www.codetree.ai): 코딩 시험 연습
+- [생활코딩](https://opentutorials.org): 무료 코딩 강의
+- [우아한테크코스](https://www.woowacourse.io): 개발자 교육
+- [네이버 부스트캠프](https://boostcamp.connect.or.kr): 개발자 교육
+- [삼성 청년 SW·AI아카데미](https://www.ssafy.com): 청년 개발자 교육
+- [네이버 D2](https://d2.naver.com): 기술 블로그
+- [카카오테크](https://tech.kakao.com): 기술 블로그
+- [W3C](https://www.w3.org): 웹 표준 기구
+- [Can I use](https://caniuse.com): 브라우저 지원 확인
+
+## 디자인·글꼴·소재 사이트
+
+- [Adobe](https://www.adobe.com/kr): 포토샵과 일러스트
+- [Sketch](https://www.sketch.com): 맥용 화면 디자인
+- [Framer](https://www.framer.com): 웹 디자인과 배포
+- [Webflow](https://webflow.com): 코드 없는 웹 제작
+- [SketchUp](https://sketchup.trimble.com/en): 건축 3D 모델링
+- [Affinity](https://www.affinity.studio): 사진과 벡터 편집
+- [Clip Studio Paint](https://www.clipstudio.net/kr): 만화와 일러스트
+- [Procreate](https://procreate.com): 아이패드 드로잉
+- [Unity](https://unity.com/kr): 게임과 3D 엔진
+- [Miro](https://miro.com/ko): 온라인 화이트보드
+- [Zeplin](https://zeplin.io): 디자인 전달
+- [Adobe Color](https://color.adobe.com/ko): 색 조합 찾기
+- [Pantone](https://www.pantone.com): 표준 색상
+- [Font Awesome](https://fontawesome.com): 아이콘
+- [Material Design](https://m3.material.io): 구글 디자인 지침
+- [Human Interface Guidelines](https://developer.apple.com/design): 애플 디자인 지침
+- [The Noun Project](https://thenounproject.com): 아이콘
+- [산돌구름](https://www.sandollcloud.com): 글꼴 구독
+- [네이버 글꼴 모음](https://hangeul.naver.com): 나눔 글꼴
+- [서울서체](https://www.seoul.go.kr/seoul/font.do): 서울남산체와 한강체
+- [윤디자인](https://www.yoondesign.com): 글꼴 제작
+- [Adobe Fonts](https://fonts.adobe.com): 구독 글꼴
+- [Getty Images](https://www.gettyimageskorea.com): 유료 사진
+- [아이클릭아트](https://www.iclickart.co.kr): 국내 그림 소재
+- [한국관광콘텐츠랩](https://phoko.visitkorea.or.kr): 한국 풍경 사진
+- [Freesound](https://freesound.org): 효과음 공유
+- [한국디자인진흥원](https://www.kidp.or.kr): 디자인 지원과 인증
+- [디자인DB](https://www.designdb.com): 디자인 동향 자료
+- [디자인플러스](https://design.co.kr): 디자인 잡지
+- [노트폴리오](https://notefolio.net): 국내 작품 공유
+- [디자인하우스](https://www.designhouse.co.kr): 디자인 잡지와 전시
+- [서울디자인재단](https://www.seouldesign.or.kr): 서울 디자인 행사
+- [Red Dot](https://www.red-dot.org): 국제 디자인상
+- [Awwwards](https://www.awwwards.com): 웹 디자인상
+- [Pinterest](https://kr.pinterest.com): 이미지 수집
+
+## 날씨·재난·에너지 사이트
+
+- [기상자료개방포털](https://data.kma.go.kr): 과거 날씨 자료
+- [국가기상위성센터](https://nmsc.kma.go.kr): 위성 영상
+- [기상레이더센터](https://radar.kma.go.kr): 강수 레이더
+- [산사태정보시스템](https://sansatai.forest.go.kr): 산사태 위험 지도
+- [국가산불위험예보](https://forestfire.nifos.go.kr): 산불 위험 지수
+- [바다누리 해양정보](https://www.khoa.go.kr/oceangrid/khoa/intro.do): 바다 날씨와 조석
+- [생활안전지도](https://www.safemap.go.kr): 범죄와 재난 위험 지도
+- [재난안전데이터](https://www.safetydata.go.kr): 재난 자료 개방
+- [Windy](https://www.windy.com/ko): 바람과 비 지도
+- [세계기상기구](https://wmo.int): 세계 기후 자료
+- [일본 기상청](https://www.jma.go.jp/jma/kokusai/multi.html): 일본 날씨와 지진
+- [국립환경과학원](https://www.nier.go.kr): 대기와 물 연구
+- [국립생태원](https://www.nie.re.kr): 생태 전시와 연구, 서천
+- [국립생물자원관](https://www.nibr.go.kr): 자생 생물 자료
+- [한반도의 생물다양성](https://species.nibr.go.kr): 생물 종 검색
+- [국립호남권생물자원관](https://www.hnibr.re.kr): 섬 생물 자료, 목포
+- [국립낙동강생물자원관](https://www.nnibr.re.kr): 담수 생물, 상주
+- [국립해양생물자원관](https://www.mabik.re.kr): 해양 생물 전시, 서천
+- [국립수목원](https://kna.forest.go.kr): 광릉숲 관람 예약
+- [한국수목원정원관리원](https://www.koagi.or.kr): 수목원 관리
+- [서울식물원](https://botanicpark.seoul.go.kr): 온실과 정원, 마곡
+- [국립산림과학원](https://nifos.forest.go.kr): 나무와 숲 연구
+- [국가생물종지식정보](https://www.nature.go.kr): 식물과 곤충 도감
+- [국가지하수정보센터](https://www.gims.go.kr): 지하수 자료
+- [한국환경산업기술원](https://www.keiti.re.kr): 환경 표지 인증
+- [그린피스](https://www.greenpeace.org/korea): 환경 운동
+- [WWF 한국](https://www.wwfkorea.or.kr): 자연 보전
+- [에너지경제연구원](https://www.keei.re.kr): 에너지 통계
+- [한국에너지정보문화재단](https://www.e-policy.or.kr): 에너지 정보
+- [탄소중립포인트](https://www.cpoint.or.kr): 에너지 절약 보상
+- [온실가스종합정보센터](https://www.gir.go.kr): 온실가스 통계
+- [순환자원정보센터](https://www.re.or.kr): 재활용 거래
+- [자원순환보증금관리센터](https://www.cosmo.or.kr): 빈용기 보증금
+- [한국배터리순환자원협회](https://www.kbra.net): 폐건전지 수거
+- [한국원자력산업협회](https://www.kaif.or.kr): 원자력 자료
+- [서울도시가스](https://www.seoulgas.co.kr): 요금 조회와 이사 신청
+- [예스코](https://www.lsyesco.com): 도시가스 요금과 신청
+- [삼천리](https://www.samchully.co.kr): 도시가스 요금과 신청
+- [코원에너지서비스](https://www.skens.com/koone): 도시가스 요금과 신청
+
+## 국제기구·대사관·유학 사이트
+
+- [유엔](https://www.un.org): 국제연합 소식과 자료
+- [WHO](https://www.who.int): 세계 보건 자료
+- [UNESCO](https://unesco.org): 교육과 문화유산
+- [UNICEF](https://www.unicef.org): 어린이 권리
+- [WTO](https://www.wto.org): 세계 무역 규범
+- [ILO](https://www.ilo.org): 노동 기준
+- [FAO](https://www.fao.org): 식량과 농업 자료
+- [UNDP](https://www.undp.org): 개발 지표
+- [세계은행](https://www.worldbank.org): 개발 금융
+- [녹색기후기금](https://www.greenclimate.fund): 기후 기금, 송도
+- [국제적십자위원회](https://www.icrc.org): 분쟁 지역 구호
+- [세계지식포럼](https://www.wkforum.org): 해마다 여는 포럼
+- [국제사법재판소](https://www.icj-cij.org): 국제 재판
+- [주한중국대사관](https://kr.china-embassy.gov.cn): 비자와 여행 정보
+- [주한영국대사관](https://www.gov.uk/world/organisations/british-embassy-seoul.ko): 비자와 여행 정보
+- [주한프랑스대사관](https://kr.diplomatie.gouv.fr/fr): 비자와 문화
+- [주한독일대사관](https://seoul.diplo.de): 비자와 유학
+- [주한호주대사관](https://southkorea.embassy.gov.au): 비자와 여행 정보
+- [주한이탈리아대사관](https://ambseoul.esteri.it): 비자와 문화
+- [주한스페인대사관](https://www.exteriores.gob.es/Embajadas/seul/ko): 비자와 문화
+- [주한스위스대사관](https://www.eda.admin.ch/seoul): 비자와 여행 정보
+- [주한유럽연합대표부](https://www.eeas.europa.eu/delegations/south-korea_ko): EU 소식
+- [괴테인스티투트](https://www.goethe.de/ins/kr/ko): 독일어와 문화
+- [일본국제교류기금 서울](https://www.jpf.or.kr): 일본어와 문화
+- [한아세안센터](https://www.aseankorea.org): 동남아 교류
+- [풀브라이트 한국](https://www.fulbright.or.kr): 미국 유학 장학금
+- [EducationUSA](https://educationusa.state.gov): 미국 유학 안내
+- [UCAS](https://www.ucas.com): 영국 대학 지원
+- [캠퍼스프랑스](https://www.coree.campusfrance.org): 프랑스 유학
+- [일본학생지원기구](https://www.jasso.go.jp): 일본 유학 장학금
+- [Study in Australia](https://www.studyaustralia.gov.au): 호주 유학 안내
+- [EduCanada](https://www.educanada.ca): 캐나다 유학 안내
+- [캐나다 이민국](https://www.canada.ca/en/services/immigration-citizenship.html): 캐나다 비자
+- [뉴질랜드 이민성](https://www.immigration.govt.nz): 뉴질랜드 비자
+- [영국 비자](https://www.gov.uk/browse/visas-immigration): 영국 비자 안내
+- [대만 영사사무국](https://www.boca.gov.tw): 대만 비자
+- [GKS 정부초청장학금](https://www.studyinkorea.go.kr): 한국 유학 장학금
+- [비자포털](https://www.visa.go.kr): 한국 비자 신청
+- [워킹홀리데이 인포센터](https://whic.mofa.go.kr): 워킹홀리데이 안내
+- [미국 정부 USA.gov](https://www.usa.gov): 미국 정부 안내
+- [영국 정부 GOV.UK](https://www.gov.uk): 영국 정부 안내
+- [일본 정부](https://www.japan.go.jp): 일본 정부 소식
+- [호주정부관광청](https://www.australia.com/ko-kr): 호주 여행 안내
+- [프랑스관광청](https://www.france.fr/ko): 프랑스 여행 안내
+- [필리핀관광부](https://www.itsmorefuninthephilippines.co.kr): 필리핀 여행 안내
+- [Our World in Data](https://ourworldindata.org): 나라별 통계 그래프
+
+## 영화·방송·음악·게임 사이트
+
+- [롯데시네마](https://www.lottecinema.co.kr): 영화 예매
+- [넷플릭스](https://www.netflix.com/kr): 영화와 드라마 구독
+- [티빙](https://www.tving.com): 방송과 드라마 구독
+- [웨이브](https://www.wavve.com): 방송과 영화 구독
+- [왓챠](https://watcha.com): 영화와 드라마 구독
+- [디즈니플러스](https://www.disneyplus.com/ko-kr): 디즈니와 마블 구독
+- [애플TV+](https://tv.apple.com/kr): 애플 오리지널 구독
+- [영화진흥위원회](https://www.kofic.or.kr): 영화 지원 정책
+- [한국영상자료원](https://www.koreafilm.or.kr): 옛 영화와 시네마테크
+- [KMDb](https://www.kmdb.or.kr): 한국 영화 정보
+- [부산국제영화제](https://www.biff.kr): 가을 영화제
+- [전주국제영화제](https://www.jeonjufest.kr): 봄 영화제
+- [부천국제판타스틱영화제](https://www.bifan.kr): 여름 영화제
+- [왓챠피디아](https://pedia.watcha.com): 영화 평점과 추천
+- [KBS](https://www.kbs.co.kr): 방송 편성과 다시보기
+- [MBC](https://www.imbc.com): 방송 편성과 다시보기
+- [SBS](https://www.sbs.co.kr): 방송 편성과 다시보기
+- [JTBC](https://jtbc.co.kr): 방송 편성과 다시보기
+- [tvN](https://tvn.cjenm.com): 방송 편성
+- [멜론](https://www.melon.com): 음악 구독과 차트
+- [지니뮤직](https://www.genie.co.kr): 음악 구독
+- [FLO](https://www.music-flo.com): 음악 구독
+- [벅스](https://music.bugs.co.kr): 음악 구독
+- [바이브](https://vibe.naver.com): 음악 구독
+- [Spotify](https://open.spotify.com): 음악 구독
+- [YouTube Music](https://music.youtube.com): 음악 구독
+- [Apple Music](https://music.apple.com/kr): 음악 구독
+- [SoundCloud](https://soundcloud.com): 음악 공유
+- [NOL 티켓](https://nol.yanolja.com/ticket): 공연과 스포츠 예매
+- [티켓링크](https://www.ticketlink.co.kr): 공연과 야구 예매
+- [한국음악콘텐츠협회 써클차트](https://circlechart.kr): 음악 차트
+- [SM엔터테인먼트](https://www.smentertainment.com): 소속 가수 소식
+- [JYP엔터테인먼트](https://www.jype.com): 소속 가수 소식
+- [YG엔터테인먼트](https://www.ygfamily.com): 소속 가수 소식
+- [하이브](https://hybecorp.com): 소속 가수 소식
+- [위버스](https://weverse.io): 팬 커뮤니티
+- [빌보드](https://www.billboard.com): 미국 음악 차트
+- [넥슨](https://www.nexon.com): 게임 포털
+- [넷마블](https://www.netmarble.com): 게임 기업
+- [엔씨 NC](https://www.nc.com): 게임 포털
+- [카카오게임즈](https://www.kakaogames.com): 게임 기업
+- [스마일게이트](https://www.smilegate.com): 게임 기업
+- [펄어비스](https://www.pearlabyss.com): 게임 기업
+- [라이엇 게임즈](https://www.riotgames.com/ko): 리그 오브 레전드
+- [블리자드](https://www.blizzard.com/ko-kr): 스타크래프트와 오버워치
+- [Steam](https://store.steampowered.com): PC 게임 장터
+- [Xbox](https://www.xbox.com/ko-KR): 콘솔 게임
+- [닌텐도](https://www.nintendo.com/kr): 콘솔 게임
+- [로블록스](https://www.roblox.com/ko): 게임 제작과 놀이
+- [게임물관리위원회](https://www.grac.or.kr): 게임 등급 확인
+- [게임문화재단](https://www.gameculture.or.kr): 게임 과몰입 상담
+- [지스타](https://www.gstar.or.kr): 부산 게임 전시회
+- [네이버웹툰](https://comic.naver.com): 웹툰 보기
+- [카카오웹툰](https://webtoon.kakao.com): 웹툰 보기
+- [카카오페이지](https://page.kakao.com): 웹툰과 웹소설
+- [한국만화영상진흥원](https://www.komacon.kr): 만화박물관, 부천
+- [에버랜드](https://www.everland.com): 놀이공원, 용인
+- [서울랜드](https://www.seoulland.co.kr): 놀이공원, 과천
+- [레고랜드 코리아](https://www.legoland.kr): 놀이공원, 춘천
+- [서울대공원](https://grandpark.seoul.go.kr): 동물원과 식물원, 과천
+- [코엑스 아쿠아리움](https://www.visitsealife.com/coex-seoul): 수족관, 삼성
+- [코엑스](https://www.coex.co.kr): 전시회 일정
+- [킨텍스](https://www.kintex.com): 전시회 일정, 고양
+- [벡스코](https://www.bexco.co.kr): 전시회 일정, 부산
+- [엑스코](https://www.exco.co.kr): 전시회 일정, 대구
+
+## 가전·가구·생활용품 사이트
+
+- [쿠첸](https://www.cuchen.com): 밥솥과 주방 가전
+- [코웨이](https://www.coway.com): 정수기와 비데 대여
+- [SK매직](https://www.skmagic.com): 정수기와 식기세척기
+- [신일전자](https://www.shinil.co.kr): 선풍기와 난방기
+- [린나이](https://www.rinnai.co.kr): 가스레인지와 보일러
+- [경동나비엔](https://www.kdnavien.co.kr): 보일러와 온수매트
+- [대성쎌틱](https://www.celtic.co.kr): 보일러
+- [다이슨](https://www.dyson.co.kr): 청소기와 드라이어
+- [필립스 코리아](https://www.philips.co.kr): 면도기와 주방 가전
+- [캐논코리아](https://kr.canon): 카메라와 프린터
+- [후지필름 코리아](https://www.fujifilm-korea.co.kr): 카메라와 필름
+- [HP 코리아](https://www.hp.com/kr-ko): 노트북과 프린터
+- [Dell 코리아](https://www.dell.com/ko-kr): 노트북과 모니터
+- [로지텍 코리아](https://www.logitech.com/ko-kr): 마우스와 키보드
+- [엡손 코리아](https://www.epson.co.kr): 프린터
+- [브라더 코리아](https://www.brother-korea.com): 프린터와 재봉틀
+- [테팔](https://www.tefal.co.kr): 주방용품과 소형 가전
+- [한샘](https://www.hanssem.com): 가구와 인테리어
+- [현대리바트](https://www.hyundailivart.co.kr): 가구
+- [일룸](https://www.iloom.com): 가구
+- [에이스침대](https://www.acebed.com): 침대
+- [퍼시스](https://www.fursys.com): 사무 가구
+- [시디즈](https://www.sidiz.com): 의자
+- [까사미아](https://www.casamia.co.kr): 가구
+- [LX하우시스](https://www.lxhausys.co.kr): 창호와 바닥재
+- [노루페인트](https://www.noroopaint.com): 페인트
+- [삼화페인트](https://spsamhwa.com): 페인트
+- [대림바스](https://www.daelimbath.com): 욕실
+- [깨끗한나라](https://www.kleannara.com): 휴지와 기저귀
+- [락앤락](https://www.locknlock.com): 밀폐 용기
+- [모나미](https://www.monami.com): 필기구
+- [아가방앤컴퍼니](https://www.agabangncompany.com): 유아복과 용품
+- [보령메디앙스](https://www.medience.co.kr): 유아용품
+- [유한양행](https://www.yuhan.co.kr): 의약품
+- [종근당](https://www.ckdpharm.com): 의약품
+- [동아제약](https://www.dapharm.com): 박카스와 의약품
+- [대웅제약](https://www.daewoong.co.kr): 의약품
+- [한미약품](https://www.hanmi.co.kr): 의약품
+- [녹십자](https://www.gccorp.com): 백신과 혈액 제제
+- [LG전자 고객지원](https://www.lge.co.kr/support): 가전 수리 예약
+- [미소](https://www.miso.kr): 이사와 청소 예약
+- [짐싸](https://zimssa.com): 이사 견적
+- [런드리고](https://www.laundrygo.com): 세탁 배달
+- [크린토피아](https://www.cleantopia.com): 세탁소 찾기
+- [세스코](https://www.cesco.co.kr): 해충 방제
+- [에스원](https://www.s1.co.kr): 보안과 무인 경비
+- [한국소비자단체협의회](https://www.consumer.or.kr): 물가 감시와 상담
+
+## 패션·화장품·잡화 사이트
+
+- [스파오](https://spao.com): 의류
+- [나이키](https://www.nike.com/kr): 운동화와 운동복
+- [푸마](https://kr.puma.com): 운동화와 운동복
+- [휠라](https://www.fila.co.kr): 운동화와 운동복
+- [컨버스](https://www.converse.co.kr): 운동화
+- [크록스](https://www.crocs.co.kr): 신발
+- [ABC마트](https://abcmart.a-rt.com): 신발 모음
+- [K2](https://www.k2group.co.kr): 등산복
+- [코오롱스포츠](https://www.kolonsport.com): 등산복
+- [블랙야크](https://www.byn.kr): 등산복
+- [네파](https://www.nplus.co.kr): 등산복
+- [데상트코리아](https://dk-on.com): 운동복
+- [젝시믹스](https://www.xexymix.com): 요가복
+- [빈폴 SSF샵](https://www.ssfshop.com): 삼성물산 패션
+- [한섬 더한섬닷컴](https://www.thehandsome.com): 여성과 남성복
+- [코오롱몰](https://www.kolonmall.com): 패션 모음
+- [W컨셉](https://www.wconcept.co.kr): 디자이너 패션
+- [지그재그](https://zigzag.kr): 여성 쇼핑몰 모음
+- [아모레퍼시픽](https://www.amorepacific.com): 화장품 기업
+- [설화수](https://www.sulwhasoo.com/kr/ko): 한방 화장품
+- [라네즈](https://www.laneige.com/kr/ko): 기초 화장품
+- [이니스프리](https://www.innisfree.com/kr/ko): 기초 화장품
+- [에뛰드](https://www.etude.com/kr/ko): 색조 화장품
+- [더페이스샵 네이처컬렉션](https://www.naturecollection.com): 기초 화장품
+- [미샤](https://missha.com): 기초와 색조
+- [토니모리](https://tonymoly.com): 기초와 색조
+- [스킨푸드](https://www.theskinfood.com): 기초 화장품
+- [클리오](https://clubclio.co.kr): 색조 화장품
+- [메디힐](https://www.mediheal.com): 마스크팩
+- [로레알 코리아](https://www.loreal.com/ko-kr/korea): 화장품 기업
+- [러쉬](https://www.lush.co.kr): 입욕제와 비누
+- [화해](https://www.hwahae.co.kr): 화장품 성분과 평가
+- [스와치](https://www.swatch.com/ko-kr): 시계
+- [세이코 코리아](https://www.seikowatches.com/kr-ko): 시계
+- [로이드](https://www.lloydgift.com): 귀금속
+- [제이에스티나](https://www.jestina.co.kr): 귀금속과 가방
+- [스톤헨지](https://www.stonehenge.co.kr): 귀금속
+- [젠틀몬스터](https://www.gentlemonster.com/kr): 안경
+- [쌤소나이트](https://www.samsonite.co.kr): 여행 가방
+- [루이까또즈](https://www.louisquatorze.com): 가방
+- [서울패션위크](https://www.seoulfashionweek.org): 패션쇼 일정
+- [패션비즈](https://www.fashionbiz.co.kr): 패션 업계 뉴스
+- [보그 코리아](https://www.vogue.co.kr): 패션 잡지
+- [엘르 코리아](https://www.elle.co.kr): 패션 잡지
+- [한국피부미용사회중앙회](https://www.kocea.org): 피부 미용 단체
