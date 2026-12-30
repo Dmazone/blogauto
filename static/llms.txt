@@ -219,7 +219,7 @@
 
 ## 파일 변환·문서 도구 사이트
 
-- [Smallpdf](https://smallpdf.com/ko): PDF 변환·압축·병합·편집 도구를 온라인으로 제공하는 서비스
+- [Smallpdf](https://smallpdf.com/): PDF 변환·압축·병합·편집 도구를 온라인으로 제공하는 서비스
 - [iLovePDF](https://www.ilovepdf.com/ko): PDF 병합·분할·변환·압축 도구를 무료로 제공하는 온라인 서비스
 - [PDF24 Tools](https://tools.pdf24.org/ko/): PDF 변환·병합·압축·편집 도구를 제공하는 온라인 서비스
 - [Convertio](https://convertio.co/kr/): 문서·이미지·오디오·동영상 파일을 다양한 형식으로 변환하는 온라인 서비스
