@@ -1,0 +1,44 @@
+name: 링크 검사
+
+# 하루 한 번 사이트의 바깥 링크를 열어 보고 결과만 link-report 가지에 적는다.
+# 링크, 글, 사이트 화면은 바꾸지 않는다. 비밀값(토큰, 비밀번호)도 쓰지 않는다.
+on:
+  schedule:
+    - cron: "17 21 * * *" # 매일 한국시간 06:17
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/check_links.py
+      - .github/workflows/link-check.yml
+
+permissions:
+  contents: write # link-report 가지에 결과를 적을 때만 쓴다
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 지난 결과 가져오기
+        run: |
+          if git fetch --depth 1 origin link-report; then
+            git worktree add -B link-report report origin/link-report
+          else
+            git worktree add --detach report
+            git -C report checkout --orphan link-report
+            git -C report rm -rfq .
+          fi
+      - name: 링크 열어 보기
+        run: python3 tools/check_links.py --out report --prev report/links.json | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: 결과 적기
+        run: |
+          cd report
+          git add README.md links.json history.csv
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "링크 검사 $(TZ=Asia/Seoul date +%F) [CF-Pages-Skip]" || exit 0
+          git push origin link-report
