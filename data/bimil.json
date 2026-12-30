@@ -1040,7 +1040,123 @@
     "이동전화 단말기 자급제",
     "핸드폰찾기콜센터",
     "LG전자",
-    "샤오미 코리아"
+    "샤오미 코리아",
+    "T다이렉트샵",
+    "SK 7mobile",
+    "KT M모바일",
+    "U+유모바일",
+    "헬로모바일",
+    "KB리브모바일",
+    "프리티",
+    "이야기모바일",
+    "삼성전자서비스",
+    "Apple 지원",
+    "모토로라 코리아",
+    "Nothing",
+    "소니 스토어",
+    "ASUS 코리아",
+    "iFixit",
+    "NotebookCheck",
+    "DXOMARK",
+    "Kimovil",
+    "Geekbench 브라우저",
+    "Speedtest",
+    "Fast.com",
+    "한국지능정보사회진흥원 속도측정",
+    "Google 내 기기 찾기",
+    "iCloud 나의 찾기",
+    "KISA 보호나라",
+    "한국인터넷진흥원",
+    "불법스팸대응센터",
+    "개인정보 포털",
+    "털린 내 정보 찾기",
+    "방송미디어통신위원회",
+    "통신분쟁조정위원회",
+    "와이즈유저",
+    "한국정보통신진흥협회",
+    "한국통신사업자연합회",
+    "국립전파연구원",
+    "중앙전파관리소",
+    "스마트쉼센터"
+   ],
+   "pages": [
+    {
+     "t": "통신 3사·알뜰폰",
+     "links": [
+      "SK텔레콤",
+      "KT",
+      "LG유플러스",
+      "알뜰폰허브",
+      "T다이렉트샵",
+      "SK 7mobile",
+      "KT M모바일",
+      "U+유모바일",
+      "헬로모바일",
+      "KB리브모바일",
+      "프리티",
+      "이야기모바일"
+     ]
+    },
+    {
+     "t": "제조사·수리",
+     "links": [
+      "삼성전자",
+      "Apple 대한민국",
+      "LG전자",
+      "샤오미 코리아",
+      "삼성전자서비스",
+      "Apple 지원",
+      "모토로라 코리아",
+      "Nothing",
+      "소니 스토어",
+      "ASUS 코리아",
+      "iFixit"
+     ]
+    },
+    {
+     "t": "비교·사양",
+     "links": [
+      "다나와",
+      "에누리 가격비교",
+      "스마트초이스",
+      "GSMArena",
+      "PhoneArena",
+      "NotebookCheck",
+      "DXOMARK",
+      "Kimovil",
+      "Geekbench 브라우저",
+      "Speedtest",
+      "Fast.com",
+      "한국지능정보사회진흥원 속도측정"
+     ]
+    },
+    {
+     "t": "분실·보안",
+     "links": [
+      "이동전화 단말기 자급제",
+      "핸드폰찾기콜센터",
+      "Google 내 기기 찾기",
+      "iCloud 나의 찾기",
+      "KISA 보호나라",
+      "한국인터넷진흥원",
+      "불법스팸대응센터",
+      "개인정보 포털",
+      "털린 내 정보 찾기"
+     ]
+    },
+    {
+     "t": "제도·분쟁",
+     "links": [
+      "방송미디어통신위원회",
+      "통신분쟁조정위원회",
+      "와이즈유저",
+      "한국정보통신진흥협회",
+      "한국통신사업자연합회",
+      "국립전파연구원",
+      "중앙전파관리소",
+      "스마트쉼센터"
+     ]
+    }
    ]
   },
   {
@@ -1060,7 +1176,122 @@
     "Google 드라이브",
     "Microsoft 365 온라인",
     "한컴오피스 웹",
-    "Canva"
+    "Canva",
+    "Adobe Acrobat 온라인",
+    "PDF Candy",
+    "Foxit",
+    "Xodo",
+    "DocHub",
+    "Squoosh",
+    "Photopea",
+    "iLoveIMG",
+    "Pixlr",
+    "GIMP",
+    "Krita",
+    "Inkscape",
+    "Figma",
+    "미리캔버스",
+    "망고보드",
+    "HandBrake",
+    "VLC",
+    "Audacity",
+    "FFmpeg",
+    "OBS Studio",
+    "Shotcut",
+    "DaVinci Resolve",
+    "Clipchamp",
+    "곰랩",
+    "LibreOffice",
+    "ONLYOFFICE",
+    "폴라리스오피스",
+    "Dropbox",
+    "iCloud",
+    "Box",
+    "Evernote",
+    "7-Zip",
+    "반디집",
+    "알툴즈",
+    "Google Fonts",
+    "눈누",
+    "공유마당"
+   ],
+   "pages": [
+    {
+     "t": "PDF",
+     "links": [
+      "Smallpdf",
+      "iLovePDF",
+      "PDF24 Tools",
+      "Sejda PDF",
+      "Adobe Acrobat 온라인",
+      "PDF Candy",
+      "Foxit",
+      "Xodo",
+      "DocHub"
+     ]
+    },
+    {
+     "t": "이미지",
+     "links": [
+      "Canva",
+      "TinyPNG",
+      "Squoosh",
+      "Photopea",
+      "iLoveIMG",
+      "Pixlr",
+      "GIMP",
+      "Krita",
+      "Inkscape",
+      "Figma",
+      "미리캔버스",
+      "망고보드"
+     ]
+    },
+    {
+     "t": "변환·영상·소리",
+     "links": [
+      "Convertio",
+      "CloudConvert",
+      "Zamzar",
+      "Online-Convert",
+      "HandBrake",
+      "VLC",
+      "Audacity",
+      "FFmpeg",
+      "OBS Studio",
+      "Shotcut",
+      "DaVinci Resolve",
+      "Clipchamp",
+      "곰랩"
+     ]
+    },
+    {
+     "t": "문서·저장소",
+     "links": [
+      "Google 문서",
+      "Google 드라이브",
+      "Microsoft 365 온라인",
+      "한컴오피스 웹",
+      "LibreOffice",
+      "ONLYOFFICE",
+      "폴라리스오피스",
+      "Dropbox",
+      "iCloud",
+      "Box",
+      "Evernote"
+     ]
+    },
+    {
+     "t": "압축·글꼴·자료",
+     "links": [
+      "7-Zip",
+      "반디집",
+      "알툴즈",
+      "Google Fonts",
+      "눈누",
+      "공유마당"
+     ]
+    }
    ]
   },
   {
@@ -1107,7 +1338,126 @@
     "잡코리아",
     "사람인",
     "노인장기요양보험",
-    "국가동물보호정보시스템"
+    "국가동물보호정보시스템",
+    "질병관리청",
+    "국가건강정보포털",
+    "국가암정보센터",
+    "의약품안전나라",
+    "약학정보원",
+    "식품의약품안전처",
+    "국립중앙의료원",
+    "서울대학교병원",
+    "서울아산병원",
+    "대한적십자사 혈액관리본부",
+    "국민재난안전포털",
+    "에어코리아",
+    "소방청",
+    "한국전기안전공사",
+    "한국가스안전공사",
+    "한국교통안전공단",
+    "성범죄자 알림e",
+    "디지털성범죄피해자지원센터",
+    "한전ON",
+    "서울아리수본부",
+    "폐가전 무상방문수거",
+    "인크루트",
+    "나라일터",
+    "커리어넷",
+    "EBS",
+    "국립중앙도서관",
+    "RISS",
+    "대입정보포털 어디가",
+    "대학알리미",
+    "한국방송통신대학교",
+    "아이돌봄서비스",
+    "학교알리미",
+    "유치원알리미",
+    "중앙치매센터",
+    "e하늘 장사정보시스템",
+    "1365 자원봉사포털"
+   ],
+   "pages": [
+    {
+     "t": "건강·병원",
+     "links": [
+      "응급의료포털 E-Gen",
+      "건강보험심사평가원",
+      "예방접종도우미",
+      "질병관리청",
+      "국가건강정보포털",
+      "국가암정보센터",
+      "의약품안전나라",
+      "약학정보원",
+      "식품의약품안전처",
+      "국립중앙의료원",
+      "서울대학교병원",
+      "서울아산병원",
+      "대한적십자사 혈액관리본부"
+     ]
+    },
+    {
+     "t": "안전·날씨",
+     "links": [
+      "기상청 날씨누리",
+      "피싱안심SOS",
+      "경찰민원24 유실물",
+      "국민재난안전포털",
+      "에어코리아",
+      "소방청",
+      "한국전기안전공사",
+      "한국가스안전공사",
+      "한국교통안전공단",
+      "성범죄자 알림e",
+      "디지털성범죄피해자지원센터"
+     ]
+    },
+    {
+     "t": "교통·요금",
+     "links": [
+      "로드플러스 고속도로 교통정보",
+      "고속버스통합예매",
+      "시외버스 티머니",
+      "엠세이퍼",
+      "한전ON",
+      "서울아리수본부",
+      "폐가전 무상방문수거"
+     ]
+    },
+    {
+     "t": "취업·배움",
+     "links": [
+      "잡알리오",
+      "큐넷",
+      "잡코리아",
+      "사람인",
+      "인크루트",
+      "나라일터",
+      "커리어넷",
+      "EBS",
+      "국립중앙도서관",
+      "RISS",
+      "대입정보포털 어디가",
+      "대학알리미",
+      "한국방송통신대학교"
+     ]
+    },
+    {
+     "t": "돌봄·반려·법률",
+     "links": [
+      "아이사랑",
+      "노인장기요양보험",
+      "국가동물보호정보시스템",
+      "대한법률구조공단",
+      "찾기쉬운 생활법령정보",
+      "외교부 여권안내",
+      "아이돌봄서비스",
+      "학교알리미",
+      "유치원알리미",
+      "중앙치매센터",
+      "e하늘 장사정보시스템",
+      "1365 자원봉사포털"
+     ]
+    }
    ]
   }
  ],
@@ -9643,6 +9993,2011 @@
    ],
    "categories": [
     "real-estate"
+   ]
+  },
+  {
+   "name": "T다이렉트샵",
+   "url": "https://shop.tworld.co.kr",
+   "description": "SK텔레콤 공식 온라인 매장",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "skt",
+    "구매"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "SK 7mobile",
+   "url": "https://www.sk7mobile.com",
+   "description": "SK텔링크 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "세븐모바일"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "KT M모바일",
+   "url": "https://www.ktmmobile.com",
+   "description": "KT 계열 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "엠모바일"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "U+유모바일",
+   "url": "https://www.uplusumobile.com",
+   "description": "LG유플러스 계열 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "유모바일"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "헬로모바일",
+   "url": "https://direct.lghellovision.net",
+   "description": "LG헬로비전 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "헬로비전"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "KB리브모바일",
+   "url": "https://www.liivm.com",
+   "description": "KB국민은행 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "리브엠"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "프리티",
+   "url": "https://www.freet.co.kr",
+   "description": "선불과 후불 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "프리티",
+    "선불폰"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "이야기모바일",
+   "url": "https://www.eyagi.co.kr",
+   "description": "큰사람커넥트 알뜰폰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "이야기"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "삼성전자서비스",
+   "url": "https://www.samsungsvc.co.kr",
+   "description": "수리 예약과 서비스센터 찾기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "갤럭시수리",
+    "as"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Apple 지원",
+   "url": "https://support.apple.com/ko-kr",
+   "description": "iPhone 수리와 문제 해결",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "아이폰수리",
+    "as"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "모토로라 코리아",
+   "url": "https://www.motorola.com/kr/ko/",
+   "description": "모토로라 휴대폰 제품 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "motorola"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Nothing",
+   "url": "https://kr.nothing.tech",
+   "description": "낫싱 폰과 이어폰 공식 매장",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "낫싱"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "소니 스토어",
+   "url": "https://store.sony.co.kr",
+   "description": "엑스페리아와 이어폰 공식 매장",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "소니"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "ASUS 코리아",
+   "url": "https://www.asus.com/kr/",
+   "description": "로그폰과 노트북 제품 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "에이수스"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "iFixit",
+   "url": "https://ko.ifixit.com/",
+   "description": "휴대폰 분해와 자가 수리 설명서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "자가수리",
+    "분해"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "NotebookCheck",
+   "url": "https://www.notebookcheck.net",
+   "description": "휴대폰과 노트북 정밀 측정 리뷰",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "리뷰"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "DXOMARK",
+   "url": "https://www.dxomark.com",
+   "description": "휴대폰 카메라와 화면 점수",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "카메라점수"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Kimovil",
+   "url": "https://www.kimovil.com",
+   "description": "나라별 휴대폰 가격과 사양 비교",
+   "recommend": "",
+   "badges": [
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "사양비교"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Geekbench 브라우저",
+   "url": "https://browser.geekbench.com",
+   "description": "기기별 성능 점수 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "벤치마크",
+    "긱벤치"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Speedtest",
+   "url": "https://www.speedtest.net",
+   "description": "인터넷과 모바일 속도 측정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "속도측정"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Fast.com",
+   "url": "https://fast.com",
+   "description": "넷플릭스가 만든 속도 측정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "속도측정"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "한국지능정보사회진흥원 속도측정",
+   "url": "https://speed.nia.or.kr",
+   "description": "공공기관 인터넷 품질 측정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "속도측정"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Google 내 기기 찾기",
+   "url": "https://www.google.com/android/find",
+   "description": "안드로이드 위치 확인과 잠금",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "갤럭시분실",
+    "위치추적"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "iCloud 나의 찾기",
+   "url": "https://www.icloud.com/find",
+   "description": "iPhone 위치 확인과 잠금",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "아이폰분실"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "KISA 보호나라",
+   "url": "https://www.boho.or.kr",
+   "description": "악성 앱 점검과 해킹 신고 118",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "해킹",
+    "스미싱"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "한국인터넷진흥원",
+   "url": "https://www.kisa.or.kr",
+   "description": "인터넷 보안과 스팸 담당 기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "kisa"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "불법스팸대응센터",
+   "url": "https://spam.kisa.or.kr",
+   "description": "스팸 문자와 전화 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "스팸신고"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "개인정보 포털",
+   "url": "https://www.privacy.go.kr",
+   "description": "개인정보 유출 신고와 웹사이트 탈퇴 지원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "회원탈퇴"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "털린 내 정보 찾기",
+   "url": "https://kidc.eprivacy.go.kr",
+   "description": "유출된 아이디와 비밀번호 확인",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "유출확인"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "방송미디어통신위원회",
+   "url": "https://www.kmcc.go.kr",
+   "description": "통신 이용자 보호 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "방통위"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "통신분쟁조정위원회",
+   "url": "https://www.tdrc.kr",
+   "description": "요금과 해지 분쟁 조정 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "위약금",
+    "해지"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "와이즈유저",
+   "url": "https://www.wiseuser.go.kr",
+   "description": "방송통신 이용자 정보 포털",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "통신피해"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "한국정보통신진흥협회",
+   "url": "https://www.kait.or.kr",
+   "description": "휴대폰 유통 인증과 단말기 제도",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "kait"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "한국통신사업자연합회",
+   "url": "https://www.ktoa.or.kr",
+   "description": "통신사 단체와 번호이동 관리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "번호이동"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "국립전파연구원",
+   "url": "https://www.rra.go.kr",
+   "description": "전파 인증과 전자파 등급 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "전자파",
+    "전파인증"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "중앙전파관리소",
+   "url": "https://www.crms.go.kr",
+   "description": "전파 혼신과 불법 기기 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "혼신"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "스마트쉼센터",
+   "url": "https://www.iapc.or.kr",
+   "description": "스마트폰 과의존 검사와 상담",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "스마트폰중독"
+   ],
+   "categories": [
+    "phone"
+   ]
+  },
+  {
+   "name": "Adobe Acrobat 온라인",
+   "url": "https://www.adobe.com/kr/acrobat/online.html",
+   "description": "PDF를 만든 회사의 온라인 도구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "아크로뱃"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "PDF Candy",
+   "url": "https://pdfcandy.com",
+   "description": "변환과 합치기 등 PDF 도구 모음",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "pdf캔디"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Foxit",
+   "url": "https://www.foxit.com",
+   "description": "PDF 읽기와 편집 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "폭싯"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Xodo",
+   "url": "https://xodo.com",
+   "description": "PDF 주석과 서명",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "조도"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "DocHub",
+   "url": "https://www.dochub.com",
+   "description": "PDF 양식 채우기와 서명",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "전자서명"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Squoosh",
+   "url": "https://squoosh.app",
+   "description": "구글이 만든 이미지 압축, 파일을 올리지 않고 처리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "용량줄이기",
+    "webp"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Photopea",
+   "url": "https://www.photopea.com",
+   "description": "브라우저에서 PSD까지 여는 편집기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "포토샵",
+    "psd"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "iLoveIMG",
+   "url": "https://www.iloveimg.com/ko",
+   "description": "이미지 크기 조절과 변환 묶음 처리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "크기조절"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Pixlr",
+   "url": "https://pixlr.com",
+   "description": "간단한 사진 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "픽슬러"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "GIMP",
+   "url": "https://www.gimp.org",
+   "description": "무료 이미지 편집 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "김프"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Krita",
+   "url": "https://krita.org",
+   "description": "무료 그림 그리기 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "크리타"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Inkscape",
+   "url": "https://inkscape.org",
+   "description": "무료 벡터 그림 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "잉크스케이프",
+    "svg"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Figma",
+   "url": "https://www.figma.com",
+   "description": "화면 설계와 협업",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "피그마"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "미리캔버스",
+   "url": "https://www.miricanvas.com",
+   "description": "카드뉴스와 포스터 템플릿",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "썸네일"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "망고보드",
+   "url": "https://www.mangoboard.net",
+   "description": "카드뉴스와 상세페이지 템플릿",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "썸네일"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "HandBrake",
+   "url": "https://handbrake.fr",
+   "description": "무료 영상 변환과 용량 줄이기 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "핸드브레이크",
+    "mp4"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "VLC",
+   "url": "https://www.videolan.org/vlc/",
+   "description": "거의 모든 형식을 여는 재생기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "동영상재생"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Audacity",
+   "url": "https://www.audacityteam.org",
+   "description": "무료 녹음과 소리 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "오다시티",
+    "녹음"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "FFmpeg",
+   "url": "https://ffmpeg.org",
+   "description": "명령어로 다루는 영상 변환",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "인코딩"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "OBS Studio",
+   "url": "https://obsproject.com",
+   "description": "무료 화면 녹화와 방송",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "화면녹화"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Shotcut",
+   "url": "https://www.shotcut.org",
+   "description": "무료 영상 편집 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "영상편집"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "DaVinci Resolve",
+   "url": "https://www.blackmagicdesign.com/kr/products/davinciresolve",
+   "description": "무료판이 있는 전문 영상 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "다빈치"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Clipchamp",
+   "url": "https://clipchamp.com",
+   "description": "마이크로소프트 웹 영상 편집",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "클립챔프"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "곰랩",
+   "url": "https://www.gomlab.com",
+   "description": "곰플레이어와 곰믹스 공식 배포처",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "곰플레이어"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "LibreOffice",
+   "url": "https://www.libreoffice.org",
+   "description": "무료 오피스 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "리브레오피스",
+    "엑셀"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "ONLYOFFICE",
+   "url": "https://www.onlyoffice.com",
+   "description": "워드와 엑셀을 여는 웹 오피스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "온리오피스"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "폴라리스오피스",
+   "url": "https://www.polarisoffice.com",
+   "description": "국내 오피스 앱",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "폴라리스"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Dropbox",
+   "url": "https://www.dropbox.com",
+   "description": "파일 저장과 공유",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "드롭박스"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "iCloud",
+   "url": "https://www.icloud.com",
+   "description": "애플 사진과 파일 저장소",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "아이클라우드"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Box",
+   "url": "https://www.box.com",
+   "description": "업무용 파일 저장소",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "박스"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Evernote",
+   "url": "https://evernote.com",
+   "description": "메모와 자료 정리",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "에버노트"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "7-Zip",
+   "url": "https://www.7-zip.org",
+   "description": "무료 압축 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "세븐집",
+    "압축풀기"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "반디집",
+   "url": "https://kr.bandisoft.com",
+   "description": "국내 압축 프로그램",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "압축풀기",
+    "bandizip"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "알툴즈",
+   "url": "https://altools.co.kr",
+   "description": "알집과 알PDF 공식 배포처",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "알집",
+    "알약"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "Google Fonts",
+   "url": "https://fonts.google.com",
+   "description": "상업용으로도 쓰는 무료 글꼴",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "폰트",
+    "글꼴"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "눈누",
+   "url": "https://noonnu.cc",
+   "description": "무료 한글 글꼴 모음",
+   "recommend": "",
+   "badges": [
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "한글폰트",
+    "글꼴"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "공유마당",
+   "url": "https://gongu.copyright.or.kr",
+   "description": "저작권 걱정이 적은 사진, 글꼴, 음악",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "무료이미지"
+   ],
+   "categories": [
+    "file-tools"
+   ]
+  },
+  {
+   "name": "질병관리청",
+   "url": "https://www.kdca.go.kr",
+   "description": "감염병 현황과 예방 수칙",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "감염병"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국가건강정보포털",
+   "url": "https://health.kdca.go.kr",
+   "description": "의학회가 검토한 질병 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "증상",
+    "질병"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국가암정보센터",
+   "url": "https://www.cancer.go.kr",
+   "description": "암 검진과 치료 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "암검진"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "의약품안전나라",
+   "url": "https://nedrug.mfds.go.kr",
+   "description": "약 성분과 부작용, 낱알 검색",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "약검색"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "약학정보원",
+   "url": "https://www.health.kr",
+   "description": "약 모양으로 찾기와 복약 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "알약찾기"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "식품의약품안전처",
+   "url": "https://www.mfds.go.kr",
+   "description": "식품과 약 안전 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "식약처"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국립중앙의료원",
+   "url": "https://www.nmc.or.kr",
+   "description": "공공 병원 진료 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "병원"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "서울대학교병원",
+   "url": "https://www.snuh.org",
+   "description": "진료 예약과 의학 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "병원예약"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "서울아산병원",
+   "url": "https://www.amc.seoul.kr",
+   "description": "진료 예약과 질환 백과",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "병원예약"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "대한적십자사 혈액관리본부",
+   "url": "https://www.bloodinfo.net",
+   "description": "헌혈의 집 찾기와 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "헌혈"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국민재난안전포털",
+   "url": "https://www.safekorea.go.kr",
+   "description": "재난 행동 요령과 대피소 찾기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "대피소",
+    "재난"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "에어코리아",
+   "url": "https://www.airkorea.or.kr",
+   "description": "동네별 미세먼지 수치",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "미세먼지"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "소방청",
+   "url": "https://www.nfa.go.kr",
+   "description": "화재 예방과 119 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "119"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "한국전기안전공사",
+   "url": "https://www.kesco.or.kr",
+   "description": "전기 안전 점검 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전기점검"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "한국가스안전공사",
+   "url": "https://www.kgs.or.kr",
+   "description": "가스 사고 예방과 점검",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "가스점검"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "한국교통안전공단",
+   "url": "https://www.kotsa.or.kr",
+   "description": "자동차 검사 예약과 안전 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "자동차검사"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "성범죄자 알림e",
+   "url": "https://www.sexoffender.go.kr",
+   "description": "동네 성범죄자 신상 공개",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "안전"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "디지털성범죄피해자지원센터",
+   "url": "https://d4u.stop.or.kr",
+   "description": "불법 촬영물 삭제 지원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "삭제지원"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "한전ON",
+   "url": "https://online.kepco.co.kr",
+   "description": "전기 요금 조회와 계산",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전기요금"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "서울아리수본부",
+   "url": "https://arisu.seoul.go.kr",
+   "description": "서울 수도 요금과 이사 정산",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "수도요금"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "폐가전 무상방문수거",
+   "url": "https://15990903.or.kr",
+   "description": "큰 가전 무료 수거 예약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "냉장고버리기"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "인크루트",
+   "url": "https://www.incruit.com",
+   "description": "채용 공고와 공채 일정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "채용"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "나라일터",
+   "url": "https://www.gojobs.go.kr",
+   "description": "공무원과 공공기관 채용 공고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "공무원채용"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "커리어넷",
+   "url": "https://www.career.go.kr",
+   "description": "진로 심리 검사와 직업 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "진로",
+    "적성검사"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "EBS",
+   "url": "https://www.ebs.co.kr",
+   "description": "교육 방송과 강의",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "인강"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "국립중앙도서관",
+   "url": "https://www.nl.go.kr",
+   "description": "자료 검색과 전자책 열람",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "도서관"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "RISS",
+   "url": "https://www.riss.kr",
+   "description": "학위 논문과 학술지 검색",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "논문"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "대입정보포털 어디가",
+   "url": "https://www.adiga.kr",
+   "description": "대학별 전형과 성적 분석",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "대입",
+    "수시",
+    "정시"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "대학알리미",
+   "url": "https://www.academyinfo.go.kr",
+   "description": "대학 취업률과 등록금 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "등록금"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "한국방송통신대학교",
+   "url": "https://www.knou.ac.kr",
+   "description": "원격 국립 대학 입학 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "방통대"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "아이돌봄서비스",
+   "url": "https://www.idolbom.go.kr",
+   "description": "집으로 오는 아이 돌보미 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "돌보미"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "학교알리미",
+   "url": "https://www.schoolinfo.go.kr",
+   "description": "초중고 학교 정보 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "학교"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "유치원알리미",
+   "url": "https://e-childschoolinfo.moe.go.kr",
+   "description": "유치원과 어린이집 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "유치원"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "중앙치매센터",
+   "url": "https://www.nid.or.kr",
+   "description": "치매 검사와 상담 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "치매"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "e하늘 장사정보시스템",
+   "url": "https://www.15774129.go.kr",
+   "description": "화장장 예약과 장례식장 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "화장",
+    "장례"
+   ],
+   "categories": [
+    "life"
+   ]
+  },
+  {
+   "name": "1365 자원봉사포털",
+   "url": "https://www.1365.go.kr",
+   "description": "봉사 신청과 실적 확인",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "봉사활동"
+   ],
+   "categories": [
+    "life"
    ]
   }
  ],

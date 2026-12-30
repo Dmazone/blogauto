@@ -502,6 +502,43 @@
 - [핸드폰찾기콜센터](https://www.handphone.or.kr): 분실한 휴대폰 습득 조회와 찾기 서비스를 제공하는 공식 콜센터 홈페이지
 - [LG전자](https://www.lge.co.kr): 가전·노트북 제품 정보와 서비스센터·소모품 구매를 안내하는 LG전자 공식 홈페이지
 - [샤오미 코리아](https://www.mi.com/kr/): 샤오미 스마트폰·스마트기기 제품 정보와 구매를 안내하는 한국 공식 스토어
+- [T다이렉트샵](https://shop.tworld.co.kr): SK텔레콤 공식 온라인 매장
+- [SK 7mobile](https://www.sk7mobile.com): SK텔링크 알뜰폰
+- [KT M모바일](https://www.ktmmobile.com): KT 계열 알뜰폰
+- [U+유모바일](https://www.uplusumobile.com): LG유플러스 계열 알뜰폰
+- [헬로모바일](https://direct.lghellovision.net): LG헬로비전 알뜰폰
+- [KB리브모바일](https://www.liivm.com): KB국민은행 알뜰폰
+- [프리티](https://www.freet.co.kr): 선불과 후불 알뜰폰
+- [이야기모바일](https://www.eyagi.co.kr): 큰사람커넥트 알뜰폰
+- [삼성전자서비스](https://www.samsungsvc.co.kr): 수리 예약과 서비스센터 찾기
+- [Apple 지원](https://support.apple.com/ko-kr): iPhone 수리와 문제 해결
+- [모토로라 코리아](https://www.motorola.com/kr/ko/): 모토로라 휴대폰 제품 안내
+- [Nothing](https://kr.nothing.tech): 낫싱 폰과 이어폰 공식 매장
+- [소니 스토어](https://store.sony.co.kr): 엑스페리아와 이어폰 공식 매장
+- [ASUS 코리아](https://www.asus.com/kr/): 로그폰과 노트북 제품 안내
+- [iFixit](https://ko.ifixit.com/): 휴대폰 분해와 자가 수리 설명서
+- [NotebookCheck](https://www.notebookcheck.net): 휴대폰과 노트북 정밀 측정 리뷰
+- [DXOMARK](https://www.dxomark.com): 휴대폰 카메라와 화면 점수
+- [Kimovil](https://www.kimovil.com): 나라별 휴대폰 가격과 사양 비교
+- [Geekbench 브라우저](https://browser.geekbench.com): 기기별 성능 점수 조회
+- [Speedtest](https://www.speedtest.net): 인터넷과 모바일 속도 측정
+- [Fast.com](https://fast.com): 넷플릭스가 만든 속도 측정
+- [한국지능정보사회진흥원 속도측정](https://speed.nia.or.kr): 공공기관 인터넷 품질 측정
+- [Google 내 기기 찾기](https://www.google.com/android/find): 안드로이드 위치 확인과 잠금
+- [iCloud 나의 찾기](https://www.icloud.com/find): iPhone 위치 확인과 잠금
+- [KISA 보호나라](https://www.boho.or.kr): 악성 앱 점검과 해킹 신고 118
+- [한국인터넷진흥원](https://www.kisa.or.kr): 인터넷 보안과 스팸 담당 기관
+- [불법스팸대응센터](https://spam.kisa.or.kr): 스팸 문자와 전화 신고
+- [개인정보 포털](https://www.privacy.go.kr): 개인정보 유출 신고와 웹사이트 탈퇴 지원
+- [털린 내 정보 찾기](https://kidc.eprivacy.go.kr): 유출된 아이디와 비밀번호 확인
+- [방송미디어통신위원회](https://www.kmcc.go.kr): 통신 이용자 보호 정책
+- [통신분쟁조정위원회](https://www.tdrc.kr): 요금과 해지 분쟁 조정 신청
+- [와이즈유저](https://www.wiseuser.go.kr): 방송통신 이용자 정보 포털
+- [한국정보통신진흥협회](https://www.kait.or.kr): 휴대폰 유통 인증과 단말기 제도
+- [한국통신사업자연합회](https://www.ktoa.or.kr): 통신사 단체와 번호이동 관리
+- [국립전파연구원](https://www.rra.go.kr): 전파 인증과 전자파 등급 조회
+- [중앙전파관리소](https://www.crms.go.kr): 전파 혼신과 불법 기기 신고
+- [스마트쉼센터](https://www.iapc.or.kr): 스마트폰 과의존 검사와 상담
 
 ## 파일 변환·문서 도구 사이트
 
@@ -519,6 +556,43 @@
 - [Microsoft 365 온라인](https://www.microsoft.com/ko-kr/microsoft-365/free-office-online-for-the-web): 웹에서 Word·Excel·PowerPoint 문서를 무료로 작성·편집하는 Microsoft 공식 서비스
 - [한컴오피스 웹](https://www.hancom.com): 한글·한셀·한쇼 등 한컴오피스 제품과 웹 오피스 서비스를 안내하는 공식 홈페이지
 - [Canva](https://www.canva.com): 카드뉴스와 썸네일 디자인 도구. 2026년 12월 문을 닫은 Remove.bg의 배경 지우기도 여기서 이용
+- [Adobe Acrobat 온라인](https://www.adobe.com/kr/acrobat/online.html): PDF를 만든 회사의 온라인 도구
+- [PDF Candy](https://pdfcandy.com): 변환과 합치기 등 PDF 도구 모음
+- [Foxit](https://www.foxit.com): PDF 읽기와 편집 프로그램
+- [Xodo](https://xodo.com): PDF 주석과 서명
+- [DocHub](https://www.dochub.com): PDF 양식 채우기와 서명
+- [Squoosh](https://squoosh.app): 구글이 만든 이미지 압축, 파일을 올리지 않고 처리
+- [Photopea](https://www.photopea.com): 브라우저에서 PSD까지 여는 편집기
+- [iLoveIMG](https://www.iloveimg.com/ko): 이미지 크기 조절과 변환 묶음 처리
+- [Pixlr](https://pixlr.com): 간단한 사진 편집
+- [GIMP](https://www.gimp.org): 무료 이미지 편집 프로그램
+- [Krita](https://krita.org): 무료 그림 그리기 프로그램
+- [Inkscape](https://inkscape.org): 무료 벡터 그림 프로그램
+- [Figma](https://www.figma.com): 화면 설계와 협업
+- [미리캔버스](https://www.miricanvas.com): 카드뉴스와 포스터 템플릿
+- [망고보드](https://www.mangoboard.net): 카드뉴스와 상세페이지 템플릿
+- [HandBrake](https://handbrake.fr): 무료 영상 변환과 용량 줄이기 프로그램
+- [VLC](https://www.videolan.org/vlc/): 거의 모든 형식을 여는 재생기
+- [Audacity](https://www.audacityteam.org): 무료 녹음과 소리 편집
+- [FFmpeg](https://ffmpeg.org): 명령어로 다루는 영상 변환
+- [OBS Studio](https://obsproject.com): 무료 화면 녹화와 방송
+- [Shotcut](https://www.shotcut.org): 무료 영상 편집 프로그램
+- [DaVinci Resolve](https://www.blackmagicdesign.com/kr/products/davinciresolve): 무료판이 있는 전문 영상 편집
+- [Clipchamp](https://clipchamp.com): 마이크로소프트 웹 영상 편집
+- [곰랩](https://www.gomlab.com): 곰플레이어와 곰믹스 공식 배포처
+- [LibreOffice](https://www.libreoffice.org): 무료 오피스 프로그램
+- [ONLYOFFICE](https://www.onlyoffice.com): 워드와 엑셀을 여는 웹 오피스
+- [폴라리스오피스](https://www.polarisoffice.com): 국내 오피스 앱
+- [Dropbox](https://www.dropbox.com): 파일 저장과 공유
+- [iCloud](https://www.icloud.com): 애플 사진과 파일 저장소
+- [Box](https://www.box.com): 업무용 파일 저장소
+- [Evernote](https://evernote.com): 메모와 자료 정리
+- [7-Zip](https://www.7-zip.org): 무료 압축 프로그램
+- [반디집](https://kr.bandisoft.com): 국내 압축 프로그램
+- [알툴즈](https://altools.co.kr): 알집과 알PDF 공식 배포처
+- [Google Fonts](https://fonts.google.com): 상업용으로도 쓰는 무료 글꼴
+- [눈누](https://noonnu.cc): 무료 한글 글꼴 모음
+- [공유마당](https://gongu.copyright.or.kr): 저작권 걱정이 적은 사진, 글꼴, 음악
 
 ## 뉴스·경제 사이트
 
@@ -560,3 +634,39 @@
 - [사람인](https://www.saramin.co.kr): 채용 공고 검색과 이력서 지원을 제공하는 민간 채용 사이트
 - [노인장기요양보험](https://www.longtermcare.or.kr): 장기요양 인정 신청과 요양기관 찾기를 제공하는 공단 공식 사이트
 - [국가동물보호정보시스템](https://www.animal.go.kr): 유기동물 공고와 등록된 반려동물 업체를 찾는 농림축산검역본부 사이트
+- [질병관리청](https://www.kdca.go.kr): 감염병 현황과 예방 수칙
+- [국가건강정보포털](https://health.kdca.go.kr): 의학회가 검토한 질병 정보
+- [국가암정보센터](https://www.cancer.go.kr): 암 검진과 치료 정보
+- [의약품안전나라](https://nedrug.mfds.go.kr): 약 성분과 부작용, 낱알 검색
+- [약학정보원](https://www.health.kr): 약 모양으로 찾기와 복약 정보
+- [식품의약품안전처](https://www.mfds.go.kr): 식품과 약 안전 정책
+- [국립중앙의료원](https://www.nmc.or.kr): 공공 병원 진료 안내
+- [서울대학교병원](https://www.snuh.org): 진료 예약과 의학 정보
+- [서울아산병원](https://www.amc.seoul.kr): 진료 예약과 질환 백과
+- [대한적십자사 혈액관리본부](https://www.bloodinfo.net): 헌혈의 집 찾기와 예약
+- [국민재난안전포털](https://www.safekorea.go.kr): 재난 행동 요령과 대피소 찾기
+- [에어코리아](https://www.airkorea.or.kr): 동네별 미세먼지 수치
+- [소방청](https://www.nfa.go.kr): 화재 예방과 119 안내
+- [한국전기안전공사](https://www.kesco.or.kr): 전기 안전 점검 신청
+- [한국가스안전공사](https://www.kgs.or.kr): 가스 사고 예방과 점검
+- [한국교통안전공단](https://www.kotsa.or.kr): 자동차 검사 예약과 안전 정보
+- [성범죄자 알림e](https://www.sexoffender.go.kr): 동네 성범죄자 신상 공개
+- [디지털성범죄피해자지원센터](https://d4u.stop.or.kr): 불법 촬영물 삭제 지원
+- [한전ON](https://online.kepco.co.kr): 전기 요금 조회와 계산
+- [서울아리수본부](https://arisu.seoul.go.kr): 서울 수도 요금과 이사 정산
+- [폐가전 무상방문수거](https://15990903.or.kr): 큰 가전 무료 수거 예약
+- [인크루트](https://www.incruit.com): 채용 공고와 공채 일정
+- [나라일터](https://www.gojobs.go.kr): 공무원과 공공기관 채용 공고
+- [커리어넷](https://www.career.go.kr): 진로 심리 검사와 직업 정보
+- [EBS](https://www.ebs.co.kr): 교육 방송과 강의
+- [국립중앙도서관](https://www.nl.go.kr): 자료 검색과 전자책 열람
+- [RISS](https://www.riss.kr): 학위 논문과 학술지 검색
+- [대입정보포털 어디가](https://www.adiga.kr): 대학별 전형과 성적 분석
+- [대학알리미](https://www.academyinfo.go.kr): 대학 취업률과 등록금 비교
+- [한국방송통신대학교](https://www.knou.ac.kr): 원격 국립 대학 입학 안내
+- [아이돌봄서비스](https://www.idolbom.go.kr): 집으로 오는 아이 돌보미 신청
+- [학교알리미](https://www.schoolinfo.go.kr): 초중고 학교 정보 비교
+- [유치원알리미](https://e-childschoolinfo.moe.go.kr): 유치원과 어린이집 비교
+- [중앙치매센터](https://www.nid.or.kr): 치매 검사와 상담 안내
+- [e하늘 장사정보시스템](https://www.15774129.go.kr): 화장장 예약과 장례식장 비교
+- [1365 자원봉사포털](https://www.1365.go.kr): 봉사 신청과 실적 확인
