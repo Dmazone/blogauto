@@ -1312,7 +1312,127 @@
     "한국경제",
     "머니투데이",
     "이데일리",
-    "Reuters"
+    "Reuters",
+    "뉴시스",
+    "뉴스1",
+    "JTBC 뉴스",
+    "채널A",
+    "MBN",
+    "연합뉴스TV",
+    "EBS 뉴스",
+    "노컷뉴스",
+    "한국일보",
+    "서울신문",
+    "국민일보",
+    "세계일보",
+    "문화일보",
+    "부산일보",
+    "매일신문",
+    "서울경제",
+    "아시아경제",
+    "파이낸셜뉴스",
+    "헤럴드경제",
+    "전자신문",
+    "지디넷코리아",
+    "디지털데일리",
+    "동아사이언스",
+    "BBC 코리아",
+    "AP",
+    "NHK 월드 코리안",
+    "CNN",
+    "The Guardian",
+    "NPR",
+    "DW",
+    "Nikkei Asia",
+    "빅카인즈",
+    "한국언론진흥재단",
+    "언론중재위원회",
+    "한국기자협회",
+    "한국편집기자협회",
+    "Poynter",
+    "로이터저널리즘연구소",
+    "국립중앙도서관 신문 아카이브"
+   ],
+   "pages": [
+    {
+     "t": "통신·방송",
+     "links": [
+      "연합뉴스",
+      "KBS 뉴스",
+      "MBC 뉴스",
+      "SBS 뉴스",
+      "YTN",
+      "뉴시스",
+      "뉴스1",
+      "JTBC 뉴스",
+      "채널A",
+      "MBN",
+      "연합뉴스TV",
+      "EBS 뉴스",
+      "노컷뉴스"
+     ]
+    },
+    {
+     "t": "신문",
+     "links": [
+      "한겨레",
+      "경향신문",
+      "조선일보",
+      "중앙일보",
+      "동아일보",
+      "한국일보",
+      "서울신문",
+      "국민일보",
+      "세계일보",
+      "문화일보",
+      "부산일보",
+      "매일신문"
+     ]
+    },
+    {
+     "t": "경제·IT·과학",
+     "links": [
+      "매일경제",
+      "한국경제",
+      "머니투데이",
+      "이데일리",
+      "서울경제",
+      "아시아경제",
+      "파이낸셜뉴스",
+      "헤럴드경제",
+      "전자신문",
+      "지디넷코리아",
+      "디지털데일리",
+      "동아사이언스"
+     ]
+    },
+    {
+     "t": "해외",
+     "links": [
+      "Reuters",
+      "BBC 코리아",
+      "AP",
+      "NHK 월드 코리안",
+      "CNN",
+      "The Guardian",
+      "NPR",
+      "DW",
+      "Nikkei Asia"
+     ]
+    },
+    {
+     "t": "기사 찾기·피해 구제",
+     "links": [
+      "빅카인즈",
+      "한국언론진흥재단",
+      "언론중재위원회",
+      "한국기자협회",
+      "한국편집기자협회",
+      "Poynter",
+      "로이터저널리즘연구소",
+      "국립중앙도서관 신문 아카이브"
+     ]
+    }
    ]
   },
   {
@@ -11344,6 +11464,709 @@
    ],
    "categories": [
     "file-tools"
+   ]
+  },
+  {
+   "name": "뉴시스",
+   "url": "https://www.newsis.com",
+   "description": "민영 뉴스 통신사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "통신사"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "뉴스1",
+   "url": "https://www.news1.kr",
+   "description": "민영 뉴스 통신사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "통신사"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "JTBC 뉴스",
+   "url": "https://news.jtbc.co.kr",
+   "description": "종합편성 채널 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "제이티비씨"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "채널A",
+   "url": "https://www.ichannela.com",
+   "description": "종합편성 채널 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "채널에이"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "MBN",
+   "url": "https://www.mbn.co.kr",
+   "description": "매일경제 계열 종합편성 채널",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "엠비엔"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "연합뉴스TV",
+   "url": "https://www.yonhapnewstv.co.kr",
+   "description": "24시간 보도 채널",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "보도채널"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "EBS 뉴스",
+   "url": "https://news.ebs.co.kr",
+   "description": "교육 분야 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "교육뉴스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "노컷뉴스",
+   "url": "https://www.nocutnews.co.kr",
+   "description": "CBS가 운영하는 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "cbs"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한국일보",
+   "url": "https://www.hankookilbo.com",
+   "description": "종합 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "서울신문",
+   "url": "https://www.seoul.co.kr",
+   "description": "종합 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "국민일보",
+   "url": "https://www.kmib.co.kr",
+   "description": "종합 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "세계일보",
+   "url": "https://www.segye.com",
+   "description": "종합 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "문화일보",
+   "url": "https://www.munhwa.com",
+   "description": "종합 석간신문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "석간"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "부산일보",
+   "url": "https://www.busan.com",
+   "description": "부산과 경남 지역 신문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지역신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "매일신문",
+   "url": "https://www.imaeil.com",
+   "description": "대구와 경북 지역 신문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "지역신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "서울경제",
+   "url": "https://www.sedaily.com",
+   "description": "경제 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경제신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "아시아경제",
+   "url": "https://www.asiae.co.kr",
+   "description": "경제 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경제신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com",
+   "description": "금융 중심 경제 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경제신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com",
+   "description": "경제 일간지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경제신문"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "전자신문",
+   "url": "https://www.etnews.com",
+   "description": "IT와 전자 산업 신문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "it뉴스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "지디넷코리아",
+   "url": "https://zdnet.co.kr",
+   "description": "IT 산업 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "it뉴스",
+    "zdnet"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "디지털데일리",
+   "url": "https://www.ddaily.co.kr",
+   "description": "통신과 보안 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "it뉴스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "동아사이언스",
+   "url": "https://www.dongascience.com",
+   "description": "과학 뉴스와 잡지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "과학뉴스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "BBC 코리아",
+   "url": "https://www.bbc.com/korean",
+   "description": "영국 공영방송 한국어 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "비비씨"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "AP",
+   "url": "https://apnews.com",
+   "description": "미국 뉴스 통신사",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "에이피"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "NHK 월드 코리안",
+   "url": "https://www3.nhk.or.jp/nhkworld/ko/news/",
+   "description": "일본 공영방송 한국어 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "일본뉴스"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "CNN",
+   "url": "https://www.cnn.com",
+   "description": "미국 뉴스 채널",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "씨엔엔"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com",
+   "description": "영국 일간지, 기사 무료 공개",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "가디언"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org",
+   "description": "미국 공영 라디오 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "엔피알"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "DW",
+   "url": "https://www.dw.com/en/",
+   "description": "독일 국제 공영방송",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "도이체벨레"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "Nikkei Asia",
+   "url": "https://asia.nikkei.com",
+   "description": "일본 경제신문의 아시아 뉴스",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "닛케이"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "빅카인즈",
+   "url": "https://www.bigkinds.or.kr",
+   "description": "신문과 방송 기사 통합 검색, 분석",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "기사검색"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한국언론진흥재단",
+   "url": "https://www.kpf.or.kr",
+   "description": "언론 통계와 뉴스 교육",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "언론재단"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "언론중재위원회",
+   "url": "https://www.pac.or.kr",
+   "description": "오보 정정과 피해 구제 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "정정보도"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한국기자협회",
+   "url": "https://www.journalist.or.kr",
+   "description": "기자 단체와 이달의 기자상",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "기자"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "한국편집기자협회",
+   "url": "https://www.edit.or.kr",
+   "description": "신문 편집 기자 단체",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "편집"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "Poynter",
+   "url": "https://www.poynter.org",
+   "description": "사실 확인 교육을 하는 미국 언론 연구소",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "팩트체크"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "로이터저널리즘연구소",
+   "url": "https://reutersinstitute.politics.ox.ac.uk",
+   "description": "옥스퍼드 대학의 해마다 뉴스 이용 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "디지털뉴스리포트"
+   ],
+   "categories": [
+    "news"
+   ]
+  },
+  {
+   "name": "국립중앙도서관 신문 아카이브",
+   "url": "https://www.nl.go.kr/newspaper/",
+   "description": "1883년부터의 옛 신문 원문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "옛날신문"
+   ],
+   "categories": [
+    "news"
    ]
   },
   {

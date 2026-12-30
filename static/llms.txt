@@ -611,6 +611,45 @@
 - [머니투데이](https://www.mt.co.kr): 경제·증권·산업 뉴스를 전하는 머니투데이 공식 홈페이지
 - [이데일리](https://www.edaily.co.kr): 경제·증권·금융 뉴스를 전하는 이데일리 공식 홈페이지
 - [Reuters](https://www.reuters.com): 전 세계 정치·경제·금융 뉴스를 전하는 로이터 통신 공식 홈페이지
+- [뉴시스](https://www.newsis.com): 민영 뉴스 통신사
+- [뉴스1](https://www.news1.kr): 민영 뉴스 통신사
+- [JTBC 뉴스](https://news.jtbc.co.kr): 종합편성 채널 뉴스
+- [채널A](https://www.ichannela.com): 종합편성 채널 뉴스
+- [MBN](https://www.mbn.co.kr): 매일경제 계열 종합편성 채널
+- [연합뉴스TV](https://www.yonhapnewstv.co.kr): 24시간 보도 채널
+- [EBS 뉴스](https://news.ebs.co.kr): 교육 분야 뉴스
+- [노컷뉴스](https://www.nocutnews.co.kr): CBS가 운영하는 뉴스
+- [한국일보](https://www.hankookilbo.com): 종합 일간지
+- [서울신문](https://www.seoul.co.kr): 종합 일간지
+- [국민일보](https://www.kmib.co.kr): 종합 일간지
+- [세계일보](https://www.segye.com): 종합 일간지
+- [문화일보](https://www.munhwa.com): 종합 석간신문
+- [부산일보](https://www.busan.com): 부산과 경남 지역 신문
+- [매일신문](https://www.imaeil.com): 대구와 경북 지역 신문
+- [서울경제](https://www.sedaily.com): 경제 일간지
+- [아시아경제](https://www.asiae.co.kr): 경제 일간지
+- [파이낸셜뉴스](https://www.fnnews.com): 금융 중심 경제 일간지
+- [헤럴드경제](https://biz.heraldcorp.com): 경제 일간지
+- [전자신문](https://www.etnews.com): IT와 전자 산업 신문
+- [지디넷코리아](https://zdnet.co.kr): IT 산업 뉴스
+- [디지털데일리](https://www.ddaily.co.kr): 통신과 보안 뉴스
+- [동아사이언스](https://www.dongascience.com): 과학 뉴스와 잡지
+- [BBC 코리아](https://www.bbc.com/korean): 영국 공영방송 한국어 뉴스
+- [AP](https://apnews.com): 미국 뉴스 통신사
+- [NHK 월드 코리안](https://www3.nhk.or.jp/nhkworld/ko/news/): 일본 공영방송 한국어 뉴스
+- [CNN](https://www.cnn.com): 미국 뉴스 채널
+- [The Guardian](https://www.theguardian.com): 영국 일간지, 기사 무료 공개
+- [NPR](https://www.npr.org): 미국 공영 라디오 뉴스
+- [DW](https://www.dw.com/en/): 독일 국제 공영방송
+- [Nikkei Asia](https://asia.nikkei.com): 일본 경제신문의 아시아 뉴스
+- [빅카인즈](https://www.bigkinds.or.kr): 신문과 방송 기사 통합 검색, 분석
+- [한국언론진흥재단](https://www.kpf.or.kr): 언론 통계와 뉴스 교육
+- [언론중재위원회](https://www.pac.or.kr): 오보 정정과 피해 구제 신청
+- [한국기자협회](https://www.journalist.or.kr): 기자 단체와 이달의 기자상
+- [한국편집기자협회](https://www.edit.or.kr): 신문 편집 기자 단체
+- [Poynter](https://www.poynter.org): 사실 확인 교육을 하는 미국 언론 연구소
+- [로이터저널리즘연구소](https://reutersinstitute.politics.ox.ac.uk): 옥스퍼드 대학의 해마다 뉴스 이용 보고서
+- [국립중앙도서관 신문 아카이브](https://www.nl.go.kr/newspaper/): 1883년부터의 옛 신문 원문
 
 ## 생활·안전·취업 사이트
 
