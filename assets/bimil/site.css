@@ -198,3 +198,7 @@ main{padding-bottom:84px}
 /* 휴대폰 첫 화면: 분야마다 세 곳만 먼저 보이고, 질문은 분야 페이지에서 본다 */
 .mo.lf{display:none}
 @media (max-width:699px){#all.sh section:not(.op) .lk:nth-child(n+5){display:none}#all.sh .fq{display:none}#all.sh section:not(.op) .mo.lf{display:block}.mo.lf button{display:flex;align-items:center;width:100%;min-height:52px;padding:0 14px;border:0;background:none;color:var(--y);font-weight:700;font-size:16px;text-align:left}body:has(#all.sh) #res[hidden]~#home #all{padding-top:0}#flt:has(~.w #all.sh):not(:has([aria-pressed=true])) #cnt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* 운영자 표기 */
+.op span,.op a{white-space:nowrap}.op a{display:inline-block;padding:6px 0}footer .op{flex-basis:100%;grid-column:1/-1;margin:0;color:var(--mu,inherit)}
+.ft{flex-wrap:wrap}
