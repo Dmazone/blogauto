@@ -1,0 +1,1616 @@
+{
+ "checked": "2026-12-30T11:55+09:00",
+ "links": [
+  {
+   "name": "한국거래소 KRX",
+   "url": "https://www.krx.co.kr",
+   "code": 403,
+   "title": "Access Denied",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "금융감독원 전자공시 DART",
+   "url": "https://dart.fss.or.kr",
+   "code": 200,
+   "title": "전자공시시스템",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "네이버페이 증권",
+   "url": "https://finance.naver.com",
+   "kind": "blocked",
+   "why": "자동 접속을 받지 않는 곳이라 요청하지 않음",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국예탁결제원 SEIBro",
+   "url": "https://seibro.or.kr",
+   "code": 200,
+   "title": "SERVICE NOTICE",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "금융투자협회",
+   "url": "https://www.kofia.or.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국은행 경제통계 ECOS",
+   "url": "https://ecos.bok.or.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "KB증권",
+   "url": "https://www.kbsec.com",
+   "code": 200,
+   "title": "KB증권 | able, 당신을 가장 잘 아는 금융서비스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "미래에셋증권",
+   "url": "https://securities.miraeasset.com",
+   "code": 200,
+   "title": "미래에셋증권 - 글로벌 투자 파트너",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "삼성증권",
+   "url": "https://www.samsungpop.com",
+   "code": 410,
+   "title": "410 Gone",
+   "kind": "dead",
+   "why": "페이지 없음(410)",
+   "to": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "키움증권",
+   "url": "https://www.kiwoom.com",
+   "code": 200,
+   "title": "키움증권 | 대한민국 주식시장 점유율 1위",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "토스증권",
+   "url": "https://www.tossinvest.com",
+   "code": 200,
+   "title": "토스증권 - 주식 투자를 더 쉽게",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Investing.com",
+   "url": "https://kr.investing.com",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "TradingView",
+   "url": "https://kr.tradingview.com",
+   "code": 200,
+   "title": "트레이딩뷰 - 모든 시장을 추적하세요 — TradingView",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "증권정보포털 SEIBro 배당정보",
+   "url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/dividend/BIP_CNTS01041V.xml",
+   "code": 200,
+   "title": "SERVICE NOTICE",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "code": 200,
+   "title": "ChatGPT: Chat, Work, Create &amp; Code with AI",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Claude",
+   "url": "https://claude.ai",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Google Gemini",
+   "url": "https://gemini.google.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Runway",
+   "url": "https://runway.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Canva",
+   "url": "https://www.canva.com",
+   "code": 403,
+   "title": "Canva",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Notion AI",
+   "url": "https://www.notion.com/product/ai",
+   "code": 200,
+   "title": "Meet your AI team | Notion",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "code": 200,
+   "title": "GitHub Copilot · Your AI coding agent · GitHub · GitHub",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Cursor",
+   "url": "https://cursor.com",
+   "code": 200,
+   "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "DeepL 번역",
+   "url": "https://www.deepl.com/ko/translator",
+   "code": 200,
+   "title": "DeepL 번역기 | 세계에서 가장 정확한 AI 번역기",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Suno",
+   "url": "https://suno.com",
+   "code": 200,
+   "title": "Suno | AI 음악 생성기",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Gamma",
+   "url": "https://gamma.app",
+   "code": 403,
+   "title": "",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "뤼튼 Wrtn",
+   "url": "https://wrtn.ai",
+   "code": 200,
+   "title": "뤼튼",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "쿠팡",
+   "url": "https://www.coupang.com",
+   "code": 403,
+   "title": "Access Denied",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "네이버쇼핑",
+   "url": "https://shopping.naver.com",
+   "kind": "blocked",
+   "why": "자동 접속을 받지 않는 곳이라 요청하지 않음",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "다나와",
+   "url": "https://www.danawa.com",
+   "code": 403,
+   "title": "Access Denied",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "11번가",
+   "url": "https://www.11st.co.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "G마켓",
+   "url": "https://www.gmarket.co.kr",
+   "code": 403,
+   "title": "G마켓 - 쇼핑을 바꾸는 쇼핑",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "옥션",
+   "url": "https://www.auction.co.kr",
+   "code": 403,
+   "title": "옥션 - 쇼핑은 옥션",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "SSG닷컴",
+   "url": "https://www.ssg.com",
+   "code": 403,
+   "title": "신세계적 쇼핑포털 SSG.COM",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "롯데온",
+   "url": "https://www.lotteon.com",
+   "kind": "blocked",
+   "why": "이동이 끝없이 이어짐",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "무신사",
+   "url": "https://www.musinsa.com",
+   "code": 200,
+   "title": "MUSINSA",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "오늘의집",
+   "url": "https://ohou.se",
+   "code": 403,
+   "title": "Access Denied",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "알리익스프레스",
+   "url": "https://ko.aliexpress.com",
+   "kind": "blocked",
+   "why": "이동이 끝없이 이어짐",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "아마존",
+   "url": "https://www.amazon.com",
+   "code": 200,
+   "title": "Amazon.com. Spend less. Smile more.",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "에누리 가격비교",
+   "url": "https://www.enuri.com",
+   "code": 200,
+   "title": "최저가로 산다! 에누리 : 가격비교 사이트",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "당근",
+   "url": "https://www.daangn.com",
+   "code": 200,
+   "title": "당신 근처의 당근",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "번개장터",
+   "url": "https://m.bunjang.co.kr",
+   "code": 200,
+   "title": "번개장터",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "스카이스캐너",
+   "url": "https://www.skyscanner.co.kr",
+   "code": 200,
+   "title": "항공권 비교 및 예약 | 스카이스캐너",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "네이버 항공권",
+   "url": "https://flight.naver.com",
+   "kind": "blocked",
+   "why": "자동 접속을 받지 않는 곳이라 요청하지 않음",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "대한항공",
+   "url": "https://www.koreanair.com",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "제주항공",
+   "url": "https://www.jejuair.net",
+   "code": 200,
+   "title": "JEJUAIR ERROR OCCURED",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "부킹닷컴",
+   "url": "https://www.booking.com",
+   "code": 202,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "아고다",
+   "url": "https://www.agoda.com/ko-kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "야놀자",
+   "url": "https://nol.yanolja.com",
+   "code": 200,
+   "title": "NOL(야놀자) | 전세계 숙소, 항공, 레저, 공연 특가",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "여기어때",
+   "url": "https://www.yeogi.com",
+   "code": 200,
+   "title": "여기어때 | 해외여행, 호텔, 리조트, 캠핑, 펜션, 모텔, 풀빌라, 패키지여행, 항공권 예약",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "에어비앤비",
+   "url": "https://www.airbnb.co.kr",
+   "code": 200,
+   "title": "에어비앤비: 휴가용 임대 숙소, 통나무집, 비치 하우스, 독특한 숙소 및 체험",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "코레일 KTX",
+   "url": "https://www.korail.com",
+   "code": 200,
+   "title": "코레일 승차권예매",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "SRT",
+   "url": "https://etk.srail.kr",
+   "code": 200,
+   "title": "승차권 예약/발매 - 국민철도 SR",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국관광공사 VisitKorea",
+   "url": "https://korean.visitkorea.or.kr",
+   "code": 200,
+   "title": "대한민국 구석구석",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "외교부 해외안전여행",
+   "url": "https://www.0404.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "인천국제공항",
+   "url": "https://www.airport.kr",
+   "code": 200,
+   "title": "인천국제공항",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "정부24",
+   "url": "https://www.gov.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "홈택스",
+   "url": "https://www.hometax.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "국민건강보험공단",
+   "url": "https://www.nhis.or.kr",
+   "code": 200,
+   "title": "국민건강보험",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "국민연금공단",
+   "url": "https://www.nps.or.kr",
+   "code": 200,
+   "title": "국민연금공단",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "고용24",
+   "url": "https://www.work24.go.kr",
+   "code": 200,
+   "title": "고용24",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "복지로",
+   "url": "https://www.bokjiro.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "대법원 전자소송",
+   "url": "https://ecfs.scourt.go.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "인터넷등기소",
+   "url": "https://www.iros.go.kr",
+   "code": 200,
+   "title": "index������",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "위택스",
+   "url": "https://www.wetax.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "병무청",
+   "url": "https://www.mma.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "경찰청 교통민원24 이파인",
+   "url": "https://www.efine.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "국토교통부 실거래가 공개시스템",
+   "url": "https://rt.molit.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국장학재단",
+   "url": "https://www.kosaf.go.kr",
+   "code": 200,
+   "title": "한국장학재단",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "소상공인시장진흥공단",
+   "url": "https://www.semas.or.kr",
+   "code": 200,
+   "title": "소상공인시장진흥공단",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "K-Startup 창업지원포털",
+   "url": "https://www.k-startup.go.kr",
+   "code": 200,
+   "title": "창업진흥원, K-Startup 바로가기",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "KB국민은행",
+   "url": "https://www.kbstar.com",
+   "code": 200,
+   "title": "KB국민은행",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "신한은행",
+   "url": "https://www.shinhan.com",
+   "code": 200,
+   "title": "Shinhan Bank",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "하나은행",
+   "url": "https://www.kebhana.com",
+   "code": 200,
+   "title": "하나은행",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "우리은행",
+   "url": "https://www.wooribank.com",
+   "code": 200,
+   "title": "우리은행",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "NH농협은행",
+   "url": "https://banking.nonghyup.com",
+   "kind": "blocked",
+   "why": "연결이 끊김: ConnectionRefusedError",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "IBK기업은행",
+   "url": "https://www.ibk.co.kr",
+   "code": 200,
+   "title": "IBK기업은행",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "카카오뱅크",
+   "url": "https://www.kakaobank.com",
+   "code": 200,
+   "title": "카카오뱅크",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "토스뱅크",
+   "url": "https://www.tossbank.com",
+   "code": 200,
+   "title": "토스뱅크",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "케이뱅크",
+   "url": "https://www.kbanknow.com",
+   "code": 200,
+   "title": "케이뱅크",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "금융결제원 계좌정보통합관리서비스",
+   "url": "https://www.payinfo.or.kr",
+   "code": 200,
+   "title": "계좌정보통합관리서비스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "금융감독원 금융소비자 정보포털 파인",
+   "url": "https://fine.fss.or.kr",
+   "code": 200,
+   "title": "금융소비자 포털 파인",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "신한카드",
+   "url": "https://www.shinhancard.com",
+   "code": 200,
+   "title": "신한카드",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "삼성카드",
+   "url": "https://www.samsungcard.com",
+   "code": 200,
+   "title": "삼성카드",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "현대카드",
+   "url": "https://www.hyundaicard.com",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "네이버 부동산",
+   "url": "https://land.naver.com",
+   "kind": "blocked",
+   "why": "자동 접속을 받지 않는 곳이라 요청하지 않음",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "직방",
+   "url": "https://www.zigbang.com",
+   "code": 403,
+   "title": "ERROR: The request could not be satisfied",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "다방",
+   "url": "https://www.dabangapp.com",
+   "code": 200,
+   "title": "부동산 필수 앱 다방",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "호갱노노",
+   "url": "https://hogangnono.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "KB부동산",
+   "url": "https://kbland.kr",
+   "code": 200,
+   "title": "KB부동산 - 아파트 시세, 실거래가, 분양, 빌라시세, 예측시세",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국부동산원",
+   "url": "https://www.reb.or.kr",
+   "code": 200,
+   "title": "한국부동산원",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "청약홈",
+   "url": "https://www.applyhome.co.kr",
+   "code": 200,
+   "title": "한국부동산원 주택청약",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "LH청약플러스",
+   "url": "https://apply.lh.or.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "온비드",
+   "url": "https://www.onbid.co.kr",
+   "code": 200,
+   "title": "온비드",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "부동산114",
+   "url": "https://r114.com",
+   "code": 200,
+   "title": "부동산114 | 아파트 시세·분양·입주 분석 플랫폼",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "아실",
+   "url": "https://asil.kr",
+   "code": 200,
+   "title": "�ƽ� - ����Ʈ �ǰŷ���, �о�����, �Ź�, �ε��������",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "주택도시보증공사 HUG",
+   "url": "https://www.khug.or.kr",
+   "code": 200,
+   "title": "주택도시보증공사",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "부동산공시가격 알리미",
+   "url": "https://www.realtyprice.kr",
+   "code": 200,
+   "title": "부동산공시가격 알리미",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "서울부동산정보광장",
+   "url": "https://land.seoul.go.kr",
+   "code": 200,
+   "title": "서울시 부동산 정보광장 메인",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "삼성전자",
+   "url": "https://www.samsung.com/sec/",
+   "code": 200,
+   "title": "Samsung 대한민국 | 모바일 | TV | 가전 | IT",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Apple 대한민국",
+   "url": "https://www.apple.com/kr/",
+   "code": 200,
+   "title": "Apple (대한민국)",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "SK텔레콤",
+   "url": "https://www.tworld.co.kr",
+   "code": 200,
+   "title": "메인 | T world",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "KT",
+   "url": "https://www.kt.com",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "LG유플러스",
+   "url": "https://www.lguplus.com",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "알뜰폰허브",
+   "url": "https://www.mvnohub.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "스마트초이스",
+   "url": "https://www.smartchoice.or.kr",
+   "code": 200,
+   "title": "메인 | 통신요금정보포털 스마트초이스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com",
+   "code": 200,
+   "title": "GSMArena.com - mobile phone reviews, news, specifications and more...",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "PhoneArena",
+   "url": "https://www.phonearena.com",
+   "code": 403,
+   "title": "Just a moment...",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "이동전화 단말기 자급제",
+   "url": "https://www.imei.kr",
+   "code": 200,
+   "title": "이동전화 단말기 자급제",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "핸드폰찾기콜센터",
+   "url": "https://www.handphone.or.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "LG전자",
+   "url": "https://www.lge.co.kr",
+   "code": 200,
+   "title": "LGE.COM | LG전자",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "샤오미 코리아",
+   "url": "https://www.mi.com/kr/",
+   "code": 200,
+   "title": "Xiaomi® Korea | Xiaomi 공식 웹사이트",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Smallpdf",
+   "url": "https://smallpdf.com/ko",
+   "code": 200,
+   "title": "Smallpdf - A Free Solution to all your PDF Problems",
+   "kind": "moved",
+   "why": "새 주소로 영구 이동",
+   "to": "https://smallpdf.com/",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "iLovePDF",
+   "url": "https://www.ilovepdf.com/ko",
+   "code": 200,
+   "title": "iLovePDF | PDF를 즐겨 쓰시는 분들을 위한 온라인 PDF 툴",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "PDF24 Tools",
+   "url": "https://tools.pdf24.org/ko/",
+   "code": 200,
+   "title": "PDF24 Tools: 모든 PDF 문제를 위한 무료 PDF 솔루션",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Convertio",
+   "url": "https://convertio.co/kr/",
+   "code": 200,
+   "title": "Convertio — 파일 변환기",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "CloudConvert",
+   "url": "https://cloudconvert.com",
+   "code": 200,
+   "title": "File Converter | CloudConvert",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "TinyPNG",
+   "url": "https://tinypng.com",
+   "code": 200,
+   "title": "TinyPNG – Image Compressor: AVIF, JPEG XL, WebP, PNG, JPEG",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Sejda PDF",
+   "url": "https://www.sejda.com",
+   "code": 200,
+   "title": "Sejda helps with your PDF tasks",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Zamzar",
+   "url": "https://www.zamzar.com",
+   "code": 200,
+   "title": "Zamzar - video converter, audio converter, image converter, eBook converter",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Online-Convert",
+   "url": "https://www.online-convert.com",
+   "code": 200,
+   "title": "Online converter - convert video, images, audio and documents for free",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Google 문서",
+   "url": "https://docs.google.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Google 드라이브",
+   "url": "https://drive.google.com",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Microsoft 365 온라인",
+   "url": "https://www.microsoft.com/ko-kr/microsoft-365/free-office-online-for-the-web",
+   "code": 200,
+   "title": "무료 Microsoft 365 온라인 | Word, Excel, PowerPoint",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한컴오피스 웹",
+   "url": "https://www.hancom.com",
+   "code": 403,
+   "title": "403 Forbidden",
+   "kind": "blocked",
+   "why": "자동 접속 거부(403)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr",
+   "code": 200,
+   "title": "연합뉴스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "KBS 뉴스",
+   "url": "https://news.kbs.co.kr",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "MBC 뉴스",
+   "url": "https://imnews.imbc.com",
+   "code": 200,
+   "title": "MBC NEWS",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "SBS 뉴스",
+   "url": "https://news.sbs.co.kr",
+   "code": 200,
+   "title": "SBS 뉴스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "YTN",
+   "url": "https://www.ytn.co.kr",
+   "code": 200,
+   "title": "YTN | 대한민국 24시간 뉴스채널",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한겨레",
+   "url": "https://www.hani.co.kr",
+   "code": 200,
+   "title": "한겨레",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "경향신문",
+   "url": "https://www.khan.co.kr",
+   "code": 200,
+   "title": "경향신문",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "조선일보",
+   "url": "https://www.chosun.com",
+   "code": 200,
+   "title": "조선일보 - 1등 디지털뉴스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "중앙일보",
+   "url": "https://www.joongang.co.kr",
+   "code": 200,
+   "title": "중앙일보",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "동아일보",
+   "url": "https://www.donga.com",
+   "code": 200,
+   "title": "동아일보",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "매일경제",
+   "url": "https://www.mk.co.kr",
+   "code": 200,
+   "title": "매일경제",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "한국경제",
+   "url": "https://www.hankyung.com",
+   "code": 200,
+   "title": "한국경제",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "머니투데이",
+   "url": "https://www.mt.co.kr",
+   "code": 200,
+   "title": "머니투데이 - 돈이 보이는 리얼타임 뉴스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "이데일리",
+   "url": "https://www.edaily.co.kr",
+   "code": 200,
+   "title": "이데일리-세상을 올바르게,세상을 따뜻하게",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com",
+   "kind": "blocked",
+   "why": "자동 접속을 받지 않는 곳이라 요청하지 않음",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "경찰민원24 유실물",
+   "url": "https://minwon24.police.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "응급의료포털 E-Gen",
+   "url": "https://www.e-gen.or.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "건강보험심사평가원",
+   "url": "https://www.hira.or.kr",
+   "code": 200,
+   "title": "HIRA",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "예방접종도우미",
+   "url": "https://nip.kdca.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "아이사랑",
+   "url": "https://www.childcare.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "외교부 여권안내",
+   "url": "https://www.passport.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "피싱안심SOS",
+   "url": "https://www.counterscam112.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "엠세이퍼",
+   "url": "https://www.msafer.or.kr",
+   "code": 200,
+   "title": "Msafer 명의도용방지서비스",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "대한법률구조공단",
+   "url": "https://www.klac.or.kr",
+   "code": 200,
+   "title": "대한법률구조공단",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "찾기쉬운 생활법령정보",
+   "url": "https://www.easylaw.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "로드플러스 고속도로 교통정보",
+   "url": "https://www.roadplus.co.kr",
+   "code": 200,
+   "title": "ROAD PLUS",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "고속버스통합예매",
+   "url": "https://www.kobus.co.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "시외버스 티머니",
+   "url": "https://txbus.t-money.co.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "기상청 날씨누리",
+   "url": "https://www.weather.go.kr",
+   "code": 200,
+   "title": "홈 - 기상청 날씨누리",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "잡알리오",
+   "url": "https://job.alio.go.kr",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "큐넷",
+   "url": "https://www.q-net.or.kr",
+   "code": 200,
+   "title": "Q-Net 자격의 모든 것",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "잡코리아",
+   "url": "https://www.jobkorea.co.kr",
+   "code": 200,
+   "title": "잡코리아 | 대한민국 대표 구인구직, 취업 정보 &amp; 채용 플랫폼",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "사람인",
+   "url": "https://www.saramin.co.kr",
+   "code": 200,
+   "title": "나에게 딱 맞는 커리어만 매치, 사람인! | 취업, 채용, 커리어 매칭 플랫폼",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "노인장기요양보험",
+   "url": "https://www.longtermcare.or.kr",
+   "code": 200,
+   "title": "국민건강보험공단 장기요양보험",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "국가동물보호정보시스템",
+   "url": "https://www.animal.go.kr",
+   "code": 200,
+   "title": "����������ȣ�����ý���",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "content/privacy.md",
+   "url": "https://tools.google.com/dlpage/gaoptout?hl=ko",
+   "code": 200,
+   "title": "Google &#50528;&#45328;&#47532;&#54001;&#49828; &#52264;&#45800; &#48652;&#46972",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "content/privacy.md",
+   "url": "https://www.google.com/settings/ads",
+   "code": 200,
+   "title": "Google 광고 관심설정",
+   "kind": "moved",
+   "why": "새 주소로 영구 이동",
+   "to": "https://adssettings.google.com/",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "content/privacy.md",
+   "url": "https://www.aboutads.info/choices/",
+   "code": 429,
+   "title": "Vercel Security Checkpoint",
+   "kind": "blocked",
+   "why": "자동 접속 거부(429)",
+   "since": "2026-12-30",
+   "days": 1
+  },
+  {
+   "name": "content/privacy.md",
+   "url": "https://policies.google.com/technologies/partner-sites?hl=ko",
+   "code": 200,
+   "title": "",
+   "kind": "ok",
+   "why": "",
+   "since": "2026-12-30",
+   "days": 1
+  }
+ ]
+}
