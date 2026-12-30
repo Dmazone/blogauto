@@ -8,7 +8,8 @@
 
 나누는 기준
   ok       정상
-  dead     끊김      : 404, 410, 없는 도메인. 한 번 더 확인하고도 같을 때만
+  dead     끊김      : 404, 410, 없는 도메인. 한 번 더 확인하고도 같을 때만.
+                       첫 화면이 닫힌 곳은 점검일 수 있어 7일 이어질 때만
   moved    주소 바뀜 : 영구 이동(301, 308)으로 다른 주소에 닿음
   blocked  확인 막힘 : 자동 접속 거부, 응답 없음, 일시 오류. 죽은 링크로 보지 않는다
 """
@@ -103,6 +104,9 @@ def visit(url, timeout=20):
     except (OSError, http.client.HTTPException, ValueError, UnicodeError) as e:
         return {"kind": "blocked", "why": "연결이 끊김: " + type(e).__name__}
     res = {"code": code, "title": title}
+    if code in (404, 410) and urlsplit(url).path in ("", "/"):
+        # 첫 화면이 없다고 나오는 것은 점검 안내인 때가 많다. 이어지는 날수를 보고 판단한다
+        return {**res, "kind": "blocked", "shut": True, "why": f"첫 화면이 닫혀 있음({code}). 점검일 수 있음" + (f": {title}" if title else "")}
     if code in (404, 410):
         return {**res, "kind": "dead", "why": f"페이지 없음({code})", "to": "" if same(cur, url) else cur}
     if code >= 500:
@@ -174,6 +178,12 @@ def main():
     for u, name in links.items():
         r, old = got[u], prev.get(u, {})
         since = old.get("since", today) if old.get("kind") == r["kind"] else today
+        if r.pop("shut", None):
+            first = old.get("shut_since", today)
+            r["shut_since"] = first
+            if (dt.date.fromisoformat(today) - dt.date.fromisoformat(first)).days >= 7:
+                r.update(kind="dead", why=r["why"] + ". 7일 넘게 이어짐")
+                since = first
         rows.append({"name": name, "url": u, **r, "since": since, "days": (dt.date.fromisoformat(today) - dt.date.fromisoformat(since)).days + 1})
     os.makedirs(a.out, exist_ok=True)
     text = report(rows, now)
