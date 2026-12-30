@@ -134,8 +134,8 @@ document.addEventListener('pointerdown',function(e){var t=e.target.closest('.ct,
 document.querySelectorAll('.con>.gau dd').forEach(function(e){var n=+e.textContent,s=0;if(!n||calm.matches||n<10)return;function f(t){s=s||t;var k=Math.min(1,(t-s)/520);e.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)});
 })();
 
-/* 조건으로 좁혔을 때 분야마다 열 곳까지만 먼저 보인다 */
-window.bimilCut=function(on){document.querySelectorAll('#all section').forEach(function(s){var b=s.querySelector('.gm'),l=[].slice.call(s.querySelectorAll('.lk'));l.forEach(function(e){e.classList.remove('xc')});var v=on?l.filter(function(e){return!e.hidden}).slice(10):[];
+/* 조건으로 좁혔을 때 분야마다 열 곳(휴대폰은 세 곳)까지만 먼저 보인다 */
+window.bimilCut=function(on){document.querySelectorAll('#all section').forEach(function(s){var b=s.querySelector('.gm'),l=[].slice.call(s.querySelectorAll('.lk'));l.forEach(function(e){e.classList.remove('xc')});var v=on?l.filter(function(e){return!e.hidden}).slice(matchMedia('(max-width:640px)').matches?3:10):[];
 if(!b){b=document.createElement('button');b.type='button';b.className='gm';s.querySelector('.tb').after(b);b.addEventListener('click',function(){s.querySelectorAll('.xc').forEach(function(e){e.classList.remove('xc')});b.hidden=true})}
 b.hidden=!v.length;b.textContent=v.length+'곳 더 보기';v.forEach(function(e){e.classList.add('xc')})})};
 if(document.body.classList.contains('fl'))bimilCut(true);
