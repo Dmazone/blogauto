@@ -2051,7 +2051,9 @@
   "works": [
    "job-search"
   ],
-  "guides": [],
+  "guides": [
+   "credit-bank-degree"
+  ],
   "n": 59,
   "pg": [
    "시도 교육청",
@@ -2150,6 +2152,7 @@
    "parents-care"
   ],
   "guides": [
+   "big-hospital-first-visit",
    "emergency-numbers"
   ],
   "n": 65,
@@ -2843,6 +2846,7 @@
    "holiday-trip"
   ],
   "guides": [
+   "used-car-documents",
    "emergency-numbers"
   ],
   "n": 47,
@@ -3138,6 +3142,7 @@
    "lease"
   ],
   "guides": [
+   "certified-mail-letter",
    "read-property-register"
   ],
   "n": 34,
@@ -3336,7 +3341,9 @@
    "job-search",
    "quit-job"
   ],
-  "guides": [],
+  "guides": [
+   "labor-contract-weekly-pay"
+  ],
   "n": 43,
   "pg": [
    "구인구직",

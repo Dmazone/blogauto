@@ -75,6 +75,11 @@
 
 ## 가이드
 
+- [대학병원 처음 갈 때, 진료의뢰서부터 예약까지](https://bimil.site/guide/big-hospital-first-visit/): 진료의뢰서가 없으면 진료비가 얼마나 달라지는지 계산 예시로 확인. 예약 전화에서 말할 것, 가져갈 서류, 의뢰서가 필요 없는 경우 정리.
+- [중고차 살 때 서류 보는 법과 명의 이전 비용](https://bimil.site/guide/used-car-documents/): 성능점검기록부에서 볼 칸, 사고 이력과 압류 확인, 계약을 되돌릴 수 있는 기한, 취득세 계산 예시와 15일 이전등록까지 순서대로.
+- [근로계약서 확인할 칸과 주휴수당 계산](https://bimil.site/guide/labor-contract-weekly-pay/): 서명 전에 볼 일곱 칸, 2027년 최저임금으로 계산한 근무 시간별 주휴수당 표, 수습 90%가 되는 조건, 돈을 못 받았을 때 순서.
+- [학점은행제로 학위 따는 순서와 기간 계산](https://bimil.site/guide/credit-bank-degree/): 학사 140학점, 전문학사 80학점을 채우는 방법과 1년 42학점 제한. 고졸과 전문대 졸업자의 기간 계산 예시, 광고에서 걸러야 할 말까지.
+- [내용증명 쓰는 법, 예문과 보내는 순서](https://bimil.site/guide/certified-mail-letter/): 빌려준 돈, 보증금, 환불 요청에 쓰는 내용증명. 꼭 넣을 여섯 가지와 예문, 우체국과 인터넷 접수 비교, 보낸 뒤 할 일까지.
 - [사업보고서 읽는 순서](https://bimil.site/guide/read-business-report/): 수백 쪽짜리 사업보고서에서 먼저 볼 다섯 곳과 넘겨도 되는 곳. 매출, 이익, 현금흐름, 주석을 읽는 순서 정리.
 - [AI에게 일 시키는 네 칸](https://bimil.site/guide/ask-ai-four-boxes/): 목적, 읽는 사람, 재료, 결과 모양. 네 칸만 채우면 다시 묻는 횟수가 줄어듦. 고치기 전과 후 예시 포함.
 - [진짜 최저가 계산법](https://bimil.site/guide/real-lowest-price/): 목록 가격이 아니라 결제 금액으로 비교하는 방법. 배송비, 카드 조건, 설치비, 반품비까지 넣은 비교표 양식.
