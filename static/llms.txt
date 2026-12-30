@@ -80,6 +80,11 @@
 - [근로계약서 확인할 칸과 주휴수당 계산](https://bimil.site/guide/labor-contract-weekly-pay/): 서명 전에 볼 일곱 칸, 2027년 최저임금으로 계산한 근무 시간별 주휴수당 표, 수습 90%가 되는 조건, 돈을 못 받았을 때 순서.
 - [학점은행제로 학위 따는 순서와 기간 계산](https://bimil.site/guide/credit-bank-degree/): 학사 140학점, 전문학사 80학점을 채우는 방법과 1년 42학점 제한. 고졸과 전문대 졸업자의 기간 계산 예시, 광고에서 걸러야 할 말까지.
 - [내용증명 쓰는 법, 예문과 보내는 순서](https://bimil.site/guide/certified-mail-letter/): 빌려준 돈, 보증금, 환불 요청에 쓰는 내용증명. 꼭 넣을 여섯 가지와 예문, 우체국과 인터넷 접수 비교, 보낸 뒤 할 일까지.
+- [부모님 장기요양등급 신청, 방문조사 준비까지](https://bimil.site/guide/long-term-care-grade/): 신청할 수 있는 사람, 의사소견서 순서, 방문조사 날 말해야 할 것, 등급별 한 달 한도액과 본인부담 계산, 결과가 다를 때 할 일.
+- [사업자등록할 때 간이과세와 일반과세 고르기](https://bimil.site/guide/simplified-or-general-tax/): 연 매출 1억 400만 원과 4,800만 원, 두 기준선의 뜻. 음식점 예시로 비교한 부가세 계산, 인테리어 비용이 클 때 주의할 점.
+- [대형 폐기물 버리는 법, 무료로 되는 것부터](https://bimil.site/guide/bulky-waste-disposal/): 가구는 구청에 신고, 가전은 무상 방문수거. 품목별로 어디에 신청하는지 표로 정리하고, 이사 날짜에 맞춘 일정과 수거를 거절당하는 경우까지.
+- [아포스티유 받는 법, 서류별 발급 순서](https://bimil.site/guide/apostille-guide/): 해외 취업, 유학, 결혼에 필요한 아포스티유. 온라인에서 무료로 되는 서류와 공증이 먼저인 서류를 나누고, 번역은 언제 하는지까지.
+- [가전 고장, 교환과 환불을 요구할 수 있는 때](https://bimil.site/guide/appliance-repair-refund/): 산 지 10일, 1개월, 1년에 따라 달라지는 보상 기준. 부품이 없다고 할 때 받을 금액 계산, 수리와 교체를 가르는 기준, 서비스센터에 말하는 법.
 - [사업보고서 읽는 순서](https://bimil.site/guide/read-business-report/): 수백 쪽짜리 사업보고서에서 먼저 볼 다섯 곳과 넘겨도 되는 곳. 매출, 이익, 현금흐름, 주석을 읽는 순서 정리.
 - [AI에게 일 시키는 네 칸](https://bimil.site/guide/ask-ai-four-boxes/): 목적, 읽는 사람, 재료, 결과 모양. 네 칸만 채우면 다시 묻는 횟수가 줄어듦. 고치기 전과 후 예시 포함.
 - [진짜 최저가 계산법](https://bimil.site/guide/real-lowest-price/): 목록 가격이 아니라 결제 금액으로 비교하는 방법. 배송비, 카드 조건, 설치비, 반품비까지 넣은 비교표 양식.

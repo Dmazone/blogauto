@@ -337,3 +337,4 @@ button,a,summary,label{-webkit-tap-highlight-color:transparent;touch-action:mani
 @media (min-width:1000px){.prose>h1:has(+.by){margin-bottom:12px}.prose>.by{grid-column:1/-1;margin-bottom:26px}}
 .prose td>a:only-child{display:inline-block;padding:10px 0}
 .prose>h2+blockquote{padding:16px 22px;border:1px solid var(--ln)}.cat .num{white-space:nowrap}@media (min-width:1000px){.prose>h2+blockquote{margin-top:56px}}
+/*표*/.prose th,.prose td{overflow-wrap:break-word;word-break:keep-all}@media (max-width:499px){.prose td:first-child{width:6.5em}.prose th,.prose td{padding:10px 9px;font-size:15px;word-break:normal}}

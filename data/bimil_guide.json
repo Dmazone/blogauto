@@ -1748,6 +1748,7 @@
    "lost-pet"
   ],
   "guides": [
+   "bulky-waste-disposal",
    "where-to-get-documents"
   ],
   "n": 235,
@@ -3043,6 +3044,7 @@
    "birth-care"
   ],
   "guides": [
+   "long-term-care-grade",
    "emergency-numbers"
   ],
   "n": 32,
@@ -3243,7 +3245,9 @@
    "open-shop",
    "freelancer-tax"
   ],
-  "guides": [],
+  "guides": [
+   "simplified-or-general-tax"
+  ],
   "n": 46,
   "pg": [
    "창업·지원 사업",
@@ -3740,6 +3744,7 @@
    "renew-passport"
   ],
   "guides": [
+   "apostille-guide",
    "flight-ticket-rules"
   ],
   "n": 51,
@@ -3936,6 +3941,7 @@
    "moving"
   ],
   "guides": [
+   "appliance-repair-refund",
    "real-lowest-price"
   ],
   "n": 49,
