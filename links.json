@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:00+09:00",
+ "checked": "2026-12-30T12:03+09:00",
  "links": [
   {
    "name": "한국거래소 KRX",
@@ -42,10 +42,8 @@
   {
    "name": "금융투자협회",
    "url": "https://www.kofia.or.kr",
-   "code": 200,
-   "title": "금융투자협회",
-   "kind": "ok",
-   "why": "",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -84,9 +82,9 @@
    "url": "https://www.samsungpop.com",
    "code": 410,
    "title": "410 Gone",
-   "kind": "dead",
-   "why": "페이지 없음(410)",
-   "to": "",
+   "kind": "blocked",
+   "why": "첫 화면이 닫혀 있음(410). 점검일 수 있음: 410 Gone",
+   "shut_since": "2026-12-30",
    "since": "2026-12-30",
    "days": 1
   },
@@ -331,10 +329,8 @@
   {
    "name": "11번가",
    "url": "https://www.11st.co.kr",
-   "code": 502,
-   "title": "11st.co.kr | 502: Bad gateway",
    "kind": "blocked",
-   "why": "상대 서버 오류(502)",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -731,8 +727,10 @@
   {
    "name": "KB국민은행",
    "url": "https://www.kbstar.com",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "KB국민은행",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1037,8 +1035,10 @@
   {
    "name": "KT",
    "url": "https://www.kt.com",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "KT | 대한민국 대표 통신기업 | 인터넷·TV·스마트폰 공식 채널 안내 | kt.com",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1095,10 +1095,8 @@
   {
    "name": "이동전화 단말기 자급제",
    "url": "https://www.imei.kr",
-   "code": 200,
-   "title": "이동전화 단말기 자급제",
-   "kind": "ok",
-   "why": "",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1443,7 +1441,7 @@
    "name": "예방접종도우미",
    "url": "https://nip.kdca.go.kr",
    "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "why": "보안 연결 실패: UNSAFE_LEGACY_RENEGOTIATION_DISABLED",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1490,10 +1488,8 @@
   {
    "name": "대한법률구조공단",
    "url": "https://www.klac.or.kr",
-   "code": 200,
-   "title": "대한법률구조공단",
-   "kind": "ok",
-   "why": "",
+   "kind": "blocked",
+   "why": "응답 없음(시간 초과)",
    "since": "2026-12-30",
    "days": 1
   },
@@ -1576,8 +1572,10 @@
   {
    "name": "사람인",
    "url": "https://www.saramin.co.kr",
-   "kind": "blocked",
-   "why": "응답 없음(시간 초과)",
+   "code": 200,
+   "title": "나에게 딱 맞는 커리어만 매치, 사람인! | 취업, 채용, 커리어 매칭 플랫폼",
+   "kind": "ok",
+   "why": "",
    "since": "2026-12-30",
    "days": 1
   },
