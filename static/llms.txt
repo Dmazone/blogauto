@@ -180,7 +180,7 @@
 - [Poe](https://poe.com): 여러 AI 모델을 한 곳에서 쓰는 서비스
 - [라이너](https://liner.com): 출처를 함께 보여 주는 검색 AI
 - [업스테이지](https://www.upstage.ai): 문서 인식과 한국어 모델을 만드는 국내 AI 회사
-- [NotebookLM](https://notebooklm.google.com): 올린 자료 안에서만 답하는 구글 노트
+- [Gemini Notebook](https://notebook.google.com/): 올린 자료 안에서만 답하는 구글 노트, 옛 NotebookLM
 - [Google 번역](https://translate.google.com): 문장, 문서, 사이트 번역
 - [Grammarly](https://www.grammarly.com): 영어 문법과 문장 교정
 - [QuillBot](https://quillbot.com): 영어 문장 바꿔 쓰기와 요약
@@ -234,7 +234,7 @@
 - [에누리 가격비교](https://www.enuri.com): 가전·생활용품 가격을 비교하고 최저가를 찾는 가격비교 사이트
 - [당근](https://www.daangn.com): 동네 기반 중고거래와 지역 생활 정보를 나누는 플랫폼
 - [번개장터](https://m.bunjang.co.kr): 패션·전자기기 중고거래에 특화된 중고 플랫폼
-- [더현대Hi](https://www.thehyundai.com): 현대백화점 온라인몰, 옛 더현대닷컴
+- [더현대Hi](https://hi.thehyundai.com/): 현대백화점 온라인몰, 옛 더현대닷컴
 - [현대Hmall](https://www.hmall.com): 현대홈쇼핑 온라인몰
 - [GS SHOP](https://www.gsshop.com): GS샵 홈쇼핑과 온라인몰
 - [CJ온스타일](https://www.cjonstyle.com): CJ 홈쇼핑과 라이브 쇼핑
@@ -329,7 +329,7 @@
 - [Visit Japan Web](https://www.vjw.digital.go.jp): 일본 입국 심사와 세관 신고
 - [일본정부관광국](https://www.japan.travel/ko/kr/): 일본 지역별 여행 정보
 - [싱가포르관광청](https://www.visitsingapore.com/ko_kr/): 싱가포르 여행 정보
-- [홍콩관광청](https://www.discoverhongkong.com/kr/): 홍콩 여행 정보
+- [홍콩관광청](https://www.discoverhongkong.com/kr/index.html): 홍콩 여행 정보
 - [스위스관광청](https://www.myswitzerland.com/ko/): 스위스 여행 정보
 - [IATA](https://www.iata.org): 항공 수하물 기준과 공항 코드
 
@@ -449,7 +449,7 @@
 - [은행연합회 소비자포털](https://portal.kfb.or.kr): 은행별 금리와 수수료 공시
 - [서민금융진흥원](https://www.kinfa.or.kr): 햇살론 등 서민 대출 안내
 - [신용회복위원회](https://www.ccrs.or.kr): 빚 조정과 신용 상담
-- [한국주택금융공사](https://www.hf.go.kr): 보금자리론과 주택연금
+- [한국주택금융공사](https://bank.hf.go.kr/): 보금자리론과 주택연금 신청·조회
 - [신용보증기금](https://www.kodit.or.kr/): 중소기업 대출 보증
 - [올크레딧](https://www.allcredit.co.kr): KCB 신용 점수 조회
 
@@ -538,7 +538,7 @@
 - [이야기모바일](https://www.eyagi.co.kr): 큰사람커넥트 알뜰폰
 - [삼성전자서비스](https://www.samsungsvc.co.kr): 수리 예약과 서비스센터 찾기
 - [Apple 지원](https://support.apple.com/ko-kr): iPhone 수리와 문제 해결
-- [모토로라 코리아](https://www.motorola.com/kr/ko/): 모토로라 휴대폰 제품 안내
+- [모토로라 코리아](https://www.motorola.com/kr/ko/homepage): 모토로라 휴대폰 제품 안내
 - [Nothing](https://kr.nothing.tech): 낫싱 폰과 이어폰 공식 매장
 - [소니 스토어](https://store.sony.co.kr): 엑스페리아와 이어폰 공식 매장
 - [ASUS 코리아](https://www.asus.com/kr/): 로그폰과 노트북 제품 안내
@@ -666,7 +666,7 @@
 - [CNN](https://www.cnn.com): 미국 뉴스 채널
 - [The Guardian](https://www.theguardian.com): 영국 일간지, 기사 무료 공개
 - [NPR](https://www.npr.org): 미국 공영 라디오 뉴스
-- [DW](https://www.dw.com/en/): 독일 국제 공영방송
+- [DW](https://www.dw.com/en/top-stories/s-9097): 독일 국제 공영방송, 영어 뉴스
 - [Nikkei Asia](https://asia.nikkei.com): 일본 경제신문의 아시아 뉴스
 - [빅카인즈](https://www.bigkinds.or.kr): 신문과 방송 기사 통합 검색, 분석
 - [한국언론진흥재단](https://www.kpf.or.kr): 언론 통계와 뉴스 교육

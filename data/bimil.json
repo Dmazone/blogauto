@@ -172,7 +172,7 @@
     "Poe",
     "라이너",
     "업스테이지",
-    "NotebookLM",
+    "Gemini Notebook",
     "Google 번역",
     "Grammarly",
     "QuillBot",
@@ -234,7 +234,7 @@
       "Notion AI",
       "DeepL 번역",
       "Gamma",
-      "NotebookLM",
+      "Gemini Notebook",
       "Google 번역",
       "Grammarly",
       "QuillBot",
@@ -9750,9 +9750,9 @@
    ]
   },
   {
-   "name": "NotebookLM",
-   "url": "https://notebooklm.google.com",
-   "description": "올린 자료 안에서만 답하는 구글 노트",
+   "name": "Gemini Notebook",
+   "url": "https://notebook.google.com/",
+   "description": "올린 자료 안에서만 답하는 구글 노트, 옛 NotebookLM",
    "recommend": "",
    "badges": [
     "O",
@@ -9761,7 +9761,10 @@
    ],
    "check": "A",
    "alias": [
+    "NotebookLM",
+    "노트북LM",
     "노트북엘엠",
+    "제미나이노트북",
     "요약"
    ],
    "categories": [
@@ -10420,7 +10423,7 @@
   },
   {
    "name": "더현대Hi",
-   "url": "https://www.thehyundai.com",
+   "url": "https://hi.thehyundai.com/",
    "description": "현대백화점 온라인몰, 옛 더현대닷컴",
    "recommend": "",
    "badges": [
@@ -11859,7 +11862,7 @@
   },
   {
    "name": "홍콩관광청",
-   "url": "https://www.discoverhongkong.com/kr/",
+   "url": "https://www.discoverhongkong.com/kr/index.html",
    "description": "홍콩 여행 정보",
    "recommend": "",
    "badges": [
@@ -13394,8 +13397,8 @@
   },
   {
    "name": "한국주택금융공사",
-   "url": "https://www.hf.go.kr",
-   "description": "보금자리론과 주택연금",
+   "url": "https://bank.hf.go.kr/",
+   "description": "보금자리론과 주택연금 신청·조회",
    "recommend": "",
    "badges": [
     "O",
@@ -14330,7 +14333,7 @@
   },
   {
    "name": "모토로라 코리아",
-   "url": "https://www.motorola.com/kr/ko/",
+   "url": "https://www.motorola.com/kr/ko/homepage",
    "description": "모토로라 휴대폰 제품 안내",
    "recommend": "",
    "badges": [
@@ -16020,8 +16023,8 @@
   },
   {
    "name": "DW",
-   "url": "https://www.dw.com/en/",
-   "description": "독일 국제 공영방송",
+   "url": "https://www.dw.com/en/top-stories/s-9097",
+   "description": "독일 국제 공영방송, 영어 뉴스",
    "recommend": "",
    "badges": [
     "O",

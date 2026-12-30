@@ -62,7 +62,9 @@ var KW='bimil.work',FEE={F:'무료',G:'이용 무료',P:'일부 유료',C:'유�
 function code(l,m){for(var i=0;i<l.b.length;i++)if(m[l.b[i]])return l.b[i];return''}
 function h(t,a,k){var e=document.createElement(t);Object.keys(a||{}).forEach(function(n){if(n==='c')e.className=a[n];else if(n==='x')e.textContent=a[n];else if(n==='on')e.addEventListener('click',a[n]);else if(a[n]!=null)e.setAttribute(n,a[n])});(k||[]).forEach(function(c){if(c)e.append(c)});return e}
 /* 저장값은 지금 목록에 있는 주소만 받아들인다 */
-function load(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.filter(function(u,i){return typeof u==='string'&&Object.prototype.hasOwnProperty.call(byU,u)&&a.indexOf(u)===i}).slice(0,60):[]}catch(e){return[]}}
+/* 주소가 바뀐 링크의 저장값은 새 주소로 잇는다 */
+var MV={'https://notebooklm.google.com':'https://notebook.google.com/','https://www.thehyundai.com':'https://hi.thehyundai.com/','https://www.discoverhongkong.com/kr/':'https://www.discoverhongkong.com/kr/index.html','https://www.hf.go.kr':'https://bank.hf.go.kr/','https://www.motorola.com/kr/ko/':'https://www.motorola.com/kr/ko/homepage','https://www.dw.com/en/':'https://www.dw.com/en/top-stories/s-9097'};
+function load(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(function(u){return MV[u]||u}).filter(function(u,i){return typeof u==='string'&&Object.prototype.hasOwnProperty.call(byU,u)&&a.indexOf(u)===i}).slice(0,60):[]}catch(e){return[]}}
 function save(k,a){try{localStorage.setItem(k,JSON.stringify(a));return true}catch(e){can=false;return false}}
 var fav=load(KF),rec=load(KR).slice(0,8);
 function pass(l){return(!F.O||l.b.indexOf('O')>=0)&&(!F.F||l.b.indexOf('F')>=0||l.b.indexOf('G')>=0)&&(!F.N||l.b.indexOf('N')>=0)}
