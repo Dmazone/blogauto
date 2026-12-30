@@ -324,6 +324,51 @@
 - [한국장학재단](https://www.kosaf.go.kr): 국가장학금과 학자금 대출을 신청하는 공식 사이트
 - [소상공인시장진흥공단](https://www.semas.or.kr): 소상공인 정책자금과 지원사업을 안내하는 공단 공식 사이트
 - [K-Startup 창업지원포털](https://www.k-startup.go.kr): 정부 창업 지원사업 공고와 신청을 모아 보는 공식 포털
+- [국민신문고](https://www.epeople.go.kr): 민원과 제안을 온라인으로 접수
+- [안전신문고](https://www.safetyreport.go.kr): 불법 주정차와 생활 위험 신고
+- [전자가족관계등록시스템](https://efamily.scourt.go.kr): 가족관계증명서와 혼인관계증명서 발급
+- [정부민원안내 110](https://www.110.go.kr): 어느 기관에 물을지 모를 때 상담
+- [정보공개포털](https://www.open.go.kr): 공공기관 문서 공개 청구
+- [인터넷우체국](https://www.epost.go.kr): 우편번호, 등기 조회, 내용증명
+- [한국도로교통공단 안전운전](https://www.safedriving.or.kr): 운전면허 갱신과 시험 접수
+- [자동차365](https://www.car365.go.kr): 자동차 이력과 등록 정보 조회
+- [국세청](https://www.nts.go.kr): 세금 신고 안내와 서식
+- [서울시 이택스](https://etax.seoul.go.kr): 서울시 지방세 조회와 납부
+- [조세심판원](https://www.tt.go.kr): 억울한 세금 불복 청구
+- [한국조세재정연구원](https://www.kipf.re.kr): 세금과 재정 연구 보고서
+- [온통청년](https://www.youthcenter.go.kr): 청년 정책 통합 검색
+- [근로복지공단](https://www.comwel.or.kr): 산재보험과 퇴직연금, 근로자 대출
+- [4대사회보험 정보연계센터](https://www.4insure.or.kr): 4대 보험 가입 내역과 신고
+- [기업마당](https://www.bizinfo.go.kr): 중소기업 지원 사업 공고 모음
+- [한국산업인력공단](https://www.hrdkorea.or.kr): 국가자격과 직업 훈련 기관
+- [대한민국 정책브리핑](https://www.korea.kr): 정부 부처 보도자료 모음
+- [행정안전부](https://www.mois.go.kr): 주민등록과 지방행정, 재난 안전
+- [보건복지부](https://www.mohw.go.kr): 복지와 보건 정책
+- [고용노동부](https://www.moel.go.kr): 임금, 근로시간, 퇴직금 안내와 진정
+- [교육부](https://www.moe.go.kr): 학교와 입시 정책
+- [외교부](https://www.mofa.go.kr): 영사와 외교 정책
+- [법무부](https://www.moj.go.kr): 출입국과 교정, 법무 정책
+- [과학기술정보통신부](https://www.msit.go.kr): 통신과 과학기술 정책
+- [중소벤처기업부](https://www.mss.go.kr): 소상공인과 벤처 정책
+- [문화체육관광부](https://www.mcst.go.kr): 문화, 관광, 저작권 정책
+- [농림축산식품부](https://www.mafra.go.kr): 농업과 식품 정책
+- [국방부](https://www.mnd.go.kr): 국방 정책과 장병 복지
+- [국가법령정보센터](https://www.law.go.kr): 법령과 판례, 조례 원문
+- [대한민국 법원](https://www.scourt.go.kr): 사건 검색과 판결 안내
+- [헌법재판소](https://www.ccourt.go.kr): 헌법소원 안내와 결정문
+- [국민권익위원회](https://www.acrc.go.kr): 고충 민원과 부패 신고
+- [국가인권위원회](https://www.humanrights.go.kr): 인권 침해와 차별 진정
+- [온라인 행정심판](https://www.simpan.go.kr): 행정 처분에 이의 신청
+- [국회 의안정보시스템](https://likms.assembly.go.kr/bill/): 법안 내용과 처리 상태
+- [열린국회정보](https://open.assembly.go.kr): 의원 활동과 표결 자료
+- [중앙선거관리위원회](https://www.nec.go.kr): 선거 일정과 투표소 안내
+- [감사원](https://www.bai.go.kr): 감사 결과와 감사 제보
+- [공공데이터포털](https://www.data.go.kr): 공공기관 데이터와 API 개방
+- [국가기록원](https://www.archives.go.kr): 옛 문서와 사진 기록 열람
+- [서울특별시](https://www.seoul.go.kr): 서울시 정책과 민원 안내
+- [서울 열린데이터광장](https://data.seoul.go.kr): 서울시 공공 데이터 개방
+- [경기도](https://www.gg.go.kr): 경기도 정책과 민원 안내
+- [부산광역시](https://www.busan.go.kr): 부산시 정책과 민원 안내
 
 ## 금융·은행·카드 사이트
 
@@ -342,6 +387,45 @@
 - [신한카드](https://www.shinhancard.com): 카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 신한카드 공식 홈페이지
 - [삼성카드](https://www.samsungcard.com): 카드 신청·혜택·이용내역 조회와 금융 서비스를 제공하는 삼성카드 공식 홈페이지
 - [현대카드](https://www.hyundaicard.com): 카드 신청·혜택·이용내역 조회와 결제 서비스를 제공하는 현대카드 공식 홈페이지
+- [SC제일은행](https://www.standardchartered.co.kr): 예금과 대출, 외환 은행
+- [KDB산업은행](https://www.kdb.co.kr): 기업 금융 중심 국책은행
+- [한국수출입은행](https://www.koreaexim.go.kr): 수출 금융과 환율 정보 국책은행
+- [iM뱅크](https://www.imbank.co.kr): 대구에서 출발한 시중은행
+- [BNK부산은행](https://www.busanbank.co.kr): 부산 기반 은행
+- [BNK경남은행](https://www.knbank.co.kr): 경남과 울산 기반 은행
+- [광주은행](https://www.kjbank.com): 광주와 전남 기반 은행
+- [전북은행](https://www.jbbank.co.kr): 전북 기반 은행
+- [Sh수협은행](https://www.suhyup-bank.com): 수협이 세운 은행
+- [우체국예금보험](https://www.epostbank.go.kr): 국가가 운영하는 예금과 보험
+- [MG새마을금고](https://www.kfcc.co.kr): 지역 금고 찾기와 금리 조회
+- [신협](https://www.cu.co.kr): 지역 조합 찾기와 금리 조회
+- [저축은행중앙회](https://www.fsb.or.kr): 저축은행 예금 금리 비교
+- [KB국민카드](https://card.kbcard.com): 국민카드 신청과 이용 내역
+- [롯데카드](https://www.lottecard.co.kr): 롯데카드 신청과 이용 내역
+- [하나카드](https://www.hanacard.co.kr): 하나카드 신청과 이용 내역
+- [BC카드](https://www.bccard.com): 비씨카드 이용 내역과 가맹점
+- [카카오페이](https://www.kakaopay.com): 송금과 결제, 청구서 납부
+- [토스](https://toss.im): 송금과 금융 상품 비교 앱
+- [카드포인트 통합조회](https://www.cardpoint.or.kr): 모든 카드 포인트를 한 번에 현금화
+- [여신금융협회](https://www.crefia.or.kr): 카드와 할부 수수료 공시
+- [보험다모아](https://www.e-insmarket.or.kr): 자동차보험과 실손보험 비교
+- [내보험찾아줌](https://cont.insure.or.kr): 가입한 보험과 숨은 보험금 조회
+- [생명보험협회](https://www.klia.or.kr): 생명보험 상품 비교 공시
+- [손해보험협회](https://www.knia.or.kr): 손해보험 비교와 과실 비율
+- [교보생명](https://www.kyobo.com): 생명보험 계약 조회와 청구
+- [한화생명](https://www.hanwhalife.com): 생명보험 계약 조회와 청구
+- [삼성화재](https://www.samsungfire.com): 자동차보험과 화재보험
+- [DB손해보험](https://www.idbins.com): 자동차보험과 운전자보험
+- [금융감독원](https://www.fss.or.kr): 금융 분쟁 조정과 불법 금융 신고
+- [금융위원회](https://www.fsc.go.kr): 금융 정책과 제도 발표
+- [예금보험공사](https://www.kdic.or.kr): 예금자 보호와 잘못 보낸 돈 반환
+- [금융상품한눈에](https://finlife.fss.or.kr): 예금, 적금, 대출 금리 비교
+- [은행연합회 소비자포털](https://portal.kfb.or.kr): 은행별 금리와 수수료 공시
+- [서민금융진흥원](https://www.kinfa.or.kr): 햇살론 등 서민 대출 안내
+- [신용회복위원회](https://www.ccrs.or.kr): 빚 조정과 신용 상담
+- [한국주택금융공사](https://www.hf.go.kr): 보금자리론과 주택연금
+- [신용보증기금](https://www.kodit.or.kr/): 중소기업 대출 보증
+- [올크레딧](https://www.allcredit.co.kr): KCB 신용 점수 조회
 
 ## 부동산 사이트
 
@@ -362,6 +446,44 @@
 - [부동산공시가격 알리미](https://www.realtyprice.kr): 공동주택, 단독주택, 토지의 공시가격을 조회하는 국토교통부 서비스
 - [서울부동산정보광장](https://land.seoul.go.kr): 서울 부동산 실거래·공시가격·토지 정보를 조회하는 서울시 공식 포털
 - [정부24](https://www.gov.kr): 주민등록등본 등 각종 민원 서류를 온라인으로 발급받는 정부 포털
+- [피터팬의 좋은방 구하기](https://www.peterpanz.com): 직거래 방과 집 매물
+- [네모](https://www.nemoapp.kr): 상가와 사무실 매물
+- [밸류맵](https://www.valueupmap.com): 토지와 건물 실거래 지도
+- [디스코](https://www.disco.re): 토지와 상업용 건물 정보
+- [부동산플래닛](https://www.bdsplanet.com): 건물 노후도와 실거래 지도
+- [한국토지주택공사 LH](https://www.lh.or.kr): 공공 분양과 임대 주택 기관
+- [마이홈포털](https://www.myhome.go.kr): 주거 복지와 공공임대 통합 안내
+- [서울주택도시개발공사 SH](https://www.i-sh.co.kr): 서울 공공 분양과 임대
+- [경기주택도시공사 GH](https://www.gh.or.kr): 경기 공공 분양과 임대
+- [인천도시공사 iH](https://www.ih.co.kr): 인천 공공 분양과 임대
+- [부산도시공사](https://www.bmc.busan.kr): 부산 공공 분양과 임대
+- [서울주거포털](https://housing.seoul.go.kr): 서울 주거 지원과 상담
+- [청년안심주택](https://soco.seoul.go.kr/youth/main/main.do): 서울 청년 임대 주택 모집 공고
+- [토지이음](https://www.eum.go.kr): 토지 이용 규제와 도시 계획 열람
+- [세움터](https://www.eais.go.kr): 건축물대장 발급과 건축 민원
+- [건축HUB](https://www.hub.go.kr): 건축물 정보와 통계 통합 조회
+- [브이월드](https://www.vworld.kr): 국가 공간정보 3D 지도
+- [K-Geo플랫폼](https://kgeop.go.kr): 내 토지 찾기와 공간정보
+- [국토정보플랫폼](https://map.ngii.go.kr): 옛 지도와 항공사진 무료 제공
+- [공동주택관리정보시스템 K-apt](https://www.k-apt.go.kr): 아파트 관리비 비교
+- [대법원 경매정보](https://www.courtauction.go.kr): 법원 경매 물건 검색
+- [부동산 전자계약시스템](https://irts.molit.go.kr): 종이 없이 쓰는 매매와 전월세 계약
+- [부동산거래관리시스템](https://rtms.molit.go.kr): 실거래 신고와 전월세 신고
+- [렌트홈](https://www.renthome.go.kr): 등록 임대주택 찾기와 임대사업자 등록
+- [주택도시기금](https://nhuf.molit.go.kr): 버팀목과 디딤돌 대출 안내
+- [SGI서울보증](https://www.sgic.co.kr): 전세금 보장 보험
+- [한국공인중개사협회](https://www.kar.or.kr): 중개사 단체와 매물 플랫폼
+- [한국감정평가사협회](https://www.kapanet.or.kr): 감정평가사와 법인 찾기
+- [국토교통부](https://www.molit.go.kr): 주택과 교통 정책 발표
+- [부동산통계정보 R-ONE](https://www.reb.or.kr/r-one/): 주택 가격과 전월세 통계
+- [국토연구원](https://www.krihs.re.kr): 부동산 시장 연구 보고서
+- [주택산업연구원](https://www.khi.re.kr): 주택 경기 전망 보고서
+- [한국국토정보공사 LX](https://www.lx.or.kr): 지적 측량 신청
+- [정비사업 정보몽땅](https://cleanup.seoul.go.kr): 서울 재개발과 재건축 조합 정보
+- [서울도시공간포털](https://urban.seoul.go.kr): 서울 도시 계획 열람
+- [대한건설협회](https://www.cak.or.kr): 건설사 단체와 공사 실적
+- [대한건축사협회](https://www.kira.or.kr): 건축사 찾기와 설계 안내
+- [국토안전관리원](https://www.kalis.or.kr): 건물과 시설물 안전 점검 기관
 
 ## 핸드폰·전자기기 사이트
 

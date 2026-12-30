@@ -598,7 +598,144 @@
     "국토교통부 실거래가 공개시스템",
     "한국장학재단",
     "소상공인시장진흥공단",
-    "K-Startup 창업지원포털"
+    "K-Startup 창업지원포털",
+    "국민신문고",
+    "안전신문고",
+    "전자가족관계등록시스템",
+    "정부민원안내 110",
+    "정보공개포털",
+    "인터넷우체국",
+    "한국도로교통공단 안전운전",
+    "자동차365",
+    "국세청",
+    "서울시 이택스",
+    "조세심판원",
+    "한국조세재정연구원",
+    "온통청년",
+    "근로복지공단",
+    "4대사회보험 정보연계센터",
+    "기업마당",
+    "한국산업인력공단",
+    "대한민국 정책브리핑",
+    "행정안전부",
+    "보건복지부",
+    "고용노동부",
+    "교육부",
+    "외교부",
+    "법무부",
+    "과학기술정보통신부",
+    "중소벤처기업부",
+    "문화체육관광부",
+    "농림축산식품부",
+    "국방부",
+    "국가법령정보센터",
+    "대한민국 법원",
+    "헌법재판소",
+    "국민권익위원회",
+    "국가인권위원회",
+    "온라인 행정심판",
+    "국회 의안정보시스템",
+    "열린국회정보",
+    "중앙선거관리위원회",
+    "감사원",
+    "공공데이터포털",
+    "국가기록원",
+    "서울특별시",
+    "서울 열린데이터광장",
+    "경기도",
+    "부산광역시"
+   ],
+   "pages": [
+    {
+     "t": "민원·서류",
+     "links": [
+      "정부24",
+      "대법원 전자소송",
+      "인터넷등기소",
+      "병무청",
+      "국민신문고",
+      "안전신문고",
+      "전자가족관계등록시스템",
+      "정부민원안내 110",
+      "정보공개포털",
+      "인터넷우체국",
+      "한국도로교통공단 안전운전",
+      "자동차365"
+     ]
+    },
+    {
+     "t": "세금",
+     "links": [
+      "홈택스",
+      "위택스",
+      "경찰청 교통민원24 이파인",
+      "국세청",
+      "서울시 이택스",
+      "조세심판원",
+      "한국조세재정연구원"
+     ]
+    },
+    {
+     "t": "복지·일자리·창업",
+     "links": [
+      "국민건강보험공단",
+      "국민연금공단",
+      "고용24",
+      "복지로",
+      "한국장학재단",
+      "소상공인시장진흥공단",
+      "K-Startup 창업지원포털",
+      "온통청년",
+      "근로복지공단",
+      "4대사회보험 정보연계센터",
+      "기업마당",
+      "한국산업인력공단"
+     ]
+    },
+    {
+     "t": "중앙부처",
+     "links": [
+      "대한민국 정책브리핑",
+      "행정안전부",
+      "보건복지부",
+      "고용노동부",
+      "교육부",
+      "외교부",
+      "법무부",
+      "과학기술정보통신부",
+      "중소벤처기업부",
+      "문화체육관광부",
+      "농림축산식품부",
+      "국방부"
+     ]
+    },
+    {
+     "t": "법·권리·국회",
+     "links": [
+      "국가법령정보센터",
+      "대한민국 법원",
+      "헌법재판소",
+      "국민권익위원회",
+      "국가인권위원회",
+      "온라인 행정심판",
+      "국회 의안정보시스템",
+      "열린국회정보",
+      "중앙선거관리위원회",
+      "감사원"
+     ]
+    },
+    {
+     "t": "자료·지자체",
+     "links": [
+      "공공데이터포털",
+      "국가기록원",
+      "서울특별시",
+      "국토교통부 실거래가 공개시스템",
+      "서울 열린데이터광장",
+      "경기도",
+      "부산광역시"
+     ]
+    }
    ]
   },
   {
@@ -619,7 +756,127 @@
     "홈택스",
     "신한카드",
     "삼성카드",
-    "현대카드"
+    "현대카드",
+    "SC제일은행",
+    "KDB산업은행",
+    "한국수출입은행",
+    "iM뱅크",
+    "BNK부산은행",
+    "BNK경남은행",
+    "광주은행",
+    "전북은행",
+    "Sh수협은행",
+    "우체국예금보험",
+    "MG새마을금고",
+    "신협",
+    "저축은행중앙회",
+    "KB국민카드",
+    "롯데카드",
+    "하나카드",
+    "BC카드",
+    "카카오페이",
+    "토스",
+    "카드포인트 통합조회",
+    "여신금융협회",
+    "보험다모아",
+    "내보험찾아줌",
+    "생명보험협회",
+    "손해보험협회",
+    "교보생명",
+    "한화생명",
+    "삼성화재",
+    "DB손해보험",
+    "금융감독원",
+    "금융위원회",
+    "예금보험공사",
+    "금융상품한눈에",
+    "은행연합회 소비자포털",
+    "서민금융진흥원",
+    "신용회복위원회",
+    "한국주택금융공사",
+    "신용보증기금",
+    "올크레딧"
+   ],
+   "pages": [
+    {
+     "t": "시중·인터넷은행",
+     "links": [
+      "KB국민은행",
+      "신한은행",
+      "하나은행",
+      "우리은행",
+      "NH농협은행",
+      "IBK기업은행",
+      "카카오뱅크",
+      "토스뱅크",
+      "케이뱅크",
+      "SC제일은행",
+      "KDB산업은행",
+      "한국수출입은행"
+     ]
+    },
+    {
+     "t": "지방·상호금융",
+     "links": [
+      "iM뱅크",
+      "BNK부산은행",
+      "BNK경남은행",
+      "광주은행",
+      "전북은행",
+      "Sh수협은행",
+      "우체국예금보험",
+      "MG새마을금고",
+      "신협",
+      "저축은행중앙회"
+     ]
+    },
+    {
+     "t": "카드·간편결제",
+     "links": [
+      "신한카드",
+      "삼성카드",
+      "현대카드",
+      "KB국민카드",
+      "롯데카드",
+      "하나카드",
+      "BC카드",
+      "카카오페이",
+      "토스",
+      "카드포인트 통합조회",
+      "여신금융협회"
+     ]
+    },
+    {
+     "t": "보험·연금",
+     "links": [
+      "보험다모아",
+      "내보험찾아줌",
+      "생명보험협회",
+      "손해보험협회",
+      "교보생명",
+      "한화생명",
+      "삼성화재",
+      "DB손해보험"
+     ]
+    },
+    {
+     "t": "조회·보호·대출",
+     "links": [
+      "금융결제원 계좌정보통합관리서비스",
+      "금융감독원 금융소비자 정보포털 파인",
+      "홈택스",
+      "금융감독원",
+      "금융위원회",
+      "예금보험공사",
+      "금융상품한눈에",
+      "은행연합회 소비자포털",
+      "서민금융진흥원",
+      "신용회복위원회",
+      "한국주택금융공사",
+      "신용보증기금",
+      "올크레딧"
+     ]
+    }
    ]
   },
   {
@@ -642,7 +899,127 @@
     "주택도시보증공사 HUG",
     "부동산공시가격 알리미",
     "서울부동산정보광장",
-    "정부24"
+    "정부24",
+    "피터팬의 좋은방 구하기",
+    "네모",
+    "밸류맵",
+    "디스코",
+    "부동산플래닛",
+    "한국토지주택공사 LH",
+    "마이홈포털",
+    "서울주택도시개발공사 SH",
+    "경기주택도시공사 GH",
+    "인천도시공사 iH",
+    "부산도시공사",
+    "서울주거포털",
+    "청년안심주택",
+    "토지이음",
+    "세움터",
+    "건축HUB",
+    "브이월드",
+    "K-Geo플랫폼",
+    "국토정보플랫폼",
+    "공동주택관리정보시스템 K-apt",
+    "대법원 경매정보",
+    "부동산 전자계약시스템",
+    "부동산거래관리시스템",
+    "렌트홈",
+    "주택도시기금",
+    "SGI서울보증",
+    "한국공인중개사협회",
+    "한국감정평가사협회",
+    "국토교통부",
+    "부동산통계정보 R-ONE",
+    "국토연구원",
+    "주택산업연구원",
+    "한국국토정보공사 LX",
+    "정비사업 정보몽땅",
+    "서울도시공간포털",
+    "대한건설협회",
+    "대한건축사협회",
+    "국토안전관리원"
+   ],
+   "pages": [
+    {
+     "t": "시세·매물",
+     "links": [
+      "네이버 부동산",
+      "직방",
+      "다방",
+      "호갱노노",
+      "KB부동산",
+      "부동산114",
+      "아실",
+      "피터팬의 좋은방 구하기",
+      "네모",
+      "밸류맵",
+      "디스코",
+      "부동산플래닛"
+     ]
+    },
+    {
+     "t": "청약·공공주택",
+     "links": [
+      "청약홈",
+      "LH청약플러스",
+      "한국토지주택공사 LH",
+      "마이홈포털",
+      "서울주택도시개발공사 SH",
+      "경기주택도시공사 GH",
+      "인천도시공사 iH",
+      "부산도시공사",
+      "서울주거포털",
+      "청년안심주택"
+     ]
+    },
+    {
+     "t": "서류·공시·지도",
+     "links": [
+      "국토교통부 실거래가 공개시스템",
+      "인터넷등기소",
+      "부동산공시가격 알리미",
+      "서울부동산정보광장",
+      "정부24",
+      "토지이음",
+      "세움터",
+      "건축HUB",
+      "브이월드",
+      "K-Geo플랫폼",
+      "국토정보플랫폼",
+      "공동주택관리정보시스템 K-apt",
+      "대법원 경매정보"
+     ]
+    },
+    {
+     "t": "거래·전세·보증",
+     "links": [
+      "온비드",
+      "주택도시보증공사 HUG",
+      "부동산 전자계약시스템",
+      "부동산거래관리시스템",
+      "렌트홈",
+      "주택도시기금",
+      "SGI서울보증",
+      "한국공인중개사협회",
+      "한국감정평가사협회"
+     ]
+    },
+    {
+     "t": "통계·정책·건설",
+     "links": [
+      "한국부동산원",
+      "국토교통부",
+      "부동산통계정보 R-ONE",
+      "국토연구원",
+      "주택산업연구원",
+      "한국국토정보공사 LX",
+      "정비사업 정보몽땅",
+      "서울도시공간포털",
+      "대한건설협회",
+      "대한건축사협회",
+      "국토안전관리원"
+     ]
+    }
    ]
   },
   {
@@ -7034,6 +7411,2238 @@
    ],
    "categories": [
     "travel"
+   ]
+  },
+  {
+   "name": "국민신문고",
+   "url": "https://www.epeople.go.kr",
+   "description": "민원과 제안을 온라인으로 접수",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "민원"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "안전신문고",
+   "url": "https://www.safetyreport.go.kr",
+   "description": "불법 주정차와 생활 위험 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "불법주차",
+    "신고"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "전자가족관계등록시스템",
+   "url": "https://efamily.scourt.go.kr",
+   "description": "가족관계증명서와 혼인관계증명서 발급",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "가족관계증명서"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "정부민원안내 110",
+   "url": "https://www.110.go.kr",
+   "description": "어느 기관에 물을지 모를 때 상담",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "콜센터"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "정보공개포털",
+   "url": "https://www.open.go.kr",
+   "description": "공공기관 문서 공개 청구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "정보공개청구"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "인터넷우체국",
+   "url": "https://www.epost.go.kr",
+   "description": "우편번호, 등기 조회, 내용증명",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "우체국",
+    "내용증명",
+    "택배조회"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "한국도로교통공단 안전운전",
+   "url": "https://www.safedriving.or.kr",
+   "description": "운전면허 갱신과 시험 접수",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "운전면허",
+    "갱신"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "자동차365",
+   "url": "https://www.car365.go.kr",
+   "description": "자동차 이력과 등록 정보 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "중고차",
+    "이력"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국세청",
+   "url": "https://www.nts.go.kr",
+   "description": "세금 신고 안내와 서식",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "세무서"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "서울시 이택스",
+   "url": "https://etax.seoul.go.kr",
+   "description": "서울시 지방세 조회와 납부",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "자동차세",
+    "재산세"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "조세심판원",
+   "url": "https://www.tt.go.kr",
+   "description": "억울한 세금 불복 청구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "조세불복"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "한국조세재정연구원",
+   "url": "https://www.kipf.re.kr",
+   "description": "세금과 재정 연구 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "연구"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "온통청년",
+   "url": "https://www.youthcenter.go.kr",
+   "description": "청년 정책 통합 검색",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "청년정책",
+    "청년지원금"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "근로복지공단",
+   "url": "https://www.comwel.or.kr",
+   "description": "산재보험과 퇴직연금, 근로자 대출",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "산재"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "4대사회보험 정보연계센터",
+   "url": "https://www.4insure.or.kr",
+   "description": "4대 보험 가입 내역과 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "사대보험"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "기업마당",
+   "url": "https://www.bizinfo.go.kr",
+   "description": "중소기업 지원 사업 공고 모음",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "지원사업"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "한국산업인력공단",
+   "url": "https://www.hrdkorea.or.kr",
+   "description": "국가자격과 직업 훈련 기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "산업인력공단"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "대한민국 정책브리핑",
+   "url": "https://www.korea.kr",
+   "description": "정부 부처 보도자료 모음",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "보도자료"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "행정안전부",
+   "url": "https://www.mois.go.kr",
+   "description": "주민등록과 지방행정, 재난 안전",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "행안부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "보건복지부",
+   "url": "https://www.mohw.go.kr",
+   "description": "복지와 보건 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "복지부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "고용노동부",
+   "url": "https://www.moel.go.kr",
+   "description": "임금, 근로시간, 퇴직금 안내와 진정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "노동부",
+    "임금체불"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "교육부",
+   "url": "https://www.moe.go.kr",
+   "description": "학교와 입시 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "교육"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "외교부",
+   "url": "https://www.mofa.go.kr",
+   "description": "영사와 외교 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "영사"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "법무부",
+   "url": "https://www.moj.go.kr",
+   "description": "출입국과 교정, 법무 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "법무"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "과학기술정보통신부",
+   "url": "https://www.msit.go.kr",
+   "description": "통신과 과학기술 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "과기부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "중소벤처기업부",
+   "url": "https://www.mss.go.kr",
+   "description": "소상공인과 벤처 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "중기부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "문화체육관광부",
+   "url": "https://www.mcst.go.kr",
+   "description": "문화, 관광, 저작권 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "문체부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "농림축산식품부",
+   "url": "https://www.mafra.go.kr",
+   "description": "농업과 식품 정책",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "농식품부"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국방부",
+   "url": "https://www.mnd.go.kr",
+   "description": "국방 정책과 장병 복지",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "군대"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국가법령정보센터",
+   "url": "https://www.law.go.kr",
+   "description": "법령과 판례, 조례 원문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "법령",
+    "판례"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "대한민국 법원",
+   "url": "https://www.scourt.go.kr",
+   "description": "사건 검색과 판결 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "나의사건검색",
+    "대법원"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "헌법재판소",
+   "url": "https://www.ccourt.go.kr",
+   "description": "헌법소원 안내와 결정문",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "헌법소원"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국민권익위원회",
+   "url": "https://www.acrc.go.kr",
+   "description": "고충 민원과 부패 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "권익위"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국가인권위원회",
+   "url": "https://www.humanrights.go.kr",
+   "description": "인권 침해와 차별 진정",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "인권위"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "온라인 행정심판",
+   "url": "https://www.simpan.go.kr",
+   "description": "행정 처분에 이의 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "행정심판"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국회 의안정보시스템",
+   "url": "https://likms.assembly.go.kr/bill/",
+   "description": "법안 내용과 처리 상태",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "법안"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "열린국회정보",
+   "url": "https://open.assembly.go.kr",
+   "description": "의원 활동과 표결 자료",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "국회의원"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "중앙선거관리위원회",
+   "url": "https://www.nec.go.kr",
+   "description": "선거 일정과 투표소 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "선거",
+    "투표소"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "감사원",
+   "url": "https://www.bai.go.kr",
+   "description": "감사 결과와 감사 제보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "감사"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "공공데이터포털",
+   "url": "https://www.data.go.kr",
+   "description": "공공기관 데이터와 API 개방",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "오픈api",
+    "데이터"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "국가기록원",
+   "url": "https://www.archives.go.kr",
+   "description": "옛 문서와 사진 기록 열람",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "기록물"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "서울특별시",
+   "url": "https://www.seoul.go.kr",
+   "description": "서울시 정책과 민원 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "서울시청"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "서울 열린데이터광장",
+   "url": "https://data.seoul.go.kr",
+   "description": "서울시 공공 데이터 개방",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "서울데이터"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "경기도",
+   "url": "https://www.gg.go.kr",
+   "description": "경기도 정책과 민원 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "경기도청"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "부산광역시",
+   "url": "https://www.busan.go.kr",
+   "description": "부산시 정책과 민원 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "부산시청"
+   ],
+   "categories": [
+    "government"
+   ]
+  },
+  {
+   "name": "SC제일은행",
+   "url": "https://www.standardchartered.co.kr",
+   "description": "예금과 대출, 외환 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "제일은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "KDB산업은행",
+   "url": "https://www.kdb.co.kr",
+   "description": "기업 금융 중심 국책은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "산업은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "한국수출입은행",
+   "url": "https://www.koreaexim.go.kr",
+   "description": "수출 금융과 환율 정보 국책은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "수은",
+    "환율"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "iM뱅크",
+   "url": "https://www.imbank.co.kr",
+   "description": "대구에서 출발한 시중은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "대구은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "BNK부산은행",
+   "url": "https://www.busanbank.co.kr",
+   "description": "부산 기반 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "부산은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "BNK경남은행",
+   "url": "https://www.knbank.co.kr",
+   "description": "경남과 울산 기반 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "경남은행"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "광주은행",
+   "url": "https://www.kjbank.com",
+   "description": "광주와 전남 기반 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "광주"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "전북은행",
+   "url": "https://www.jbbank.co.kr",
+   "description": "전북 기반 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전북"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "Sh수협은행",
+   "url": "https://www.suhyup-bank.com",
+   "description": "수협이 세운 은행",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "수협"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "우체국예금보험",
+   "url": "https://www.epostbank.go.kr",
+   "description": "국가가 운영하는 예금과 보험",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "우체국예금"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "MG새마을금고",
+   "url": "https://www.kfcc.co.kr",
+   "description": "지역 금고 찾기와 금리 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "새마을금고"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "신협",
+   "url": "https://www.cu.co.kr",
+   "description": "지역 조합 찾기와 금리 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "신용협동조합"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "저축은행중앙회",
+   "url": "https://www.fsb.or.kr",
+   "description": "저축은행 예금 금리 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "저축은행",
+    "금리"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "KB국민카드",
+   "url": "https://card.kbcard.com",
+   "description": "국민카드 신청과 이용 내역",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "국민카드"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "롯데카드",
+   "url": "https://www.lottecard.co.kr",
+   "description": "롯데카드 신청과 이용 내역",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "롯데"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "하나카드",
+   "url": "https://www.hanacard.co.kr",
+   "description": "하나카드 신청과 이용 내역",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "하나",
+    "트래블로그"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "BC카드",
+   "url": "https://www.bccard.com",
+   "description": "비씨카드 이용 내역과 가맹점",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "비씨카드"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "카카오페이",
+   "url": "https://www.kakaopay.com",
+   "description": "송금과 결제, 청구서 납부",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "카카오"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "토스",
+   "url": "https://toss.im",
+   "description": "송금과 금융 상품 비교 앱",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "toss",
+    "송금"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "카드포인트 통합조회",
+   "url": "https://www.cardpoint.or.kr",
+   "description": "모든 카드 포인트를 한 번에 현금화",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "포인트",
+    "현금화"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "여신금융협회",
+   "url": "https://www.crefia.or.kr",
+   "description": "카드와 할부 수수료 공시",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "카드비교",
+    "할부"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "보험다모아",
+   "url": "https://www.e-insmarket.or.kr",
+   "description": "자동차보험과 실손보험 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "보험비교",
+    "자동차보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "내보험찾아줌",
+   "url": "https://cont.insure.or.kr",
+   "description": "가입한 보험과 숨은 보험금 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "숨은보험금"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "생명보험협회",
+   "url": "https://www.klia.or.kr",
+   "description": "생명보험 상품 비교 공시",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "생명보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "손해보험협회",
+   "url": "https://www.knia.or.kr",
+   "description": "손해보험 비교와 과실 비율",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "과실비율",
+    "손해보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "교보생명",
+   "url": "https://www.kyobo.com",
+   "description": "생명보험 계약 조회와 청구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "한화생명",
+   "url": "https://www.hanwhalife.com",
+   "description": "생명보험 계약 조회와 청구",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "삼성화재",
+   "url": "https://www.samsungfire.com",
+   "description": "자동차보험과 화재보험",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "자동차보험"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "DB손해보험",
+   "url": "https://www.idbins.com",
+   "description": "자동차보험과 운전자보험",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "프로미"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "금융감독원",
+   "url": "https://www.fss.or.kr",
+   "description": "금융 분쟁 조정과 불법 금융 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "금감원"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "금융위원회",
+   "url": "https://www.fsc.go.kr",
+   "description": "금융 정책과 제도 발표",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "금융위"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "예금보험공사",
+   "url": "https://www.kdic.or.kr",
+   "description": "예금자 보호와 잘못 보낸 돈 반환",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "착오송금",
+    "예금자보호"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "금융상품한눈에",
+   "url": "https://finlife.fss.or.kr",
+   "description": "예금, 적금, 대출 금리 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "금리비교",
+    "적금"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "은행연합회 소비자포털",
+   "url": "https://portal.kfb.or.kr",
+   "description": "은행별 금리와 수수료 공시",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "대출금리"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "서민금융진흥원",
+   "url": "https://www.kinfa.or.kr",
+   "description": "햇살론 등 서민 대출 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "햇살론"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "신용회복위원회",
+   "url": "https://www.ccrs.or.kr",
+   "description": "빚 조정과 신용 상담",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "채무조정"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "한국주택금융공사",
+   "url": "https://www.hf.go.kr",
+   "description": "보금자리론과 주택연금",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "주택연금",
+    "보금자리론"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "신용보증기금",
+   "url": "https://www.kodit.or.kr/",
+   "description": "중소기업 대출 보증",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "신보"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "올크레딧",
+   "url": "https://www.allcredit.co.kr",
+   "description": "KCB 신용 점수 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "R"
+   ],
+   "check": "A",
+   "alias": [
+    "신용점수"
+   ],
+   "categories": [
+    "finance"
+   ]
+  },
+  {
+   "name": "피터팬의 좋은방 구하기",
+   "url": "https://www.peterpanz.com",
+   "description": "직거래 방과 집 매물",
+   "recommend": "",
+   "badges": [
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "직거래",
+    "원룸"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "네모",
+   "url": "https://www.nemoapp.kr",
+   "description": "상가와 사무실 매물",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "상가",
+    "사무실"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "밸류맵",
+   "url": "https://www.valueupmap.com",
+   "description": "토지와 건물 실거래 지도",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "토지",
+    "실거래"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "디스코",
+   "url": "https://www.disco.re",
+   "description": "토지와 상업용 건물 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "토지",
+    "건물"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산플래닛",
+   "url": "https://www.bdsplanet.com",
+   "description": "건물 노후도와 실거래 지도",
+   "recommend": "",
+   "badges": [
+    "O",
+    "P",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "건물",
+    "빌딩"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국토지주택공사 LH",
+   "url": "https://www.lh.or.kr",
+   "description": "공공 분양과 임대 주택 기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "엘에이치"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "마이홈포털",
+   "url": "https://www.myhome.go.kr",
+   "description": "주거 복지와 공공임대 통합 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "공공임대",
+    "행복주택"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "서울주택도시개발공사 SH",
+   "url": "https://www.i-sh.co.kr",
+   "description": "서울 공공 분양과 임대",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "에스에이치"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "경기주택도시공사 GH",
+   "url": "https://www.gh.or.kr",
+   "description": "경기 공공 분양과 임대",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "지에이치"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "인천도시공사 iH",
+   "url": "https://www.ih.co.kr",
+   "description": "인천 공공 분양과 임대",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "아이에이치"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부산도시공사",
+   "url": "https://www.bmc.busan.kr",
+   "description": "부산 공공 분양과 임대",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "부산"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "서울주거포털",
+   "url": "https://housing.seoul.go.kr",
+   "description": "서울 주거 지원과 상담",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "서울",
+    "월세지원"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "청년안심주택",
+   "url": "https://soco.seoul.go.kr/youth/main/main.do",
+   "description": "서울 청년 임대 주택 모집 공고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "역세권청년주택"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "토지이음",
+   "url": "https://www.eum.go.kr",
+   "description": "토지 이용 규제와 도시 계획 열람",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "토지이용계획",
+    "용도지역"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "세움터",
+   "url": "https://www.eais.go.kr",
+   "description": "건축물대장 발급과 건축 민원",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "건축물대장"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "건축HUB",
+   "url": "https://www.hub.go.kr",
+   "description": "건축물 정보와 통계 통합 조회",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "건축물"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "브이월드",
+   "url": "https://www.vworld.kr",
+   "description": "국가 공간정보 3D 지도",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "지적도",
+    "3d지도"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "K-Geo플랫폼",
+   "url": "https://kgeop.go.kr",
+   "description": "내 토지 찾기와 공간정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "조상땅찾기"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "국토정보플랫폼",
+   "url": "https://map.ngii.go.kr",
+   "description": "옛 지도와 항공사진 무료 제공",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "항공사진",
+    "국토지리정보원"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "공동주택관리정보시스템 K-apt",
+   "url": "https://www.k-apt.go.kr",
+   "description": "아파트 관리비 비교",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "관리비"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "대법원 경매정보",
+   "url": "https://www.courtauction.go.kr",
+   "description": "법원 경매 물건 검색",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "경매"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산 전자계약시스템",
+   "url": "https://irts.molit.go.kr",
+   "description": "종이 없이 쓰는 매매와 전월세 계약",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전자계약"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산거래관리시스템",
+   "url": "https://rtms.molit.go.kr",
+   "description": "실거래 신고와 전월세 신고",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "I"
+   ],
+   "check": "A",
+   "alias": [
+    "전월세신고",
+    "임대차신고"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "렌트홈",
+   "url": "https://www.renthome.go.kr",
+   "description": "등록 임대주택 찾기와 임대사업자 등록",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "임대사업자"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "주택도시기금",
+   "url": "https://nhuf.molit.go.kr",
+   "description": "버팀목과 디딤돌 대출 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "버팀목",
+    "디딤돌"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "SGI서울보증",
+   "url": "https://www.sgic.co.kr",
+   "description": "전세금 보장 보험",
+   "recommend": "",
+   "badges": [
+    "O",
+    "G",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "전세보험"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국공인중개사협회",
+   "url": "https://www.kar.or.kr",
+   "description": "중개사 단체와 매물 플랫폼",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "중개사"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국감정평가사협회",
+   "url": "https://www.kapanet.or.kr",
+   "description": "감정평가사와 법인 찾기",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "감정평가"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "국토교통부",
+   "url": "https://www.molit.go.kr",
+   "description": "주택과 교통 정책 발표",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "국토부"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "부동산통계정보 R-ONE",
+   "url": "https://www.reb.or.kr/r-one/",
+   "description": "주택 가격과 전월세 통계",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "집값통계"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "국토연구원",
+   "url": "https://www.krihs.re.kr",
+   "description": "부동산 시장 연구 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "연구"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "주택산업연구원",
+   "url": "https://www.khi.re.kr",
+   "description": "주택 경기 전망 보고서",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "전망"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "한국국토정보공사 LX",
+   "url": "https://www.lx.or.kr",
+   "description": "지적 측량 신청",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "측량",
+    "경계"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "정비사업 정보몽땅",
+   "url": "https://cleanup.seoul.go.kr",
+   "description": "서울 재개발과 재건축 조합 정보",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "S"
+   ],
+   "check": "A",
+   "alias": [
+    "재개발",
+    "재건축"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "서울도시공간포털",
+   "url": "https://urban.seoul.go.kr",
+   "description": "서울 도시 계획 열람",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "도시계획"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "대한건설협회",
+   "url": "https://www.cak.or.kr",
+   "description": "건설사 단체와 공사 실적",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "건설사"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "대한건축사협회",
+   "url": "https://www.kira.or.kr",
+   "description": "건축사 찾기와 설계 안내",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "건축사"
+   ],
+   "categories": [
+    "real-estate"
+   ]
+  },
+  {
+   "name": "국토안전관리원",
+   "url": "https://www.kalis.or.kr",
+   "description": "건물과 시설물 안전 점검 기관",
+   "recommend": "",
+   "badges": [
+    "O",
+    "F",
+    "N"
+   ],
+   "check": "A",
+   "alias": [
+    "안전진단"
+   ],
+   "categories": [
+    "real-estate"
    ]
   }
  ],
