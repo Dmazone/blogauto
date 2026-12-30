@@ -2226,7 +2226,7 @@
   {
    "category": "file-tools",
    "name": "Smallpdf",
-   "url": "https://smallpdf.com/ko",
+   "url": "https://smallpdf.com/",
    "description": "PDF 변환·압축·병합·편집 도구를 온라인으로 제공하는 서비스",
    "recommended_for": "PDF 파일을 변환·압축해야 하는 사람",
    "official": false,

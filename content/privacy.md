@@ -25,7 +25,7 @@ lastmod: 2026-12-30
 
 사이트는 Google 애드센스 광고를 게재할 수 있음. 이 경우 Google을 포함한 제3자 광고 사업자는 쿠키를 사용해, 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줌.
 
-- 맞춤 광고는 [Google 광고 설정](https://www.google.com/settings/ads)에서 끌 수 있음.
+- 맞춤 광고는 [Google 광고 설정](https://adssettings.google.com/)에서 끌 수 있음.
 - 다른 광고 사업자의 맞춤 광고 쿠키는 [aboutads.info](https://www.aboutads.info/choices/)에서 거부할 수 있음.
 - Google이 데이터를 쓰는 방식은 [Google 파트너 사이트 안내](https://policies.google.com/technologies/partner-sites?hl=ko)에 있음.
 
