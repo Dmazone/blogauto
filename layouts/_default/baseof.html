@@ -6,6 +6,8 @@
 <meta name="description" content="{{ $desc }}">
 {{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
 <meta name="theme-color" content="#0d1524">
+<meta name="google-adsense-account" content="ca-pub-2811607286789792">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2811607286789792" crossorigin="anonymous"></script>
 <link rel="canonical" href="{{ .Permalink }}"><link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="{{ $title }}"><meta property="og:description" content="{{ $desc }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ .Permalink }}"><meta property="og:site_name" content="비밀링크"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{{ "og.png" | absURL }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 {{ if not .Params.noindex }}{{ with .Permalink }}{{ partial "bimil-ld.html" (dict "p" $ "g" $g "desc" $desc "title" $title) }}{{ end }}{{ end }}
