@@ -24,7 +24,7 @@
 {{ if $g.lite }}<section id="tips"><h2>고르는 법</h2><dl class="can">{{ range $g.tips }}<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></section>{{ else }}<section id="can"><h2>할 수 있는 일</h2><dl class="can">{{ range $g.can }}<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></section>
 <section id="when"><h2>쓰는 상황</h2><div class="when">{{ range $g.when }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p>{{ template "go" (dict "l" .links "by" $by) }}</div>{{ end }}</div></section>
 <section id="read"><h2>알아 두면 좋은 것</h2><div class="rd">{{ range $g.read }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}</div></section>
-{{ end }}<section id="care"><div class="care"><h2>주의할 점</h2><dl>{{ range $g.care }}<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></div></section>
+{{ end }}<section id="care"><div class="care"><h2>주의할 점</h2><dl>{{ range $g.care }}<div><dt>{{ .title }}</dt><dd>{{ .text }}{{ with .guide }} <a href="/guide/{{ . }}/">계산 방법과 근거 법령</a>{{ end }}</dd></div>{{ end }}</dl></div></section>
 {{ if not $g.lite }}<section id="faq"><h2>자주 묻는 질문</h2><dl class="can qa2">{{ range index site.Data.bimil_faq $slug }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl></section>{{ end }}
 {{ $all := site.Data.bimil_guide }}{{ $m := len $all }}{{ $pi := mod (add (int $g.no) (sub $m 2)) $m }}{{ $ni := mod (int $g.no) $m }}
 <section class="nb" id="next"><h2>{{ $g.group }} 분야</h2><div class="cat">{{ range $all }}{{ if and (eq .group $g.group) (ne .id $g.id) }}<a href="/{{ .id }}/">{{ .name }}<span class="num">{{ .n }}</span></a>{{ end }}{{ end }}</div></section>
