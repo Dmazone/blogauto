@@ -40,8 +40,8 @@ body{overflow-x:clip}main{overflow-x:clip;padding-bottom:var(--gap)}
 /* 흐르는 이름 */
 .mq{position:relative;border-top:1px solid var(--ln);padding:18px 0 20px;overflow:clip;background:#0a111e}
 .mq>div{display:flex;width:max-content;animation:mq 110s linear infinite}.mq>div+div{animation-direction:reverse;margin-top:6px}
-.mq p{display:flex;margin:0}.mq span{white-space:nowrap;font-size:18px;font-weight:700;color:#7e8fb3;padding:0 26px;position:relative;line-height:1.7}.mq span::before{content:"";position:absolute;left:-3px;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--y)}
-.mq>div+div span{color:#566689}.mq.off>div{animation-play-state:paused}
+.mq p{display:flex;margin:0}.mq span{white-space:nowrap;font-size:18px;font-weight:700;color:#9fb0d3;padding:0 26px;position:relative;line-height:1.7}.mq span::before{content:"";position:absolute;left:-3px;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--y)}
+.mq>div+div span{color:#7b8db5}.mq.off>div{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* 검색할 때는 머리를 접어 결과가 바로 보이게 */
 .hero:has(#clr:not([hidden])){min-height:0}.hero:has(#clr:not([hidden])) .mq,.hero:has(#clr:not([hidden])) .hs{display:none}
@@ -138,3 +138,6 @@ footer{padding:clamp(48px,6vw,92px) 0 calc(52px + env(safe-area-inset-bottom));b
 #work .wo+.mo,.gl+.mo{margin-top:22px}
 .con:not(.hm):not(.plate) h1{font-size:clamp(32px,5vw,76px);line-height:1.14;letter-spacing:-.055em;margin-bottom:18px}.con:not(.hm):not(.plate)>div{padding-top:clamp(28px,4vw,60px);padding-bottom:clamp(26px,3.6vw,52px)}
 @media (min-width:700px){.hm #clr{right:152px;top:50%;transform:translateY(-50%);height:46px}.hm #q{padding-right:240px}.hero:has(#clr:not([hidden])) .ln>span{display:inline}}
+/* 휴대폰: 첫 글자는 기다리지 않고 바로 보인다 */
+@media (max-width:699px) and (prefers-reduced-motion:no-preference){.con.hm .ln>span,.con.hm .ln+.ln>span,.hm #sb,.hm .ex,.hm .hs,.plate h1,.prose>h1,.plate .no,.plate>div>p:not(.no){animation:slide .8s var(--e) backwards}.ln{overflow:visible}.mq{animation:none}}
+@keyframes slide{from{transform:translateY(18px)}}
