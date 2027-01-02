@@ -5,7 +5,7 @@
 <label class="f w2"><span>이유</span><textarea name="r" rows="5" maxlength="1000" placeholder="그 사이트로 할 수 있는 일, 또는 다르게 표시된 부분" required></textarea></label>
 <p class="err" role="alert" hidden></p>
 <div class="sb2"><button type="submit" class="btn y">메일로 보내기</button><button type="button" class="btn" data-a="g">Gmail로 열기</button><button type="button" class="btn" data-a="c">내용 복사</button></div>
-<p class="sub">받는 곳 paydma@gmail.com. 단추를 누르면 메일 앱에 내용이 채워지고, 직접 보내기를 눌러야 전달됨. 이 사이트 서버에는 아무것도 저장하지 않음</p></form>
+<p class="sub">받는 곳 {{ "<!--email_off-->" | safeHTML }}paydma@gmail.com{{ "<!--/email_off-->" | safeHTML }}. 단추를 누르면 메일 앱에 내용이 채워지고, 직접 보내기를 눌러야 전달됨. 이 사이트 서버에는 아무것도 저장하지 않음</p></form>
 <script>(function(){var f=document.getElementById('suggest'),e=f.querySelector('.err'),M='paydma@gmail.com',q=new URLSearchParams(location.search);var c=q.get('c');if(c)[].forEach.call(f.c.options,function(o){if(o.value===c)f.c.value=c});var k=q.get('k');[].forEach.call(f.k,function(r){if(r.value===k)r.checked=true});
 function make(){var n=f.n.value.trim(),u=f.u.value.trim(),r=f.r.value.trim(),t=f.k.value,x='';if(u&&!/^https?:\/\//i.test(u)){u='https://'+u;f.u.value=u}var ok=true;try{ok=/\./.test(new URL(u).hostname)}catch(z){ok=false}
 [[f.n,!n],[f.u,t!=='후기'&&!ok],[f.r,!r]].forEach(function(p){p[0].setAttribute('aria-invalid',String(!!p[1]))});if(!n)x='사이트 이름 입력';else if(t!=='후기'&&!ok)x='주소 확인. 예: https://www.gov.kr';else if(!r)x='이유를 한 줄이라도 입력';e.hidden=!x;e.textContent=x;if(x){f.querySelector('[aria-invalid=true]').focus();return null}
