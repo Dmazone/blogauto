@@ -139,7 +139,7 @@ sync();mine();filt();fromHash();openWork();fetch('/api/top').then(function(r){re
 };
 
 
-/* 자료를 화면이 그려진 뒤에 한 번만 받는다. 검색 칸을 누르면 바로 받는다 */
+/* 자료는 방문자가 처음 움직일 때 한 번만 받는다. 검색 칸을 누르면 바로 받는다 */
 (function(){
 'use strict';
 var $=function(i){return document.getElementById(i)},sb=$('sb'),got=null,calm=matchMedia('(prefers-reduced-motion:reduce)');
@@ -147,7 +147,7 @@ function data(d){var L=d.l.map(function(x,i){return{id:i,n:x[0],u:'https://'+x[1
 function load(){return got||(got=fetch(sb.dataset.src).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){var D=data(d);BimilUI(D);document.body.classList.add('rdy');return D}).catch(function(){got=null;$('cnt').textContent='목록을 불러오지 못했습니다. 새로 고침해 주세요.';throw 0}))}
 window.BimilLoad=load;
 ['focusin','pointerdown'].forEach(function(e){sb.addEventListener(e,function(){load().catch(function(){})},{once:true,passive:true})});
-if(/^#./.test(location.hash))load().catch(function(){});else{var go=function(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(function(){load().catch(function(){})},{timeout:1500})};if(document.readyState==='complete')go();else addEventListener('load',go)}
+if(/^#./.test(location.hash))load().catch(function(){});else ['scroll','pointermove','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){load().catch(function(){})},{once:true,passive:true})});
 sb.addEventListener('submit',function(e){e.preventDefault()});
 document.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){if(!document.body.classList.contains('rdy')){$('q').value=b.dataset.q;load().catch(function(){})}})});
 /* 분야 서랍: 누를 때 채운다 */
