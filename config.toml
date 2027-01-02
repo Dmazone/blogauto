@@ -23,3 +23,7 @@ disableKinds = ["taxonomy", "term"]
   home = ["HTML"]
   section = ["HTML"]
   page = ["HTML"]
+
+# 메일 주소를 없는 주소로 바꾸지 않게 하는 주석이 압축 때 지워지지 않게 한다
+[minify.tdewolff.html]
+  keepComments = true
