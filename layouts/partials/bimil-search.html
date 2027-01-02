@@ -1,6 +1,6 @@
 {{- /* 첫 화면. 링크 목록은 싣지 않고, 화면이 그려진 뒤 자료 파일 하나를 받아 검색과 사전을 연다 */ -}}
 {{- $d := site.Data.bimil -}}{{- $gd := dict }}{{ range site.Data.bimil_guide }}{{ $gd = merge $gd (dict .id .) }}{{ end -}}
-{{- $by := dict }}{{ range $d.links }}{{ $by = merge $by (dict .name .url) }}{{ end -}}
+{{- $by := partialCached "bimil-byurl.html" . "by" -}}
 {{- range $c := $d.categories }}{{ range .links }}{{ if not (index $by .) }}{{ errorf "bimil: 분야 %s에 없는 링크 이름 %q" $c.id . }}{{ end }}{{ end }}{{ end -}}
 {{- range $t := $d.bundles }}{{ range .steps }}{{ range .links }}{{ if not (index $by .) }}{{ errorf "bimil: 묶음 %q에 없는 링크 이름 %q" $t.title . }}{{ end }}{{ end }}{{ end }}{{ end -}}
 {{- $js := resources.Get "bimil/search.js" | minify | fingerprint -}}{{- $data := resources.Get "bimil/data.json" | fingerprint -}}

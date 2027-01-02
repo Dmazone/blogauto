@@ -1,0 +1,2 @@
+{{- /* 이름으로 링크를 찾는 표. 링크가 많아 한 번만 만든다 */ -}}
+{{- $s := newScratch }}{{ range site.Data.bimil.links }}{{ $s.SetInMap "m" .name . }}{{ end }}{{ return ($s.Get "m") -}}

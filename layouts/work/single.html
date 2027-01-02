@@ -1,4 +1,4 @@
-{{ define "main" }}{{ $d := site.Data.bimil }}{{ $b := index $d.bundles (int .Params.no) }}{{- $by := dict }}{{ range $d.links }}{{ $by = merge $by (dict .name .) }}{{ end -}}
+{{ define "main" }}{{ $d := site.Data.bimil }}{{ $b := index $d.bundles (int .Params.no) }}{{- $by := partialCached "bimil-by.html" . "by" -}}
 {{ $g := index (where site.Data.bimil_guide "id" $b.cat) 0 }}
 <div class="w"><p class="bc"><a href="/">첫 화면</a><a href="/work/">지시서</a><a href="/{{ $g.id }}/">{{ $g.name }}</a></p>
 <div class="con wk"><div><p class="no num">{{ printf "%02d" (add (int .Params.no) 1) }}</p><h1>{{ $b.title }}</h1><p>{{ $b.sum }}.</p></div><dl class="gau"><div><dt>단계</dt><dd>{{ len $b.steps }}</dd></div><div><dt>걸리는 시간</dt><dd class="tx">{{ $b.time }}</dd></div><div class="fw"><dt>준비물</dt><dd class="tx">{{ $b.prepare }}</dd></div></dl></div>
