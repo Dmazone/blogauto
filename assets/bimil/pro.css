@@ -118,7 +118,7 @@ footer{padding:clamp(48px,6vw,92px) 0 calc(52px + env(safe-area-inset-bottom));b
 @media (max-width:699px){:root{--gap:96px;--pad:20px;--bar:102px}
 .top .w{flex-wrap:wrap;min-height:0;padding-top:12px}.top .logo{order:1}.fn{order:2}.top .bar nav{order:3;flex:1 0 100%;border:0;justify-content:space-between;margin-top:4px}.top .bar nav a{flex:none;padding:0 2px;font-size:15px;min-height:48px}.top .bar nav a::after{left:2px;right:2px}
 .fn .fg{grid-template-columns:minmax(0,1fr);padding:10px 20px 26px;max-height:72vh}.fn .fg a{font-size:16px;padding:4px 0}.fn .fg h2{padding:14px 0 2px}.fn .fg ul{gap:0 22px}.fn summary em{display:none}
-.hero{min-height:calc(100svh - 114px)}.con.hm>h1{font-size:clamp(38px,13.2vw,64px);letter-spacing:-.07em}.hm #q{height:66px;padding:0 74px 0 16px}.hm #go,.hm #sb:focus-within #go{width:78px}.hm #clr{right:84px;top:9px}
+.hero{min-height:calc(100svh - 114px)}.con.hm>h1{font-size:clamp(33px,11.5vw,64px);letter-spacing:-.065em}.hm #q{height:66px;padding:0 74px 0 16px}.hm #go,.hm #sb:focus-within #go{width:78px}.hm #clr{right:84px;top:9px}
 .mq{padding:12px 0 14px}.mq span{font-size:15.5px;padding:0 18px}
 #flt button{min-height:50px;justify-content:flex-start;padding:0 6px 0 0}.myl{min-height:50px}#cnt{padding:6px 0 10px;border-top:0}
 #stat b{font-size:clamp(50px,17vw,84px)}#stat dt{font-size:15.5px}
