@@ -1,0 +1,21 @@
+name: 링크 보강 작업
+# 작업용 가지에서만 돈다. 사이트(main)는 바꾸지 않는다. 비밀값을 쓰지 않는다.
+on:
+  push:
+    branches: [link-work]
+permissions:
+  contents: write # 결과를 link-work-out 가지에 적을 때만 쓴다
+concurrency:
+  group: link-work
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 lw/run.py
+      - if: always()
+        run: |
+          mv lw/out /tmp/o; git config user.name link-work; git config user.email link-work@users.noreply.github.com
+          git checkout -q --orphan out; git rm -rfq .; mv /tmp/o out; git add out; git commit -qm "결과 $GITHUB_RUN_NUMBER"; git push -qf origin HEAD:link-work-out
