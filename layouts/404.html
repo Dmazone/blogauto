@@ -1,14 +1,14 @@
-{{- $css := resources.Get "bimil/site.css" | minify | fingerprint -}}
+{{- $css := slice (resources.Get "bimil/site.css") (resources.Get "bimil/pro.css") | resources.Concat "bimil/all.css" | minify -}}
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>없는 페이지 | 비밀링크</title>
+<title>페이지를 찾을 수 없습니다 | 비밀링크</title>
 <meta name="robots" content="noindex,follow">
 <meta name="google-adsense-account" content="ca-pub-2811607286789792">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2811607286789792" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"><link rel="icon" href="/favicon.ico">
+<style>{{ $css.Content | safeCSS }}</style><link rel="icon" href="/favicon.ico">
 </head><body>
 {{ partial "bimil-top.html" . }}
-<main id="main"><div class="w"><article class="prose"><h1>없는 페이지</h1>
-<p>주소가 바뀌었거나 삭제됨. 위 메뉴에서 분야를 고르거나 첫 화면에서 검색.</p>
+<main id="main"><div class="w"><article class="prose"><h1>페이지를 찾을 수 없습니다</h1>
+<p>주소가 바뀌었거나 삭제된 페이지입니다. 위 메뉴에서 분야를 고르거나 첫 화면에서 검색해 보세요.</p>
 <p><a class="btn" href="/">첫 화면에서 찾기</a></p></article></div></main>
 {{ partial "bimil-foot.html" . }}
 </body></html>

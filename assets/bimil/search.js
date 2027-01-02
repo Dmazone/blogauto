@@ -71,23 +71,23 @@ function save(k,a){try{localStorage.setItem(k,JSON.stringify(a));return true}cat
 var fav=load(KF),rec=load(KR).slice(0,8);
 function pass(l){return(!F.O||l.b.indexOf('O')>=0)&&(!F.F||l.b.indexOf('F')>=0||l.b.indexOf('G')>=0)&&(!F.N||l.b.indexOf('N')>=0)}
 /* 지시서 내용은 자료를 받은 뒤 채운다 */
-document.querySelectorAll('#work .wo>details').forEach(function(d,i){var b=D.bundles[i],w=d.querySelector('.wf');if(!b||d.querySelector('.pr'))return;w.append(h('span',{x:'제도와 기한은 바뀔 수 있어, 신청 전에 공식 사이트에서 다시 확인.'}),h('button',{type:'button',c:'txt',hidden:'',x:'표시 지우기'}));
+document.querySelectorAll('#work .wo>details').forEach(function(d,i){var b=D.bundles[i],w=d.querySelector('.wf');if(!b||d.querySelector('.pr'))return;w.append(h('span',{x:'제도와 기한은 바뀔 수 있어, 신청하기 전에 공식 사이트에서 다시 확인하세요.'}),h('button',{type:'button',c:'txt',hidden:'',x:'표시 지우기'}));
 d.querySelector('.wf>p').remove();w.before(h('dl',{c:'nd'},[h('dt',{x:'준비물'}),h('dd',{x:b.p})]),h('ol',{c:'pr'},b.s.map(function(s,k){return h('li',{},[h('span',{c:'num',x:String(k+1)}),h('div',{c:'do'},[h('h4',{x:s[0]}),h('p',{x:s[1]})]),h('div',{c:'to'},s[3].map(function(n){var l=D.links[n];return h('a',{href:l.u,target:'_blank',rel:'noopener','data-u':l.u},[l.n,l.ck==='X'?h('small',{x:'확인 불가'}):null])}).concat(h('p',{x:'필요한 것: '+s[2]}))),h('label',{},[h('input',{type:'checkbox',value:b.t+'/'+s[0]}),h('span',{x:'완료'})])])})))});
 var tt=0;function toast(x){$('toast').textContent=x;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(function(){$('toast').hidden=true},2400)}
 function star(l){var on=fav.indexOf(l.u)>=0,b=h('button',{type:'button',c:'st','data-u':l.u,'aria-pressed':String(on),'aria-label':l.n+' 즐겨찾기'});b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4-5.7-3.2-5.7 3.2 1.2-6.4L2.8 9.7l6.4-.8z"/></svg>';return b}
-function card(l,tag){var f=code(l,FEE),j=code(l,JOIN),o=l.b.indexOf('O')>=0;return h(tag||'div',{c:'lk'},[h('a',{href:l.u,target:'_blank',rel:'noopener','data-u':l.u},[h('span',{},[h('strong',{x:l.n}),h('em',{x:l.d})]),h('i',{c:o?'o':'k0'},[o?h('b',{x:'공식'}):null]),h('i',{c:f==='F'||f==='G'?'f':''},[h('b',{x:FEE[f]})]),h('i',{c:(j==='N'?'n':j==='R'||j==='I'?'r':'')+(l.v==='N'?' q':'')},[h('b',{x:JOIN[j]})].concat([l.v==='N'?h('small',{x:'확인 못 함',title:l.vn}):null])),h('i',{c:'ck '+l.ck,title:l.ckn||null},[h('span',{},[CKN[l.ck],l.why?h('small',{x:l.why}):null])])]),star(l)])}
+function card(l,tag){var f=code(l,FEE),j=code(l,JOIN),o=l.b.indexOf('O')>=0;return h(tag||'div',{c:'lk'},[h('a',{href:l.u,target:'_blank',rel:'noopener','data-u':l.u},[h('span',{},[h('strong',{x:l.n}),h('em',{x:l.d})]),h('i',{c:o?'o':'k0'},[o?h('b',{x:'공식'}):null]),h('i',{c:f==='F'||f==='G'?'f':''},[h('b',{x:FEE[f]})]),h('i',{c:(j==='N'?'n':j==='R'||j==='I'?'r':'')+(l.v==='N'?' q':'')},[h('b',{x:JOIN[j]})].concat([l.v==='N'?h('small',{x:'미확인',title:l.vn}):null])),h('i',{c:'ck '+l.ck,title:l.ckn||null},[h('span',{},[CKN[l.ck],l.why?h('small',{x:l.why}):null])])]),star(l)])}
 function head(){return h('div',{c:'hd','aria-hidden':'true'},['사이트','운영','요금','가입','연결',''].map(function(x){return h('span',{x:x})}))}
 function table(ls,ol){return h(ol?'ol':'div',{c:'tb'},[ol?null:head()].concat(ls.map(function(l){return card(l,ol?'li':'div')})))}
 /* ---------- 검색 ---------- */
 function show(){var q=$('q').value.trim(),o=$('res');$('clr').hidden=!q;$('home').hidden=!!q;o.hidden=!q;o.replaceChildren();try{history.replaceState(null,'',q?'#q='+encodeURIComponent(q):location.pathname+location.search)}catch(e){}
  if(!q){filt();return}
  var r=S.find(q),n=0,hid=0,used={};
- if(r.how)o.append(h('p',{c:'sub',x:r.fuzzy?'"'+q+'"와 비슷한 이름을 찾았음.':'영문 자판으로 입력한 것 같아 "'+r.how+'"로 찾았음.'}));
- var top=r.intents.length?r.intents[0].s:0,wo=function(first){r.bundles.forEach(function(x){if((x.s>=top)!==first)return;var c=document.querySelectorAll('#work .wo>details')[D.bundles.indexOf(x.t)].cloneNode(true);n++;c.removeAttribute('name');c.removeAttribute('id');c.open=first;o.append(h('h2',{x:'이 순서로 하면 됨'}),h('div',{c:'wo'},[c]))})};
+ if(r.how)o.append(h('p',{c:'sub',x:r.fuzzy?'"'+q+'"와 비슷한 이름을 찾았습니다.':'영문 자판으로 입력한 것 같아 "'+r.how+'"로 찾았습니다.'}));
+ var top=r.intents.length?r.intents[0].s:0,wo=function(first){r.bundles.forEach(function(x){if((x.s>=top)!==first)return;var c=document.querySelectorAll('#work .wo>details')[D.bundles.indexOf(x.t)].cloneNode(true);n++;c.removeAttribute('name');c.removeAttribute('id');c.open=first;o.append(h('h2',{x:'이 순서대로 해 보세요'}),h('div',{c:'wo'},[c]))})};
  /* 자주 묻는 질문: 답과 그 답에서 말한 곳을 함께 보여 준다 */
  var ask=function(first){r.qa.forEach(function(x){if((x.s>=top)!==first)return;n++;var ls=x.t.l.map(function(k){return D.links[k]}),ok=ls.filter(pass);hid+=ls.length-ok.length;ok.forEach(function(l){used[l.id]=1});n+=ok.length;o.append(h('section',{c:'it qa'},[h('h3',{x:x.t.t}),h('p',{x:x.t.a}),ok.length?table(ok):null]))})};
  wo(true);ask(true);
- r.intents.forEach(function(x,i){if(i>1)return;var ls=x.t.l.map(function(k){return D.links[k]}),ok=ls.filter(pass);hid+=ls.length-ok.length;if(!ok.length)return;ok.forEach(function(l){used[l.id]=1});n+=ok.length;o.append(h('section',{c:'it'},[h('h3',{x:x.t.t}),h('p',{x:x.t.tip||'위에서부터 추천 순서임.'}),table(ok,1)]))});
+ r.intents.forEach(function(x,i){if(i>1)return;var ls=x.t.l.map(function(k){return D.links[k]}),ok=ls.filter(pass);hid+=ls.length-ok.length;if(!ok.length)return;ok.forEach(function(l){used[l.id]=1});n+=ok.length;o.append(h('section',{c:'it'},[h('h3',{x:x.t.t}),h('p',{x:x.t.tip||'위에서부터 추천 순서입니다.'}),table(ok,1)]))});
  ask(false);wo(false);sync();
  var rest=r.links.map(function(x){return x.l}).filter(function(l){return!used[l.id]}),ok=rest.filter(pass);hid+=rest.length-ok.length;n+=ok.length;ok=ok.slice(0,24);
  if(ok.length)o.append(h('h2',{x:Object.keys(used).length?'함께 볼 링크':'찾은 링크'}),table(ok));
@@ -95,7 +95,7 @@ function show(){var q=$('q').value.trim(),o=$('res');$('clr').hidden=!q;$('home'
  /* 분야나 묶음 이름과 맞으면 그 목록으로 가는 길을 먼저 보인다 */
  var qn=q.replace(/\s/g,''),go=[];if(qn.length>1)D.cats.forEach(function(c){var m=(c[1]+'·'+c[4]).replace(/\s/g,'');if(m.split('·').some(function(w){return w===qn||w.indexOf(qn)===0})||m.indexOf(qn)===0)go.push([c[1],'/'+c[0]+'/',c[2].reduce(function(a,p){return a+p[1]},0)]);else c[2].forEach(function(p,k){if(p[0].replace(/\s/g,'').split('·').some(function(w){return w===qn||w.length>1&&w.indexOf(qn)===0||w.length>2&&qn.indexOf(w)===0}))go.push([c[1].split('·')[0]+' '+p[0],'/'+c[0]+'/#p'+(k+1),p[1]])})});
  if(go.length){n++;o.prepend(h('h2',{x:'맞는 분야'}),h('div',{c:'cat'},go.slice(0,6).map(function(g){return h('a',{href:g[1]},[g[0],h('span',{c:'num',x:String(g[2])})])})))}
- if(!n&&!r.pages.length)o.append(h('div',{c:'none'},[h('p',{x:hid?'찾은 링크 '+hid+'개가 조건에 맞지 않아 숨겨졌음.':'"'+q+'"에 맞는 링크가 없음. 하려는 일을 짧게 적어 볼 것. 예: 등본 떼기'}),hid?h('button',{type:'button',c:'btn',x:'조건 풀고 보기',on:clearF}):h('a',{c:'btn',href:'https://bimil.site/contact/',x:'없는 사이트 알려주기'})]));
+ if(!n&&!r.pages.length)o.append(h('div',{c:'none'},[h('p',{x:hid?'찾은 링크 '+hid+'개가 조건에 맞지 않아 숨겨져 있습니다.':'"'+q+'"에 맞는 링크를 찾지 못했습니다. 하려는 일을 짧게 적어 보세요. 예: 등본 떼기'}),hid?h('button',{type:'button',c:'btn',x:'조건 풀고 보기',on:clearF}):h('a',{c:'btn',href:'https://bimil.site/contact/',x:'없는 사이트 알려주기'})]));
  note(n,hid)}
 function note(n,hid){$('cnt').textContent=n+'개'+(hid?', 조건에 맞지 않아 숨긴 링크 '+hid+'개':'')}
 /* ---------- 링크 사전: 가나다, 분야, 조건. 한 쪽씩만 그린다 ---------- */
@@ -103,7 +103,7 @@ var CH='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',X={k:'',c:-1,
 function first(n){var c=n.charCodeAt(0)-0xAC00;if(c>=0&&c<11172){var x=CH[Math.floor(c/588)];return{'ㄲ':'ㄱ','ㄸ':'ㄷ','ㅃ':'ㅂ','ㅆ':'ㅅ','ㅉ':'ㅈ'}[x]||x}return/[a-z]/i.test(n[0])?'A':'0'}
 function sorted(){if(!ord){var co=new Intl.Collator('ko');ord=D.links.slice().sort(function(a,b){var p=/^[가-힣]/.test(a.n),q=/^[가-힣]/.test(b.n);return p===q?co.compare(a.n,b.n):p?-1:1});ord.forEach(function(l){l.f=first(l.n)})}return ord}
 function filt(dir){var o=$('all');if(!o)return;var on=F.O+F.F+F.N,ls=sorted().filter(function(l){return pass(l)&&(X.c<0||l.c.indexOf(X.c)>=0)&&(!X.k||(X.k==='A'?l.f==='A'||l.f==='0':l.f===X.k))}),z=sm.matches?10:20,m=Math.max(1,Math.ceil(ls.length/z));X.p=Math.min(X.p,m-1);
- var t=table(ls.slice(X.p*z,X.p*z+z));t.className='tb'+(dir&&!calm.matches?dir>0?' r':' l':'');o.replaceChildren(ls.length?t:h('div',{c:'none'},[h('p',{x:'이 조건에 맞는 링크 없음'}),h('button',{type:'button',c:'btn',x:'처음부터 보기',on:function(){X={k:'',c:-1,p:0};$('dc').value='-1';clearF()}})]));
+ var t=table(ls.slice(X.p*z,X.p*z+z));t.className='tb'+(dir&&!calm.matches?dir>0?' r':' l':'');o.replaceChildren(ls.length?t:h('div',{c:'none'},[h('p',{x:'이 조건에 맞는 링크가 없습니다.'}),h('button',{type:'button',c:'btn',x:'처음부터 보기',on:function(){X={k:'',c:-1,p:0};$('dc').value='-1';clearF()}})]));
  $('dn').textContent=ls.length+'곳';$('dp').hidden=m<2;$('dp').querySelector('p').textContent=(X.p+1)+' / '+m;$('dp').firstElementChild.disabled=!X.p;$('dp').lastElementChild.disabled=X.p>=m-1;
  $('dk').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.k===X.k))});
  $('cnt').textContent=on?'맞는 링크 '+D.links.filter(pass).length+'개':'링크 '+D.links.length+'개'}
@@ -112,10 +112,10 @@ function clearF(){F={O:0,F:0,N:0};document.querySelectorAll('[data-f]').forEach(
 /* ---------- 즐겨찾기, 최근 ---------- */
 var hot=[];function row(u){var l=byU[u];return h('div',{c:'mi'},[h('a',{href:l.u,target:'_blank',rel:'noopener','data-u':l.u},[h('strong',{x:l.n}),h('em',{x:l.d})]),star(l)])}
 function mine(){[['fv',fav.slice(0,20)],['rc',rec],['hot',hot]].forEach(function(p){var e=$(p[0]),m=e.querySelector('.mr');e.classList.toggle('has',!!p[1].length);m.replaceChildren.apply(m,p[1].map(row))});$('rcx').hidden=!rec.length;document.querySelectorAll('.st').forEach(function(b){b.setAttribute('aria-pressed',String(fav.indexOf(b.dataset.u)>=0))})}
-document.addEventListener('click',function(e){var s=e.target.closest('.st'),a=e.target.closest('a[data-u]');if(s){var u=s.dataset.u,i=fav.indexOf(u);if(i>=0)fav.splice(i,1);else fav.unshift(u);fav=fav.slice(0,60);var ok=save(KF,fav);mine();toast(i>=0?'즐겨찾기에서 뺐음.':ok?'즐겨찾기에 넣었음.':'이 브라우저에서는 저장할 수 없어, 창을 닫으면 사라짐.');if(!document.activeElement||document.activeElement===document.body){var b=document.querySelector('.st[data-u="'+u.replace(/["\\]/g,'\\$&')+'"]');if(b)b.focus({preventScroll:true})}}else if(a)seen(a.dataset.u)});
+document.addEventListener('click',function(e){var s=e.target.closest('.st'),a=e.target.closest('a[data-u]');if(s){var u=s.dataset.u,i=fav.indexOf(u);if(i>=0)fav.splice(i,1);else fav.unshift(u);fav=fav.slice(0,60);var ok=save(KF,fav);mine();toast(i>=0?'즐겨찾기에서 뺐습니다.':ok?'즐겨찾기에 추가했습니다.':'이 브라우저에서는 저장할 수 없어, 창을 닫으면 사라집니다.');if(!document.activeElement||document.activeElement===document.body){var b=document.querySelector('.st[data-u="'+u.replace(/["\\]/g,'\\$&')+'"]');if(b)b.focus({preventScroll:true})}}else if(a)seen(a.dataset.u)});
 document.addEventListener('auxclick',function(e){var a=e.target.closest('a[data-u]');if(a&&e.button===1)seen(a.dataset.u)});
 function seen(u){if(window.bimilHit)bimilHit(u);rec=[u].concat(rec.filter(function(x){return x!==u})).slice(0,8);save(KR,rec);setTimeout(mine,50)}
-$('rcx').onclick=function(){rec=[];save(KR,rec);mine();toast('최근 본 링크를 지웠음.')};
+$('rcx').onclick=function(){rec=[];save(KR,rec);mine();toast('최근 본 링크를 지웠습니다.')};
 /* ---------- 연결 ---------- */
 var qt=0;$('q').addEventListener('input',function(e){clearTimeout(qt);qt=setTimeout(show,90)});$('clr').onclick=function(){$('q').value='';show();$('q').focus()};
 $('sb').addEventListener('submit',function(e){e.preventDefault();clearTimeout(qt);show();var a=$('res').querySelector('a,summary');if(a)a.focus()});
@@ -131,8 +131,8 @@ addEventListener('hashchange',fromHash);addEventListener('hashchange',openWork);
 /* 작업 지시서의 완료 표시. 목록에 있는 단계만 받아들인다 */
 var done=(function(){var o={};try{var a=JSON.parse(localStorage.getItem(KW)||'[]');if(Array.isArray(a))a.slice(0,400).forEach(function(k){if(typeof k==='string'&&document.querySelector('.wo input[value="'+k.replace(/["\\\\]/g,'')+'"]'))o[k]=1})}catch(e){}return o})();
 function sync(){document.querySelectorAll('.wo>details').forEach(function(d){var a=[].slice.call(d.querySelectorAll('input')),n=0;a.forEach(function(i){i.checked=!!done[i.value];i.closest('li').classList.toggle('dn',i.checked);if(i.checked)n++});d.querySelector('summary em').textContent=(n?n+' / ':'')+a.length+'단계';d.querySelector('.wf button').hidden=!n})}
-document.addEventListener('change',function(e){var i=e.target;if(!i.closest||!i.closest('.pr'))return;if(i.checked)done[i.value]=1;else delete done[i.value];if(!save(KW,Object.keys(done)))toast('이 브라우저에서는 저장할 수 없어, 창을 닫으면 사라짐.');sync()});
-document.addEventListener('click',function(e){var b=e.target.closest('.wf button');if(b){b.closest('details').querySelectorAll('input').forEach(function(i){delete done[i.value]});save(KW,Object.keys(done));sync();toast('완료 표시를 지웠음.')}});
+document.addEventListener('change',function(e){var i=e.target;if(!i.closest||!i.closest('.pr'))return;if(i.checked)done[i.value]=1;else delete done[i.value];if(!save(KW,Object.keys(done)))toast('이 브라우저에서는 저장할 수 없어, 창을 닫으면 사라집니다.');sync()});
+document.addEventListener('click',function(e){var b=e.target.closest('.wf button');if(b){b.closest('details').querySelectorAll('input').forEach(function(i){delete done[i.value]});save(KW,Object.keys(done));sync();toast('완료 표시를 지웠습니다.')}});
 /* 다른 지시서가 닫히며 화면이 밀려도, 방금 연 지시서의 제목이 보이게 한다 */
 $('work').addEventListener('toggle',function(e){var d=e.target;if(!d.open||!d.closest('.wo'))return;requestAnimationFrame(function(){var y=d.getBoundingClientRect().top,b=$('flt').getBoundingClientRect().bottom;if(y<Math.max(0,b)||y>innerHeight-90)d.scrollIntoView({block:'start',behavior:'instant'})})},true);
 sync();mine();filt();fromHash();openWork();fetch('/api/top').then(function(r){return r.ok?r.json():[]}).then(function(a){hot=a.filter(function(u){return Object.prototype.hasOwnProperty.call(byU,u)});if(hot.length){$('hot').hidden=false;mine()}}).catch(function(){});window.BIMIL={find:S.find,card:card,D:D};if($('q').value.trim()&&!/^#q=/.test(location.hash))show();setTimeout(function(){S.find('가')},300);
@@ -143,8 +143,8 @@ sync();mine();filt();fromHash();openWork();fetch('/api/top').then(function(r){re
 (function(){
 'use strict';
 var $=function(i){return document.getElementById(i)},sb=$('sb'),got=null,calm=matchMedia('(prefers-reduced-motion:reduce)');
-function data(d){var L=d.l.map(function(x,i){return{id:i,n:x[0],u:'https://'+x[1],d:x[2],r:x[7]||'',b:x[3].split(''),ck:'ABX'[x[4]],a:x[5]||'',c:x[6],ckn:x[8]||'',v:x[9]?'N':'',why:x[10]||'',vn:'공식 안내로 확인하지 못함'}});return{links:L,cats:d.c,intents:d.i.map(function(x){return{t:x[0],k:x[1],tip:x[2],l:x[3]}}),bundles:d.b.map(function(x){return{t:x[0],k:x[1],p:x[2],slug:x[3],s:x[4]}}),qa:d.q.map(function(x){return{t:x[0],a:x[1],k:x[2],l:x[3]}}),extra:{prompts:d.p,md:d.m}}}
-function load(){return got||(got=fetch(sb.dataset.src).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){var D=data(d);BimilUI(D);document.body.classList.add('rdy');return D}).catch(function(){got=null;$('cnt').textContent='목록을 불러오지 못함. 새로 고침';throw 0}))}
+function data(d){var L=d.l.map(function(x,i){return{id:i,n:x[0],u:'https://'+x[1],d:x[2],r:x[7]||'',b:x[3].split(''),ck:'ABX'[x[4]],a:x[5]||'',c:x[6],ckn:x[8]||'',v:x[9]?'N':'',why:x[10]||'',vn:'공식 안내로 확인하지 못했습니다'}});return{links:L,cats:d.c,intents:d.i.map(function(x){return{t:x[0],k:x[1],tip:x[2],l:x[3]}}),bundles:d.b.map(function(x){return{t:x[0],k:x[1],p:x[2],slug:x[3],s:x[4]}}),qa:d.q.map(function(x){return{t:x[0],a:x[1],k:x[2],l:x[3]}}),extra:{prompts:d.p,md:d.m}}}
+function load(){return got||(got=fetch(sb.dataset.src).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){var D=data(d);BimilUI(D);document.body.classList.add('rdy');return D}).catch(function(){got=null;$('cnt').textContent='목록을 불러오지 못했습니다. 새로 고침해 주세요.';throw 0}))}
 window.BimilLoad=load;
 ['focusin','pointerdown'].forEach(function(e){sb.addEventListener(e,function(){load().catch(function(){})},{once:true,passive:true})});
 if(/^#./.test(location.hash))load().catch(function(){});else{var go=function(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(function(){load().catch(function(){})},{timeout:1500})};if(document.readyState==='complete')go();else addEventListener('load',go)}

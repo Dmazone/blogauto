@@ -1,12 +1,12 @@
 {{- $g := dict }}{{ if eq .Kind "section" }}{{ with where site.Data.bimil_guide "id" (path.Base .RelPermalink) }}{{ $g = index . 0 }}{{ end }}{{ end -}}
-{{- $desc := .Description | default (printf "공식 사이트 링크 사전. 정부, 지자체, 대학, 병원, 금융, 쇼핑, 기업까지 %d개 분야 %d곳. 할 일이나 이름, 초성으로 바로 검색." (len site.Data.bimil_guide) (len site.Data.bimil.links)) -}}
+{{- $desc := .Description | default (printf "정부, 지자체, 대학, 병원, 금융, 쇼핑, 기업까지 %d개 분야의 공식 사이트 %d곳을 모았습니다. 할 일이나 이름, 초성으로 바로 찾아보세요." (len site.Data.bimil_guide) (len site.Data.bimil.links)) -}}
 {{- $css := slice (resources.Get "bimil/site.css") (resources.Get "bimil/pro.css") | resources.Concat "bimil/all.css" | minify -}}
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>{{ $css.Content | safeCSS }}</style>
 {{ $title := printf "%s | 비밀링크" .Title }}{{ if .IsHome }}{{ $title = "비밀링크 | 공식 사이트 링크 사전" }}{{ end }}<title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}
-<meta name="theme-color" content="#0d1524">
+<meta name="theme-color" content="#ffffff">
 <meta name="google-adsense-account" content="ca-pub-2811607286789792">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2811607286789792" crossorigin="anonymous"></script>
 <link rel="canonical" href="{{ .Permalink }}"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">

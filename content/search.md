@@ -1,6 +1,6 @@
 ---
 title: "사이트 검색"
-description: "등록된 링크만 검색"
+description: "비밀링크에 실린 공식 사이트를 검색합니다."
 layout: "search"
 noindex: true
 sitemap:
